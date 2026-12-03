@@ -1,0 +1,3440 @@
+{
+  "actualizado": "2026-12-03T10:16:36-03:00",
+  "proxima_actualizacion": "2026-12-03T12:00:00-03:00",
+  "ia_disponible": false,
+  "agenda_hoy": [
+    {
+      "hora": "16:00",
+      "titulo": "Formación bruta de capital fijo del sector gobierno general. Año 2025",
+      "fuente": "INDEC",
+      "link": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
+    },
+    {
+      "hora": "16:00",
+      "titulo": "Cuentas por sectores institucionales. Sector gobierno general. Año 2025",
+      "fuente": "INDEC",
+      "link": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
+    },
+    {
+      "hora": "16:00",
+      "titulo": "Cuentas por sectores institucionales. Sector sociedades financieras. Subsectores banco central, sociedades de depósito excepto el banco central y fondos del mercado monetario. Año 2025",
+      "fuente": "INDEC",
+      "link": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
+    },
+    {
+      "hora": "16:00",
+      "titulo": "Cuentas por sectores institucionales. El resto del mundo. Año 2025",
+      "fuente": "INDEC",
+      "link": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
+    }
+  ],
+  "temas": [
+    {
+      "id": "explosion-e-incendio-en-una-planta-petroquimica-de-comodoro",
+      "titulo": "Explosión e incendio en una planta petroquímica de Comodoro Rivadavia",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-03T01:49:59-03:00",
+      "calor": 83,
+      "medios": [
+        "Clarín",
+        "Infobae",
+        "La Nación",
+        "TN",
+        "Página/12",
+        "Ámbito"
+      ],
+      "en_x": true,
+      "posicion_x": 9,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Video: qué se sabe de la explosión de la planta petroquímica en Comodoro Rivadavia",
+          "link": "https://www.lanacion.com.ar/sociedad/video-que-se-sabe-de-la-explosion-de-la-planta-petroquimica-en-comodoro-rivadavia-nid03122026/",
+          "hora": "2026-12-03T10:08:52-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Controlaron el incendio en la planta de PeCom en Comodoro Rivadavia: los bomberos trabajaron durante 7 horas",
+          "link": "https://www.infobae.com/sociedad/2026/12/03/controlaron-el-incendio-en-la-planta-de-pecom-en-comodoro-rivadavia-los-bomberos-trabajaron-durante-7-horas/",
+          "hora": "2026-12-03T09:49:14-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Así comenzó el incendio en una planta petroquímica de Comodoro Rivadavia",
+          "link": "https://www.lanacion.com.ar/sociedad/las-impactantes-imagenes-de-la-explosion-en-una-empresa-petrolera-de-comodoro-rivadavia-nid03122026/",
+          "hora": "2026-12-03T09:42:38-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Una fuerte explosión y un incendio afectaron una planta petroquímica en Comodoro Rivadavia",
+          "link": "https://www.lanacion.com.ar/seguridad/una-fuerte-explosion-y-un-incendio-afectaron-una-planta-petroquimica-en-comodoro-rivadavia-nid03122026/",
+          "hora": "2026-12-03T09:36:48-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Comodoro Rivadavia: el dramático momento en que los trabajadores escaparon de la explosión e incendio de la plata petroquímica - Video 1",
+          "link": "https://tn.com.ar/videos/sociedad/2026/12/03/comodoro-rivadavia-el-dramatico-momento-en-que-los-trabajadores-escaparon-de-la-explosion-e-incendio-de-la-plata-petroquimica-video-1/",
+          "hora": "2026-12-03T07:50:46-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Comodoro Rivadavia: el dramático momento en que los trabajadores escaparon de la explosión e incendio de la planta petroquímica",
+          "link": "https://tn.com.ar/sociedad/2026/12/03/comodoro-rivadavia-el-dramatico-momento-en-que-los-trabajadores-escaparon-de-la-explosion-e-incendio-de-la-plata-petroquimica/",
+          "hora": "2026-12-03T07:50:44-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Explosión e incendio en una planta petroquímica de Comodoro Rivadavia: las llamas superaron los 30 metros",
+          "link": "https://www.ambito.com/informacion-general/explosion-e-incendio-una-planta-petroquimica-comodoro-rivadavia-las-llamas-superaron-los-30-metros-n6352003",
+          "hora": "2026-12-03T07:46:00-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Explosión e incendio en una planta petroquímica de Comodoro Rivadavia",
+          "link": "https://www.pagina12.com.ar/2026/12/03/explosion-e-incendio-en-una-planta-petroquimica-de-comodoro-rivadavia/",
+          "hora": "2026-12-03T07:44:43-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Llamas de 30 metros y fuertes detonaciones: los videos del incendio en la petroquímica de Comodoro Rivadavia",
+          "link": "https://tn.com.ar/sociedad/2026/12/03/llamas-de-30-metros-y-fuertes-detonaciones-los-videos-del-incendio-en-la-petroquimica-de-comodoro-rivadavia/",
+          "hora": "2026-12-03T06:57:16-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Explosión e incendio en una planta química de Comodoro Rivadavia: registraron llamas de más de 30 metros",
+          "link": "https://www.infobae.com/sociedad/2026/12/03/explosion-e-incendio-descontrolado-en-una-planta-quimica-de-comodoro-rivadavia-registraron-llamas-de-mas-de-30-metros/",
+          "hora": "2026-12-03T05:52:43-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Explosión en Comodoro Rivadavia: se incendia una planta petroquímica y las llamas alcanzan la Ruta 3",
+          "link": "https://tn.com.ar/videos/sociedad/2026/12/03/explosion-en-comodoro-rivadavia-se-incendia-una-planta-petroquimica-y-las-llamas-alcanzan-la-ruta-3/",
+          "hora": "2026-12-03T05:04:13-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Explosión e incendio en Comodoro Rivadavia: los bomberos lograron controlar el fuego en la petroquímica tras 7 horas",
+          "link": "https://tn.com.ar/sociedad/2026/12/03/explosion-en-comodoro-rivadavia-se-incendia-una-planta-petroquimica-y-las-llamas-alcanzan-la-ruta-3/",
+          "hora": "2026-12-03T05:04:10-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Explosión e incendio en una planta química de Comodoro Rivadavia: llamas de más de 30 metros y fuertes detonaciones",
+          "link": "https://www.clarin.com/sociedad/explosion-incendio-planta-quimica-comodoro-rivadavia-llamas-30-metros-fuertes-detonaciones_0_QfKrJDqOJi.html",
+          "hora": "2026-12-03T01:49:59-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "segun-la-uca-la-pobreza-afecta-al-38-de-los-argentinos-por-q",
+      "titulo": "Según la UCA la pobreza afecta al 38% de los argentinos: por qué da más alto que el Indec y cómo lo mide",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-02T17:45:00-03:00",
+      "calor": 71,
+      "medios": [
+        "La Nación",
+        "Clarín",
+        "Infobae",
+        "Ámbito",
+        "TN"
+      ],
+      "en_x": true,
+      "posicion_x": 17,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "La UCA defendió su medición de la pobreza y respondió a las críticas del Gobierno",
+          "link": "https://tn.com.ar/economia/2026/12/03/la-uca-defendio-su-medicion-de-la-pobreza-y-respondio-a-las-criticas-del-gobierno/",
+          "hora": "2026-12-03T10:02:15-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El Gobierno cuestionó el dato de pobreza que arrojó la UCA, el más alto desde 2022",
+          "link": "https://www.lanacion.com.ar/politica/el-gobierno-cuestiono-el-dato-de-pobreza-que-arrojo-la-uca-el-mas-alto-desde-2022-nid03122026/",
+          "hora": "2026-12-03T09:55:05-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "El Gobierno cuestionó el informe sobre pobreza de la UCA: “Las únicas mediciones oficiales son las que realiza el INDEC”",
+          "link": "https://tn.com.ar/economia/2026/12/03/el-gobierno-cuestiono-el-informe-sobre-pobreza-de-la-uca-las-unicas-mediciones-oficiales-son-las-que-realiza-el-indec/",
+          "hora": "2026-12-03T07:44:54-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Según la UCA la pobreza afecta al 38% de los argentinos: por qué da más alto que el Indec y cómo lo mide",
+          "link": "https://www.infobae.com/economia/2026/12/02/segun-la-uca-la-pobreza-afecta-al-38-de-los-argentinos-por-que-da-mas-alto-que-el-indec-y-como-lo-mide/",
+          "hora": "2026-12-02T20:40:32-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Polémica por la pobreza: la UCA dice que es del 43,4% y el Gobierno replicó que hay que guiarse por el INDEC",
+          "link": "https://www.clarin.com/economia/uca-pobreza-afecta-434-poblacion-pega-fuerte-clase-media_0_mqgBMv4KX6.html",
+          "hora": "2026-12-02T19:05:52-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Según la UCA, hubo un fuerte salto en la pobreza: llegó al 43,4% en el tercer trimestre, a niveles de 2022",
+          "link": "https://www.lanacion.com.ar/economia/segun-la-uca-hubo-un-fuerte-salto-en-la-pobreza-llego-al-434-en-el-tercer-trimestre-y-volvio-a-nid02122026/",
+          "hora": "2026-12-02T17:45:12-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Según la UCA, la pobreza llegó al 43,4% y creció el deterioro social en 2026",
+          "link": "https://www.ambito.com/economia/uca-la-pobreza-multidimensional-subio-al-383-y-se-acerca-al-pico-2024-n6351782",
+          "hora": "2026-12-02T17:45:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "agenda-de-tv-y-streaming-del-miercoles-la-final-de-copa-arge",
+      "titulo": "Boca se consagró campeón de la Copa Argentina: goleó 3-0 a Platense y logró su tercer título del año",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-01T10:32:49-03:00",
+      "calor": 67,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Ámbito",
+        "TN"
+      ],
+      "en_x": true,
+      "posicion_x": 6,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Boca goleó a Platense, conquistó la Copa Argentina y celebró su tercer título en un cierre de año extraordinario",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/boca-goleo-a-platense-conquisto-la-copa-argentina-y-celebro-su-tercer-titulo-en-un-cierre-de-ano-nid02122026/",
+          "hora": "2026-12-03T09:06:08-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Boca se consagró campeón de la Copa Argentina: goleó 3-0 a Platense y logró su tercer título del año",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/02/boca-va-por-otro-titulo-enfrentara-a-platense-en-la-final-de-la-copa-argentina-en-santiago-del-estero/",
+          "hora": "2026-12-03T00:46:55-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Boca goleó a Platense y se consagró campeón de la Copa Argentina",
+          "link": "https://www.ambito.com/deportes/boca-goleo-platense-y-se-consagro-campeon-la-copa-argentina-n6351981",
+          "hora": "2026-12-02T23:15:30-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Boca Juniors se consagró campeón de la Copa Argentina y logró su tercer título en menos de un mes",
+          "link": "https://www.infobae.com/deportes/2026/12/02/boca-juniors-y-platense-definiran-al-campeon-de-la-copa-argentina-en-santiago-del-estero-hora-tv-y-formaciones/",
+          "hora": "2026-12-02T22:59:30-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-1x1-de-boca-campeon-de-la-copa-argentina-villa-imparable",
+      "titulo": "El 1x1 de Boca campeón de la Copa Argentina: Villa imparable, Paredes conducción y la muralla de Álvaro Montero",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-02T20:53:36-03:00",
+      "calor": 66,
+      "medios": [
+        "La Nación",
+        "Clarín",
+        "Infobae"
+      ],
+      "en_x": true,
+      "posicion_x": 5,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Super Astro Luna hoy, miércoles 2 de diciembre de 2026: revisa el número y signo ganador",
+          "link": "https://www.infobae.com/colombia/2026/12/03/resultado-super-astro-luna-hoy-numero-ganador-del-miercoles-2-de-diciembre/",
+          "hora": "2026-12-03T10:00:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Starlite Occident celebra su XV aniversario en Madrid del 11 al 23 de diciembre con Juan Luis Guerra y Álvaro de Luna",
+          "link": "https://www.infobae.com/america/agencias/2026/12/03/starlite-occident-celebra-su-xv-aniversario-en-madrid-del-11-al-23-de-diciembre-con-juan-luis-guerra-y-alvaro-de-luna/",
+          "hora": "2026-12-03T09:46:55-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Alvaro Montero y Sebastián Villa: de arco a arco, los dos colombianos se transformaron en récord en la historia de Boca campeón",
+          "link": "https://www.clarin.com/deportes/alvaro-montero-sebastian-villa-arco-arco-colombianos-transformaron-record-historia-boca-campeon_0_BAZkLURAUz.html",
+          "hora": "2026-12-03T06:01:56-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "La exquisita definición de Alan Velasco con el que Boca aseguró el título en la Copa Argentina ante Platense",
+          "link": "https://www.infobae.com/deportes/2026/12/03/la-exquisita-definicion-de-alan-velasco-con-el-que-boca-aseguro-el-titulo-en-la-copa-argentina-ante-platense/",
+          "hora": "2026-12-02T23:24:21-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "El 1x1 de Boca campeón de la Copa Argentina: Villa imparable, Paredes conducción y la muralla de Álvaro Montero",
+          "link": "https://www.clarin.com/deportes/1x1-boca-campeon-copa-argentina-villa-imparable-paredes-conduccion-muralla-alvaro-montero_0_Qe0WVOnGs1.html",
+          "hora": "2026-12-02T22:51:46-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "VIDEO: las joyas de Sebastián Villa y Alan Velasco para que Boca sea campeón de la Copa Argentina ante Platense",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/video-sebastian-villa-aprovecho-un-error-del-arquero-de-platense-y-boca-gana-en-la-final-de-copa-nid02122026/",
+          "hora": "2026-12-02T20:53:36-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "maia-sasovsky-la-voz-de-republica-folklore-este-es-el-comien-2-2-2-2",
+      "titulo": "Fecha exacta: cuándo terminan las clases en la provincia de Buenos Aires este 2026",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-11-22T15:39:04-03:00",
+      "calor": 62,
+      "medios": [
+        "Clarín",
+        "La Nación",
+        "Infobae",
+        "Ámbito",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Carga clandestina en la ruta 34: frenaron un camión que iba de Salta a Buenos Aires y en el acoplado hallaron 100 animales escondidos en bolsas y cajas",
+          "link": "https://www.lanacion.com.ar/sociedad/carga-clandestina-en-la-ruta-34-frenaron-un-camion-que-iba-de-salta-a-buenos-aires-y-en-el-acoplado-nid03122026/",
+          "hora": "2026-12-03T08:52:26-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Fecha exacta: cuándo terminan las clases en Santa Fe este 2026",
+          "link": "https://www.lanacion.com.ar/sociedad/fecha-exacta-cuando-terminan-las-clases-en-santa-fe-este-2026-nid30112026/",
+          "hora": "2026-12-03T08:05:22-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Fecha exacta: cuándo terminan las clases en Córdoba este 2026",
+          "link": "https://www.lanacion.com.ar/sociedad/fecha-exacta-cuando-terminan-las-clases-en-cordoba-este-2026-nid26112026/",
+          "hora": "2026-12-03T08:05:19-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Fecha exacta: cuándo terminan las clases en la ciudad de Buenos Aires este 2026",
+          "link": "https://www.lanacion.com.ar/sociedad/fecha-exacta-cuando-terminan-las-clases-en-la-ciudad-de-buenos-aires-este-2026-nid25112026/",
+          "hora": "2026-12-03T08:05:17-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Fecha exacta: cuándo terminan las clases en la provincia de Buenos Aires este 2026",
+          "link": "https://www.lanacion.com.ar/sociedad/fecha-exacta-cuando-terminan-las-clases-en-la-provincia-de-buenos-aires-este-2026-nid19112026/",
+          "hora": "2026-12-03T08:05:12-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Cuándo empiezan las clases en CABA 2027: el gobierno porteño confirmó la fecha exacta",
+          "link": "https://www.lanacion.com.ar/sociedad/cuando-empiezan-las-clases-en-caba-2027-el-gobierno-porteno-confirmo-la-fecha-exacta-nid11112026/",
+          "hora": "2026-12-03T08:05:10-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "New Order y Tricky, sensaciones cruzadas en una misma noche",
+          "link": "https://www.pagina12.com.ar/2026/12/02/new-order-y-tricky-sensaciones-cruzadas-en-una-misma-noche/",
+          "hora": "2026-12-03T06:21:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "La interna entre Kicillof y La Cámpora complica la aprobación del proyecto contra el juego online que reclama la Iglesia",
+          "link": "https://www.lanacion.com.ar/politica/la-interna-entre-kicillof-y-la-campora-complica-la-aprobacion-del-proyecto-contra-el-juego-online-nid03122026/",
+          "hora": "2026-12-03T00:01:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "La ley de ludopatía en la provincia de Buenos Aires abre otra disputa entre Kicillof y La Cámpora",
+          "link": "https://www.infobae.com/politica/2026/12/02/la-ley-de-ludopatia-en-la-provincia-de-buenos-aires-abre-otra-disputa-entre-kicillof-y-la-campora/",
+          "hora": "2026-12-02T18:56:02-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "New Order volvió a Buenos Aires: algunas ausencias, clásicos y el legado de Joy Division",
+          "link": "https://www.lanacion.com.ar/espectaculos/musica/new-order-volvio-a-buenos-aires-algunas-ausencias-clasicos-y-el-legado-de-joy-division-nid02122026/",
+          "hora": "2026-12-02T17:42:42-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Buenos Aires recibe cuatro festivales de cine con propuestas de Latinoamérica, Israel y Europa",
+          "link": "https://www.ambito.com/espectaculos/buenos-aires-recibe-cuatro-festivales-cine-propuestas-latinoamerica-israel-y-europa-n6351873",
+          "hora": "2026-12-02T17:20:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Sigue bajando la cantidad de nacimientos en la ciudad de Buenos Aires",
+          "link": "https://www.lanacion.com.ar/sociedad/sigue-bajando-la-cantidad-de-nacimientos-en-la-ciudad-de-buenos-aires-nid02122026/",
+          "hora": "2026-12-02T16:36:40-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "New Order convocó a más de 10 mil personas en su regreso a Buenos Aires",
+          "link": "https://www.clarin.com/espectaculos/new-order-convoco-10-mil-personas-regreso-buenos-aires_0_QjPa5gtdYP.html",
+          "hora": "2026-12-02T16:13:42-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "El festival Rave3000 confirmó el lineup para su esperada fecha en Buenos Aires",
+          "link": "https://www.ambito.com/espectaculos/el-festival-rave3000-confirmo-el-lineup-su-esperada-fecha-buenos-aires-n6351788",
+          "hora": "2026-12-02T14:46:07-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "New Order recorrió su historia y su legado en su regreso a la Argentina",
+          "link": "https://www.ambito.com/espectaculos/new-order-recorrio-su-historia-y-su-legado-su-regreso-la-argentina-n6351674",
+          "hora": "2026-12-02T11:37:00-03:00"
+        }
+      ],
+      "oficiales": [
+        {
+          "fuente": "CEPA",
+          "titulo": "Impacto del ajuste previsional en la Ciudad de Buenos Aires: datos a septiembre 2026",
+          "link": "https://centrocepa.com.ar/documentos/informes/899-impacto-del-ajuste-previsional-en-la-ciudad-de-buenos-aires-datos-a-septiembre-2026"
+        }
+      ],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "se-incendio-un-hotel-de-ocho-pisos-en-el-centro-porteno-asis",
+      "titulo": "Se incendió un hotel de ocho pisos en el centro porteño: asistieron a 22 personas",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-02T14:50:00-03:00",
+      "calor": 61,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "TN"
+      ],
+      "en_x": true,
+      "posicion_x": 15,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Se incendió un hotel de ocho pisos en el centro porteño: asistieron a 22 personas",
+          "link": "https://www.infobae.com/sociedad/2026/12/03/se-incendio-un-hotel-de-ocho-pisos-en-el-centro-porteno-asistieron-a-22-personas/",
+          "hora": "2026-12-03T10:10:59-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Se incendió un hotel de ocho pisos en Microcentro: el fuego fue controlado y no hubo heridos",
+          "link": "https://tn.com.ar/sociedad/2026/12/03/se-incendio-un-hotel-de-ocho-pisos-en-microcentro-el-fuego-fue-controlado-y-no-hubo-heridos/",
+          "hora": "2026-12-03T09:13:26-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Día de las Personas con Discapacidad: por qué se conmemora hoy y las claves de la jornada",
+          "link": "https://www.lanacion.com.ar/sociedad/dia-de-las-personas-con-discapacidad-por-que-se-conmemora-hoy-y-las-claves-de-la-jornada-nid03122026/",
+          "hora": "2026-12-03T07:52:57-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El Ministerio Público Tutelar porteño presentó una edición en Lectura Fácil de la Convención sobre los Derechos de las Personas con Discapacidad",
+          "link": "https://www.infobae.com/sociedad/2026/12/02/el-ministerio-publico-tutelar-porteno-presento-una-edicion-en-lectura-facil-de-la-convencion-sobre-los-derechos-de-las-personas-con-discapacidad/",
+          "hora": "2026-12-02T14:50:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "spotify-wrapped-quien-fue-el-artista-mas-escuchado-en-2026",
+      "titulo": "Spotify Wrapped: Quién fue el artista más escuchado en 2026",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-02T11:35:00-03:00",
+      "calor": 59,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Clarín"
+      ],
+      "en_x": true,
+      "posicion_x": 1,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Spotify Wrapped: Quién fue el artista más escuchado en 2026",
+          "link": "https://www.lanacion.com.ar/espectaculos/spotify-wrapped-quien-fue-el-artista-mas-escuchado-en-2026-nid02122026/",
+          "hora": "2026-12-02T21:51:14-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Milo J, el artista de Morón que hizo historia con un chamamé y ahora es el argentino más escuchado en Spotify",
+          "link": "https://www.clarin.com/espectaculos/milo-j-artista-moron-hizo-historia-chamame-ahora-argentino-escuchado-spotify_0_iJvtl5gDS4.html",
+          "hora": "2026-12-02T16:26:11-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Drake, Taylor Swift y Bad Bunny: estos fueron los artistas más escuchados en EEUU, según Spotify",
+          "link": "https://www.infobae.com/estados-unidos/2026/12/02/drake-taylor-swift-y-bad-bunny-estos-fueron-los-artistas-mas-escuchados-en-eeuu-segun-spotify/",
+          "hora": "2026-12-02T13:17:13-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Spotify Wrapped 2026: Bad Bunny se coronó por quinta vez como el artista más escuchado del mundo",
+          "link": "https://www.infobae.com/entretenimiento/2026/12/02/spotify-wrapped-2026-bad-bunny-se-corono-por-quinta-vez-como-el-artista-mas-escuchado-del-mundo/",
+          "hora": "2026-12-02T12:02:31-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Spotify Wrapped 2026: cuáles fueron las canciones y los artistas más escuchados en la Argentina",
+          "link": "https://www.lanacion.com.ar/espectaculos/personajes/spotify-wrapped-2026-cuales-fueron-los-artistas-las-canciones-y-los-podcasts-mas-escuchados-en-la-nid02122026/",
+          "hora": "2026-12-02T11:35:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "taylor-swift-habla-sobre-la-posibilidad-de-una-nueva-gira-tr",
+      "titulo": "Taylor Swift habla sobre la posibilidad de una nueva gira tras ‘The Eras Tour’",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-02T11:49:33-03:00",
+      "calor": 58,
+      "medios": [
+        "Infobae",
+        "TN"
+      ],
+      "en_x": true,
+      "posicion_x": 10,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Taylor Swift podría volver a los escenarios en 2028: crecen los rumores sobre una nueva gira mundial",
+          "link": "https://tn.com.ar/musica/noticias/2026/12/03/taylor-swift-podria-volver-a-los-escenarios-en-2028-crecen-los-rumores-sobre-una-nueva-gira-mundial/",
+          "hora": "2026-12-03T09:57:08-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Taylor Swift habla sobre la posibilidad de una nueva gira tras ‘The Eras Tour’",
+          "link": "https://www.infobae.com/entretenimiento/2026/12/02/taylor-swift-habla-sobre-la-posibilidad-de-una-nueva-gira-tras-the-eras-tour/",
+          "hora": "2026-12-02T17:38:41-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "La cruzada de Taylor Swift contra la IA generativa: “Tenemos que buscar maneras de proteger nuestra música”",
+          "link": "https://www.infobae.com/entretenimiento/2026/12/02/la-cruzada-de-taylor-swift-contra-la-ia-generativa-tenemos-que-buscar-maneras-de-proteger-nuestra-musica/",
+          "hora": "2026-12-02T17:31:28-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "\"Viviré o moriré por tener el control\": Taylor Swift en una conversación íntima con Julia Roberts",
+          "link": "https://www.infobae.com/entretenimiento/2026/12/02/vivire-o-morire-por-tener-el-control-taylor-swift-en-una-conversacion-intima-con-julia-roberts/",
+          "hora": "2026-12-02T11:49:33-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "sin-santiago-caputo-el-gobierno-reunio-a-la-mesa-politica-y",
+      "titulo": "Vicuña aprobó una inversión de USD 8.700 millones para arrancar su proyecto RIGI minero en San Juan",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-01T09:24:00-03:00",
+      "calor": 54,
+      "medios": [
+        "La Nación",
+        "Clarín",
+        "Infobae",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Ámbito",
+          "titulo": "Presupuesto 2027, Súper RIGI, ley de Soberanía y más: uno a uno, los proyectos que debatirá el Congreso en sesiones extraordinarias",
+          "link": "https://www.ambito.com/politica/presupuesto-2027-super-rigi-ley-soberania-y-mas-uno-uno-los-proyectos-que-debatira-el-congreso-sesiones-extraordinarias-n6351102",
+          "hora": "2026-12-03T08:50:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Vicuña aprobó una inversión de USD 8.700 millones para arrancar su proyecto RIGI minero en San Juan",
+          "link": "https://www.infobae.com/economia/2026/12/03/vicuna-aprobo-una-inversion-de-usd-8700-millones-para-arrancar-su-proyecto-rigi-minero-en-san-juan/",
+          "hora": "2026-12-03T08:25:40-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "BHP y Lundin confirmaron una inversión de u$s8.700 millones para desarrollar el proyecto de cobre Vicuña en San Juan",
+          "link": "https://www.ambito.com/energia/bhp-y-lundin-confirmaron-una-inversion-us8700-millones-desarrollar-el-proyecto-cobre-vicuna-san-juan-n6352006",
+          "hora": "2026-12-03T07:54:11-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "El Gobierno sumó el mercado de carbono y un régimen de incentivo a inversiones al temario de sesiones extraordinarias",
+          "link": "https://www.ambito.com/politica/el-gobierno-sumo-el-mercado-carbono-y-un-regimen-incentivo-inversiones-al-temario-extraordinarias-n6351993",
+          "hora": "2026-12-03T07:42:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Milei reconoció a los gobernadores por las inversiones en las provincias y proyectó una expansión minera en el país",
+          "link": "https://www.infobae.com/economia/2026/12/03/milei-reconocio-a-los-gobernadores-por-las-inversiones-en-las-provincias-y-proyecto-una-expansion-minera-en-el-pais/",
+          "hora": "2026-12-03T00:03:26-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "San Isidro presentó su propio “RIGI local” con exenciones fiscales de hasta tres años para atraer inversiones",
+          "link": "https://www.lanacion.com.ar/economia/san-isidro-presento-su-propio-rigi-local-con-exenciones-fiscales-de-hasta-tres-anos-para-atraer-nid02122026/",
+          "hora": "2026-12-02T17:19:20-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Tras las críticas, el Gobierno busca que los proyectos del RIGI sirvan para reactivar la economía",
+          "link": "https://www.clarin.com/economia/criticas-gobierno-busca-proyectos-rigi-sirvan-reactivar-economia_0_k8nW2hJvlD.html",
+          "hora": "2026-12-02T17:17:11-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Advierten que la reforma electoral que impulsa Marcelo Orrego en San Juan pone en riesgo la libertad de expresión",
+          "link": "https://www.lanacion.com.ar/politica/advierten-que-la-reforma-electoral-que-impulsa-marcelo-orrego-en-san-juan-pone-en-riesgo-la-libertad-nid02122026/",
+          "hora": "2026-12-02T14:36:42-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "dolar-oficial-hoy-y-dolar-blue-a-cuanto-cotizan-este-jueves",
+      "titulo": "🔴 Dólar oficial hoy y dólar blue: a cuánto cotizan este jueves 3 de diciembre",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-02T17:57:33-03:00",
+      "calor": 54,
+      "medios": [
+        "La Nación",
+        "Clarín",
+        "TN",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "🔴 Dólar oficial hoy y dólar blue: a cuánto cotizan este jueves 3 de diciembre",
+          "link": "https://tn.com.ar/economia/2026/12/03/dolar-oficial-hoy-y-dolar-blue-a-cuanto-cotizan-este-jueves-3-de-diciembre/",
+          "hora": "2026-12-03T09:54:35-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este jueves 3 de diciembre",
+          "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid03122026/",
+          "hora": "2026-12-03T09:50:13-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Dólar hoy: a cuánto cotizan el oficial y sus diferentes tipos de cambio este jueves 03 de diciembre",
+          "link": "https://www.clarin.com/economia/dolar-hoy-cotizan-oficial-diferentes-tipos-cambio-jueves-03-diciembre_0_ibTSoeF4yd.html",
+          "hora": "2026-12-03T09:00:05-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Dólar blue, dólar hoy: a cuánto cotizan el jueves 3 de diciembre de 2026",
+          "link": "https://www.pagina12.com.ar/2026/12/03/dolar-blue-dolar-hoy-a-cuanto-cotizan-el-jueves-3-de-diciembre-de-2026/",
+          "hora": "2026-12-03T08:50:00-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Dólar hoy: a cuánto cotizan el oficial y las otras opciones cambiarias este jueves 3 de diciembre",
+          "link": "https://tn.com.ar/economia/2026/12/03/dolar-hoy-a-cuanto-cotizan-el-oficial-y-las-otras-opciones-cambiarias-este-jueves-3-de-diciembre/",
+          "hora": "2026-12-03T08:20:00-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Dólar oficial y dólar tarjeta: banco por banco, a cuánto cotizan este jueves 3 de diciembre",
+          "link": "https://tn.com.ar/economia/2026/12/03/dolar-oficial-y-dolar-tarjeta-banco-por-banco-a-cuanto-cotizan-este-jueves-3-de-diciembre/",
+          "hora": "2026-12-03T07:46:00-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: cotización, riesgo país y las últimas noticias este 3 de diciembre",
+          "link": "https://www.clarin.com/economia/dolar-hoy-dolar-blue-vivo-cotizacion-riesgo-pais-ultimas-noticias-3-diciembre_0_iVhh3hl1Pf.html",
+          "hora": "2026-12-03T07:35:19-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este miércoles 2 de diciembre",
+          "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid02122026/",
+          "hora": "2026-12-02T17:57:33-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "cuando-juega-la-seleccion-argentina-sub-17-vs-croacia-por-el",
+      "titulo": "Cuándo juega la selección argentina Sub 17 vs. Croacia, por el Mundial 2026",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-02T16:02:18-03:00",
+      "calor": 52,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Página/12",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Mundial Sub 17: Argentina buscará el pase a cuartos de final ante Croacia",
+          "link": "https://www.infobae.com/deportes/2026/12/03/mundial-sub-17-argentina-buscara-el-pase-a-cuartos-de-final-ante-croacia/",
+          "hora": "2026-12-03T09:43:23-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Argentina Sub 17 vs. Croacia Sub 17: dónde se puede ver el partido del Mundial 2026",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/argentina-sub-17-vs-croacia-sub-17-donde-se-puede-ver-el-partido-del-mundial-2026-nid03122026/",
+          "hora": "2026-12-03T08:00:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "En qué canal pasan Argentina vs. Croacia hoy, por el Mundial Sub 17 de Qatar 2026",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/en-que-canal-pasan-argentina-vs-croacia-hoy-por-el-mundial-sub-17-de-qatar-2026-nid03122026/",
+          "hora": "2026-12-03T08:00:00-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "La Selección argentina Sub-17 enfrenta a Croacia, por los octavos de final del Mundial: hora, TV y formaciones",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/03/la-seleccion-argentina-sub-17-enfrenta-a-croacia-por-los-octavos-de-final-del-mundial-hora-tv-y-formaciones/",
+          "hora": "2026-12-03T07:20:04-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "A qué hora juega la selección argentina Sub 17 por el Mundial 2026",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/a-que-hora-juega-hoy-la-seleccion-argentina-sub-17-por-el-mundial-2026-nid02122026/",
+          "hora": "2026-12-02T19:01:01-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Mundial Sub 17: Argentina da un nuevo paso frente a Croacia",
+          "link": "https://www.pagina12.com.ar/2026/12/02/mundial-sub-17-argentina-da-un-nuevo-paso-frente-a-croacia/",
+          "hora": "2026-12-02T18:20:22-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Cuándo juega la selección argentina Sub 17 vs. Croacia, por el Mundial 2026",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/cuando-juega-la-seleccion-argentina-sub-17-vs-croacia-por-el-mundial-2026-nid02122026/",
+          "hora": "2026-12-02T16:02:18-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "ignacio-vazquez-sintio-que-lo-estaban-cargando-y-exploto-con",
+      "titulo": "Ignacio Vázquez sintió que lo estaban cargando y explotó contra Leonel Flores y Leandro Paredes",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-03T00:38:11-03:00",
+      "calor": 52,
+      "medios": [
+        "La Nación",
+        "TN"
+      ],
+      "en_x": true,
+      "posicion_x": 26,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "La chicana de Leonel Flores a River ante un posible cruce en la final del Torneo Clausura",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/03/la-chicana-de-leonel-flores-a-river-ante-un-posible-cruce-en-la-final-del-torneo-clausura/",
+          "hora": "2026-12-03T08:03:19-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Ignacio Vázquez sintió que lo estaban cargando y explotó contra Leonel Flores y Leandro Paredes",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/ignacio-vazquez-sintio-que-lo-estaban-cargando-y-exploto-contra-leonel-flores-y-leandro-paredes-nid03122026/",
+          "hora": "2026-12-03T00:52:19-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Leonel Flores expresó su mayor deseo tras la consagración de Boca: “Quiero ser ídolo de este club”",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/03/leonel-flores-expreso-su-mayor-deseo-tras-la-consagracion-de-boca-quiero-ser-idolo-de-este-club/",
+          "hora": "2026-12-03T00:38:11-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-bitcoin-cayo-a-su-menor-precio-en-mas-de-dos-anos-por-que",
+      "titulo": "El Bitcoin cayó a su menor precio en más de dos años: por qué el mensaje de un CEO encendió la alarma",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-03T09:56:19-03:00",
+      "calor": 52,
+      "medios": [
+        "Infobae",
+        "Ámbito"
+      ],
+      "en_x": true,
+      "posicion_x": 21,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Ámbito",
+          "titulo": "El Bitcoin se derrumba 14% en un día negro para las cripto y llega a mínimos del año",
+          "link": "https://www.ambito.com/finanzas/el-bitcoin-se-derrumba-14-un-dia-negro-las-cripto-y-llega-minimos-del-ano-n6352038",
+          "hora": "2026-12-03T10:04:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El Bitcoin cayó a su menor precio en más de dos años: por qué el mensaje de un CEO encendió la alarma",
+          "link": "https://www.infobae.com/economia/2026/12/03/el-bitcoin-cayo-a-su-menor-precio-en-mas-de-dos-anos-por-que-el-mensaje-de-un-ceo-encendio-la-alarma/",
+          "hora": "2026-12-03T09:56:19-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "detuvieron-a-dos-adolescentes-por-instigacion-al-suicidio-de",
+      "titulo": "Detuvieron a dos adolescentes por instigación al suicidio de la joven de 16 años Denisse Agüero en Chaco",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-02T11:07:35-03:00",
+      "calor": 51,
+      "medios": [
+        "Clarín",
+        "La Nación",
+        "Página/12",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Nueva denuncia de bullying en Chaco: una familia pide investigar la muerte de una nena de 12 años",
+          "link": "https://tn.com.ar/policiales/2026/12/03/nueva-denuncia-de-bullying-en-chaco-una-familia-pide-investigar-la-muerte-de-una-nena-de-12-anos/",
+          "hora": "2026-12-03T07:29:01-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Caso Denisse Agüero: detuvieron a dos compañeros",
+          "link": "https://www.pagina12.com.ar/2026/12/02/caso-denisse-aguero-detuvieron-a-dos-companeros/",
+          "hora": "2026-12-03T00:01:00-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Menem fue reelecto en Diputados y la vicepresidencia tercera fue para el radical Guillermo Aguero",
+          "link": "https://www.pagina12.com.ar/2026/12/02/menem-fue-reelecto-en-diputados-y-la-vicepresidencia-tercera-fue-para-el-radical-guillermo-aguero/",
+          "hora": "2026-12-03T00:01:00-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Detuvieron a dos adolescentes por instigación al suicidio de la joven de 16 años Denisse Agüero en Chaco",
+          "link": "https://www.pagina12.com.ar/2026/12/02/detuvieron-a-dos-adolescentes-por-instigacion-al-suicidio-de-la-joven-de-16-anos-denisse-aguero-en-chaco/",
+          "hora": "2026-12-02T19:35:46-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Dos jóvenes fueron aprehendidos por el caso de la adolescente que se suicidó tras sufrir bullying y amenazas en Chaco",
+          "link": "https://www.lanacion.com.ar/sociedad/dos-jovenes-fueron-aprehendidos-por-el-caso-de-la-adolescente-que-se-suicido-tras-sufrir-bullying-y-nid02122026/",
+          "hora": "2026-12-02T15:39:13-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Detuvieron a un menor y buscan a otro por el caso de bullying que terminó con el suicidio de una chica de 16 años",
+          "link": "https://www.clarin.com/sociedad/detuvieron-menor-buscan-caso-bullying-termino-suicidio-chica-16-anos_0_11GZU2MEOq.html",
+          "hora": "2026-12-02T11:07:35-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "sudestada-en-el-rio-de-la-plata-levantan-la-alerta",
+      "titulo": "Sudestada en el Río de la Plata: levantan la alerta",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-02T11:30:12-03:00",
+      "calor": 51,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Clarín"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Qué se sabe de la alerta por crecida del Río de la Plata en la Ciudad hoy: las recomendaciones oficiales para moverse con precaución",
+          "link": "https://www.lanacion.com.ar/sociedad/que-se-sabe-de-la-alerta-por-crecida-del-rio-de-la-plata-en-la-ciudad-hoy-las-recomendaciones-nid03122026/",
+          "hora": "2026-12-03T10:06:21-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Avanza un “subibaja térmico” que provocará ráfagas de hasta 70 km/h, brusco descenso de temperaturas, crecida de ríos y menor humedad: las zonas afectadas",
+          "link": "https://www.lanacion.com.ar/sociedad/avanza-un-subibaja-termico-en-amba-que-provocara-rafagas-de-hasta-70-kmh-brusco-descenso-de-nid02122026/",
+          "hora": "2026-12-03T10:05:25-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Sudestada en el Río de la Plata: levantan la alerta",
+          "link": "https://www.lanacion.com.ar/sociedad/sudestada-en-el-rio-de-la-plata-comenzo-la-crecida-en-tigre-y-san-fernando-y-se-esperan-mas-zonas-nid03122026/",
+          "hora": "2026-12-03T07:37:04-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Sorpresa en La Plata: alerta en el campo por una nueva tasa que recaudaría $3500 millones",
+          "link": "https://www.lanacion.com.ar/economia/campo/sorpresa-en-la-plata-alerta-en-el-campo-por-una-nueva-tasa-que-recaudaria-3500-millones-nid03122026/",
+          "hora": "2026-12-03T06:30:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Sudestada en el Río de la Plata: hay varias zonas inundadas y advierten que el agua podría superar los 3,50 metros",
+          "link": "https://www.infobae.com/sociedad/2026/12/03/sudestada-en-el-rio-de-la-plata-hay-varias-zonas-inundadas-y-advierten-que-el-agua-podria-superar-los-350-metros/",
+          "hora": "2026-12-03T04:41:45-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Crecida del Río de la Plata: el nivel del agua ascendió y mantuvo en alerta a Tigre y San Fernando",
+          "link": "https://www.clarin.com/sociedad/crecida-rio-plata-rige-alerta-tigre-san-fernando-picos-podrian-superar-35-metros-madrugada_0_XD1Y9UEgvJ.html",
+          "hora": "2026-12-02T20:36:45-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "A qué hora se espera el pico de la crecida excepcional del Río de la Plata por sudestada y hasta qué altura podría llegar",
+          "link": "https://www.lanacion.com.ar/sociedad/a-que-hora-se-espera-el-pico-de-la-crecida-excepcional-del-rio-de-la-plata-por-sudestada-y-hasta-que-nid02122026/",
+          "hora": "2026-12-02T19:49:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Altura de los ríos en la Argentina, según Prefectura: esta es la situación en el Río de la Plata hoy, miércoles 2 de diciembre",
+          "link": "https://www.lanacion.com.ar/sociedad/altura-de-los-rios-en-la-argentina-segun-prefectura-esta-es-la-situacion-en-el-rio-de-la-plata-hoy-nid02122026/",
+          "hora": "2026-12-02T18:49:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Alerta por una crecida del Río de la Plata que superaría los máximos registrados en 2026",
+          "link": "https://www.infobae.com/sociedad/2026/12/02/alerta-por-una-crecida-del-rio-de-la-plata-que-superaria-los-maximos-registrados-en-2026/",
+          "hora": "2026-12-02T11:30:12-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "diputados-piden-equiparar-dietas-con-el-senado-imputan-al-ex",
+      "titulo": "Diputados piden equiparar dietas con el Senado; imputan al expresidente paraguayo Santiago Peña por enriquecimiento ilícito",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-02T12:25:00-03:00",
+      "calor": 51,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Ámbito",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "La Fiscalía de Guatemala acusa al expresidente Giammattei por enriquecimiento ilícito y blanqueo de dinero",
+          "link": "https://www.infobae.com/america/agencias/2026/12/03/la-fiscalia-de-guatemala-acusa-al-expresidente-giammattei-por-enriquecimiento-ilicito-y-blanqueo-de-dinero/",
+          "hora": "2026-12-03T10:03:10-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Diputados piden equiparar dietas con el Senado; imputan al expresidente paraguayo Santiago Peña por enriquecimiento ilícito",
+          "link": "https://www.lanacion.com.ar/sociedad/diputados-piden-equiparar-dietas-con-el-senado-imputan-al-expresidente-paraguayo-santiago-pena-por-nid03122026/",
+          "hora": "2026-12-03T08:30:31-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Manuel Adorni, otra vez en la mira judicial por presunto enriquecimiento ilícito",
+          "link": "https://www.pagina12.com.ar/2026/12/03/manuel-adorni-otra-vez-en-la-mira-judicial-por-supuesto-enriquecimiento-ilicito/",
+          "hora": "2026-12-03T00:01:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Diputados de distintos bloques reclamaron aumentar sus dietas y equiparar sus salarios con los del Senado",
+          "link": "https://www.lanacion.com.ar/politica/diputados-de-distintos-bloques-reclamaron-aumentar-sus-dietas-y-equiparar-sus-salarios-con-los-del-nid02122026/",
+          "hora": "2026-12-02T20:58:38-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Miguel Ángel Pichetto se quejó de los \"magros haberes\" de los diputados y pidió equiparar las dietas con los senadores",
+          "link": "https://www.ambito.com/politica/miguel-angel-pichetto-se-quejo-los-magros-haberes-los-diputados-y-pidio-equiparar-las-dietas-los-senadores-n6351933",
+          "hora": "2026-12-02T20:34:00-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "La PIA se sumó a la causa Adorni y podría reactivar la investigación por enriquecimiento ilícito",
+          "link": "https://www.ambito.com/politica/la-pia-se-sumo-la-causa-adorni-y-podria-reactivar-la-investigacion-enriquecimiento-ilicito-n6351719",
+          "hora": "2026-12-02T12:25:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "juicio-por-ypf-la-argentina-pidio-a-la-corte-suprema-de-ee-u",
+      "titulo": "Juicio por YPF: la Argentina pidió a la Corte Suprema de EE.UU. que rechace el pedido de los demandantes",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-02T13:50:58-03:00",
+      "calor": 51,
+      "medios": [
+        "Clarín",
+        "La Nación",
+        "Infobae",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Argentina pide al Supremo de EE.UU. que rechace la apelación en el litigio por YPF",
+          "link": "https://www.infobae.com/america/agencias/2026/12/03/argentina-pide-al-supremo-de-eeuu-que-rechace-la-apelacion-en-el-litigio-por-ypf/",
+          "hora": "2026-12-03T09:46:46-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Juicio por YPF: la Argentina pidió a la Corte Suprema de EEUU que rechace la apelación de los demandantes",
+          "link": "https://www.ambito.com/politica/juicio-ypf-la-argentina-pidio-la-corte-suprema-eeuu-que-rechace-la-apelacion-los-demandantes-n6351966",
+          "hora": "2026-12-02T21:51:37-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Juicio por YPF: la Argentina le solicitó a la Corte Suprema de EEUU que desestime el pedido de Burford para revisar el fallo",
+          "link": "https://www.infobae.com/economia/2026/12/02/juicio-por-ypf-la-argentina-le-solicito-a-la-corte-suprema-de-eeuu-que-desestime-el-pedido-de-burford-de-revisar-el-fallo/",
+          "hora": "2026-12-02T20:44:22-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Un nuevo caso de un argentino detenido en EE.UU. por una falla técnica en el vuelo de repatriación del ICE",
+          "link": "https://www.lanacion.com.ar/sociedad/un-argentino-fue-detenido-por-el-ice-y-quedo-varado-en-estados-unidos-nid02122026/",
+          "hora": "2026-12-02T20:11:52-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Juicio por YPF: la Argentina pidió a la Corte Suprema de EE.UU. que rechace el pedido de los demandantes",
+          "link": "https://www.lanacion.com.ar/economia/juicio-por-ypf-la-argentina-pidio-a-la-corte-suprema-de-eeuu-que-rechace-el-pedido-de-los-nid02122026/",
+          "hora": "2026-12-02T18:30:59-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "YPF y Aerolíneas Argentinas: la Argentina enfrenta dos definiciones clave por sus expropiaciones en la Corte de los EE.UU.",
+          "link": "https://www.clarin.com/economia/ypf-aerolineas-argentinas-argentina-enfrenta-definiciones-clave-expropiaciones-corte-estados-unidos_0_JDIhuibpwH.html",
+          "hora": "2026-12-02T13:50:58-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "granada-sera-la-capital-europea-de-la-cultura-la-ciudad-de-l",
+      "titulo": "Granada será la Capital Europea de la Cultura: la ciudad de Lorca será la quinta ciudad española en ostentar este título",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-02T17:22:09-03:00",
+      "calor": 51,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Página/12",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Granada asume con \"responsabilidad\" la Capital Cultural:\"Ha despertado el duende de Lorca\"",
+          "link": "https://www.infobae.com/espana/agencias/2026/12/03/granada-asume-con-responsabilidad-la-capital-culturalha-despertado-el-duende-de-lorca/",
+          "hora": "2026-12-03T10:03:36-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Granada será la Capital Europea de la Cultura: la ciudad de Lorca será la quinta ciudad española en ostentar este título",
+          "link": "https://www.infobae.com/espana/viajes/2026/12/03/granada-sera-la-capital-europea-de-la-cultura-la-ciudad-de-lorca-conquista-europa/",
+          "hora": "2026-12-03T10:00:51-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "La Unión Europea reconoce la trazabilidad argentina en soja, carne y madera",
+          "link": "https://tn.com.ar/campo/2026/12/03/la-union-europea-reconoce-la-trazabilidad-argentina-en-soja-carne-y-madera/",
+          "hora": "2026-12-03T05:02:09-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "En la Unión Europea rige la prohibición de deepfakes sexuales hechos con IA",
+          "link": "https://www.pagina12.com.ar/2026/12/02/en-la-union-europea-rige-la-prohibicion-de-deepfakes-sexuales-hechos-con-ia/",
+          "hora": "2026-12-03T00:01:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El diputado “Tronco” y el propagandista “Negro Almeida” dieron un curso en el centro de formación de Capital Humano",
+          "link": "https://www.lanacion.com.ar/politica/el-diputado-tronco-y-el-propagandista-negro-almeida-dieron-un-curso-en-el-centro-de-formacion-de-nid02122026/",
+          "hora": "2026-12-02T20:59:04-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Axel Kicillof disertará en la clase final del curso de formación política 2026",
+          "link": "https://www.pagina12.com.ar/2026/12/02/axel-kicillof-disertara-en-la-clase-final-del-curso-de-formacion-politica-2026/",
+          "hora": "2026-12-02T17:22:09-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "oficial-guillermo-barros-schelotto-dejo-de-ser-el-entrenador",
+      "titulo": "Oficial: Guillermo Barros Schelotto dejó de ser el entrenador de Vélez tras la eliminación en el Torneo Clausura",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-02T10:28:52-03:00",
+      "calor": 50,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Ámbito",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "José Ruiz, entrenador personal: “No necesitamos agotarnos entrenando para dormir mejor”",
+          "link": "https://tn.com.ar/salud/noticias/2026/12/03/jose-ruiz-entrenador-personal-no-necesitamos-agotarnos-entrenando-para-dormir-mejor/",
+          "hora": "2026-12-03T08:04:21-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El histórico entrenador que tiene en carpeta Vélez para reemplazar a Barros Schelotto: “Se va a tirar el lance por un imposible”",
+          "link": "https://www.infobae.com/deportes/2026/12/02/el-historico-entrenador-que-tiene-en-carpeta-velez-para-reemplazar-a-barros-schelotto-se-va-a-tirar-el-lance-por-un-imposible/",
+          "hora": "2026-12-02T17:04:11-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Oficial: Guillermo Barros Schelotto dejó de ser el entrenador de Vélez tras la eliminación en el Torneo Clausura",
+          "link": "https://www.infobae.com/deportes/2026/12/02/oficial-guillermo-barros-schelotto-dejo-de-ser-el-entrenador-de-velez-tras-la-eliminacion-en-el-torneo-clausura/",
+          "hora": "2026-12-02T13:40:56-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Guillermo Barros Schelotto renunció en Vélez, Racing lo tiene en la mira y Fernando Gago aparece como candidato para reemplazarlo en Liniers",
+          "link": "https://www.ambito.com/deportes/guillermo-barros-schelotto-renuncio-velez-racing-lo-tiene-la-mira-y-fernando-gago-aparece-como-candidato-reemplazarlo-liniers-n6351641",
+          "hora": "2026-12-02T10:55:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Guillermo Barros Schelotto cerró su ciclo en Vélez y se despidió de los jugadores en la Villa Olímpica",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/velez/guillermo-barros-schelotto-cerro-su-ciclo-en-velez-y-se-despidio-de-los-jugadores-en-la-villa-nid02122026/",
+          "hora": "2026-12-02T10:28:52-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "murio-palhinha-uno-de-los-idolos-del-club-san-pablo-tras-un",
+      "titulo": "Murió Palhinha, uno de los ídolos del club San Pablo, tras un accidente automovilístico",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-02T12:08:00-03:00",
+      "calor": 50,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Ámbito",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "La Bolsa de San Pablo cayó un 1,15% tras el dato de contracción del PIB brasileño",
+          "link": "https://www.infobae.com/america/america-latina/2026/12/03/la-bolsa-de-san-pablo-cayo-un-115-tras-el-dato-de-contraccion-del-pib-brasileno/",
+          "hora": "2026-12-03T09:56:52-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Conmoción en Brasil: murió Palhinha, ídolo de San Pablo, en un accidente automovilístico",
+          "link": "https://www.pagina12.com.ar/2026/12/02/conmocion-en-brasil-murio-palhinha-idolo-de-san-pablo-en-un-accidente-automovilistico/",
+          "hora": "2026-12-02T18:48:08-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Murió Palhinha, uno de los ídolos del club San Pablo, tras un accidente automovilístico",
+          "link": "https://www.lanacion.com.ar/deportes/palhinha-uno-de-los-idolos-de-san-pablo-murio-a-los-58-anos-tras-un-accidente-automovilistico-nid02122026/",
+          "hora": "2026-12-02T18:12:52-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Conmoción en el deporte: a los 58 años murió Palhinha, gloria del fútbol brasileño, en un accidente de tránsito",
+          "link": "https://www.infobae.com/deportes/2026/12/02/conmocion-en-el-deporte-a-los-58-anos-murio-palhinha-gloria-del-futbol-brasileno-en-un-accidente-de-transito/",
+          "hora": "2026-12-02T17:05:29-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Conmoción en las MMA: murió un luchador japonés tras permanecer 20 días internado por un brutal nocaut",
+          "link": "https://www.ambito.com/deportes/conmocion-las-mma-murio-un-luchador-japones-permanecer-20-dias-internado-un-brutal-nocaut-n6351680",
+          "hora": "2026-12-02T12:08:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "cumbre-del-mercosur-en-montevideo-milei-asume-la-presidencia",
+      "titulo": "Cumbre del Mercosur en Montevideo: Milei asume la presidencia del bloque",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-02T19:30:45-03:00",
+      "calor": 50,
+      "medios": [
+        "Clarín",
+        "Infobae",
+        "Página/12",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Orsi dijo que los países del Mercosur están convencidos en “no aflojar” en la previa a una nueva cumbre",
+          "link": "https://www.infobae.com/america/america-latina/2026/12/03/orsi-dijo-que-los-paises-del-mercosur-estan-convencidos-en-no-aflojar-en-la-previa-a-una-nueva-cumbre/",
+          "hora": "2026-12-03T10:09:24-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Empieza una cumbre del Mercosur marcada por una posible flexibilización comercial del bloque y el reencuentro entre Milei y Lula",
+          "link": "https://tn.com.ar/politica/2026/12/03/empieza-una-cumbre-del-mercosur-marcada-por-una-posible-flexibilizacion-comercial-del-bloque-y-el-reencuentro-entre-milei-y-lula/",
+          "hora": "2026-12-03T06:00:01-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Marchas y contramarchas del Gobierno en la relación con Brasil de cara a la cumbre del Mercosur",
+          "link": "https://www.infobae.com/politica/2026/12/03/marchas-y-contramarchas-del-gobierno-en-la-relacion-con-brasil-de-cara-a-la-cumbre-del-mercosur/",
+          "hora": "2026-12-03T03:02:01-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Lula da Silva y Javier Milei otra vez cara a cara en la cumbre de Mercosur",
+          "link": "https://www.pagina12.com.ar/2026/12/03/lula-da-silva-y-javier-milei-otra-vez-cara-a-cara-en-la-cumbre-de-mercosur/",
+          "hora": "2026-12-02T21:01:14-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Cumbre del Mercosur en Montevideo: Milei asume la presidencia del bloque",
+          "link": "https://www.clarin.com/economia/cumbre-mercosur-montevideo-milei-asume-presidencia-bloque_0_727UKeX0lc.html",
+          "hora": "2026-12-02T19:30:45-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "la-espuma-que-enojo-a-arruabarrena-el-nuevo-apodo-de-enner-v",
+      "titulo": "La espuma que enojó a Arruabarrena, el nuevo apodo de Enner Valencia y la ovación Palermo: las perlitas de la fiesta de Boca",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-02T22:59:40-03:00",
+      "calor": 50,
+      "medios": [
+        "Clarín",
+        "Infobae"
+      ],
+      "en_x": true,
+      "posicion_x": 8,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "La espuma que enojó a Arruabarrena, el nuevo apodo de Enner Valencia y la ovación Palermo: las perlitas de la fiesta de Boca",
+          "link": "https://www.infobae.com/deportes/2026/12/03/la-espuma-que-enojo-a-arruabarrena-el-nuevo-apodo-de-enner-valencia-y-la-ovacion-palermo-las-perlitas-de-la-fiesta-de-boca/",
+          "hora": "2026-12-03T00:05:58-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Los memes de la goleada de Boca ante Platense en la final de la Copa Argentina: del desgaste de Paredes a la presencia de Palermo",
+          "link": "https://www.clarin.com/deportes/memes-goleada-boca-platense-final-copa-argentina-desgaste-paredes-presencia-palermo_0_TFZka78T63.html",
+          "hora": "2026-12-02T22:59:40-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-tenso-cruce-entre-paredes-y-el-capitan-de-platense-en-la",
+      "titulo": "El tenso cruce entre Paredes y el capitán de Platense en la final de la Copa Argentina que ganó Boca Juniors: “Me faltó el respeto”",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-03T08:27:30-03:00",
+      "calor": 50,
+      "medios": [
+        "Infobae"
+      ],
+      "en_x": true,
+      "posicion_x": 3,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "El tenso cruce entre Paredes y el capitán de Platense en la final de la Copa Argentina que ganó Boca Juniors: “Me faltó el respeto”",
+          "link": "https://www.infobae.com/deportes/2026/12/03/el-tenso-cruce-entre-paredes-y-el-capitan-de-platense-en-la-final-de-la-copa-argentina-que-gano-boca-juniors-me-falto-el-respeto/",
+          "hora": "2026-12-03T08:27:30-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-credito-al-agro-alcanzo-el-segundo-registro-mas-alto-desd",
+      "titulo": "El crédito al agro alcanzó el segundo registro más alto desde 2002 y el financiamiento en dólares marcó un récord",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-02T10:29:26-03:00",
+      "calor": 49,
+      "medios": [
+        "Infobae",
+        "Clarín",
+        "Ámbito",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Mariah Carey vuelve a conquistar la Navidad: “All I Want for Christmas Is You” otra vez es número uno",
+          "link": "https://tn.com.ar/musica/noticias/2026/12/03/mariah-carey-vuelve-a-conquistar-la-navidad-all-i-want-for-christmas-is-you-otra-vez-es-numero-uno/",
+          "hora": "2026-12-03T08:27:16-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "El récord histórico que alcanzó Boca tras conquistar la Copa Argentina",
+          "link": "https://www.ambito.com/deportes/boca-va-un-record-historico-la-copa-argentina-puede-quedar-como-unico-lider-y-superar-river-n6351586",
+          "hora": "2026-12-02T23:11:00-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Las claves de Mejores enemigas, la serie argentina que busca conquistar a los adolescentes en la era de TikTok",
+          "link": "https://www.clarin.com/espectaculos/claves-mejores-enemigas-serie-argentina-busca-conquistar-adolescentes-tiktok_0_GG1OBWkoCS.html",
+          "hora": "2026-12-02T14:17:13-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El crédito al agro alcanzó el segundo registro más alto desde 2002 y el financiamiento en dólares marcó un récord",
+          "link": "https://www.infobae.com/economia/2026/12/02/el-credito-al-agro-alcanzo-el-segundo-registro-mas-alto-desde-2002-y-el-financiamiento-en-dolares-marco-un-record/",
+          "hora": "2026-12-02T10:29:26-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "las-empresas-tecnologicas-hacen-un-llamado-urgente-para-que",
+      "titulo": "Las empresas tecnológicas hacen un llamado urgente para que se mejore la seguridad ante la amenaza de la IA",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-02T12:33:12-03:00",
+      "calor": 49,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Clarín",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Jonathan Haidt, psicólogo: “La IA es una amenaza mucho mayor para los chicos que las redes sociales”",
+          "link": "https://tn.com.ar/salud/familia/2026/12/03/jonathan-haidt-psicologo-la-ia-es-una-amenaza-mucho-mayor-para-los-chicos-que-las-redes-sociales/",
+          "hora": "2026-12-03T09:24:57-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Las empresas tecnológicas hacen un llamado urgente para que se mejore la seguridad ante la amenaza de la IA",
+          "link": "https://www.clarin.com/mundo/empresas-tecnologicas-hacen-llamado-urgente-mejore-seguridad-amenaza-ia_0_CSETzHybHi.html",
+          "hora": "2026-12-03T08:02:51-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "¿Adiós a los nudifiers? La UE comenzó a aplicar multas millonarias a las empresas que permitan crear desnudos con IA",
+          "link": "https://www.lanacion.com.ar/sociedad/adios-a-los-nudifiers-la-ue-comenzo-a-aplicar-multas-millonarias-a-las-empresas-que-permitan-crear-nid03122026/",
+          "hora": "2026-12-03T07:00:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Impacto en el mundo de las startups tecnológicas argentinas: una empresa que nació en el país se vendió en EEUU por USD 525 millones",
+          "link": "https://www.infobae.com/economia/2026/12/02/impacto-en-el-mundo-de-las-startups-tecnologicas-argentinas-una-empresa-que-nacio-en-el-pais-se-vendio-en-eeuu-por-usd-525-millones/",
+          "hora": "2026-12-02T12:33:12-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "la-emocion-de-cris-morena-al-recordar-a-romina-yan-y-mila-ya",
+      "titulo": "La emoción de Cris Morena al recordar a Romina Yan y Mila Yankelevich: “No les digo adiós”",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-02T22:56:19-03:00",
+      "calor": 49,
+      "medios": [
+        "Clarín",
+        "La Nación",
+        "TN",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Ámbito",
+          "titulo": "La viuda del Indio Solari dio su primera entrevista tras la muerte del músico: la canción que le dedicó, temas inéditos y más",
+          "link": "https://www.ambito.com/espectaculos/la-viuda-del-indio-solari-dio-su-primera-entrevista-la-muerte-del-musico-la-cancion-que-le-dedico-temas-ineditos-y-mas-n6352053",
+          "hora": "2026-12-03T09:44:43-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "La emoción de Cris Morena al recordar a Romina Yan y Mila Yankelevich: “No les digo adiós”",
+          "link": "https://www.lanacion.com.ar/espectaculos/la-emocion-de-cris-morena-al-recordar-a-romina-yan-y-mila-yankelevich-me-estan-escuchando-nid03122026/",
+          "hora": "2026-12-03T08:37:25-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Cris Morena recordó a su hija Romina Yan y a su nieta Mila con un emotivo posteo: “No les digo adiós nunca más”",
+          "link": "https://tn.com.ar/show/famosos/2026/12/03/cris-morena-recordo-a-su-hija-romina-yan-y-a-su-nieta-mila-con-un-emotivo-posteo-no-les-digo-adios-nunca-mas/",
+          "hora": "2026-12-03T00:33:47-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Viru, la viuda del Indio Solari, lloró al recordar la canción que le dedicó el cantante y dijo qué pasará con los temas inéditos",
+          "link": "https://www.clarin.com/espectaculos/viru-lloro-recordar-cancion-dedico-indio-solari-dijo-pasara-obras-ineditas-ahora-tomar-decisiones_0_yFbbZ5p6yu.html",
+          "hora": "2026-12-02T22:56:19-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "rodolfo-arruabarrena-alcanzo-un-record-de-basile-y-toto-lore",
+      "titulo": "Rodolfo Arruabarrena alcanzó un récord de Basile y Toto Lorenzo, pero no baja la guardia: \"Boca es ganar, ganar, ganar\"",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-02T23:37:18-03:00",
+      "calor": 49,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Clarín",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Ámbito",
+          "titulo": "Arruabarrena y el Boca multicampeón: \"Quiero que este equipo haga historia y todavía vamos por más\"",
+          "link": "https://www.ambito.com/deportes/arruabarrena-y-el-boca-multicampeon-quiero-que-este-equipo-haga-historia-y-todavia-vamos-mas-n6352043",
+          "hora": "2026-12-03T09:49:00-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Rodolfo Arruabarrena alcanzó un récord de Basile y Toto Lorenzo, pero no baja la guardia: \"Boca es ganar, ganar, ganar\"",
+          "link": "https://www.clarin.com/deportes/rodolfo-arruabarrena-alcanzo-record-basile-toto-lorenzo-baja-guardia-boca-ganar-ganar-ganar_0_b46pu1OO2X.html",
+          "hora": "2026-12-03T00:09:33-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "10 frases de Arruabarrena: de su reacción tras ser comparado con Bianchi al deseo de seguir “haciendo historia” con Boca",
+          "link": "https://www.infobae.com/deportes/2026/12/03/10-frases-de-arruabarrena-de-su-reaccion-tras-ser-comparado-con-bianchi-al-deseo-de-seguir-haciendo-historia-con-boca/",
+          "hora": "2026-12-02T23:56:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Rodolfo Arruabarrena, el técnico que transformó a Boca y sueña con ganar todo: “Quiero que los jugadores hagan historia en el club”",
+          "link": "https://www.lanacion.com.ar/deportes/rodolfo-arruabarrena-el-tecnico-que-transformo-a-boca-y-suena-con-ganar-todo-quiero-que-los-nid02122026/",
+          "hora": "2026-12-02T23:37:18-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "dia-del-medico-por-que-se-celebra-hoy-y-las-mejores-frases-p",
+      "titulo": "Día del Médico: por qué se celebra hoy y las mejores frases para enviar",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-03T07:29:01-03:00",
+      "calor": 49,
+      "medios": [
+        "La Nación",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Día del Médico: por qué se celebra hoy y las mejores frases para enviar",
+          "link": "https://www.lanacion.com.ar/sociedad/dia-del-medico-por-que-se-celebra-hoy-y-las-mejores-frases-para-enviar-nid03122026/",
+          "hora": "2026-12-03T07:43:15-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Día del Médico: guardias, estrés y agotamiento, los riesgos detrás de la profesión",
+          "link": "https://tn.com.ar/salud/noticias/2026/12/03/dia-del-medico-guardias-estres-y-agotamiento-los-riesgos-detras-de-la-profesion/",
+          "hora": "2026-12-03T07:29:01-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "que-le-paso-a-amaia-montero-y-por-que-la-oreja-de-van-gogh-c",
+      "titulo": "Qué le pasó a Amaia Montero y por qué La Oreja de Van Gogh canceló su show en Bilbao",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-03T09:42:55-03:00",
+      "calor": 49,
+      "medios": [
+        "La Nación",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Preocupación por la salud de Amaia Montero: fue internada y ya se recupera en su casa",
+          "link": "https://tn.com.ar/musica/noticias/2026/12/03/preocupacion-por-la-salud-de-amaia-montero-fue-internada-y-ya-se-recupera-en-su-casa/",
+          "hora": "2026-12-03T09:43:26-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Qué le pasó a Amaia Montero y por qué La Oreja de Van Gogh canceló su show en Bilbao",
+          "link": "https://www.lanacion.com.ar/espectaculos/que-le-paso-a-amaia-montero-y-por-que-la-oreja-de-van-gogh-cancelo-su-show-en-bilbao-nid03122026/",
+          "hora": "2026-12-03T09:42:55-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "efemerides-de-hoy-que-paso-un-3-de-diciembre",
+      "titulo": "Efemérides de hoy: qué pasó un 3 de diciembre",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-03T04:04:00-03:00",
+      "calor": 48,
+      "medios": [
+        "Página/12",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "Ámbito",
+          "titulo": "Efemérides del 3 de diciembre: qué se conmemora hoy en Argentina",
+          "link": "https://www.ambito.com/informacion-general/efemerides-del-3-diciembre-que-se-conmemora-hoy-argentina-n6352072",
+          "hora": "2026-12-03T09:55:00-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Efemérides de hoy: qué pasó un 3 de diciembre",
+          "link": "https://www.pagina12.com.ar/2026/12/03/efemerides-de-hoy-que-paso-un-3-de-diciembre/",
+          "hora": "2026-12-03T04:04:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "christopher-nolan-despidio-a-michael-caine-con-un-sentido-me",
+      "titulo": "Christopher Nolan despidió a Michael Caine con un sentido mensaje: \"Siempre estará conmigo\"",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-02T10:58:00-03:00",
+      "calor": 47,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Dos bidones, un mar peligroso y una teoría perturbadora: la desaparición de Michael Rockefeller en la costa de Nueva Guinea",
+          "link": "https://www.infobae.com/historias/2026/11/19/dos-bidones-un-mar-peligroso-y-una-teoria-perturbadora-la-desaparicion-de-michael-rockefeller-en-la-costa-de-nueva-guinea/",
+          "hora": "2026-12-03T10:03:42-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Emily Blunt mandó callar a Christopher Nolan durante el rodaje de ‘Oppenheimer’: “Tenía razón”",
+          "link": "https://www.infobae.com/espana/cultura/2026/12/03/emily-blunt-mando-callar-a-christopher-nolan-durante-el-rodaje-de-oppenheimer-tenia-razon/",
+          "hora": "2026-12-03T02:32:25-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "En Costa Esmeralda: el salvavidas robótico que será lanzado al mar para rescatar a bañistas en riesgo",
+          "link": "https://www.lanacion.com.ar/sociedad/en-costa-esmeralda-los-llamativos-salvavidas-roboticos-que-seran-lanzados-al-mar-para-rescatar-a-nid02122026/",
+          "hora": "2026-12-02T16:24:05-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Christopher Nolan salió en defensa de 'Digger' tras su fracaso comercial: \"La gente hablará de esta película para siempre\"",
+          "link": "https://www.infobae.com/entretenimiento/2026/12/02/christopher-nolan-salio-en-defensa-de-digger-tras-su-fracaso-comercial-la-gente-hablara-de-esta-pelicula-para-siempre/",
+          "hora": "2026-12-02T14:08:12-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Así fueron los últimos días de Michael Caine, a sus 93 años: “No le temía a la muerte”",
+          "link": "https://www.infobae.com/entretenimiento/2026/12/02/asi-fueron-los-ultimos-dias-de-michael-caine-a-sus-93-anos-no-le-temia-a-la-muerte/",
+          "hora": "2026-12-02T12:25:02-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Christopher Nolan despidió a Michael Caine con un sentido mensaje: \"Siempre estará conmigo\"",
+          "link": "https://www.ambito.com/espectaculos/christopher-nolan-despidio-michael-caine-un-sentido-mensaje-siempre-estara-conmigo-n6351636",
+          "hora": "2026-12-02T10:58:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "alerta-de-unicef-por-la-baja-vacunacion-el-mapa-de-las-vacun",
+      "titulo": "Alerta de Unicef por la baja vacunación: el mapa de las vacunas es muy desparejo y crece el problema de las “cero dosis”",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-02T10:59:09-03:00",
+      "calor": 47,
+      "medios": [
+        "La Nación",
+        "Clarín",
+        "Página/12",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "La vacunación mejoró en 2025, pero 2 de cada 10 chicos no recibieron una dosis clave durante su primer año de vida",
+          "link": "https://tn.com.ar/sociedad/2026/12/03/la-vacunacion-mejoro-en-2025-pero-2-de-cada-10-chicos-no-recibieron-una-dosis-clave-durante-su-primer-ano-de-vida/",
+          "hora": "2026-12-03T06:00:01-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "A los cinco años, cuatro de cada diez chicos no reciben a tiempo las dosis necesarias",
+          "link": "https://www.pagina12.com.ar/2026/12/02/a-los-cinco-anos-cuatro-de-cada-diez-chicos-no-reciben-a-tiempo-las-dosis-necesarias/",
+          "hora": "2026-12-03T00:01:00-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Alerta de Unicef por la baja vacunación: el mapa de las vacunas es muy desparejo y crece el problema de las “cero dosis”",
+          "link": "https://www.clarin.com/sociedad/alerta-unicef-baja-vacunacion-mapa-vacunas-desparejo-crece-problema-cero-dosis_0_vaVWM2wAkZ.html",
+          "hora": "2026-12-02T16:09:39-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Cuatro de cada diez vuelos de Aerolíneas Argentinas sufrieron demoras en noviembre",
+          "link": "https://www.lanacion.com.ar/economia/cuatro-de-cada-diez-vuelos-de-aerolineas-argentinas-sufrieron-demoras-en-noviembre-nid02122026/",
+          "hora": "2026-12-02T10:59:09-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-riesgo-pais-volvio-a-subir-y-rozo-los-1-000-puntos",
+      "titulo": "El riesgo país volvió a subir y rozó los 1.000 puntos",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-02T12:00:20-03:00",
+      "calor": 47,
+      "medios": [
+        "Clarín",
+        "La Nación",
+        "Infobae"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "El riesgo país da otro salto y supera los 1.000 puntos básicos en la apertura de los mercados",
+          "link": "https://www.infobae.com/economia/2026/12/03/el-riesgo-pais-da-otro-salto-y-supera-los-1000-puntos-basicos-en-la-apertura-de-los-mercados/",
+          "hora": "2026-12-03T10:03:57-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Mercados volátiles: se complica el escenario internacional para la Argentina y dificulta la baja del riesgo país",
+          "link": "https://www.infobae.com/economia/2026/12/03/mercados-volatiles-se-complica-el-escenario-internacional-para-la-argentina-y-dificulta-la-baja-del-riesgo-pais/",
+          "hora": "2026-12-03T02:59:38-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El riesgo país volvió a subir y rozó los 1.000 puntos",
+          "link": "https://www.infobae.com/economia/2026/12/02/el-riesgo-pais-se-mantiene-cerca-de-los-1000-puntos-y-caen-las-acciones-argentinas/",
+          "hora": "2026-12-02T18:40:48-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El riesgo país volvió a acercarse a los 1.000 puntos y las acciones argentinas operaron a la baja",
+          "link": "https://www.infobae.com/economia/2026/12/02/el-riesgo-pais-volvio-a-acercarse-a-los-1000-puntos-y-las-acciones-argentinas-operaron-a-la-baja/",
+          "hora": "2026-12-02T18:34:08-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El riesgo país se acercó a los 1000 puntos y el dólar cerró estable tras subas iniciales",
+          "link": "https://www.lanacion.com.ar/economia/dolar/el-dolar-vuelve-a-subir-y-llega-a-1645-nid02122026/",
+          "hora": "2026-12-02T16:07:48-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "El riesgo país volvió a quedar al borde de los 1.000 puntos y los bonos no detuvieron su caída",
+          "link": "https://www.clarin.com/economia/dolar-llega-1645-riesgo-pais-sube-vuelve-acercarse-1000-puntos_0_2o8Ar8MyzC.html",
+          "hora": "2026-12-02T12:00:20-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "estrenos-de-cine-behemoth-revela-el-lado-menos-conocido-de-l",
+      "titulo": "Estrenos de cine: ¡Behemoth! revela el lado menos conocido de la música escrita para el cine de la mano de Pedro Pascal",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-02T13:58:43-03:00",
+      "calor": 47,
+      "medios": [
+        "La Nación",
+        "Clarín",
+        "Ámbito",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Clarín",
+          "titulo": "Pedro Pascal es el corazón de ¡Behemoth! y acaricia el sueño del Oscar",
+          "link": "https://www.clarin.com/espectaculos/pedro-pascal-corazon-behemoth-acaricia-sueno-oscar_0_UMARoH3DAn.html",
+          "hora": "2026-12-03T06:03:53-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Estrenos de cine: ¡Behemoth! revela el lado menos conocido de la música escrita para el cine de la mano de Pedro Pascal",
+          "link": "https://www.lanacion.com.ar/espectaculos/cine/behemoth-revela-el-lado-menos-conocido-de-la-musica-para-cine-de-la-mano-de-pedro-pascal-nid03122026/",
+          "hora": "2026-12-03T00:01:00-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "“Behemoth!”: la música y su mundo de relaciones",
+          "link": "https://www.pagina12.com.ar/2026/12/03/behemoth-la-musica-y-su-mundo-de-relaciones/",
+          "hora": "2026-12-03T00:01:00-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "\"Behemoth!\" llega a los cines: un laberinto de música, memoria y heridas familiares en lo nuevo de Tony Gilroy",
+          "link": "https://www.ambito.com/espectaculos/behemoth-llega-los-cines-un-laberinto-musica-memoria-y-heridas-familiares-lo-nuevo-tony-gilroy-n6351758",
+          "hora": "2026-12-02T13:58:43-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-acuerdo-que-destrabo-biocombustibles-el-costo-que-el-pro",
+      "titulo": "El acuerdo que destrabó biocombustibles, el costo que el PRO aceptó pagar y el Consejo de la Magistratura como premio",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-02T16:14:00-03:00",
+      "calor": 47,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Clarín",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Clarín",
+          "titulo": "La señal de Macri a Milei: el PRO va a acompañar a LLA para que no le pase lo mismo que a él",
+          "link": "https://www.clarin.com/politica/senal-macri-milei-pro-va-acompanar-lla-pase-mismo_0_y51YDQA8Xz.html",
+          "hora": "2026-12-03T06:01:55-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Los gobernadores y Pro se acercan a un acuerdo por el último lugar en el Consejo de la Magistratura",
+          "link": "https://www.lanacion.com.ar/politica/los-gobernadores-y-pro-se-acercan-a-un-acuerdo-por-el-ultimo-lugar-en-el-consejo-de-la-magistratura-nid02122026/",
+          "hora": "2026-12-02T18:43:34-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El acuerdo que destrabó biocombustibles, el costo que el PRO aceptó pagar y el Consejo de la Magistratura como premio",
+          "link": "https://www.infobae.com/politica/2026/12/02/el-acuerdo-que-destrabo-biocombustibles-el-costo-que-el-pro-acepto-pagar-y-el-consejo-de-la-magistratura-como-premio/",
+          "hora": "2026-12-02T16:46:14-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Diputados: denuncian un pacto por el Consejo de la Magistratura",
+          "link": "https://www.ambito.com/politica/diputados-denuncian-un-pacto-el-consejo-la-magistratura-n6351831",
+          "hora": "2026-12-02T16:14:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "quiniela-de-cordoba-resultado-del-sorteo-de-la-primera-de-ho",
+      "titulo": "Quiniela de Córdoba: resultado del sorteo de la Primera de hoy, jueves 03 de diciembre",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-02T22:54:49-03:00",
+      "calor": 47,
+      "medios": [
+        "La Nación",
+        "Clarín",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Clarín",
+          "titulo": "Quiniela de Santa Fe: resultado del sorteo de la Primera de hoy, jueves 03 de diciembre",
+          "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-santa-fe-resultado-sorteo-primera-hoy-jueves-03-diciembre_0_zS28od3hsi.html",
+          "hora": "2026-12-03T09:02:01-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Quiniela de Córdoba: resultado del sorteo de la Primera de hoy, jueves 03 de diciembre",
+          "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-cordoba-resultado-sorteo-primera-hoy-jueves-03-diciembre_0_YF51KXZRcy.html",
+          "hora": "2026-12-03T09:01:00-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Quiniela Nacional: resultado del sorteo de la Primera de hoy, jueves 03 de diciembre",
+          "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-nacional-resultado-sorteo-primera-hoy-jueves-03-diciembre_0_yIJoT3M87l.html",
+          "hora": "2026-12-03T09:00:00-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Quiniela de la Provincia: resultado del sorteo de la Primera de hoy, jueves 03 de diciembre",
+          "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-provincia-resultado-sorteo-primera-hoy-jueves-03-diciembre_0_mytKKTBMui.html",
+          "hora": "2026-12-03T08:30:01-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Resultados del Quini 6 del miércoles 2 de diciembre: cuáles fueron los números de la suerte en el sorteo",
+          "link": "https://www.lanacion.com.ar/loterias/resultados-del-quini-6-del-miercoles-2-de-diciembre-cuales-fueron-los-numeros-de-la-suerte-en-el-nid03122026/",
+          "hora": "2026-12-03T08:23:45-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Quini 6: todos los resultados del sorteo del miércoles 2 de diciembre",
+          "link": "https://www.ambito.com/informacion-general/quini-6-todos-los-resultados-del-sorteo-del-miercoles-2-diciembre-n6351972",
+          "hora": "2026-12-02T22:54:49-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "detuvieron-a-ocho-hinchas-de-boca-que-provocaron-disturbios",
+      "titulo": "Detuvieron a ocho hinchas de Boca que provocaron disturbios en un micro en Santa Fe y amenazaron al conductor",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-02T11:18:28-03:00",
+      "calor": 46,
+      "medios": [
+        "Clarín",
+        "La Nación",
+        "Infobae"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Una lucha de poder en Noruega sacude al Premio Nobel de la Paz antes de una fecha clave",
+          "link": "https://www.lanacion.com.ar/el-mundo/una-lucha-de-poder-en-noruega-sacude-al-premio-nobel-de-la-paz-antes-de-una-fecha-clave-nid02122026/",
+          "hora": "2026-12-03T10:11:28-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "“Me pongo re loquito”: dos ladrones armados asaltaron un local de celulares en José C. Paz y amenazaron al dueño",
+          "link": "https://www.infobae.com/sociedad/policiales/2026/12/02/me-pongo-re-loquito-dos-ladrones-armados-asaltaron-un-local-de-celulares-en-jose-c-paz-y-amenazaron-al-dueno/",
+          "hora": "2026-12-02T17:27:32-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Detuvieron a ocho hinchas de Boca Juniors por amenazar a un chofer de un micro que viajaba a la final de Copa Argentina",
+          "link": "https://www.infobae.com/deportes/2026/12/02/detuvieron-a-ocho-hinchas-de-boca-juniors-por-amenazar-a-un-chofer-de-un-micro-que-viajaba-a-la-final-de-copa-argentina/",
+          "hora": "2026-12-02T12:27:54-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Detuvieron a ocho hinchas de Boca que provocaron disturbios en un micro en Santa Fe y amenazaron al conductor",
+          "link": "https://www.lanacion.com.ar/seguridad/detuvieron-a-ocho-hinchas-de-boca-que-provocaron-disturbios-en-un-micro-en-santa-fe-y-amenazaron-al-nid02122026/",
+          "hora": "2026-12-02T11:53:37-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Detuvieron a ocho hinchas de Boca que iban a la final de la Copa Argentina: les sacaron el alcohol y amenazaron al chofer que los denunció",
+          "link": "https://www.clarin.com/sociedad/detuvieron-hinchas-boca-iban-final-copa-argentina-sacaron-alcohol-amenazaron-chofer-denuncio_0_YdN1k8Tvqp.html",
+          "hora": "2026-12-02T11:18:28-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "la-historia-de-santiago-espindola-el-proyecto-de-river-que-r",
+      "titulo": "La historia de Santiago Espíndola, el proyecto de River que respalda el DT Leonardo Ponzio",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-02T13:19:03-03:00",
+      "calor": 46,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Clarín"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Entradas para Alianza Lima vs Universitario: cómo comprar boletos para duelos de la fecha 8 por la Liga Peruana de vóley 2026/2027",
+          "link": "https://www.infobae.com/peru/deportes/2026/12/03/entradas-para-alianza-lima-vs-universitario-como-comprar-boletos-para-duelos-de-la-fecha-8-por-la-liga-peruana-de-voley-20262027/",
+          "hora": "2026-12-03T10:03:03-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Soan se quedaría sin DT en la Liga Peruana de Vóley 2026/27 tras equivocarse al poner cuatro extranjeras en cancha",
+          "link": "https://www.infobae.com/peru/deportes/2026/12/03/soan-se-quedaria-sin-dt-en-la-liga-peruana-de-voley-202627-tras-equivocarse-al-poner-cuatro-extranjeras-en-cancha/",
+          "hora": "2026-12-03T09:54:03-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Matías Biscay, de futbolista de River y Huracán a la mano derecha de Gallardo: la historia del hombre que vuelve al Globo como DT",
+          "link": "https://www.clarin.com/deportes/matias-biscay-futbolista-river-huracan-mano-derecha-gallardo-historia-hombre-vuelve-globo-dt_0_3s0XYuFqhc.html",
+          "hora": "2026-12-03T06:01:56-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "La historia de Santiago Espíndola, el proyecto de River que respalda el DT Leonardo Ponzio",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/river-plate/la-historia-de-santiago-espindola-el-proyecto-de-river-que-respalda-el-dt-leonardo-ponzio-nid02122026/",
+          "hora": "2026-12-02T18:59:30-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El video viral de la aparición del arquero de River Santiago Beltrán en los festejos por la graduación de un amigo",
+          "link": "https://www.infobae.com/deportes/2026/12/02/el-video-viral-de-la-aparicion-del-arquero-de-river-santiago-beltran-en-los-festejos-por-la-graduacion-de-un-amigo/",
+          "hora": "2026-12-02T13:19:03-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "internacional-de-porto-alegre-y-botagofo-descendieron-del-br",
+      "titulo": "Internacional de Porto Alegre y Botagofo descendieron del Brasileirao, mientras que Gremio celebró por partida doble",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-02T11:30:00-03:00",
+      "calor": 45,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Clarín"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Internacional de Porto Alegre y Botagofo descendieron del Brasileirao, mientras que Gremio celebró por partida doble",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/internacional-de-porto-alegre-y-botagofo-descendieron-del-brasileirao-mientras-que-gremio-celebro-nid03122026/",
+          "hora": "2026-12-03T09:46:26-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Botafogo pasó de campeón de la Libertadores 2024 al descenso en el Brasileirao: Inter de Porto Alegre también jugará en la \"B\"",
+          "link": "https://www.clarin.com/deportes/botafogo-paso-campeon-libertadores-2024-descenso-brasileirao-inter-porto-alegre-jugara-b_0_PdoUbYC6LZ.html",
+          "hora": "2026-12-03T00:36:08-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El desgarrador llanto del autor del gol contra Estudiantes en la Libertadores al explicar por qué sus padres no viajaron a la final",
+          "link": "https://www.infobae.com/deportes/2026/12/02/el-desgarrador-llanto-del-autor-del-gol-contra-estudiantes-en-la-libertadores-al-explicar-por-que-sus-padres-no-viajaron-a-la-final/",
+          "hora": "2026-12-02T15:12:05-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El ACA retiró el tótem nuevo de avenida del Libertador y volverá a colocar el monumento histórico",
+          "link": "https://www.lanacion.com.ar/sociedad/el-aca-retiro-el-totem-nuevo-de-avenida-del-libertador-y-volvera-a-colocar-el-monumento-historico-nid01122026/",
+          "hora": "2026-12-02T11:30:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "murio-maceo-parker-el-legendario-saxofonista-del-funk-y-el-r",
+      "titulo": "Murió Maceo Parker, el legendario saxofonista del funk y el R&B que tocó con Prince y James Brown",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-02T14:00:03-03:00",
+      "calor": 45,
+      "medios": [
+        "Clarín",
+        "La Nación",
+        "Ámbito",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Página/12",
+          "titulo": "Murió Maceo Parker, leyenda del saxo",
+          "link": "https://www.pagina12.com.ar/2026/12/02/murio-maceo-parker-leyenda-del-saxo/",
+          "hora": "2026-12-03T00:45:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Maceo Parker, el saxofonista que definió el sonido funk de James Brown y acompañó a Prince",
+          "link": "https://www.lanacion.com.ar/espectaculos/musica/maceo-parker-el-saxofonista-que-definio-el-sonido-funk-de-james-brown-y-acompano-a-prince-nid02122026/",
+          "hora": "2026-12-02T16:41:29-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Murió Maceo Parker, el gran saxofonista del funk y el “arma secreta” de James Brown",
+          "link": "https://www.lanacion.com.ar/espectaculos/musica/murio-maceo-parker-el-gran-saxofonista-del-funk-y-el-arma-secreta-de-james-brown-nid02122026/",
+          "hora": "2026-12-02T15:01:05-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Murió Maceo Parker, el legendario saxofonista del funk y el R&B que tocó con Prince y James Brown",
+          "link": "https://www.clarin.com/espectaculos/murio-maceo-parker-legendario-saxofonista-funk-rb-toco-prince-james-brown_0_5oqrHKLAjC.html",
+          "hora": "2026-12-02T14:39:46-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Murió el saxofonista Maceo Parker, una leyenda del funk y el soul",
+          "link": "https://www.ambito.com/espectaculos/murio-el-saxofonista-maceo-parker-una-leyenda-del-funk-y-el-soul-n6351765",
+          "hora": "2026-12-02T14:00:03-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-juicio-hotesur-prestamos-reventas-y-maniobras-de-ocultami",
+      "titulo": "El juicio Hotesur: préstamos, reventas y maniobras de ocultamiento, ejes de la acusación contra la familia Kirchner",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-02T15:31:24-03:00",
+      "calor": 45,
+      "medios": [
+        "La Nación",
+        "Clarín",
+        "Infobae"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Siria confirma varios militares muertos en unas maniobras en Arabia Saudí",
+          "link": "https://www.infobae.com/america/agencias/2026/12/03/siria-confirma-varios-militares-muertos-en-unas-maniobras-en-arabia-saudi/",
+          "hora": "2026-12-03T10:01:42-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Mueren varios oficiales sirios por un \"error\" durante unas maniobras en Arabia Saudí",
+          "link": "https://www.infobae.com/america/agencias/2026/12/03/mueren-varios-oficiales-sirios-por-un-error-durante-unas-maniobras-en-arabia-saudi/",
+          "hora": "2026-12-03T09:47:19-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "En el juicio por Hotesur se escuchó cómo Lázaro Báez financió a los Kirchner para comprar tres hoteles con los que se lavaron fortunas",
+          "link": "https://www.clarin.com/politica/juicio-hotesur-escucho-lazaro-baez-financio-kirchner-comprar-hoteles-lavaron-fortunas_0_11HwtOPdgU.html",
+          "hora": "2026-12-02T19:01:58-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El juicio Hotesur: préstamos, reventas y maniobras de ocultamiento, ejes de la acusación contra la familia Kirchner",
+          "link": "https://www.lanacion.com.ar/politica/el-juicio-hotesur-prestamos-reventas-y-maniobras-de-ocultamiento-ejes-de-la-acusacion-contra-la-nid02122026/",
+          "hora": "2026-12-02T15:31:24-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "enzo-fernandez-anoto-por-segundo-partido-seguido-para-manche",
+      "titulo": "Enzo Fernández anotó por segundo partido seguido para Manchester City en la Premier y “Dibu” Martínez tuvo un grave error",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-02T19:02:24-03:00",
+      "calor": 45,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Final abrupto: Laurita Fernández se habría separado de su novio polista en medio de un escándalo",
+          "link": "https://www.lanacion.com.ar/espectaculos/final-abrupto-laurita-fernandez-se-habria-separado-de-su-novio-polista-en-medio-de-un-escandalo-nid02122026/",
+          "hora": "2026-12-03T06:15:10-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Los goles de Enzo, las asistencias de Barco, la ovación a Julián",
+          "link": "https://www.pagina12.com.ar/2026/12/02/los-goles-de-enzo-las-asistencias-de-barco-la-ovacion-a-julian/",
+          "hora": "2026-12-03T00:01:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Enzo Fernández anotó por segundo partido seguido para Manchester City en la Premier y “Dibu” Martínez tuvo un grave error",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/enzo-fernandez-anoto-por-segundo-partido-consecutivo-para-manchester-city-en-la-premier-league-nid02122026/",
+          "hora": "2026-12-02T19:09:12-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Aparición en el área, definición de delantero y tierna dedicatoria: el gol de Enzo Fernández para el triunfo del Manchester City",
+          "link": "https://www.infobae.com/deportes/2026/12/02/aparicion-en-el-area-definicion-de-delantero-y-tierna-dedicatoria-el-gol-de-enzo-fernandez-para-manchester-city/",
+          "hora": "2026-12-02T19:08:33-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Dibu Martínez falló y el Colo Barco lo salvó en dos jugadas: la increíble remontada del Chelsea sobre el final",
+          "link": "https://www.infobae.com/deportes/2026/12/02/dibu-martinez-fallo-y-el-colo-barco-lo-salvo-en-dos-jugadas-la-increible-remontada-del-chelsea-sobre-el-final/",
+          "hora": "2026-12-02T19:02:24-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "por-demolicion-boca-goleo-a-platense-por-3-0-en-santiago-del",
+      "titulo": "Por demolición: Boca goleó a Platense por 3-0 en Santiago del Estero y es campeón de la Copa Argentina",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-02T22:37:20-03:00",
+      "calor": 45,
+      "medios": [
+        "Clarín",
+        "La Nación",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Boca campeón de la Copa Argentina: la intimidad de los festejos en Santiago del Estero",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/boca-campeon-de-la-copa-argentina-la-intimidad-de-los-festejos-en-santiago-del-estero-nid03122026/",
+          "hora": "2026-12-03T09:06:34-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Tras ganar el triplete, el Boca de Arruabarrena puede conseguir seis títulos más: cuáles son",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/03/tras-ganar-el-triplete-el-boca-de-arruabarrena-puede-conseguir-seis-titulos-mas-cuales-son/",
+          "hora": "2026-12-03T07:14:25-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Por demolición: Boca goleó a Platense por 3-0 en Santiago del Estero y es campeón de la Copa Argentina",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/boca-juniors/boca-vs-platense-por-la-final-de-la-copa-argentina-en-vivo-nid02122026/",
+          "hora": "2026-12-02T23:12:27-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Boca, una máquina de ganar: goleó a Platense en Santiago del Estero y es campeón de la Copa Argentina para conseguir un triplete inédito",
+          "link": "https://www.clarin.com/deportes/boca-maquina-ganar-goleo-platense-santiago-estero-campeon-copa-argentina-conseguir-triplete-inedito_0_9BptSqwaJx.html",
+          "hora": "2026-12-02T22:37:20-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "jubilaciones-de-anses-cuanto-cobro-en-diciembre-2026-con-el",
+      "titulo": "Calendario de pagos de Anses: cuándo se cobra la PUAM de diciembre de 2026 con el aumento, el bono y el aguinaldo",
+      "categoria": "trabajo",
+      "prioritaria": true,
+      "desde": "2026-11-30T06:28:23-03:00",
+      "calor": 44,
+      "medios": [
+        "La Nación"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Paritaria: cuánto gana el personal de la Gendarmería Nacional Argentina en diciembre de 2026 con el aumento y el aguinaldo",
+          "link": "https://www.lanacion.com.ar/economia/paritaria-cuanto-gana-el-personal-de-la-gendarmeria-nacional-argentina-en-diciembre-de-2026-con-el-nid03122026/",
+          "hora": "2026-12-03T09:59:22-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Aguinaldo para jubilados de Anses: cuándo se cobra en diciembre 2026, según el calendario oficial",
+          "link": "https://www.lanacion.com.ar/economia/aguinaldo-para-jubilados-de-anses-cuando-se-cobra-en-diciembre-2026-segun-el-calendario-oficial-nid02122026/",
+          "hora": "2026-12-03T08:55:53-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Calendario de pagos de Anses: cuándo se cobra la PUAM de diciembre de 2026 con el aumento, el bono y el aguinaldo",
+          "link": "https://www.lanacion.com.ar/economia/calendario-de-pagos-de-anses-cuando-se-cobra-la-puam-de-diciembre-de-2026-nid03122026/",
+          "hora": "2026-12-03T08:35:02-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Pensiones no Contributivas: cuándo se cobra en diciembre de 2026 según el calendario de pagos de la Anses",
+          "link": "https://www.lanacion.com.ar/economia/pensiones-no-contributivas-cuando-se-cobra-en-diciembre-de-2026-segun-el-calendario-de-pagos-de-la-nid01122026/",
+          "hora": "2026-12-03T08:09:13-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Pagos Anses: a cuánto llega la PUAM en diciembre de 2026 con el aumento, el bono confirmado y el aguinaldo",
+          "link": "https://www.lanacion.com.ar/economia/pagos-anses-a-cuanto-llega-la-puam-en-diciembre-de-2026-con-el-aumento-el-bono-confirmado-y-el-nid19112026/",
+          "hora": "2026-12-03T08:08:55-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "PNC de Anses: cuál es el monto de las Pensiones No Contributivas en diciembre de 2026 con el bono, el aguinaldo y el aumento",
+          "link": "https://www.lanacion.com.ar/economia/pnc-de-anses-cual-es-el-monto-de-las-pensiones-no-contributivas-en-diciembre-de-2026-con-el-bono-el-nid18112026/",
+          "hora": "2026-12-03T08:08:54-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Jubilaciones de Anses: cuánto cobro en diciembre 2026 con el aumento, el bono y el aguinaldo",
+          "link": "https://www.lanacion.com.ar/economia/jubilaciones-de-anses-cuanto-cobro-en-noviembre-2026-con-el-aumento-el-bono-y-el-aguinaldo-nid16112026/",
+          "hora": "2026-12-03T08:08:49-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Cuándo cobro Anses: el calendario completo de diciembre 2026",
+          "link": "https://www.lanacion.com.ar/economia/cuando-cobro-anses-el-calendario-completo-de-diciembre-2026-nid30112026/",
+          "hora": "2026-12-03T08:07:20-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Servicio doméstico en diciembre 2026: cuánto cobran, quiénes reciben el aumento y cuándo se paga el aguinaldo",
+          "link": "https://www.lanacion.com.ar/economia/servicio-domestico-en-diciembre-2026-cuanto-cobran-quienes-reciben-el-aumento-y-cuando-se-paga-el-nid01122026/",
+          "hora": "2026-12-03T08:07:16-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Paritarias con aumento: cuánto cobran los empleados de comercio en diciembre de 2026 con el aguinaldo",
+          "link": "https://www.lanacion.com.ar/economia/paritarias-con-aumento-cuanto-cobran-los-empleados-de-comercio-en-diciembre-de-2026-con-el-aguinaldo-nid01122026/",
+          "hora": "2026-12-03T08:07:14-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Calendario de pagos: cuándo cobran los jubilados de la Anses el aguinaldo de diciembre 2026",
+          "link": "https://www.lanacion.com.ar/economia/calendario-de-pagos-cuando-cobran-los-jubilados-de-la-anses-el-aguinaldo-de-diciembre-2026-nid26112026/",
+          "hora": "2026-12-03T08:06:44-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Cuándo se cobra el aguinaldo de diciembre 2026 en la Argentina: fecha de pago y a quiénes les corresponde",
+          "link": "https://www.lanacion.com.ar/economia/cuando-se-cobra-el-aguinaldo-de-diciembre-2026-en-la-argentina-fecha-de-pago-y-a-quienes-les-nid02112026/",
+          "hora": "2026-12-03T08:06:11-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "denuncian-por-estafa-a-una-agencia-de-viajes-que-vendio-mas",
+      "titulo": "Denuncian por estafa a una agencia de viajes que vendió más de 400 paquetes para una carrera internacional en Bariloche",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-03T09:26:18-03:00",
+      "calor": 44,
+      "medios": [
+        "La Nación"
+      ],
+      "en_x": true,
+      "posicion_x": 23,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Denuncian por estafa a una agencia de viajes que vendió más de 400 paquetes para una carrera internacional en Bariloche",
+          "link": "https://www.lanacion.com.ar/sociedad/denuncian-por-estafa-a-una-agencia-de-viajes-que-vendio-mas-de-400-paquetes-para-una-carrera-nid03122026/",
+          "hora": "2026-12-03T09:26:18-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "maximiliano-pullaro-confirmo-el-calendario-electoral-en-sant",
+      "titulo": "Calendario electoral 2027: cuándo se vota gobernador en Salta",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-01T07:10:34-03:00",
+      "calor": 43,
+      "medios": [
+        "Infobae",
+        "Clarín",
+        "La Nación"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Calendario electoral 2027: cuándo se vota gobernador en Salta",
+          "link": "https://www.lanacion.com.ar/politica/calendario-electoral-2027-cuando-se-vota-gobernador-en-salta-nid17112026/",
+          "hora": "2026-12-03T08:06:52-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Milei les hizo un guiño electoral a los gobernadores y otra vez apuntó contra el kirchnerismo: \"Esa Argentina ya se murió\"",
+          "link": "https://www.clarin.com/politica/milei-hizo-guino-electoral-gobernadores-vez-apunto-kirchnerismo-argentina-murio_0_N8Gq6eg1kI.html",
+          "hora": "2026-12-02T23:07:18-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Lo que no se vio de la cumbre RIGI de Milei con los gobernadores: un guiño peronista y el reclamo de una provincia",
+          "link": "https://www.infobae.com/politica/2026/12/02/lo-que-no-se-vio-de-la-cumbre-rigi-de-milei-con-los-gobernadores-un-guino-peronista-y-el-reclamo-de-una-provincia/",
+          "hora": "2026-12-02T16:17:49-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "la-afa-propuso-reemplazar-el-var-como-funciona-el-sistema-qu",
+      "titulo": "La AFA propuso reemplazar el VAR: cómo funciona el sistema que les permite pedir revisiones a los técnicos",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-02T10:21:32-03:00",
+      "calor": 43,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Ámbito",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "La Justicia activa un peritaje para saber cuánto vale la nueva mansión atribuida a la cúpula de la AFA",
+          "link": "https://www.lanacion.com.ar/politica/la-justicia-activa-un-peritaje-para-saber-cuanto-vale-la-nueva-mansion-atribuida-a-la-cupula-de-la-nid02122026/",
+          "hora": "2026-12-02T21:36:47-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "La AFA busca innovar en el VAR para el año que viene",
+          "link": "https://www.pagina12.com.ar/2026/12/02/la-afa-busca-innovar-en-el-var-para-el-ano-que-viene/",
+          "hora": "2026-12-02T19:59:23-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "La AFA propuso reemplazar el VAR: cómo funciona el sistema que les permite pedir revisiones a los técnicos",
+          "link": "https://www.ambito.com/deportes/la-afa-propuso-reemplazar-el-var-como-funciona-el-sistema-que-les-permite-pedir-revisiones-los-tecnicos-n6351896",
+          "hora": "2026-12-02T18:01:00-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Inglaterra probará un VAR a pedido en 15 partidos: cómo funcionará el nuevo sistema de revisión arbitral",
+          "link": "https://www.ambito.com/deportes/inglaterra-probara-un-var-pedido-15-partidos-como-funcionara-el-nuevo-sistema-revision-arbitral-n6351726",
+          "hora": "2026-12-02T13:20:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Volkswagen Argentina llama a revisión a más de 27 mil vehículos por una falla: qué modelos están involucrados",
+          "link": "https://www.infobae.com/economia/2026/12/02/volkswagen-argentina-llama-a-revision-a-mas-de-27-mil-vehiculos-por-una-falla-que-modelos-estan-involucrados/",
+          "hora": "2026-12-02T10:21:32-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "senado-lla-recupero-el-control-de-la-estrategica-comision-qu",
+      "titulo": "Senado: LLA recuperó el control de la estratégica comisión que analiza pliegos judiciales, diplomáticos y militares",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-02T10:34:12-03:00",
+      "calor": 43,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "El Senado debate el Presupuesto 2027 y el Gobierno analiza cómo revertir los cambios que introdujo la oposición",
+          "link": "https://tn.com.ar/politica/2026/12/03/el-senado-debate-el-presupuesto-2027-y-el-gobierno-analiza-como-revertir-los-cambios-que-introdujo-la-oposicion/",
+          "hora": "2026-12-03T06:00:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El Senado debate en comisiones el Presupuesto 2027 y el acuerdo comercial entre Argentina y Estados Unidos",
+          "link": "https://www.infobae.com/politica/2026/12/03/el-senado-debate-en-comisiones-el-presupuesto-2027-y-el-acuerdo-comercial-entre-argentina-y-estados-unidos/",
+          "hora": "2026-12-03T03:03:05-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Senado: LLA recuperó el control de la estratégica comisión que analiza pliegos judiciales, diplomáticos y militares",
+          "link": "https://www.infobae.com/politica/2026/12/02/senado-lla-recupero-el-control-de-la-estrategica-comision-que-analiza-pliegos-judiciales-diplomaticos-y-militares/",
+          "hora": "2026-12-02T15:25:27-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El oficialismo se aseguró en el Senado una comisión clave para la designación de jueces, pero relegó a la favorita de Karina Milei",
+          "link": "https://www.lanacion.com.ar/politica/el-oficialismo-se-asegura-en-el-senado-una-comision-clave-para-la-designacion-de-jueces-pero-relega-nid02122026/",
+          "hora": "2026-12-02T10:34:12-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-ladron-muerto-a-tiros-en-la-panamericana-era-un-ex-piloto",
+      "titulo": "El ladrón muerto a tiros en la Panamericana era un ex piloto que ya había sido detenido por robo",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-02T11:12:09-03:00",
+      "calor": 43,
+      "medios": [
+        "Infobae",
+        "La Nación"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Caso del piloto ladrón muerto a tiros: el misterio de los tres teléfonos, los otros robos a cajas fuertes y la verdad del golpe de $40 millones a la empresa de grúas",
+          "link": "https://www.infobae.com/sociedad/policiales/2026/12/03/caso-del-piloto-ladron-muerto-a-tiros-el-misterio-de-los-tres-telefonos-los-otros-robos-a-cajas-fuertes-y-la-verdad-del-golpe-de-40-millones-a-la-empresa-de-gruas/",
+          "hora": "2026-12-03T10:09:28-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Así se defendía Ramiro De Bonis, el piloto de TC abatido por la policía, cuando se decía que habían ordenado su captura",
+          "link": "https://www.lanacion.com.ar/seguridad/asi-se-defendia-ramiro-de-bonis-el-piloto-de-tc-abatido-por-la-policia-cuando-se-decia-que-habian-nid02122026/",
+          "hora": "2026-12-03T09:56:10-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Así fue el robo de $40 millones en Tigre que originó la persecución y tiroteo en la Panamericana donde murió un piloto de carreras",
+          "link": "https://www.lanacion.com.ar/seguridad/asi-fue-el-robo-en-una-empresa-de-tigre-que-origino-el-mortal-tiroteo-en-la-panamericana-donde-murio-nid03122026/",
+          "hora": "2026-12-03T09:53:31-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El ladrón muerto a tiros en la Panamericana era un ex piloto que ya había sido detenido por robo",
+          "link": "https://www.infobae.com/sociedad/policiales/2026/12/02/el-ladron-muerto-a-tiros-en-la-panamericana-era-un-ex-piloto-que-ya-habia-sido-detenido-por-robo/",
+          "hora": "2026-12-02T15:17:43-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Múltiple ganador de karting y subcampeón en categorías del TC: la historia del piloto argentino que murió en un enfrentamiento con la Policía tras un robo",
+          "link": "https://www.infobae.com/deportes/2026/12/02/multiple-ganador-de-karting-y-subcampeon-en-categorias-del-tc-la-historia-del-piloto-argentino-que-murio-tras-un-enfrentamiento-con-la-policia/",
+          "hora": "2026-12-02T13:48:37-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Intentaron robar una caja fuerte de una empresa, pero estaba vacía y se enfrentaron a tiros con la Bonaerense: un ladrón muerto",
+          "link": "https://www.infobae.com/sociedad/policiales/2026/12/02/quisieron-robar-una-caja-fuerte-de-una-empresa-pero-estaba-vacia-y-se-enfrentaron-a-tiros-con-la-bonaerense-un-ladron-muerto/",
+          "hora": "2026-12-02T11:12:09-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "reprograman-la-ejecucion-de-nidal-hasan-el-autor-de-la-masac",
+      "titulo": "Reprograman la ejecución de Nidal Hasan, el autor de la masacre de Fort Hood",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-02T11:39:26-03:00",
+      "calor": 43,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Reprograman la ejecución de Nidal Hasan, el autor de la masacre de Fort Hood",
+          "link": "https://www.infobae.com/estados-unidos/2026/12/03/reprograman-la-ejecucion-de-nidal-hasan-el-autor-de-la-masacre-de-fort-hood/",
+          "hora": "2026-12-03T10:04:40-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Hollis Fitch, Country Manager de Wood en Argentina: \"El desafío hoy pasa por la ejecución, la infraestructura y el desarrollo del talento\"",
+          "link": "https://www.ambito.com/negocios/hollis-fitch-country-manager-wood-argentina-el-desafio-hoy-pasa-la-ejecucion-la-infraestructura-y-el-desarrollo-del-talento-n6349733",
+          "hora": "2026-12-03T00:00:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Tiene 200 burras, desarrolló una leche para chicos con patologías y ya está entre las 12 empresas más innovadoras",
+          "link": "https://www.lanacion.com.ar/economia/campo/tiene-200-burras-desarrollo-una-leche-para-chicos-con-patologias-y-ya-esta-entre-las-12-empresas-mas-nid02122026/",
+          "hora": "2026-12-02T11:39:26-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "milei-defendio-el-rumbo-economico-y-se-mostro-confiado-para",
+      "titulo": "Milei defendió el rumbo económico y se mostró confiado para las elecciones de 2027: “Nadie va a votar para volver atrás”",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-02T11:56:05-03:00",
+      "calor": 43,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Dónde voto: publicaron el padrón provisorio para las elecciones de Argentina 2027",
+          "link": "https://www.lanacion.com.ar/politica/donde-voto-publicaron-el-padron-provisorio-para-las-elecciones-de-argentina-2027-nid02112026/",
+          "hora": "2026-12-03T08:06:50-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Tienen distintas edades y discapacidades, pero comparten una misma lucha: “Nadie nos regala nada”",
+          "link": "https://tn.com.ar/sociedad/2026/12/03/tienen-distintas-edades-y-discapacidades-pero-comparten-una-misma-lucha-nadie-nos-regala-nada/",
+          "hora": "2026-12-03T05:33:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Milei defendió el rumbo económico y se mostró confiado para las elecciones de 2027: “Nadie va a votar para volver atrás”",
+          "link": "https://www.infobae.com/politica/2026/12/02/milei-sube-a-13-gobernadores-al-escenario-del-rigi-y-busca-mostrar-apoyo-politico-a-su-modelo-economico/",
+          "hora": "2026-12-02T11:56:05-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "warren-buffett-el-oraculo-de-omaha-que-se-erigio-como-el-ico",
+      "titulo": "Warren Buffett, el Oráculo de Omaha que se erigió como el ícono de un Wall Street en el que nunca confió",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-02T12:38:00-03:00",
+      "calor": 43,
+      "medios": [
+        "La Nación",
+        "Ámbito"
+      ],
+      "en_x": true,
+      "posicion_x": 41,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Ámbito",
+          "titulo": "Diálogos de Wall Street: se afianza el rebote del mercado, pero la Fed amenaza con aguar la fiesta",
+          "link": "https://www.ambito.com/economia/dialogos-wall-street-se-afianza-el-rebote-del-mercado-mientras-la-fed-analiza-una-suba-tasas-n6351941",
+          "hora": "2026-12-03T00:00:00-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Qué significó Warren Buffett para los negocios, los mercados y mucho más",
+          "link": "https://www.ambito.com/finanzas/que-significo-warren-buffett-los-negocios-los-mercados-y-mucho-mas-n6351917",
+          "hora": "2026-12-02T18:41:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Warren Buffett: las seis lecciones que dejó sobre el dinero y cómo construir riqueza",
+          "link": "https://www.lanacion.com.ar/economia/warren-buffett-las-seis-lecciones-que-dejo-sobre-el-dinero-y-como-construir-riqueza-nid02122026/",
+          "hora": "2026-12-02T12:53:46-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Warren Buffett, el Oráculo de Omaha que se erigió como el ícono de un Wall Street en el que nunca confió",
+          "link": "https://www.ambito.com/economia/warren-buffett-el-oraculo-omaha-que-se-erigio-como-el-icono-un-wall-street-el-que-nunca-confio-n6351648",
+          "hora": "2026-12-02T12:38:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "edulcorantes-ayudan-a-bajar-de-peso-o-pueden-tener-efectos-n",
+      "titulo": "Edulcorantes: ¿ayudan a bajar de peso o pueden tener efectos negativos en la salud?",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-02T13:03:16-03:00",
+      "calor": 43,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Los cuatro alimentos que ayudan a bajar el colesterol: uno protege el corazón de una manera inesperada",
+          "link": "https://tn.com.ar/salud/familia/2026/12/03/los-cuatro-alimentos-que-ayudan-a-bajar-el-colesterol-uno-protege-el-corazon-de-una-manera-inesperada/",
+          "hora": "2026-12-03T09:40:16-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Edulcorantes: ¿ayudan a bajar de peso o pueden tener efectos negativos en la salud?",
+          "link": "https://www.lanacion.com.ar/sociedad/edulcorantes-ayudan-a-bajar-de-peso-o-pueden-tener-efectos-negativos-en-la-salud-nid02122026/",
+          "hora": "2026-12-02T18:00:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Nuevo préstamo del BID: cómo beneficia al programa financiero 2027 y qué efecto puede tener sobre el riesgo país",
+          "link": "https://www.infobae.com/economia/2026/12/02/nuevo-prestamo-del-bid-como-beneficia-al-programa-financiero-2027-y-que-efecto-puede-tener-sobre-el-riesgo-pais/",
+          "hora": "2026-12-02T13:03:16-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "la-infartante-definicion-en-brasil-que-termino-con-el-descen",
+      "titulo": "La infartante definición en Brasil que terminó con el descenso de dos equipos históricos",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-02T14:08:39-03:00",
+      "calor": 43,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Escándalo en Brasil: se pasaron la pelota sin resistencia durante 20 minutos y ambos evitaron el descenso",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/03/escandalo-en-brasil-se-pasaron-la-pelota-en-la-mitad-de-la-cancha-durante-20-minutos-y-ambos-evitaron-el-descenso/",
+          "hora": "2026-12-03T10:11:27-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "La infartante definición en Brasil que terminó con el descenso de dos equipos históricos",
+          "link": "https://www.infobae.com/deportes/2026/12/03/la-infartante-definicion-en-brasil-que-termino-con-el-descenso-de-dos-equipos-historicos/",
+          "hora": "2026-12-03T08:54:05-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Hackers desviaron la potencia de miles de equipos cripto de Argentina, Brasil y Europa, y los hicieron minar para ellos",
+          "link": "https://www.lanacion.com.ar/tecnologia/hackers-desviaron-la-potencia-de-miles-de-equipos-cripto-y-los-hicieron-minar-para-ellos-sin-nid02122026/",
+          "hora": "2026-12-02T14:08:39-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "a-dias-de-su-casamiento-tini-stoessel-y-rodrigo-de-paul-sorp",
+      "titulo": "A días de su casamiento, Tini Stoessel y Rodrigo de Paul sorprendieron con un tratamiento estético",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-02T14:29:13-03:00",
+      "calor": 43,
+      "medios": [
+        "La Nación",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "La mamá de Tini Stoessel subió un posteo en medio de la despedida de soltera de su hija y llamó la atención con un detalle",
+          "link": "https://tn.com.ar/show/famosos/2026/12/03/la-mama-de-tini-stoessel-subio-un-posteo-en-medio-de-la-despedida-de-soltera-de-su-hija-y-llamo-la-atencion-con-un-detalle/",
+          "hora": "2026-12-03T09:51:07-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Quiénes son las famosas que acompañaron a Tini Stoessel en su despedida de soltera",
+          "link": "https://tn.com.ar/show/famosos/2026/12/03/quienes-son-las-famosas-que-acompanaron-a-tini-stoessel-en-su-despedida-de-soltera/",
+          "hora": "2026-12-03T08:15:46-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El polémico plan que Alejandro Stoessel habría iniciado para arruinar el casamiento de Tini y Rodrigo De Paul",
+          "link": "https://www.lanacion.com.ar/espectaculos/el-polemico-plan-que-alejandro-stoessel-habria-iniciado-para-arruinar-el-casamiento-de-tini-y-nid02122026/",
+          "hora": "2026-12-03T06:16:06-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "A días de su casamiento, Tini Stoessel y Rodrigo de Paul sorprendieron con un tratamiento estético",
+          "link": "https://www.lanacion.com.ar/espectaculos/a-dias-de-su-casamiento-tini-stoessel-y-rodrigo-de-paul-sorprendieron-con-un-tratamiento-estetico-nid02122026/",
+          "hora": "2026-12-02T21:46:40-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Habló la mano derecha de Tini Stoessel después de que lo acusaran de estafarla: “Tengo la tranquilidad y la documentación”",
+          "link": "https://tn.com.ar/show/famosos/2026/12/02/hablo-la-mano-derecha-de-tini-stoessel-despues-de-que-lo-acusaran-de-estafarla-tengo-la-tranquilidad-y-la-documentacion/",
+          "hora": "2026-12-02T20:20:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Yanina Latorre reveló cómo se operó la nueva estafa a Tini Stoessel y apuntó contra el examigo de la cantante",
+          "link": "https://www.lanacion.com.ar/espectaculos/yanina-latorre-revelo-como-se-opero-la-nueva-estafa-a-tini-stoessel-y-apunto-contra-el-examigo-de-la-nid01122026/",
+          "hora": "2026-12-02T14:29:13-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "del-puerto-a-la-gondola-el-desafio-de-planificar-el-comercio",
+      "titulo": "Del puerto a la góndola, el desafío de planificar el comercio exterior de bebidas",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-02T15:08:04-03:00",
+      "calor": 43,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Del puerto a la góndola, el desafío de planificar el comercio exterior de bebidas",
+          "link": "https://www.infobae.com/movant/2026/12/03/del-puerto-a-la-gondola-el-desafio-de-planificar-el-comercio-exterior-de-bebidas/",
+          "hora": "2026-12-03T09:50:00-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Milei envió al Senado un proyecto de 2.000 páginas que modifica reglas de patentes, medicamentos y comercio",
+          "link": "https://www.pagina12.com.ar/2026/12/02/milei-envio-al-senado-un-proyecto-de-2000-paginas-que-modifica-reglas-de-patentes-medicamentos-y-comercio/",
+          "hora": "2026-12-02T19:40:59-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Argentina, ¿cuál es tu política exterior?",
+          "link": "https://www.lanacion.com.ar/politica/argentina-cual-es-tu-politica-exterior-nid02122026/",
+          "hora": "2026-12-02T15:08:04-03:00"
+        }
+      ],
+      "oficiales": [
+        {
+          "fuente": "Boletín Oficial",
+          "titulo": "Ministerio De Economía - Secretaría De Industria, Comercio Y De La Pequeña Y Mediana Empresa: Resolución 506/2026",
+          "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351315/20261203"
+        }
+      ],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "desbaratan-una-red-federal-que-vendia-recetas-falsas-de-pami",
+      "titulo": "Desbaratan una red federal que vendía recetas falsas de PAMI para retirar medicamentos con cobertura total",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-02T16:14:09-03:00",
+      "calor": 43,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Clarín"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Clarín",
+          "titulo": "La Cámara Federal cerró la denuncia de Pagano contra Lemoine por insultos en redes y le impuso el pago de las costas del juicio",
+          "link": "https://www.clarin.com/politica/camara-federal-cerro-denuncia-pagano-lemoine-insultos-redes-impuso-pago-costas-juicio_0_Cg3S4sv60t.html",
+          "hora": "2026-12-03T06:01:55-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Juicio por Loan: este jueves declara la policía que alojó a Laudelina tras su declaración por el accidente",
+          "link": "https://www.infobae.com/sociedad/policiales/2026/12/03/juicio-por-loan-este-jueves-declara-la-policia-que-alojo-a-laudelina-tras-su-declaracion-por-el-accidente/",
+          "hora": "2026-12-03T02:50:44-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Juicio por Loan: un testigo explicó cómo se autorizaron pagos por casi $2 millones a los falsos miembros de la Fundación Dupuy",
+          "link": "https://www.infobae.com/sociedad/policiales/2026/12/02/juicio-por-loan-un-testigo-explico-como-se-autorizaron-pagos-por-casi-2-millones-a-los-falsos-miembros-de-la-fundacion-dupuy/",
+          "hora": "2026-12-02T20:26:57-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Desbaratan una red federal que vendía recetas falsas de PAMI para retirar medicamentos con cobertura total",
+          "link": "https://www.lanacion.com.ar/sociedad/desbaratan-una-red-federal-que-vendia-recetas-falsas-de-pami-para-retirar-medicamentos-con-cobertura-nid02122026/",
+          "hora": "2026-12-02T16:14:09-03:00"
+        }
+      ],
+      "oficiales": [
+        {
+          "fuente": "Boletín Oficial",
+          "titulo": "Colegio Público De Abogados De La Capital Federal: Aviso Oficial",
+          "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351337/20261203"
+        },
+        {
+          "fuente": "Boletín Oficial",
+          "titulo": "Colegio Público De Abogados De La Capital Federal: Aviso Oficial",
+          "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351338/20261203"
+        }
+      ],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "horror-en-santa-teresita-buscaban-a-una-mujer-y-la-encontrar",
+      "titulo": "Horror en Santa Teresita: buscaban a una mujer y la encontraron asesinada junto a su pareja en un negocio de motos",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-02T17:56:50-03:00",
+      "calor": 43,
+      "medios": [
+        "Infobae",
+        "Clarín",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Encontraron muerta a una pareja en Santa Teresita: investigan si el hombre la asesinó y luego se mató",
+          "link": "https://tn.com.ar/policiales/2026/12/03/encontraron-muerta-a-una-pareja-en-santa-teresita-investigan-si-el-hombre-la-asesino-y-luego-se-mato/",
+          "hora": "2026-12-03T09:53:29-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Horror en Santa Teresita: buscaban a una mujer y la encontraron asesinada junto a su pareja en un negocio de motos",
+          "link": "https://www.clarin.com/sociedad/conmocion-santa-teresita-hallan-muerta-pareja-dentro-local-motos-principal-hipotesis-apunta-asesinato-seguido-suicidio_0_NRDbRdfCP4.html",
+          "hora": "2026-12-02T19:22:44-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Una mujer de 70 años perdió una pierna luego de ser atropellada por una moto y su familia pide justicia",
+          "link": "https://www.infobae.com/sociedad/2026/12/02/una-mujer-de-70-anos-perdio-una-pierna-luego-de-ser-atropellada-por-una-moto-y-su-familia-pide-justicia/",
+          "hora": "2026-12-02T17:56:50-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "la-produccion-industrial-brasilena-acumulo-en-octubre-seis-m",
+      "titulo": "La producción industrial brasileña acumuló en octubre seis meses sin crecimiento",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-02T20:09:21-03:00",
+      "calor": 43,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Ámbito",
+          "titulo": "YPF obtuvo un préstamo de u$s1.700 millones de bancos internacionales para financiar su plan de crecimiento",
+          "link": "https://www.ambito.com/energia/ypf-obtuvo-un-prestamo-us1700-millones-bancos-internacionales-financiar-su-plan-crecimiento-n6352074",
+          "hora": "2026-12-03T10:06:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "La producción industrial brasileña acumuló en octubre seis meses sin crecimiento",
+          "link": "https://www.infobae.com/america/agencias/2026/12/03/la-produccion-industrial-brasilena-acumulo-en-octubre-seis-meses-sin-crecimiento/",
+          "hora": "2026-12-03T10:02:08-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Euforia por el RIGI entre empresarios energéticos, aunque los industriales dudan por el derrame",
+          "link": "https://www.lanacion.com.ar/economia/euforia-entre-empresarios-energeticos-por-el-rigi-aunque-los-industriales-dudan-por-el-derrame-nid02122026/",
+          "hora": "2026-12-02T20:09:21-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "tras-la-coronacion-de-boca-juniors-asi-quedo-la-tabla-histor",
+      "titulo": "Tras la coronación de Boca Juniors, así quedó la tabla histórica de títulos en la Copa Argentina",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-02T20:40:35-03:00",
+      "calor": 43,
+      "medios": [
+        "Infobae",
+        "La Nación"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "El jugador con más títulos que partidos perdidos, los minutos sin recibir un gol y la histórica marca de River que rompió: los récords de Boca campeón",
+          "link": "https://www.infobae.com/deportes/2026/12/03/el-jugador-con-mas-titulos-que-partidos-perdidos-los-minutos-sin-recibir-un-gol-y-la-historica-marca-de-river-que-rompio-los-records-de-boca-campeon/",
+          "hora": "2026-12-03T09:38:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Tras la coronación de Boca Juniors, así quedó la tabla histórica de títulos en la Copa Argentina",
+          "link": "https://www.infobae.com/deportes/2026/12/03/tras-la-coronacion-de-boca-juniors-asi-quedo-la-tabla-historica-de-titulos-en-la-copa-argentina/",
+          "hora": "2026-12-03T08:48:22-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Boca Juniors logró su estrella 77 e igualó una marca histórica de River Plate: así quedó la tabla de títulos del fútbol argentino",
+          "link": "https://www.infobae.com/deportes/2026/12/03/boca-juniors-logro-su-estrella-77-e-igualo-una-marca-historica-de-river-plate-asi-quedo-la-tabla-de-titulos-del-futbol-argentino/",
+          "hora": "2026-12-03T00:28:06-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Los mejores memes de la coronación de Boca Juniors por la Copa Argentina: Paredes, Arruabarrena y burlas a River Plate",
+          "link": "https://www.infobae.com/deportes/2026/12/03/los-mejores-memes-de-la-coronacion-de-boca-juniors-por-la-copa-argentina-paredes-arruabarrena-y-burlas-a-river-plate/",
+          "hora": "2026-12-02T22:56:45-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Así quedó la tabla histórica de campeones del fútbol argentino, tras el título de Boca en la Copa Argentina 2026",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/asi-quedo-la-tabla-historica-de-campeones-del-futbol-argentino-tras-el-titulo-de-boca-en-la-copa-nid02122026/",
+          "hora": "2026-12-02T22:12:41-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Atento River Plate: se definió el futuro de Galarza Fonda tras su cesión por tres meses en el Inter Miami de Messi",
+          "link": "https://www.infobae.com/deportes/2026/12/02/atento-river-plate-se-definio-el-futuro-de-galarza-fonda-tras-su-cesion-por-tres-meses-en-el-inter-miami-de-messi/",
+          "hora": "2026-12-02T20:40:35-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    }
+  ],
+  "tendencias_x": [
+    {
+      "posicion": 1,
+      "nombre": "Spotify",
+      "link": "https://x.com/search?q=Spotify"
+    },
+    {
+      "posicion": 2,
+      "nombre": "PECOM",
+      "link": "https://x.com/search?q=PECOM"
+    },
+    {
+      "posicion": 3,
+      "nombre": "Platense",
+      "link": "https://x.com/search?q=Platense"
+    },
+    {
+      "posicion": 4,
+      "nombre": "JUNGKOOK",
+      "link": "https://x.com/search?q=JUNGKOOK"
+    },
+    {
+      "posicion": 5,
+      "nombre": "Velasco",
+      "link": "https://x.com/search?q=Velasco"
+    },
+    {
+      "posicion": 6,
+      "nombre": "Copa Argentina",
+      "link": "https://x.com/search?q=Copa%20Argentina"
+    },
+    {
+      "posicion": 7,
+      "nombre": "#BuenJueves",
+      "link": "https://x.com/search?q=%23BuenJueves"
+    },
+    {
+      "posicion": 8,
+      "nombre": "Palermo",
+      "link": "https://x.com/search?q=Palermo"
+    },
+    {
+      "posicion": 9,
+      "nombre": "Comodoro Rivadavia",
+      "link": "https://x.com/search?q=Comodoro%20Rivadavia"
+    },
+    {
+      "posicion": 10,
+      "nombre": "Taylor",
+      "link": "https://x.com/search?q=Taylor"
+    },
+    {
+      "posicion": 11,
+      "nombre": "Botafogo",
+      "link": "https://x.com/search?q=Botafogo"
+    },
+    {
+      "posicion": 12,
+      "nombre": "Feliz Día del Médico",
+      "link": "https://x.com/search?q=Feliz%20D%C3%ADa%20del%20M%C3%A9dico"
+    },
+    {
+      "posicion": 13,
+      "nombre": "PARK JIMIN",
+      "link": "https://x.com/search?q=PARK%20JIMIN"
+    },
+    {
+      "posicion": 14,
+      "nombre": "Aldosivi",
+      "link": "https://x.com/search?q=Aldosivi"
+    },
+    {
+      "posicion": 15,
+      "nombre": "Personas con Discapacidad",
+      "link": "https://x.com/search?q=Personas%20con%20Discapacidad"
+    },
+    {
+      "posicion": 16,
+      "nombre": "Villa",
+      "link": "https://x.com/search?q=Villa"
+    },
+    {
+      "posicion": 17,
+      "nombre": "La UCA",
+      "link": "https://x.com/search?q=La%20UCA"
+    },
+    {
+      "posicion": 18,
+      "nombre": "boca campeón",
+      "link": "https://x.com/search?q=boca%20campe%C3%B3n"
+    },
+    {
+      "posicion": 19,
+      "nombre": "$50.000 OFF",
+      "link": "https://x.com/search?q=%2450.000%20OFF"
+    },
+    {
+      "posicion": 20,
+      "nombre": "Montoro",
+      "link": "https://x.com/search?q=Montoro"
+    },
+    {
+      "posicion": 21,
+      "nombre": "Bitcoin",
+      "link": "https://x.com/search?q=Bitcoin"
+    },
+    {
+      "posicion": 22,
+      "nombre": "INDEC",
+      "link": "https://x.com/search?q=INDEC"
+    },
+    {
+      "posicion": 23,
+      "nombre": "Día Internacional",
+      "link": "https://x.com/search?q=D%C3%ADa%20Internacional"
+    },
+    {
+      "posicion": 24,
+      "nombre": "Charly",
+      "link": "https://x.com/search?q=Charly"
+    },
+    {
+      "posicion": 25,
+      "nombre": "YOONGI MENTA",
+      "link": "https://x.com/search?q=YOONGI%20MENTA"
+    },
+    {
+      "posicion": 26,
+      "nombre": "Vazquez",
+      "link": "https://x.com/search?q=Vazquez"
+    },
+    {
+      "posicion": 27,
+      "nombre": "gracias vasco",
+      "link": "https://x.com/search?q=gracias%20vasco"
+    },
+    {
+      "posicion": 28,
+      "nombre": "Flores",
+      "link": "https://x.com/search?q=Flores"
+    },
+    {
+      "posicion": 29,
+      "nombre": "JIMIN NARANJITA",
+      "link": "https://x.com/search?q=JIMIN%20NARANJITA"
+    },
+    {
+      "posicion": 30,
+      "nombre": "HERMOSA MAÑANA VERDAD",
+      "link": "https://x.com/search?q=HERMOSA%20MA%C3%91ANA%20VERDAD"
+    },
+    {
+      "posicion": 31,
+      "nombre": "Gracias Boca",
+      "link": "https://x.com/search?q=Gracias%20Boca"
+    },
+    {
+      "posicion": 32,
+      "nombre": "Charlotte",
+      "link": "https://x.com/search?q=Charlotte"
+    },
+    {
+      "posicion": 33,
+      "nombre": "Tricampeón",
+      "link": "https://x.com/search?q=Tricampe%C3%B3n"
+    },
+    {
+      "posicion": 34,
+      "nombre": "#WilliamEstConcertLIVE",
+      "link": "https://x.com/search?q=%23WilliamEstConcertLIVE"
+    },
+    {
+      "posicion": 35,
+      "nombre": "Susana",
+      "link": "https://x.com/search?q=Susana"
+    },
+    {
+      "posicion": 36,
+      "nombre": "#ElClubDelMoro",
+      "link": "https://x.com/search?q=%23ElClubDelMoro"
+    },
+    {
+      "posicion": 37,
+      "nombre": "Microsoft",
+      "link": "https://x.com/search?q=Microsoft"
+    },
+    {
+      "posicion": 38,
+      "nombre": "JIMIN COLORADO",
+      "link": "https://x.com/search?q=JIMIN%20COLORADO"
+    },
+    {
+      "posicion": 39,
+      "nombre": "Gremio",
+      "link": "https://x.com/search?q=Gremio"
+    },
+    {
+      "posicion": 40,
+      "nombre": "SIGAN VIENDO",
+      "link": "https://x.com/search?q=SIGAN%20VIENDO"
+    },
+    {
+      "posicion": 41,
+      "nombre": "Warren Buffett",
+      "link": "https://x.com/search?q=Warren%20Buffett"
+    },
+    {
+      "posicion": 42,
+      "nombre": "$BTC",
+      "link": "https://x.com/search?q=%24BTC"
+    },
+    {
+      "posicion": 43,
+      "nombre": "Harry Styles",
+      "link": "https://x.com/search?q=Harry%20Styles"
+    },
+    {
+      "posicion": 44,
+      "nombre": "#superamefracasada",
+      "link": "https://x.com/search?q=%23superamefracasada"
+    },
+    {
+      "posicion": 45,
+      "nombre": "Guido",
+      "link": "https://x.com/search?q=Guido"
+    },
+    {
+      "posicion": 46,
+      "nombre": "#LaMananaConMoria",
+      "link": "https://x.com/search?q=%23LaMananaConMoria"
+    },
+    {
+      "posicion": 47,
+      "nombre": "Olivia Rodrigo",
+      "link": "https://x.com/search?q=Olivia%20Rodrigo"
+    },
+    {
+      "posicion": 48,
+      "nombre": "Sabrina Carpenter",
+      "link": "https://x.com/search?q=Sabrina%20Carpenter"
+    },
+    {
+      "posicion": 49,
+      "nombre": "Kelly",
+      "link": "https://x.com/search?q=Kelly"
+    },
+    {
+      "posicion": 50,
+      "nombre": "Racing",
+      "link": "https://x.com/search?q=Racing"
+    }
+  ],
+  "google_trends": [
+    {
+      "nombre": "poder judicial santa fe",
+      "trafico": "200+",
+      "link": "https://www.google.com/search?q=poder%20judicial%20santa%20fe"
+    },
+    {
+      "nombre": "faecys",
+      "trafico": "100+",
+      "link": "https://www.google.com/search?q=faecys"
+    },
+    {
+      "nombre": "estatua",
+      "trafico": "200+",
+      "link": "https://www.google.com/search?q=estatua"
+    },
+    {
+      "nombre": "administración nacional de la seguridad social",
+      "trafico": "2000+",
+      "link": "https://www.google.com/search?q=administraci%C3%B3n%20nacional%20de%20la%20seguridad%20social"
+    },
+    {
+      "nombre": "amaia montero",
+      "trafico": "500+",
+      "link": "https://www.google.com/search?q=amaia%20montero"
+    },
+    {
+      "nombre": "cueva",
+      "trafico": "200+",
+      "link": "https://www.google.com/search?q=cueva"
+    },
+    {
+      "nombre": "agustín canapino",
+      "trafico": "200+",
+      "link": "https://www.google.com/search?q=agust%C3%ADn%20canapino"
+    },
+    {
+      "nombre": "3 de diciembre que se celebra",
+      "trafico": "500+",
+      "link": "https://www.google.com/search?q=3%20de%20diciembre%20que%20se%20celebra"
+    },
+    {
+      "nombre": "efemerides de hoy",
+      "trafico": "200+",
+      "link": "https://www.google.com/search?q=efemerides%20de%20hoy"
+    }
+  ],
+  "estado_fuentes": [
+    {
+      "fuente": "Infobae",
+      "ok": true,
+      "items": 600
+    },
+    {
+      "fuente": "Clarín",
+      "ok": true,
+      "items": 60
+    },
+    {
+      "fuente": "La Nación",
+      "ok": true,
+      "items": 496
+    },
+    {
+      "fuente": "Página/12",
+      "ok": true,
+      "items": 131
+    },
+    {
+      "fuente": "Ámbito",
+      "ok": true,
+      "items": 195
+    },
+    {
+      "fuente": "TN",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "fuente": "X · trends24",
+      "ok": true,
+      "items": 50
+    },
+    {
+      "fuente": "Google Trends AR",
+      "ok": true,
+      "items": 9
+    },
+    {
+      "fuente": "INDEC (calendario)",
+      "ok": true,
+      "items": 4
+    },
+    {
+      "fuente": "Boletín Oficial",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "fuente": "CEPA",
+      "ok": true,
+      "items": 2
+    }
+  ]
+}
