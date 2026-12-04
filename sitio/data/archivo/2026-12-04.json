@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T16:41:04-03:00",
+  "actualizado": "2026-12-04T16:52:42-03:00",
   "proxima_actualizacion": "2026-12-04T20:00:00-03:00",
   "ia_disponible": false,
   "agenda_hoy": [
@@ -19,15 +19,15 @@
   "temas": [
     {
       "id": "franco-colapinto-revelo-su-maximo-deseo-para-papa-noel-en-la-2",
-      "titulo": "Franco Colapinto terminó 15° en la primera práctica del GP de Abu Dhabi de la Fórmula 1: Max Verstappen fue el más rápido",
+      "titulo": "Franco Colapinto mejoró el ritmo y terminó 12° en la segunda práctica del GP de Abu Dhabi",
       "categoria": "deportes",
       "prioritaria": false,
       "desde": "2026-12-03T13:00:24-03:00",
       "calor": 79,
       "medios": [
         "La Nación",
-        "Clarín",
         "Infobae",
+        "Clarín",
         "Ámbito",
         "TN",
         "Página/12"
@@ -53,6 +53,12 @@
           "titulo": "Franco Colapinto tuvo un primer día sin complicaciones en una jornada auspiciosa para Alpine en el Gran Premio de Abu Dhabi de Fórmula 1",
           "link": "https://www.infobae.com/deportes/2026/12/04/franco-colapinto-afrontara-la-primera-practica-libres-del-gp-de-abu-dhabi-hora-tv-y-todo-lo-que-hay-que-saber/",
           "hora": "2026-12-04T14:02:32-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Franco Colapinto mejoró en el GP de Abu Dhabi pero fue autocrítico antes del último sábado del año: \"Es importante clasificar adelante\"",
+          "link": "https://www.clarin.com/deportes/franco-colapinto-mejoro-gp-qatar-autocritico-ultimo-sabado-ano-importante-clasificar-adelante_0_WymCyV8QVW.html",
+          "hora": "2026-12-04T13:45:29-03:00"
         },
         {
           "medio": "La Nación",
@@ -115,12 +121,6 @@
           "hora": "2026-12-04T08:39:59-03:00"
         },
         {
-          "medio": "Clarín",
-          "titulo": "F1 GP de Abu Dhabi, EN VIVO: cómo le fue a Franco Colapinto en la FP2 y a qué hora es la clasificación de la Fórmula 1",
-          "link": "https://www.clarin.com/deportes/f1-gp-abu-dhabi-franco-colapinto-vivo-hora-fp1-fp2-ver-formula-1_0_vR8wYCqRTU.html",
-          "hora": "2026-12-04T04:01:44-03:00"
-        },
-        {
           "medio": "La Nación",
           "titulo": "Verstappen y Lambiase, una relación de una década y cuatro títulos que en Abu Dhabi ofrecerá la última función en la Fórmula 1",
           "link": "https://www.lanacion.com.ar/deportes/automovilismo/verstappen-y-lambiase-una-relacion-de-una-decada-y-cuatro-titulos-que-en-abu-dhabi-ofrecera-la-nid03122026/",
@@ -132,105 +132,56 @@
       "angulos": []
     },
     {
-      "id": "javier-milei-asumio-la-presidencia-pro-tempore-del-mercosur",
-      "titulo": "Javier Milei asumió la presidencia pro tempore del Mercosur en una cumbre marcada por la tensión con Lula",
+      "id": "tensa-cumbre-del-mercosur-milei-dijo-que-no-tolerara-vetos-a",
+      "titulo": "Tensa cumbre del Mercosur: Milei dijo que no tolerará vetos al acuerdo con EE.UU. y Lula advirtió que negociará con otros países",
       "categoria": "politica",
       "prioritaria": true,
       "desde": "2026-12-04T07:53:45-03:00",
-      "calor": 73,
+      "calor": 67,
       "medios": [
         "Clarín",
-        "Infobae",
         "La Nación",
-        "Ámbito",
-        "TN"
+        "Infobae"
       ],
       "en_x": true,
       "posicion_x": 1,
       "en_google": false,
       "notas": [
         {
-          "medio": "TN",
-          "titulo": "Milei asumió la presidencia del Mercosur: “Cuenten conmigo para buscar acuerdos, incluso donde hoy no coincidimos”",
-          "link": "https://tn.com.ar/politica/2026/12/04/milei-asume-la-presidencia-del-mercosur-en-medio-de-la-tension-con-lula-da-silva/",
-          "hora": "2026-12-04T16:20:30-03:00"
-        },
-        {
           "medio": "La Nación",
           "titulo": "Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la presidencia del Mercosur",
           "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-continua-la-discusion-por-el-presupuesto-universitario-y-la-nid04122026/",
-          "hora": "2026-12-04T16:10:00-03:00"
+          "hora": "2026-12-04T16:40:00-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Javier Milei asumió la presidencia pro tempore del Mercosur en una cumbre marcada por la tensión con Lula",
-          "link": "https://www.infobae.com/politica/2026/12/04/cumbre-del-mercosur-en-vivo-milei-asume-la-presidencia-del-bloque-en-un-contexto-de-maxima-tension-con-brasil/",
-          "hora": "2026-12-04T14:08:12-03:00"
+          "titulo": "Tensión en el Mercosur: Milei advirtió que no tolerará vetos a los acuerdos individuales y Lula anunció que Brasil negociará por su cuenta con otros países",
+          "link": "https://www.infobae.com/politica/2026/12/04/tension-en-el-mercosur-milei-advirtio-que-no-tolerara-vetos-a-los-acuerdos-individuales-y-lula-anuncio-que-brasil-negociara-por-su-cuenta-con-otros-paises/",
+          "hora": "2026-12-04T14:42:24-03:00"
         },
         {
-          "medio": "Ámbito",
-          "titulo": "Argentina asumió la presidencia del Mercosur: Javier Milei abogó por la apertura comercial y renovó el reclamo por Malvinas",
-          "link": "https://www.ambito.com/politica/javier-milei-asume-la-presidencia-del-mercosur-una-agenda-apertura-comercial-y-medio-la-tension-brasil-n6352480",
-          "hora": "2026-12-04T09:27:00-03:00"
+          "medio": "La Nación",
+          "titulo": "Tensa cumbre del Mercosur: Milei dijo que no tolerará vetos al acuerdo con EE.UU. y Lula advirtió que negociará con otros países",
+          "link": "https://www.lanacion.com.ar/politica/el-presidente-javier-milei-llego-a-uruguay-para-participar-de-una-cumbre-del-mercosur-cruzada-por-nid04122026/",
+          "hora": "2026-12-04T14:39:02-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Fuerte cruce en la Cumbre del Mercosur: Javier Milei advirtió que no tolerará vetos a acuerdos individuales y Lula le respondió duramente",
+          "link": "https://www.clarin.com/politica/fuerte-cruce-cumbre-mercosur-javier-milei-advirtio-tolerara-vetos-acuerdos-individuales-lula-respondio-duramente_0_1vT4itcZAQ.html",
+          "hora": "2026-12-04T14:36:36-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Fuerte cruce en la Cumbre del Mercosur: Javier Milei advirtió que no tolerará vetos a acuerdos individuales y Lula respondió que negociará con otros países al margen del bloque",
+          "link": "https://www.clarin.com/politica/javier-milei-hablo-mercosur-vetusto-advirtio-coincidencias-iremos-juntos-pais-seguira-camino_0_T4lNnXCmmE.html",
+          "hora": "2026-12-04T12:18:41-03:00"
         },
         {
           "medio": "Clarín",
           "titulo": "Javier Milei y sus medidas, EN VIVO: en medio de sus roces, el Presidente no se saludó con Lula en la cumbre del Mercosur",
           "link": "https://www.clarin.com/politica/javier-milei-medidas-vivo-medio-roces-presidente-encuentra-lula-cumbre-mercosur_0_6lbACfMDiP.html",
           "hora": "2026-12-04T07:53:45-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "una-avioneta-arrojo-panfletos-en-la-habana-con-un-mensaje-co",
-      "titulo": "Una avioneta arrojó panfletos en La Habana con un mensaje contra el gobierno de Miguel Díaz-Canel",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-04T13:06:10-03:00",
-      "calor": 67,
-      "medios": [
-        "Clarín",
-        "La Nación",
-        "TN",
-        "Página/12",
-        "Ámbito"
-      ],
-      "en_x": true,
-      "posicion_x": 23,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Desconcierto en La Habana por una avioneta que sobrevoló la ciudad y arrojó panfletos con un sugestivo mensaje",
-          "link": "https://www.lanacion.com.ar/el-mundo/desconcierto-en-la-habana-por-una-avioneta-que-sobrevolo-la-ciudad-y-arrojo-panfletos-con-un-nid04122026/",
-          "hora": "2026-12-04T16:31:47-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Una avioneta arrojó panfletos en La Habana con un mensaje contra el gobierno de Miguel Díaz-Canel",
-          "link": "https://www.ambito.com/mundo/una-avioneta-arrojo-panfletos-la-habana-un-mensaje-contra-el-gobierno-miguel-diaz-canel-n6352685",
-          "hora": "2026-12-04T15:46:00-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Cuba denuncia la \"violación del espacio aéreo\" por una avioneta que sobrevoló La Habana y tiró panfletos que exigen \"libertad\"",
-          "link": "https://www.clarin.com/mundo/cuba-denuncia-violacion-espacio-aereo-avioneta-sobrevolo-habana-tiro-panfletos-exigen-libertad_0_Yv199jssJ5.html",
-          "hora": "2026-12-04T14:52:59-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Cuba: Miguel Díaz Canel denunció la violación del espacio aéreo de la isla",
-          "link": "https://www.pagina12.com.ar/2026/12/04/cuba-miguel-diaz-canel-denuncio-la-violacion-del-espacio-aereo-de-la-isla/",
-          "hora": "2026-12-04T14:24:55-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Una avioneta arrojó panfletos que reclaman elecciones libres en Cuba y Díaz-Canel denunció una “provocación contrarrevolucionaria”",
-          "link": "https://tn.com.ar/internacional/2026/12/04/una-avioneta-arrojo-panfletos-que-reclaman-elecciones-libres-en-cuba-y-diaz-canel-denuncio-una-provocacion-contrarrevolucionaria/",
-          "hora": "2026-12-04T13:06:10-03:00"
         }
       ],
       "oficiales": [],
@@ -311,16 +262,16 @@
       "en_google": false,
       "notas": [
         {
+          "medio": "La Nación",
+          "titulo": "El Gobierno activó una campaña para relativizar el informe de pobreza de la UCA por un “error” que no altera el índice",
+          "link": "https://www.lanacion.com.ar/politica/el-gobierno-activo-una-campana-para-relativizar-el-informe-de-pobreza-de-la-uca-por-un-error-que-no-nid04122026/",
+          "hora": "2026-12-04T16:42:11-03:00"
+        },
+        {
           "medio": "Infobae",
           "titulo": "Agustín Salvia, de la UCA, habló sobre la medición de pobreza: “Si la encuesta del Indec está desactualizada, pierde realismo”",
           "link": "https://www.infobae.com/economia/2026/12/04/agustin-salvia-de-la-uca-hablo-sobre-la-medicion-de-pobreza-si-la-encuesta-del-indec-esta-desactualizada-pierde-realismo/",
           "hora": "2026-12-04T14:53:29-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El Gobierno activó una campaña para relativizar el informe de pobreza de la UCA por un “error” que no altera el índice",
-          "link": "https://www.lanacion.com.ar/politica/el-gobierno-activo-una-campana-para-relativizar-el-informe-de-pobreza-de-la-uca-por-un-error-que-no-nid04122026/",
-          "hora": "2026-12-04T14:41:48-03:00"
         },
         {
           "medio": "Ámbito",
@@ -351,7 +302,7 @@
       "categoria": "trabajo",
       "prioritaria": true,
       "desde": "2026-12-03T16:56:00-03:00",
-      "calor": 65,
+      "calor": 64,
       "medios": [
         "La Nación",
         "Infobae",
@@ -404,38 +355,90 @@
       "angulos": []
     },
     {
-      "id": "tensa-cumbre-del-mercosur-milei-dijo-que-no-tolerara-vetos-a",
-      "titulo": "Tensa cumbre del Mercosur: Milei dijo que no tolerará vetos al acuerdo con EE.UU. y Lula advirtió que negociará con otros países",
+      "id": "lula-da-silva-advierte-que-se-esta-cruzando-una-linea-roja-c",
+      "titulo": "Lula da Silva advierte que \"se está cruzando una línea roja\" con la flexibilización del Mercosur",
       "categoria": "politica",
       "prioritaria": true,
-      "desde": "2026-12-04T12:18:41-03:00",
+      "desde": "2026-12-04T12:25:00-03:00",
       "calor": 63,
       "medios": [
-        "Clarín",
-        "La Nación",
-        "Infobae"
+        "Infobae",
+        "Ámbito",
+        "Página/12"
       ],
       "en_x": true,
       "posicion_x": 2,
       "en_google": false,
       "notas": [
         {
-          "medio": "Infobae",
-          "titulo": "Tensión en el Mercosur: Milei advirtió que no tolerará vetos a los acuerdos individuales y Lula anunció que Brasil negociará por su cuenta con otros países",
-          "link": "https://www.infobae.com/politica/2026/12/04/tension-en-el-mercosur-milei-advirtio-que-no-tolerara-vetos-a-los-acuerdos-individuales-y-lula-anuncio-que-brasil-negociara-por-su-cuenta-con-otros-paises/",
-          "hora": "2026-12-04T14:42:24-03:00"
+          "medio": "Página/12",
+          "titulo": "Dura réplica de Lula a Milei: “Se está cruzando una línea roja”",
+          "link": "https://www.pagina12.com.ar/2026/12/04/dura-replica-de-lula-a-milei-se-esta-cruzando-una-linea-roja/",
+          "hora": "2026-12-04T14:24:28-03:00"
         },
         {
-          "medio": "La Nación",
-          "titulo": "Tensa cumbre del Mercosur: Milei dijo que no tolerará vetos al acuerdo con EE.UU. y Lula advirtió que negociará con otros países",
-          "link": "https://www.lanacion.com.ar/politica/el-presidente-javier-milei-llego-a-uruguay-para-participar-de-una-cumbre-del-mercosur-cruzada-por-nid04122026/",
-          "hora": "2026-12-04T14:39:02-03:00"
+          "medio": "Infobae",
+          "titulo": "Lula da Silva criticó a los socios del Mercosur y dijo que Brasil negociará por su cuenta con terceros países: “Se está cruzando una línea roja”",
+          "link": "https://www.infobae.com/america/america-latina/2026/12/04/lula-da-silva-critico-a-los-socios-del-mercosur-y-dijo-que-brasil-negociara-por-su-cuenta-con-terceros-paises-se-esta-cruzando-una-linea-roja/",
+          "hora": "2026-12-04T12:43:43-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Lula da Silva advierte que \"se está cruzando una línea roja\" con la flexibilización del Mercosur",
+          "link": "https://www.ambito.com/uruguay/lula-da-silva-advierte-que-se-esta-cruzando-una-linea-roja-la-flexibilizacion-del-mercosur-n6352541",
+          "hora": "2026-12-04T12:25:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "la-final-del-apertura-2026-puede-cambiar-de-fecha-conoce-los",
+      "titulo": "El llamativo error del arquero de Como que terminó en un gol de atrás de mitad de cancha en la Copa Italia",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-03T17:14:08-03:00",
+      "calor": 62,
+      "medios": [
+        "La Nación",
+        "Clarín",
+        "Infobae",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Cannoli, limones y hasta una pelota de fútbol: los accesorios inesperados de la nueva era de Chanel en Roma",
+          "link": "https://www.infobae.com/tendencias/2026/12/04/cannoli-limones-y-hasta-una-pelota-de-futbol-los-accesorios-inesperados-de-la-nueva-era-de-chanel-en-roma/",
+          "hora": "2026-12-04T16:50:10-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "En vivo - Bologna vs. Roma: 0 - 0, por la fecha 14 de la Serie A de Italia",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/04/bologna-vs-roma-en-vivo-por-la-fecha-14-de-la-serie-a-de-italia-hora-donde-ver-y-formaciones/",
+          "hora": "2026-12-04T16:47:27-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Los detalles de la misteriosa excursión de Marcelo Bielsa por Italia: los cuatro partidos que vio, el viaje en “Vaporetto” y la postura ante los interesados",
+          "link": "https://www.infobae.com/deportes/2026/12/04/los-detalles-de-la-misteriosa-excursion-de-marcelo-bielsa-por-italia-los-cuatro-partidos-que-vio-el-viaje-en-vaporetto-y-la-postura-ante-los-interesados/",
+          "hora": "2026-12-04T09:27:25-03:00"
         },
         {
           "medio": "Clarín",
-          "titulo": "Fuerte cruce en la Cumbre del Mercosur: Javier Milei advirtió que no tolerará vetos a acuerdos individuales y Lula respondió que negociará con otros países al margen del bloque",
-          "link": "https://www.clarin.com/politica/javier-milei-hablo-mercosur-vetusto-advirtio-coincidencias-iremos-juntos-pais-seguira-camino_0_T4lNnXCmmE.html",
-          "hora": "2026-12-04T12:18:41-03:00"
+          "titulo": "La nueva historia de Marcelo Birmajer: El marido (Primera parte)",
+          "link": "https://www.clarin.com/espectaculos/nueva-historia-marcelo-birmajer-marido-primera-parte_0_sqGJKNovQI.html",
+          "hora": "2026-12-04T06:01:47-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El llamativo error del arquero de Como que terminó en un gol de atrás de mitad de cancha en la Copa Italia",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/el-llamativo-error-del-arquero-de-como-que-termino-en-un-gol-de-atras-de-mitad-de-cancha-en-la-copa-nid03122026/",
+          "hora": "2026-12-03T17:14:08-03:00"
         }
       ],
       "oficiales": [],
@@ -444,17 +447,17 @@
     },
     {
       "id": "incendio-en-una-fabrica-quimica-del-parque-industrial-garin",
-      "titulo": "Incendio en una fábrica química del Parque Industrial Garín de Malvinas Argentinas",
+      "titulo": "Así fue el feroz incendio en una planta química de Garín: evacuaron fábricas cercanas por riesgo de explosión",
       "categoria": "social",
       "prioritaria": true,
-      "desde": "2026-12-04T12:21:17-03:00",
+      "desde": "2026-12-03T18:52:28-03:00",
       "calor": 62,
       "medios": [
+        "Infobae",
         "Clarín",
         "La Nación",
-        "Infobae",
-        "Ámbito",
         "Página/12",
+        "Ámbito",
         "TN"
       ],
       "en_x": false,
@@ -486,18 +489,6 @@
           "hora": "2026-12-04T13:52:46-03:00"
         },
         {
-          "medio": "TN",
-          "titulo": "De la desesperación de los vecinos a la columna de humo que se ve a kilómetros: los videos del incendio en Malvinas Argentinas",
-          "link": "https://tn.com.ar/videos/sociedad/2026/12/04/de-la-desesperacion-de-los-vecinos-a-la-columna-de-humo-que-se-ve-a-kilometros-los-videos-del-incendio-en-malvinas-argentinas/",
-          "hora": "2026-12-04T13:50:55-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "De la desesperación de los vecinos a la imponente columna de humo: los videos del incendio en Malvinas Argentinas",
-          "link": "https://tn.com.ar/sociedad/2026/12/04/de-la-desesperacion-de-los-vecinos-a-la-columna-de-humo-que-se-ve-a-kilometros-los-videos-del-incendio-en-malvinas-argentinas/",
-          "hora": "2026-12-04T13:50:52-03:00"
-        },
-        {
           "medio": "Página/12",
           "titulo": "Incendio en una fábrica química del Parque Industrial Garín de Malvinas Argentinas",
           "link": "https://www.pagina12.com.ar/2026/12/04/incendio-en-una-fabrica-quimica-del-parque-industrial-garin/",
@@ -516,10 +507,22 @@
           "hora": "2026-12-04T12:43:00-03:00"
         },
         {
+          "medio": "Página/12",
+          "titulo": "Explosión e incendio en una planta petroquímica de Comodoro Rivadavia",
+          "link": "https://www.pagina12.com.ar/2026/12/03/explosion-e-incendio-en-una-planta-petroquimica-de-comodoro-rivadavia/",
+          "hora": "2026-12-04T00:01:00-03:00"
+        },
+        {
           "medio": "Clarín",
-          "titulo": "Voraz incendio en una fábrica en Malvinas Argentinas: evacúan a las empresas linderas y la columna de humo se ve a kilómetros",
-          "link": "https://www.clarin.com/sociedad/voraz-incendio-fabrica-malvinas-argentinas-evacuan-empresas-linderas-columna-humo-ve-kilometros_0_RL2JnOKG3N.html",
-          "hora": "2026-12-04T12:21:17-03:00"
+          "titulo": "Explosión en una planta química de Comodoro Rivadavia: los residuos llegaron al mar y harán una denuncia contra la empresa",
+          "link": "https://www.clarin.com/sociedad/explosion-planta-quimica-comodoro-rivadavia-residuos-llegaron-mar-haran-denuncia-empresa_0_UO44kWjynk.html",
+          "hora": "2026-12-03T22:41:27-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Alerta en Comodoro Rivadavia tras el brutal incendio en una planta de químicos: advierten que hubo derrames en el mar",
+          "link": "https://www.infobae.com/sociedad/2026/12/03/alerta-en-comodoro-rivadavia-tras-el-brutal-incendio-en-una-planta-de-quimicos-advierten-que-hubo-derrames-en-el-mar/",
+          "hora": "2026-12-03T18:52:28-03:00"
         }
       ],
       "oficiales": [],
@@ -527,57 +530,45 @@
       "angulos": []
     },
     {
-      "id": "en-que-canal-pasan-a-la-seleccion-argentina-femenina-vs-urug",
-      "titulo": "En qué canal pasan a la selección argentina femenina vs. Uruguay, por un amistoso de fecha FIFA",
-      "categoria": "deportes",
+      "id": "una-avioneta-arrojo-panfletos-en-la-habana-con-un-mensaje-co",
+      "titulo": "Una avioneta arrojó panfletos en La Habana con un mensaje contra el gobierno de Miguel Díaz-Canel",
+      "categoria": "otros",
       "prioritaria": false,
-      "desde": "2026-12-03T17:27:11-03:00",
-      "calor": 61,
+      "desde": "2026-12-04T13:06:10-03:00",
+      "calor": 62,
       "medios": [
-        "Infobae",
         "La Nación",
+        "TN",
         "Página/12",
-        "TN"
+        "Ámbito"
       ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": true,
+      "en_x": true,
+      "posicion_x": 23,
+      "en_google": false,
       "notas": [
         {
-          "medio": "Infobae",
-          "titulo": "Bayern Múnich vs. Paderborn - EN VIVO Bundesliga: siga aquí el minuto a minuto del partido con Luis Díaz",
-          "link": "https://www.infobae.com/colombia/deportes/2026/12/04/bayern-munich-vs-paderborn-en-vivo-la-bundesliga-siga-aqui-el-minuto-a-minuto-del-partido-con-luis-diaz/",
-          "hora": "2026-12-04T16:38:10-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "En vivo - Bayern Múnich vs. Paderborn: 0 - 0, por la fecha 12 de la Bundesliga de Alemania",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/04/bayern-munich-vs-paderborn-en-vivo-por-la-fecha-12-de-la-bundesliga-de-alemania-hora-donde-ver-y-formaciones/",
-          "hora": "2026-12-04T16:34:28-03:00"
-        },
-        {
           "medio": "La Nación",
-          "titulo": "En qué canal pasan a la selección argentina femenina vs. Uruguay, por un amistoso de fecha FIFA",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/en-que-canal-pasan-a-la-seleccion-argentina-femenina-vs-uruguay-por-un-amistoso-de-fecha-fifa-nid04122026/",
-          "hora": "2026-12-04T16:07:30-03:00"
+          "titulo": "Desconcierto en La Habana por una avioneta que sobrevoló la ciudad y arrojó panfletos con un sugestivo mensaje",
+          "link": "https://www.lanacion.com.ar/el-mundo/desconcierto-en-la-habana-por-una-avioneta-que-sobrevolo-la-ciudad-y-arrojo-panfletos-con-un-nid04122026/",
+          "hora": "2026-12-04T16:35:45-03:00"
         },
         {
-          "medio": "TN",
-          "titulo": "Un jugador de la Selección argentina recibió seis fechas de suspensión en Alemania por pelearse con un rival",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/04/un-jugador-de-la-seleccion-argentina-recibio-seis-fechas-de-suspension-en-alemania-por-pelearse-con-un-rival/",
-          "hora": "2026-12-04T14:58:31-03:00"
+          "medio": "Ámbito",
+          "titulo": "Una avioneta arrojó panfletos en La Habana con un mensaje contra el gobierno de Miguel Díaz-Canel",
+          "link": "https://www.ambito.com/mundo/una-avioneta-arrojo-panfletos-la-habana-un-mensaje-contra-el-gobierno-miguel-diaz-canel-n6352685",
+          "hora": "2026-12-04T15:46:00-03:00"
         },
         {
           "medio": "Página/12",
-          "titulo": "La Selección Femenina tendrá una última prueba frente a Uruguay",
-          "link": "https://www.pagina12.com.ar/2026/12/03/la-seleccion-femenina-tendra-una-ultima-prueba-frente-a-uruguay/",
-          "hora": "2026-12-03T19:38:32-03:00"
+          "titulo": "Cuba: Miguel Díaz Canel denunció la violación del espacio aéreo de la isla",
+          "link": "https://www.pagina12.com.ar/2026/12/04/cuba-miguel-diaz-canel-denuncio-la-violacion-del-espacio-aereo-de-la-isla/",
+          "hora": "2026-12-04T14:24:55-03:00"
         },
         {
-          "medio": "Infobae",
-          "titulo": "La intimidad del festejo de la selección argentina femenina tras su histórico triunfo ante Alemania: la banda que tocó en vivo",
-          "link": "https://www.infobae.com/deportes/2026/12/03/la-intimidad-del-festejo-de-la-seleccion-argentina-femenina-tras-su-historico-triunfo-ante-alemania-la-banda-que-toco-en-vivo/",
-          "hora": "2026-12-03T17:27:11-03:00"
+          "medio": "TN",
+          "titulo": "Una avioneta arrojó panfletos que reclaman elecciones libres en Cuba y Díaz-Canel denunció una “provocación contrarrevolucionaria”",
+          "link": "https://tn.com.ar/internacional/2026/12/04/una-avioneta-arrojo-panfletos-que-reclaman-elecciones-libres-en-cuba-y-diaz-canel-denuncio-una-provocacion-contrarrevolucionaria/",
+          "hora": "2026-12-04T13:06:10-03:00"
         }
       ],
       "oficiales": [],
@@ -934,6 +925,164 @@
       "angulos": []
     },
     {
+      "id": "oscar-ruggeri-anuncio-en-vivo-que-sera-abuelo-por-quinta-vez",
+      "titulo": "Óscar Ruggeri anunció en vivo que será abuelo por quinta vez: el reto de su hija Candela por confirmar el embarazo",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-04T14:31:49-03:00",
+      "calor": 59,
+      "medios": [
+        "Infobae",
+        "TN"
+      ],
+      "en_x": true,
+      "posicion_x": 40,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Oscar Ruggeri llamó a Lucas Blondel en vivo y puso en aprietos a Morena Beltrán con una pregunta sobre la paternidad",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/04/oscar-ruggeri-llamo-a-lucas-blondel-en-vivo-y-puso-en-aprietos-a-morena-beltran-con-una-pregunta-sobre-la-paternidad/",
+          "hora": "2026-12-04T15:43:21-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Oscar Ruggeri anunció en vivo que su hija Cande está embarazada y ella lo retó al aire: “¡Te voy a matar, papá!”",
+          "link": "https://tn.com.ar/show/famosos/2026/12/04/oscar-ruggeri-anuncio-en-vivo-que-su-hija-cande-esta-embarazada-y-ella-lo-reto-al-aire-te-voy-a-matar-papa/",
+          "hora": "2026-12-04T15:06:17-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Óscar Ruggeri anunció en vivo que será abuelo por quinta vez: el reto de su hija Candela por confirmar el embarazo",
+          "link": "https://www.infobae.com/deportes/2026/12/04/oscar-ruggeri-anuncio-que-sera-abuelo-por-quinta-vez-el-reto-de-su-hija-candela-por-confirmar-el-embarazo/",
+          "hora": "2026-12-04T14:31:49-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "a-dias-de-su-casamiento-tini-stoessel-y-rodrigo-de-paul-sorp",
+      "titulo": "Las famosas argentinas que viajaron con Tini Stoessel a su despedida de soltera",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-02T14:29:13-03:00",
+      "calor": 56,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "TN"
+      ],
+      "en_x": true,
+      "posicion_x": 48,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "La reacción de Lizardo Ponce al ser consultado sobre por qué Tini Stoessel no lo invitó a su casamiento",
+          "link": "https://www.infobae.com/teleshow/2026/12/04/la-reaccion-de-lizardo-ponce-al-ser-consultado-por-que-tini-stoessel-no-lo-invito-a-su-casamiento/",
+          "hora": "2026-12-04T16:49:41-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Rodrigo De Paul no pudo ocultar su emoción al ver a Tini Stoessel con vestido de novia",
+          "link": "https://tn.com.ar/show/famosos/2026/12/04/rodrigo-de-paul-no-pudo-ocultar-su-emocion-al-ver-a-tini-stoessel-con-vestido-de-novia/",
+          "hora": "2026-12-04T16:36:46-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Tini Stoessel se vistió de novia en su despedida de soltera: ¿es una pista de cómo será su vestido?",
+          "link": "https://tn.com.ar/estilo/celebridades/2026/12/04/tini-stoessel-se-vistio-de-novia-en-su-despedida-de-soltera-es-una-pista-de-como-sera-su-vestido/",
+          "hora": "2026-12-04T14:15:44-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Así es la exclusiva posada de Buzios donde Tini Stoessel celebró su despedida de soltera: cuánto cuesta",
+          "link": "https://tn.com.ar/show/famosos/2026/12/04/asi-es-la-exclusiva-posada-de-buzios-donde-tini-stoessel-celebro-su-despedida-de-soltera-cuanto-cuesta/",
+          "hora": "2026-12-04T11:16:55-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Las famosas argentinas que viajaron con Tini Stoessel a su despedida de soltera",
+          "link": "https://www.lanacion.com.ar/espectaculos/las-famosas-argentinas-que-viajaron-con-tini-stoessel-a-su-despedida-de-soltera-nid03122026/",
+          "hora": "2026-12-04T08:47:19-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El descargo del mejor amigo de Tini Stoessel tras ser acusado de traicionar a la cantante: “Siempre actué de buena fe”",
+          "link": "https://www.lanacion.com.ar/espectaculos/el-descargo-del-mejor-amigo-de-tini-stoessel-tras-ser-acusado-de-traicionar-a-la-cantante-siempre-nid03122026/",
+          "hora": "2026-12-03T20:24:21-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El polémico plan que Alejandro Stoessel habría iniciado para arruinar el casamiento de Tini y Rodrigo De Paul",
+          "link": "https://www.lanacion.com.ar/espectaculos/el-polemico-plan-que-alejandro-stoessel-habria-iniciado-para-arruinar-el-casamiento-de-tini-y-nid02122026/",
+          "hora": "2026-12-03T20:21:19-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Tini Stoessel compartió nuevas fotos de su despedida de soltera: bikinis, pileta y regalos personalizados",
+          "link": "https://www.lanacion.com.ar/espectaculos/personajes/tini-stoessel-compartio-nuevas-fotos-de-su-despedida-de-soltera-bikinis-pileta-y-regalos-nid03122026/",
+          "hora": "2026-12-03T17:27:58-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "en-que-canal-pasan-a-la-seleccion-argentina-femenina-vs-urug",
+      "titulo": "Dura sanción a Facundo Medina en Alemania: el defensor de la Scaloneta recibió 6 fechas por sus golpes con un rival",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-03T17:27:11-03:00",
+      "calor": 56,
+      "medios": [
+        "Infobae",
+        "Clarín",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Bayern Múnich vs. Paderborn - EN VIVO Bundesliga: siga aquí el minuto a minuto del partido con Luis Díaz",
+          "link": "https://www.infobae.com/colombia/deportes/2026/12/04/bayern-munich-vs-paderborn-en-vivo-la-bundesliga-siga-aqui-el-minuto-a-minuto-del-partido-con-luis-diaz/",
+          "hora": "2026-12-04T16:50:11-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "En vivo - Bayern Múnich vs. Paderborn: 1 - 0, por la fecha 12 de la Bundesliga de Alemania",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/04/bayern-munich-vs-paderborn-en-vivo-por-la-fecha-12-de-la-bundesliga-de-alemania-hora-donde-ver-y-formaciones/",
+          "hora": "2026-12-04T16:46:26-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Un jugador de la Selección argentina recibió seis fechas de suspensión en Alemania por pelearse con un rival",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/04/un-jugador-de-la-seleccion-argentina-recibio-seis-fechas-de-suspension-en-alemania-por-pelearse-con-un-rival/",
+          "hora": "2026-12-04T14:58:31-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Dura sanción a Facundo Medina en Alemania: el defensor de la Scaloneta recibió 6 fechas por sus golpes con un rival",
+          "link": "https://www.clarin.com/deportes/dura-sancion-facundo-medina-alemania-defensor-scaloneta-recibio-6-fechas-golpes-rival_0_GV0BXkzcoO.html",
+          "hora": "2026-12-04T13:55:29-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El argentino Facundo Medina recibió una dura sanción tras protagonizar una pelea en el fútbol alemán",
+          "link": "https://www.infobae.com/deportes/2026/12/04/el-argentino-facundo-medina-recibio-una-dura-sancion-tras-protagonizar-una-pelea-en-el-futbol-aleman/",
+          "hora": "2026-12-04T13:37:23-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "el-riesgo-pais-volvio-a-subir-y-rozo-los-1-000-puntos-2",
       "titulo": "Las acciones argentinas rebotan hasta casi 9% en Wall Street y el riesgo país se aleja de los 1000 puntos",
       "categoria": "economia",
@@ -951,16 +1100,16 @@
       "en_google": false,
       "notas": [
         {
+          "medio": "Infobae",
+          "titulo": "Con el dólar estable, el riesgo país cae fuerte y se aleja de los 1.000 puntos",
+          "link": "https://www.infobae.com/economia/2026/12/04/con-el-dolar-estable-el-riesgo-pais-arranco-la-jornada-en-baja-y-se-aleja-de-los-1000-puntos/",
+          "hora": "2026-12-04T16:44:15-03:00"
+        },
+        {
           "medio": "La Nación",
           "titulo": "Las acciones argentinas rebotan hasta casi 9% en Wall Street y el riesgo país se aleja de los 1000 puntos",
           "link": "https://www.lanacion.com.ar/economia/las-acciones-argentinas-rebotan-hasta-casi-9-en-wall-street-y-el-riesgo-pais-se-aleja-de-los-1000-nid04122026/",
           "hora": "2026-12-04T16:22:34-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Con el dólar estable, el riesgo país cae fuerte y se aleja de los 1.000 puntos",
-          "link": "https://www.infobae.com/economia/2026/12/04/con-el-dolar-estable-el-riesgo-pais-arranco-la-jornada-en-baja-y-se-aleja-de-los-1000-puntos/",
-          "hora": "2026-12-04T16:01:04-03:00"
         },
         {
           "medio": "Ámbito",
@@ -1010,37 +1159,69 @@
       "angulos": []
     },
     {
-      "id": "el-tenso-cruce-entre-paredes-y-el-capitan-de-platense-en-la",
-      "titulo": "Final abrupto: Laurita Fernández se habría separado de su novio polista en medio de un escándalo",
+      "id": "la-broma-de-chiqui-tapia-a-paredes-durante-la-premiacion-a-b",
+      "titulo": "Los peritos de la Corte Suprema tasan la mansión melliza de Pilar que compró la empresa vinculada a Chiqui Tapia y Toviggino",
       "categoria": "deportes",
       "prioritaria": false,
-      "desde": "2026-12-03T08:13:00-03:00",
-      "calor": 55,
+      "desde": "2026-12-03T15:25:26-03:00",
+      "calor": 54,
       "medios": [
-        "Infobae",
-        "La Nación"
+        "La Nación",
+        "Clarín",
+        "Página/12",
+        "TN"
       ],
-      "en_x": true,
-      "posicion_x": 14,
+      "en_x": false,
+      "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "Infobae",
-          "titulo": "Aburto, sobre la retirada de San Sebastián como candidatura al Mundial 2030: \"No me han gustado las formas\"",
-          "link": "https://www.infobae.com/america/agencias/2026/12/04/aburto-sobre-la-retirada-de-san-sebastian-como-candidatura-al-mundial-2030-no-me-han-gustado-las-formas/",
-          "hora": "2026-12-04T16:15:48-03:00"
+          "medio": "Clarín",
+          "titulo": "Insólito premio para Matías Tapia, el hijo de Chiqui: recibió una distinción en los Alumni como dirigente destacado de la Liga Profesional",
+          "link": "https://www.clarin.com/deportes/insolito-premio-matias-tapia-hijo-chiqui-recibio-distincion-alumni-dirigente-destacado-liga-profesional_0_DO41CR7lso.html",
+          "hora": "2026-12-04T16:08:28-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "Final abrupto: Laurita Fernández se habría separado de su novio polista en medio de un escándalo",
-          "link": "https://www.lanacion.com.ar/espectaculos/final-abrupto-laurita-fernandez-se-habria-separado-de-su-novio-polista-en-medio-de-un-escandalo-nid02122026/",
-          "hora": "2026-12-03T20:20:25-03:00"
+          "titulo": "La noche en que la AFA de Tapia eligió al mejor dirigente de Primera: también se llama Tapia",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/la-noche-en-que-la-afa-de-tapia-eligio-al-mejor-dirigente-de-primera-tambien-se-llama-tapia-nid04122026/",
+          "hora": "2026-12-04T16:07:21-03:00"
         },
         {
-          "medio": "Infobae",
-          "titulo": "Video: la increíble reacción de Sebastián Villa en medio de la gresca del final en el triunfo de Boca Juniors ante Platense",
-          "link": "https://www.infobae.com/deportes/2026/12/03/video-la-increible-reaccion-de-sebastian-villa-en-medio-de-la-gresca-del-final-en-el-triunfo-de-boca-juniors-ante-platense/",
-          "hora": "2026-12-03T17:49:57-03:00"
+          "medio": "Clarín",
+          "titulo": "Corrupción en la AFA: arrancó un megaoperativo para tasar la nueva mansión de Pilar adjudicada a Pablo Toviggino",
+          "link": "https://www.clarin.com/politica/corrupcion-afa-arranco-megaoperativo-tasar-nueva-mansion-pilar-adjudicada-pablo-toviggino_0_9NkqSofL5g.html",
+          "hora": "2026-12-04T11:39:05-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Los peritos de la Corte Suprema tasan la mansión melliza de Pilar que compró la empresa vinculada a Chiqui Tapia y Toviggino",
+          "link": "https://tn.com.ar/videos/politica/2026/12/04/los-peritos-de-la-corte-suprema-tasan-la-mansion-melliza-de-pilar-que-compro-la-empresa-vinculada-a-chiqui-tapia-y-toviggino/",
+          "hora": "2026-12-04T11:07:19-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Los peritos de la Corte Suprema tasaron la mansión melliza de Pilar que compró la empresa vinculada a Chiqui Tapia y Toviggino",
+          "link": "https://tn.com.ar/politica/2026/12/04/los-peritos-de-la-corte-suprema-tasan-la-mansion-melliza-de-pilar-que-compro-la-empresa-vinculada-a-chiqui-tapia-y-toviggino/",
+          "hora": "2026-12-04T10:34:03-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Insólito: la AFA le entregó un premio al hijo del Chiqui Tapia como el mejor dirigente de la Liga Profesional",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/04/insolito-la-afa-le-dio-un-premio-al-hijo-del-chiqui-tapia-como-el-mejor-dirigente-de-la-liga-profesional/",
+          "hora": "2026-12-04T08:05:33-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "La Corte Suprema desconoció la legitimación de las entidades rurales para defender el uso del glifosato en Misiones",
+          "link": "https://www.pagina12.com.ar/2026/12/03/la-corte-suprema-desconocio-la-legitimacion-de-las-entidades-rurales-para-defender-el-uso-del-glifosato-en-misiones/",
+          "hora": "2026-12-03T19:33:36-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "La broma de Chiqui Tapia a Paredes durante la premiación a Boca por el título de Copa Argentina",
+          "link": "https://www.lanacion.com.ar/deportes/la-broma-de-chiqui-tapia-a-paredes-durante-la-premiacion-a-boca-por-el-titulo-de-copa-argentina-nid03122026/",
+          "hora": "2026-12-03T18:40:22-03:00"
         }
       ],
       "oficiales": [],
@@ -1146,43 +1327,63 @@
       "angulos": []
     },
     {
-      "id": "la-final-del-apertura-2026-puede-cambiar-de-fecha-conoce-los",
-      "titulo": "La final del Apertura 2026 puede cambiar de fecha: conoce los tres escenarios que podrían modificar el calendario de la Liga MX",
+      "id": "cuando-juega-la-seleccion-argentina-sub-17-vs-croacia-por-el",
+      "titulo": "Así quedó el cuadro de cuartos de final del Mundial Sub 17 2026, con la selección argentina",
       "categoria": "deportes",
       "prioritaria": false,
-      "desde": "2026-12-04T16:04:32-03:00",
-      "calor": 53,
+      "desde": "2026-12-02T16:02:18-03:00",
+      "calor": 52,
       "medios": [
         "Infobae",
-        "TN"
+        "La Nación",
+        "Página/12",
+        "Ámbito"
       ],
       "en_x": false,
       "posicion_x": null,
-      "en_google": true,
+      "en_google": false,
       "notas": [
         {
-          "medio": "TN",
-          "titulo": "Bologna vs Roma en vivo por la fecha 14 de la Serie A de Italia: hora, dónde ver y formaciones",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/04/bologna-vs-roma-en-vivo-por-la-fecha-14-de-la-serie-a-de-italia-hora-donde-ver-y-formaciones/",
-          "hora": "2026-12-04T16:36:27-03:00"
+          "medio": "Infobae",
+          "titulo": "Mali-Senegal y Francia-Japón completan los cuartos de final",
+          "link": "https://www.infobae.com/espana/agencias/2026/12/04/mali-senegal-y-francia-japon-completan-los-cuartos-de-final/",
+          "hora": "2026-12-04T16:15:24-03:00"
         },
         {
-          "medio": "TN",
-          "titulo": "Alavés vs Espanyol en vivo por la fecha 15 de La Liga de España: hora, dónde ver y formaciones",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/04/alaves-vs-espanyol-en-vivo-por-la-fecha-15-de-la-liga-de-espana-hora-donde-ver-y-formaciones/",
-          "hora": "2026-12-04T16:30:27-03:00"
+          "medio": "La Nación",
+          "titulo": "Así quedó el cuadro de cuartos de final del Mundial Sub 17 2026, con la selección argentina",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/asi-quedo-el-cuadro-de-cuartos-de-final-del-mundial-sub-17-2026-con-la-seleccion-argentina-nid04122026/",
+          "hora": "2026-12-04T16:07:16-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "La final del Apertura 2026 puede cambiar de fecha: conoce los tres escenarios que podrían modificar el calendario de la Liga MX",
-          "link": "https://www.infobae.com/mexico/deportes/2026/12/04/la-final-del-apertura-2026-puede-cambiar-de-fecha-conoce-los-tres-escenarios-que-podrian-modificar-el-calendario-de-la-liga-mx/",
-          "hora": "2026-12-04T16:27:05-03:00"
+          "titulo": "Se confirmó cuándo jugarán Argentina y España por los cuartos de final del Mundial Sub 17",
+          "link": "https://www.infobae.com/deportes/2026/12/04/se-confirmo-cuando-jugaran-argentina-y-espana-por-los-cuartos-de-final-del-mundial-sub-17/",
+          "hora": "2026-12-04T15:24:37-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Jorge Sampaoli, cerca de volver a dirigir una selección: recibió una oferta de Argelia para el Mundial 2030",
+          "link": "https://www.ambito.com/deportes/jorge-sampaoli-cerca-volver-dirigir-una-seleccion-recibio-una-oferta-argelia-el-mundial-2030-n6352445",
+          "hora": "2026-12-04T07:51:00-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Mundial Sub-17: la Selección ya se clasificó a los cuartos de final",
+          "link": "https://www.pagina12.com.ar/2026/12/03/mundial-sub-17-la-seleccion-ya-se-clasifico-a-los-cuartos-de-final/",
+          "hora": "2026-12-04T00:01:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "La agenda de TV y streaming del viernes: Colapinto en la Fórmula 1, Mundial Sub 17, Ligas de Europa, Euroliga y el Mundial de natación",
+          "link": "https://www.lanacion.com.ar/deportes/la-agenda-de-tv-y-streaming-del-viernes-colapinto-en-la-formula-1-mundial-sub-17-ligas-de-europa-nid03122026/",
+          "hora": "2026-12-03T21:06:52-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Atlético Bucaramanga vs. Millonarios: hora y canal de TV para ver EN VIVO el partido clave del cuadrangular B de la Liga BetPlay",
-          "link": "https://www.infobae.com/colombia/deportes/2026/12/04/atletico-bucaramanga-vs-millonarios-hora-y-canal-de-tv-para-ver-en-vivo-el-partido-clave-del-cuadrangular-b-de-la-liga-betplay/",
-          "hora": "2026-12-04T16:04:32-03:00"
+          "titulo": "Mundial Sub 17: Argentina le ganó 4-2 a Croacia en un partido electrizante y jugará los cuartos de final contra España",
+          "link": "https://www.infobae.com/deportes/2026/12/03/mundial-sub-17-argentina-buscara-el-pase-a-cuartos-de-final-ante-croacia/",
+          "hora": "2026-12-03T17:28:19-03:00"
         }
       ],
       "oficiales": [],
@@ -1191,13 +1392,13 @@
     },
     {
       "id": "bailando-con-las-estrellas-que-se-sabe-del-nuevo-ciclo-de-sa",
-      "titulo": "Bailando con las estrellas: qué se sabe del nuevo ciclo de Santiago del Moro y qué piensa de la comparación de Tinelli",
+      "titulo": "River tiene arquero para rato: renovó contrato con Santiago Beltrán hasta 2029 y lo blindó con una cláusula millonaria",
       "categoria": "deportes",
       "prioritaria": false,
       "desde": "2026-12-04T09:38:00-03:00",
-      "calor": 52,
+      "calor": 51,
       "medios": [
-        "La Nación",
+        "Clarín",
         "TN"
       ],
       "en_x": true,
@@ -1205,22 +1406,16 @@
       "en_google": false,
       "notas": [
         {
-          "medio": "TN",
-          "titulo": "Batalla campal en un partido de básquet en Santiago del Estero: hubo denuncias por agresiones a una mujer y un menor",
-          "link": "https://tn.com.ar/deportes/basquetbol/2026/12/04/batalla-campal-en-un-partido-de-basquet-en-santiago-del-estero-hubo-denuncias-por-agresiones-a-una-mujer-y-un-menor/",
-          "hora": "2026-12-04T16:25:39-03:00"
+          "medio": "Clarín",
+          "titulo": "River tiene arquero para rato: renovó contrato con Santiago Beltrán hasta 2029 y lo blindó con una cláusula millonaria",
+          "link": "https://www.clarin.com/deportes/river-arquero-rato-renovo-contrato-santiago-beltran-2029-blindo-clausula-millonaria_0_IAUWuoiGwf.html",
+          "hora": "2026-12-04T14:41:07-03:00"
         },
         {
           "medio": "TN",
           "titulo": "Santiago Beltrán renovó con River hasta 2029: la cláusula millonaria del contrato",
           "link": "https://tn.com.ar/deportes/futbol/2026/12/04/santiago-beltran-renovo-con-river-hasta-2029-la-clausula-millonaria-del-contrato/",
           "hora": "2026-12-04T13:49:27-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Bailando con las estrellas: qué se sabe del nuevo ciclo de Santiago del Moro y qué piensa de la comparación de Tinelli",
-          "link": "https://www.lanacion.com.ar/espectaculos/personajes/bailando-con-las-estrellas-que-se-sabe-del-nuevo-ciclo-de-santiago-del-moro-y-que-piensa-de-la-nid04122026/",
-          "hora": "2026-12-04T09:38:00-03:00"
         }
       ],
       "oficiales": [],
@@ -1228,61 +1423,37 @@
       "angulos": []
     },
     {
-      "id": "a-dias-de-su-casamiento-tini-stoessel-y-rodrigo-de-paul-sorp",
-      "titulo": "Tini Stoessel se vistió de novia en su despedida de soltera: ¿es una pista de cómo será su vestido?",
-      "categoria": "espectaculos",
-      "prioritaria": false,
-      "desde": "2026-12-02T14:29:13-03:00",
+      "id": "incendio-en-una-fabrica-quimica-del-parque-industrial-garin-2",
+      "titulo": "De la desesperación de los vecinos a la imponente columna de humo: los videos del incendio en Malvinas Argentinas",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-04T12:21:17-03:00",
       "calor": 51,
       "medios": [
-        "La Nación",
+        "Clarín",
         "TN"
       ],
       "en_x": true,
-      "posicion_x": 48,
+      "posicion_x": 28,
       "en_google": false,
       "notas": [
         {
           "medio": "TN",
-          "titulo": "Rodrigo De Paul no pudo ocultar su emoción al ver a Tini Stoessel con vestido de novia",
-          "link": "https://tn.com.ar/show/famosos/2026/12/04/rodrigo-de-paul-no-pudo-ocultar-su-emocion-al-ver-a-tini-stoessel-con-vestido-de-novia/",
-          "hora": "2026-12-04T16:36:46-03:00"
+          "titulo": "De la desesperación de los vecinos a la columna de humo que se ve a kilómetros: los videos del incendio en Malvinas Argentinas",
+          "link": "https://tn.com.ar/videos/sociedad/2026/12/04/de-la-desesperacion-de-los-vecinos-a-la-columna-de-humo-que-se-ve-a-kilometros-los-videos-del-incendio-en-malvinas-argentinas/",
+          "hora": "2026-12-04T13:50:55-03:00"
         },
         {
           "medio": "TN",
-          "titulo": "Tini Stoessel se vistió de novia en su despedida de soltera: ¿es una pista de cómo será su vestido?",
-          "link": "https://tn.com.ar/estilo/celebridades/2026/12/04/tini-stoessel-se-vistio-de-novia-en-su-despedida-de-soltera-es-una-pista-de-como-sera-su-vestido/",
-          "hora": "2026-12-04T14:15:44-03:00"
+          "titulo": "De la desesperación de los vecinos a la imponente columna de humo: los videos del incendio en Malvinas Argentinas",
+          "link": "https://tn.com.ar/sociedad/2026/12/04/de-la-desesperacion-de-los-vecinos-a-la-columna-de-humo-que-se-ve-a-kilometros-los-videos-del-incendio-en-malvinas-argentinas/",
+          "hora": "2026-12-04T13:50:52-03:00"
         },
         {
-          "medio": "TN",
-          "titulo": "Así es la exclusiva posada de Buzios donde Tini Stoessel celebró su despedida de soltera: cuánto cuesta",
-          "link": "https://tn.com.ar/show/famosos/2026/12/04/asi-es-la-exclusiva-posada-de-buzios-donde-tini-stoessel-celebro-su-despedida-de-soltera-cuanto-cuesta/",
-          "hora": "2026-12-04T11:16:55-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Las famosas argentinas que viajaron con Tini Stoessel a su despedida de soltera",
-          "link": "https://www.lanacion.com.ar/espectaculos/las-famosas-argentinas-que-viajaron-con-tini-stoessel-a-su-despedida-de-soltera-nid03122026/",
-          "hora": "2026-12-04T08:47:19-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El descargo del mejor amigo de Tini Stoessel tras ser acusado de traicionar a la cantante: “Siempre actué de buena fe”",
-          "link": "https://www.lanacion.com.ar/espectaculos/el-descargo-del-mejor-amigo-de-tini-stoessel-tras-ser-acusado-de-traicionar-a-la-cantante-siempre-nid03122026/",
-          "hora": "2026-12-03T20:24:21-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El polémico plan que Alejandro Stoessel habría iniciado para arruinar el casamiento de Tini y Rodrigo De Paul",
-          "link": "https://www.lanacion.com.ar/espectaculos/el-polemico-plan-que-alejandro-stoessel-habria-iniciado-para-arruinar-el-casamiento-de-tini-y-nid02122026/",
-          "hora": "2026-12-03T20:21:19-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Tini Stoessel compartió nuevas fotos de su despedida de soltera: bikinis, pileta y regalos personalizados",
-          "link": "https://www.lanacion.com.ar/espectaculos/personajes/tini-stoessel-compartio-nuevas-fotos-de-su-despedida-de-soltera-bikinis-pileta-y-regalos-nid03122026/",
-          "hora": "2026-12-03T17:27:58-03:00"
+          "medio": "Clarín",
+          "titulo": "Voraz incendio en una fábrica en Malvinas Argentinas: evacúan a las empresas linderas y la columna de humo se ve a kilómetros",
+          "link": "https://www.clarin.com/sociedad/voraz-incendio-fabrica-malvinas-argentinas-evacuan-empresas-linderas-columna-humo-ve-kilometros_0_RL2JnOKG3N.html",
+          "hora": "2026-12-04T12:21:17-03:00"
         }
       ],
       "oficiales": [],
@@ -1334,45 +1505,141 @@
       "angulos": []
     },
     {
-      "id": "el-gobierno-de-uruguay-reconocio-que-el-pais-crecera-menos-d-2",
-      "titulo": "La producción automotriz cayó 17,8% en noviembre y acumula -15,7% en el año",
-      "categoria": "economia",
+      "id": "rio-de-janeiro-quedo-bajo-alerta-por-un-temporal-con-rafagas",
+      "titulo": "Río de Janeiro quedó bajo alerta por un temporal con ráfagas de más de 80 km/h y lluvias intensas",
+      "categoria": "social",
       "prioritaria": true,
-      "desde": "2026-12-02T11:47:15-03:00",
-      "calor": 49,
+      "desde": "2026-12-03T21:14:08-03:00",
+      "calor": 50,
       "medios": [
+        "Infobae",
         "La Nación",
-        "Clarín",
         "Ámbito",
-        "Página/12"
+        "TN"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "Página/12",
-          "titulo": "Se desplomó la producción automotriz",
-          "link": "https://www.pagina12.com.ar/2026/12/04/se-desplomo-la-produccion-automotriz/",
-          "hora": "2026-12-04T16:31:33-03:00"
+          "medio": "TN",
+          "titulo": "Río de Janeiro quedó bajo alerta por un temporal con ráfagas de más de 80 km/h y lluvias intensas - Video 2",
+          "link": "https://tn.com.ar/videos/internacional/2026/12/04/rio-de-janeiro-quedo-bajo-alerta-por-un-temporal-con-rafagas-de-mas-de-80-kmh-y-lluvias-intensas-video-2/",
+          "hora": "2026-12-04T15:08:00-03:00"
         },
         {
-          "medio": "Clarín",
-          "titulo": "La producción automotriz cayó 17,8% en noviembre y acumula -15,7% en el año",
-          "link": "https://www.clarin.com/economia/produccion-automotriz-cayo-178-noviembre-acumula-157-ano_0_ZgZJn1aH7l.html",
-          "hora": "2026-12-04T06:01:53-03:00"
+          "medio": "TN",
+          "titulo": "Río de Janeiro quedó bajo alerta por un temporal con ráfagas de más de 80 km/h y lluvias intensas",
+          "link": "https://tn.com.ar/videos/internacional/2026/12/04/rio-de-janeiro-quedo-bajo-alerta-por-un-temporal-con-rafagas-de-mas-de-80-kmh-y-lluvias-intensas/",
+          "hora": "2026-12-04T15:08:00-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "Javier Milei aseguró que “hubo que cambiar el modelo de país” para recuperar la producción automotriz",
-          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-presidente-dijo-que-la-mineria-les-va-a-dar-autonomia-a-las-nid03122026/",
-          "hora": "2026-12-03T23:05:25-03:00"
+          "titulo": "Comparativo de precios entre Punta del Este, Pinamar, Mar del Plata, Brasil y Chile para estas vacaciones",
+          "link": "https://www.lanacion.com.ar/sociedad/comparativo-de-precios-entre-punta-del-este-pinamar-mar-del-plata-brasil-y-chile-para-estas-nid04122026/",
+          "hora": "2026-12-04T12:59:40-03:00"
         },
         {
           "medio": "Ámbito",
-          "titulo": "La producción automotriz cayó 17,8% interanual en noviembre y acumula un retroceso del 15,7% en 2026",
-          "link": "https://www.ambito.com/economia/la-produccion-automotriz-cayo-178-interanual-noviembre-y-acumula-un-retroceso-del-157-2026-n6352413",
-          "hora": "2026-12-03T21:23:00-03:00"
+          "titulo": "Verano 2027: cuánto cuesta vacacionar 5 noches en familia en Mar del Plata, Bariloche y Río de Janeiro",
+          "link": "https://www.ambito.com/economia/verano-2027-cuanto-cuesta-vacacionar-5-noches-familia-mar-del-plata-bariloche-y-rio-janeiro-n6351703",
+          "hora": "2026-12-04T09:00:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Temporal y crecida de ríos en Mendoza: un camión y una máquina pesada quedaron bajo el agua",
+          "link": "https://www.infobae.com/sociedad/2026/12/04/temporal-y-crecida-de-rios-en-mendoza-un-camion-y-una-maquina-pesada-quedaron-bajo-el-agua/",
+          "hora": "2026-12-03T21:14:08-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-estres-economico-volvio-a-crecer-y-solo-uno-de-cada-diez",
+      "titulo": "El estrés económico volvió a crecer y solo uno de cada diez hogares tiene capacidad de ahorro, según la UCA",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-04T10:28:35-03:00",
+      "calor": 50,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "TN",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Ámbito",
+          "titulo": "Christine Lagarde es elegida presidenta del Foro Económico Mundial",
+          "link": "https://www.ambito.com/economia/christine-lagarde-es-elegida-presidenta-del-foro-economico-mundial-n6352773",
+          "hora": "2026-12-04T16:47:48-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Estrés crónico: qué es, cómo afecta al cuerpo y por qué puede pasar inadvertido",
+          "link": "https://www.lanacion.com.ar/sociedad/estres-cronico-que-es-como-afecta-al-cuerpo-y-por-que-puede-pasar-inadvertido-nid04122026/",
+          "hora": "2026-12-04T16:17:38-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Christine Lagarde fue elegida para conducir el Foro de Davos: “Me siento profundamente honrada”",
+          "link": "https://tn.com.ar/internacional/2026/12/04/christine-lagarde-fue-elegida-para-conducir-el-foro-de-davos-me-siento-profundamente-honrada/",
+          "hora": "2026-12-04T15:39:36-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "“Estrés económico”: cuál es el fenómeno que afecta a uno de cada dos argentinos, según la UCA",
+          "link": "https://www.lanacion.com.ar/economia/estres-economico-cual-es-el-fenomeno-que-afecta-a-1-de-cada-dos-argentinos-segun-la-uca-nid04122026/",
+          "hora": "2026-12-04T12:45:39-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El estrés económico volvió a crecer y solo uno de cada diez hogares tiene capacidad de ahorro, según la UCA",
+          "link": "https://www.infobae.com/economia/2026/12/04/el-estres-economico-volvio-a-crecer-y-solo-uno-de-cada-diez-hogares-tiene-capacidad-de-ahorro-segun-la-uca/",
+          "hora": "2026-12-04T10:28:35-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "la-final-del-apertura-2026-puede-cambiar-de-fecha-conoce-los-2",
+      "titulo": "La final del Apertura 2026 puede cambiar de fecha: conoce los tres escenarios que podrían modificar el calendario de la Liga MX",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-04T16:04:32-03:00",
+      "calor": 50,
+      "medios": [
+        "Infobae",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Alavés vs Espanyol en vivo por la fecha 15 de La Liga de España: hora, dónde ver y formaciones",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/04/alaves-vs-espanyol-en-vivo-por-la-fecha-15-de-la-liga-de-espana-hora-donde-ver-y-formaciones/",
+          "hora": "2026-12-04T16:30:27-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "La final del Apertura 2026 puede cambiar de fecha: conoce los tres escenarios que podrían modificar el calendario de la Liga MX",
+          "link": "https://www.infobae.com/mexico/deportes/2026/12/04/la-final-del-apertura-2026-puede-cambiar-de-fecha-conoce-los-tres-escenarios-que-podrian-modificar-el-calendario-de-la-liga-mx/",
+          "hora": "2026-12-04T16:27:05-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Atlético Bucaramanga vs. Millonarios: hora y canal de TV para ver EN VIVO el partido clave del cuadrangular B de la Liga BetPlay",
+          "link": "https://www.infobae.com/colombia/deportes/2026/12/04/atletico-bucaramanga-vs-millonarios-hora-y-canal-de-tv-para-ver-en-vivo-el-partido-clave-del-cuadrangular-b-de-la-liga-betplay/",
+          "hora": "2026-12-04T16:04:32-03:00"
         }
       ],
       "oficiales": [],
@@ -1425,104 +1692,6 @@
           "titulo": "Dólar bajo presión y poco margen para bajar las tasas: qué anticipan los bancos para 2027",
           "link": "https://www.ambito.com/economia/dolar-presion-y-poco-margen-bajar-las-tasas-que-anticipan-los-bancos-2027-n6352362",
           "hora": "2026-12-03T21:36:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "la-corte-fallo-a-favor-de-dos-periodistas-demandados-por-gil",
-      "titulo": "La inteligencia artificial cambiará casi la mitad de las habilidades que demandan las empresas hacia 2032: cuáles son",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-03T14:22:27-03:00",
-      "calor": 49,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "Página/12",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "La inteligencia artificial cambiará casi la mitad de las habilidades que demandan las empresas hacia 2032: cuáles son",
-          "link": "https://www.infobae.com/economia/2026/12/04/la-inteligencia-artificial-cambiara-casi-la-mitad-de-las-habilidades-que-demandan-las-empresas-hacia-2032-cuales-son/",
-          "hora": "2026-12-04T13:18:38-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Damon Albarn compartió dos nuevas canciones de la banda sonora de la película \"Artificial\"",
-          "link": "https://www.ambito.com/espectaculos/damon-albarn-compartio-dos-nuevas-canciones-la-banda-sonora-la-pelicula-artificial-n6352593",
-          "hora": "2026-12-04T11:36:00-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Bullrich aprovechó para volver a diferenciarse de Milei y criticó el video de los golpes a periodistas",
-          "link": "https://www.pagina12.com.ar/2026/12/04/bullrich-aprovecho-para-volver-a-diferenciarse-de-milei-y-critico-el-video-de-los-golpes-a-periodistas/",
-          "hora": "2026-12-04T07:30:22-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Bullrich criticó el video hecho con inteligencia artificial en el que Milei golpea a periodistas: “Es algo que no tiene que pasar”",
-          "link": "https://www.lanacion.com.ar/politica/bullrich-critico-el-video-hecho-con-inteligencia-artificial-en-el-que-milei-golpea-a-periodistas-es-nid03122026/",
-          "hora": "2026-12-04T06:23:49-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Damon Albarn podría perder su licencia por adelantar a un patrullero y manejar a más de 150 km/h",
-          "link": "https://www.lanacion.com.ar/espectaculos/musica/damon-albarn-podria-perder-su-licencia-por-adelantar-a-un-patrullero-y-manejar-a-mas-de-150-kmh-nid03122026/",
-          "hora": "2026-12-03T19:06:42-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "alan-velasco-empieza-a-dar-vuelta-su-historia-en-boca-el-res",
-      "titulo": "Alan Velasco empieza a dar vuelta su historia en Boca: el respaldo del Vasco, la paternidad y un gol especial",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-03T16:48:59-03:00",
-      "calor": 49,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "Ámbito",
-        "Página/12"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Chendo y Pagador, líderes de las Fuerzas Especiales Avendaño son de nacionalidad estadounidense: la FGR informa vinculación a proceso",
-          "link": "https://www.infobae.com/mexico/2026/12/04/chendo-y-pagador-lideres-de-las-fuerzas-especiales-avendano-son-de-nacionalidad-estadounidense-la-fgr-informa-vinculacion-a-proceso/",
-          "hora": "2026-12-04T16:32:32-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "La ganancia millonaria que logró Boca por el triplete: los premios que acumuló",
-          "link": "https://www.pagina12.com.ar/2026/12/04/la-ganancia-millonaria-que-logro-boca-por-el-triplete-los-premios-que-acumulo/",
-          "hora": "2026-12-04T14:29:23-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "La Corte ratificó la protección especial de los jubilados vulnerables frente a Ganancias",
-          "link": "https://www.ambito.com/politica/la-corte-ratifico-la-proteccion-especial-los-jubilados-vulnerables-frente-ganancias-n6352459",
-          "hora": "2026-12-04T08:37:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Alan Velasco empieza a dar vuelta su historia en Boca: el respaldo del Vasco, la paternidad y un gol especial",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/boca-juniors/alan-velasco-empieza-a-dar-vuelta-su-historia-en-boca-el-respaldo-del-vasco-la-paternidad-y-un-gol-nid03122026/",
-          "hora": "2026-12-03T16:48:59-03:00"
         }
       ],
       "oficiales": [],
@@ -1645,54 +1814,16 @@
       "angulos": []
     },
     {
-      "id": "oscar-ruggeri-anuncio-en-vivo-que-sera-abuelo-por-quinta-vez",
-      "titulo": "Óscar Ruggeri anunció en vivo que será abuelo por quinta vez: el reto de su hija Candela por confirmar el embarazo",
-      "categoria": "deportes",
+      "id": "adios-pasaporte-para-deudores-la-medida-del-departamento-de",
+      "titulo": "EE.UU. insiste en vincular a mineras chinas con la minería ilegal de oro en Costa Rica",
+      "categoria": "otros",
       "prioritaria": false,
-      "desde": "2026-12-04T14:31:49-03:00",
+      "desde": "2026-12-04T14:11:15-03:00",
       "calor": 48,
       "medios": [
+        "La Nación",
         "Infobae",
         "TN"
-      ],
-      "en_x": true,
-      "posicion_x": 40,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Oscar Ruggeri llamó a Lucas Blondel en vivo y puso en aprietos a Morena Beltrán con una pregunta sobre la paternidad",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/04/oscar-ruggeri-llamo-a-lucas-blondel-en-vivo-y-puso-en-aprietos-a-morena-beltran-con-una-pregunta-sobre-la-paternidad/",
-          "hora": "2026-12-04T15:43:21-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Oscar Ruggeri anunció en vivo que su hija Cande está embarazada y ella lo retó al aire: “¡Te voy a matar, papá!”",
-          "link": "https://tn.com.ar/show/famosos/2026/12/04/oscar-ruggeri-anuncio-en-vivo-que-su-hija-cande-esta-embarazada-y-ella-lo-reto-al-aire-te-voy-a-matar-papa/",
-          "hora": "2026-12-04T15:06:17-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Óscar Ruggeri anunció en vivo que será abuelo por quinta vez: el reto de su hija Candela por confirmar el embarazo",
-          "link": "https://www.infobae.com/deportes/2026/12/04/oscar-ruggeri-anuncio-que-sera-abuelo-por-quinta-vez-el-reto-de-su-hija-candela-por-confirmar-el-embarazo/",
-          "hora": "2026-12-04T14:31:49-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "cuando-juega-la-seleccion-argentina-sub-17-vs-croacia-por-el",
-      "titulo": "Así quedó el cuadro de cuartos de final del Mundial Sub 17 2026, con la selección argentina",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-02T16:02:18-03:00",
-      "calor": 47,
-      "medios": [
-        "Infobae",
-        "La Nación",
-        "Página/12"
       ],
       "en_x": false,
       "posicion_x": null,
@@ -1700,39 +1831,45 @@
       "notas": [
         {
           "medio": "Infobae",
-          "titulo": "Mali-Senegal y Francia-Japón completan los cuartos de final",
-          "link": "https://www.infobae.com/espana/agencias/2026/12/04/mali-senegal-y-francia-japon-completan-los-cuartos-de-final/",
-          "hora": "2026-12-04T16:15:24-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Así quedó el cuadro de cuartos de final del Mundial Sub 17 2026, con la selección argentina",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/asi-quedo-el-cuadro-de-cuartos-de-final-del-mundial-sub-17-2026-con-la-seleccion-argentina-nid04122026/",
-          "hora": "2026-12-04T16:07:16-03:00"
+          "titulo": "EE.UU. insiste en vincular a mineras chinas con la minería ilegal de oro en Costa Rica",
+          "link": "https://www.infobae.com/america/agencias/2026/12/04/eeuu-insiste-en-vincular-a-mineras-chinas-con-la-mineria-ilegal-de-oro-en-costa-rica/",
+          "hora": "2026-12-04T16:47:27-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Se confirmó cuándo jugarán Argentina y España por los cuartos de final del Mundial Sub 17",
-          "link": "https://www.infobae.com/deportes/2026/12/04/se-confirmo-cuando-jugaran-argentina-y-espana-por-los-cuartos-de-final-del-mundial-sub-17/",
-          "hora": "2026-12-04T15:24:37-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Mundial Sub-17: la Selección ya se clasificó a los cuartos de final",
-          "link": "https://www.pagina12.com.ar/2026/12/03/mundial-sub-17-la-seleccion-ya-se-clasifico-a-los-cuartos-de-final/",
-          "hora": "2026-12-04T00:01:00-03:00"
+          "titulo": "Ocho de cada diez consumidores en Costa Rica exigen pruebas para creer que una empresa es sostenible, revela estudio",
+          "link": "https://www.infobae.com/costa-rica/2026/12/04/ocho-de-cada-diez-consumidores-en-costa-rica-exigen-pruebas-para-creer-que-una-empresa-es-sostenible-revela-estudio/",
+          "hora": "2026-12-04T16:42:47-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "La agenda de TV y streaming del viernes: Colapinto en la Fórmula 1, Mundial Sub 17, Ligas de Europa, Euroliga y el Mundial de natación",
-          "link": "https://www.lanacion.com.ar/deportes/la-agenda-de-tv-y-streaming-del-viernes-colapinto-en-la-formula-1-mundial-sub-17-ligas-de-europa-nid03122026/",
-          "hora": "2026-12-03T21:06:52-03:00"
+          "titulo": "Israel: Eisenkot rechaza una oferta de unidad de Netanyahu y acelera las negociaciones para formar gobierno",
+          "link": "https://www.lanacion.com.ar/el-mundo/israel-eisenkot-rechaza-una-oferta-de-unidad-de-netanyahu-y-acelera-las-negociaciones-para-formar-nid04122026/",
+          "hora": "2026-12-04T16:40:48-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Mundial Sub 17: Argentina le ganó 4-2 a Croacia en un partido electrizante y jugará los cuartos de final contra España",
-          "link": "https://www.infobae.com/deportes/2026/12/03/mundial-sub-17-argentina-buscara-el-pase-a-cuartos-de-final-ante-croacia/",
-          "hora": "2026-12-03T17:28:19-03:00"
+          "titulo": "El superávit comercial de Brasil sube un 33 % en noviembre por las ventas a la UE y EE.UU.",
+          "link": "https://www.infobae.com/america/agencias/2026/12/04/el-superavit-comercial-de-brasil-sube-un-33-en-noviembre-por-las-ventas-a-la-ue-y-eeuu/",
+          "hora": "2026-12-04T16:32:28-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Adiós pasaporte para deudores: la medida del Departamento de Estado de EE.UU. para personas que adeuden manutención",
+          "link": "https://www.lanacion.com.ar/estados-unidos/adios-pasaporte-para-deudores-la-medida-del-departamento-de-estado-de-eeuu-para-personas-que-adeuden-nid04122026/",
+          "hora": "2026-12-04T16:18:55-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Tras un fallido operativo y las denuncias por condiciones inhumanas, EE.UU. deportará a 18 argentinos la próxima semana",
+          "link": "https://www.lanacion.com.ar/estados-unidos/tras-un-fallido-operativo-y-las-denuncias-por-condiciones-inhumanas-eeuu-deportara-a-18-argentinos-nid04122026/",
+          "hora": "2026-12-04T14:45:10-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Duro desafío de Lula a Milei: “Estoy feliz porque le gané a la extrema derecha, Netanyahu perdió en Israel y Trump cayó en EE.UU.”",
+          "link": "https://tn.com.ar/videos/politica/2026/12/04/duro-desafio-de-lula-a-milei-estoy-feliz-porque-le-gane-a-la-extrema-derecha-netanyahu-perdio-en-israel-y-trump-cayo-en-eeuu/",
+          "hora": "2026-12-04T14:11:15-03:00"
         }
       ],
       "oficiales": [],
@@ -1797,101 +1934,6 @@
       "angulos": []
     },
     {
-      "id": "la-broma-de-chiqui-tapia-a-paredes-durante-la-premiacion-a-b",
-      "titulo": "Los peritos de la Corte Suprema tasan la mansión melliza de Pilar que compró la empresa vinculada a Chiqui Tapia y Toviggino",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-03T15:25:26-03:00",
-      "calor": 47,
-      "medios": [
-        "La Nación",
-        "Clarín",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "La noche en que la AFA de Tapia eligió al mejor dirigente de Primera: también se llama Tapia",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/la-noche-en-que-la-afa-de-tapia-eligio-al-mejor-dirigente-de-primera-tambien-se-llama-tapia-nid04122026/",
-          "hora": "2026-12-04T16:07:21-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Corrupción en la AFA: arrancó un megaoperativo para tasar la nueva mansión de Pilar adjudicada a Pablo Toviggino",
-          "link": "https://www.clarin.com/politica/corrupcion-afa-arranco-megaoperativo-tasar-nueva-mansion-pilar-adjudicada-pablo-toviggino_0_9NkqSofL5g.html",
-          "hora": "2026-12-04T11:39:05-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Los peritos de la Corte Suprema tasan la mansión melliza de Pilar que compró la empresa vinculada a Chiqui Tapia y Toviggino",
-          "link": "https://tn.com.ar/videos/politica/2026/12/04/los-peritos-de-la-corte-suprema-tasan-la-mansion-melliza-de-pilar-que-compro-la-empresa-vinculada-a-chiqui-tapia-y-toviggino/",
-          "hora": "2026-12-04T11:07:19-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Los peritos de la Corte Suprema tasaron la mansión melliza de Pilar que compró la empresa vinculada a Chiqui Tapia y Toviggino",
-          "link": "https://tn.com.ar/politica/2026/12/04/los-peritos-de-la-corte-suprema-tasan-la-mansion-melliza-de-pilar-que-compro-la-empresa-vinculada-a-chiqui-tapia-y-toviggino/",
-          "hora": "2026-12-04T10:34:03-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Insólito: la AFA le entregó un premio al hijo del Chiqui Tapia como el mejor dirigente de la Liga Profesional",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/04/insolito-la-afa-le-dio-un-premio-al-hijo-del-chiqui-tapia-como-el-mejor-dirigente-de-la-liga-profesional/",
-          "hora": "2026-12-04T08:05:33-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "La broma de Chiqui Tapia a Paredes durante la premiación a Boca por el título de Copa Argentina",
-          "link": "https://www.lanacion.com.ar/deportes/la-broma-de-chiqui-tapia-a-paredes-durante-la-premiacion-a-boca-por-el-titulo-de-copa-argentina-nid03122026/",
-          "hora": "2026-12-03T18:40:22-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "guillermo-barros-schelotto-el-dt-que-siempre-quiso-diego-mil",
-      "titulo": "Racing acelera por Guillermo Barros Schelotto: contrato hasta 2028 y una lista de refuerzos de peso",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-03T14:48:47-03:00",
-      "calor": 46,
-      "medios": [
-        "Ámbito",
-        "Página/12"
-      ],
-      "en_x": true,
-      "posicion_x": 34,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Ámbito",
-          "titulo": "Racing acelera por Guillermo Barros Schelotto: contrato hasta 2028 y una lista de refuerzos de peso",
-          "link": "https://www.ambito.com/deportes/racing-acelera-guillermo-barros-schelotto-contrato-2028-y-una-lista-refuerzos-peso-n6352455",
-          "hora": "2026-12-04T08:47:00-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "El mellizo Guillermo, a punto de firmar y desembarcar en Racing",
-          "link": "https://www.pagina12.com.ar/2026/12/03/el-mellizo-guillermo-a-punto-de-firmar-y-desembarcar-en-racing/",
-          "hora": "2026-12-04T00:01:00-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Cerca de cerrar a Guillermo Barros Schelotto como nuevo entrenador, Racing ya piensa en el mercado de pases: quiénes suenan",
-          "link": "https://www.ambito.com/deportes/cerca-cerrar-guillermo-barros-schelotto-como-nuevo-entrenador-racing-ya-piensa-el-mercado-pases-quienes-suenan-n6352359",
-          "hora": "2026-12-03T19:24:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "un-informe-del-vaticano-cuestiono-al-opus-dei-y-a-otras-siet",
       "titulo": "Ajedrez: Faustino Oro dio jaque mate frente a Candela Francisco en el Campeonato Argentino Superior",
       "categoria": "social",
@@ -1938,77 +1980,6 @@
       "angulos": []
     },
     {
-      "id": "el-diagnostico-de-martin-redrado-sobre-la-gestion-de-la-econ",
-      "titulo": "El diagnóstico de Martín Redrado sobre la gestión de la economía: “El equipo tiene fatiga de materiales”",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-04T06:01:49-03:00",
-      "calor": 46,
-      "medios": [
-        "Clarín",
-        "Infobae",
-        "La Nación",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Ámbito",
-          "titulo": "Martín Redrado advirtió sobre la tensión financiera y la caída de la economía: \"El equipo tiene fatiga de materiales\"",
-          "link": "https://www.ambito.com/economia/martin-redrado-advirtio-la-tension-financiera-y-la-caida-la-el-equipo-tiene-fatiga-materiales-n6352576",
-          "hora": "2026-12-04T11:14:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El diagnóstico de Martín Redrado sobre la gestión de la economía: “El equipo tiene fatiga de materiales”",
-          "link": "https://www.lanacion.com.ar/economia/el-diagnostico-de-martin-redrado-sobre-la-gestion-de-la-economia-el-equipo-tiene-fatiga-de-nid03122026/",
-          "hora": "2026-12-04T10:41:26-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "La OCDE indicó que la economía mundial soporta el choque energético pero advirtió que la resistencia se erosiona",
-          "link": "https://www.infobae.com/america/mundo/2026/12/04/la-ocde-indico-que-la-economia-mundial-soporta-el-choque-energetico-pero-advirtio-que-la-resistencia-se-erosiona/",
-          "hora": "2026-12-04T08:27:26-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Selena Gomez, Steve Martin y Martin Short, el trío inseparable que acortó la brecha generacional a fuerza de risas y creó un éxito de seis temporadas",
-          "link": "https://www.clarin.com/espectaculos/selena-gomez-steve-martin-martin-short-trio-inseparable-acorto-brecha-generacional-fuerza-risas-creo-exito-temporadas_0_LsHeEQmhds.html",
-          "hora": "2026-12-04T06:01:49-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "se-casan-esteban-lamothe-y-debora-nishimoto-donde-sera-y-com",
-      "titulo": "Se casan Esteban Lamothe y Débora Nishimoto: dónde será y cómo nació su historia de amor",
-      "categoria": "espectaculos",
-      "prioritaria": false,
-      "desde": "2026-12-04T12:51:46-03:00",
-      "calor": 46,
-      "medios": [
-        "La Nación"
-      ],
-      "en_x": true,
-      "posicion_x": 49,
-      "en_google": true,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Se casan Esteban Lamothe y Débora Nishimoto: dónde será y cómo nació su historia de amor",
-          "link": "https://www.lanacion.com.ar/espectaculos/personajes/se-casan-esteban-lamothe-y-debora-nishimoto-donde-sera-y-como-nacio-su-historia-de-amor-nid04122026/",
-          "hora": "2026-12-04T12:51:46-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "dolar-oficial-hoy-y-dolar-blue-a-cuanto-cotizan-este-jueves",
       "titulo": "🔴 Dólar oficial hoy y dólar blue: a cuánto cotizan este viernes 4 de diciembre",
       "categoria": "economia",
@@ -2025,16 +1996,16 @@
       "en_google": false,
       "notas": [
         {
+          "medio": "La Nación",
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este viernes 4 de diciembre",
+          "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid04122026/",
+          "hora": "2026-12-04T16:42:14-03:00"
+        },
+        {
           "medio": "TN",
           "titulo": "🔴 Dólar oficial hoy y dólar blue: a cuánto cotizan este viernes 4 de diciembre",
           "link": "https://tn.com.ar/economia/2026/12/04/dolar-oficial-hoy-y-dolar-blue-a-cuanto-cotizan-este-viernes-4-de-diciembre/",
           "hora": "2026-12-04T16:26:34-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este viernes 4 de diciembre",
-          "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid04122026/",
-          "hora": "2026-12-04T16:18:00-03:00"
         },
         {
           "medio": "Página/12",
@@ -2054,16 +2025,16 @@
       "angulos": []
     },
     {
-      "id": "david-beckham-le-pone-fichas-a-mauricio-pochettino-para-saca",
-      "titulo": "Pochettino habló sobre la posibilidad del descenso del Manchester United y dejó una advertencia: “Soy realista”",
-      "categoria": "deportes",
+      "id": "la-corte-fallo-a-favor-de-dos-periodistas-demandados-por-gil-2",
+      "titulo": "Damon Albarn podría perder su licencia por adelantar a un patrullero y manejar a más de 150 km/h",
+      "categoria": "espectaculos",
       "prioritaria": false,
-      "desde": "2026-12-03T13:15:04-03:00",
+      "desde": "2026-12-03T14:22:27-03:00",
       "calor": 45,
       "medios": [
         "La Nación",
         "Infobae",
-        "TN"
+        "Ámbito"
       ],
       "en_x": false,
       "posicion_x": null,
@@ -2071,117 +2042,65 @@
       "notas": [
         {
           "medio": "Infobae",
-          "titulo": "Pochettino habló sobre la posibilidad del descenso del Manchester United y dejó una advertencia: “Soy realista”",
-          "link": "https://www.infobae.com/deportes/2026/12/04/pochettino-hablo-sobre-la-posibilidad-del-descenso-del-manchester-united-y-dejo-una-advertencia-soy-realista/",
-          "hora": "2026-12-04T16:34:07-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Mauricio Pochettino habló sobre el riesgo de un posible descenso con el Manchester United: “Soy realista”",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/04/mauricio-pochettino-hablo-sobre-el-riesgo-de-un-posible-descenso-con-el-manchester-united-soy-realista/",
-          "hora": "2026-12-04T13:18:03-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Escándalo en Manchester City por el “me gusta” de una de sus estrellas contra Enzo Maresca: la durísima frase del técnico",
-          "link": "https://www.infobae.com/deportes/2026/12/04/escandalo-en-manchester-city-por-el-me-gusta-de-una-de-sus-estrellas-contra-enzo-maresca-la-durisima-frase-del-tecnico/",
-          "hora": "2026-12-03T23:04:02-03:00"
+          "titulo": "Cuatro arrestados en California por desviar USD 9 millones de una piscina olímpica que nunca se construyó",
+          "link": "https://www.infobae.com/estados-unidos/2026/12/04/cuatro-arrestados-en-california-por-desviar-usd-9-millones-de-una-piscina-olimpica-que-nunca-se-construyo/",
+          "hora": "2026-12-04T16:13:45-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "Los mensajes encriptados que envió Mauricio Macri en el documental sobre su mandato",
-          "link": "https://www.lanacion.com.ar/politica/los-mensajes-encriptados-que-envio-mauricio-macri-en-el-documental-sobre-su-mandato-nid03122026/",
-          "hora": "2026-12-03T18:17:02-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "murieron-tres-personas-en-un-accidente-en-la-pampa-una-bebe",
-      "titulo": "Murieron tres personas en un accidente en La Pampa: una bebé de 4 meses y una adolescente entre las víctimas",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-03T18:27:42-03:00",
-      "calor": 45,
-      "medios": [
-        "La Nación",
-        "Clarín",
-        "Infobae"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Murieron tres personas en un accidente en La Pampa: una bebé de 4 meses y una adolescente entre las víctimas",
-          "link": "https://www.infobae.com/sociedad/2026/12/04/murieron-tres-personas-en-un-accidente-en-la-pampa-una-bebe-de-4-meses-y-una-adolescente-entre-las-victimas/",
-          "hora": "2026-12-04T16:16:14-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "El vocero presidencial se mete en la pelea por el petróleo de La Pampa tras otra licitación fallida",
-          "link": "https://www.clarin.com/energia-y-mineria/vocero-presidencial-mete-pelea-petroleo-pampa-licitacion-fallida_0_yn1tNAuFNU.html",
-          "hora": "2026-12-04T14:54:57-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Los cortes del finde XXL: Lugones tendrá cierres y reducciones por los avances en la obra del Paso Bajo Nivel Pampa",
-          "link": "https://www.lanacion.com.ar/sociedad/fin-de-semana-xxl-con-cortes-lugones-tendra-cierres-y-reducciones-por-avances-en-la-obra-del-paso-nid04122026/",
-          "hora": "2026-12-04T08:53:11-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El desesperado pedido de auxilio de la Policía tras el accidente en Ezeiza que dejó tres muertos",
-          "link": "https://www.lanacion.com.ar/sociedad/el-desesperado-pedido-de-auxilio-de-la-policia-tras-el-accidente-en-ezeiza-que-dejo-tres-muertos-nid03122026/",
-          "hora": "2026-12-03T18:27:42-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "rio-de-janeiro-quedo-bajo-alerta-por-un-temporal-con-rafagas",
-      "titulo": "Río de Janeiro quedó bajo alerta por un temporal con ráfagas de más de 80 km/h y lluvias intensas",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-03T21:14:08-03:00",
-      "calor": 45,
-      "medios": [
-        "Infobae",
-        "Ámbito",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Río de Janeiro quedó bajo alerta por un temporal con ráfagas de más de 80 km/h y lluvias intensas - Video 2",
-          "link": "https://tn.com.ar/videos/internacional/2026/12/04/rio-de-janeiro-quedo-bajo-alerta-por-un-temporal-con-rafagas-de-mas-de-80-kmh-y-lluvias-intensas-video-2/",
-          "hora": "2026-12-04T15:08:00-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Río de Janeiro quedó bajo alerta por un temporal con ráfagas de más de 80 km/h y lluvias intensas",
-          "link": "https://tn.com.ar/videos/internacional/2026/12/04/rio-de-janeiro-quedo-bajo-alerta-por-un-temporal-con-rafagas-de-mas-de-80-kmh-y-lluvias-intensas/",
-          "hora": "2026-12-04T15:08:00-03:00"
+          "titulo": "El jefe del DHS ordena revocar miles de licencias de conducir a inmigrantes de California, Illinois y Nueva York",
+          "link": "https://www.lanacion.com.ar/estados-unidos/washington/el-jefe-del-dhs-ordena-revocar-miles-de-licencias-de-conducir-a-inmigrantes-de-california-illinois-y-nid04122026/",
+          "hora": "2026-12-04T15:20:28-03:00"
         },
         {
           "medio": "Ámbito",
-          "titulo": "Verano 2027: cuánto cuesta vacacionar 5 noches en familia en Mar del Plata, Bariloche y Río de Janeiro",
-          "link": "https://www.ambito.com/economia/verano-2027-cuanto-cuesta-vacacionar-5-noches-familia-mar-del-plata-bariloche-y-rio-janeiro-n6351703",
-          "hora": "2026-12-04T09:00:00-03:00"
+          "titulo": "Damon Albarn compartió dos nuevas canciones de la banda sonora de la película \"Artificial\"",
+          "link": "https://www.ambito.com/espectaculos/damon-albarn-compartio-dos-nuevas-canciones-la-banda-sonora-la-pelicula-artificial-n6352593",
+          "hora": "2026-12-04T11:36:00-03:00"
         },
         {
-          "medio": "Infobae",
-          "titulo": "Temporal y crecida de ríos en Mendoza: un camión y una máquina pesada quedaron bajo el agua",
-          "link": "https://www.infobae.com/sociedad/2026/12/04/temporal-y-crecida-de-rios-en-mendoza-un-camion-y-una-maquina-pesada-quedaron-bajo-el-agua/",
-          "hora": "2026-12-03T21:14:08-03:00"
+          "medio": "La Nación",
+          "titulo": "Damon Albarn podría perder su licencia por adelantar a un patrullero y manejar a más de 150 km/h",
+          "link": "https://www.lanacion.com.ar/espectaculos/musica/damon-albarn-podria-perder-su-licencia-por-adelantar-a-un-patrullero-y-manejar-a-mas-de-150-kmh-nid03122026/",
+          "hora": "2026-12-03T19:06:42-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "guillermo-barros-schelotto-el-dt-que-siempre-quiso-diego-mil",
+      "titulo": "Racing acelera por Guillermo Barros Schelotto: contrato hasta 2028 y una lista de refuerzos de peso",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-03T14:48:47-03:00",
+      "calor": 45,
+      "medios": [
+        "Ámbito",
+        "Página/12"
+      ],
+      "en_x": true,
+      "posicion_x": 34,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Ámbito",
+          "titulo": "Racing acelera por Guillermo Barros Schelotto: contrato hasta 2028 y una lista de refuerzos de peso",
+          "link": "https://www.ambito.com/deportes/racing-acelera-guillermo-barros-schelotto-contrato-2028-y-una-lista-refuerzos-peso-n6352455",
+          "hora": "2026-12-04T08:47:00-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "El mellizo Guillermo, a punto de firmar y desembarcar en Racing",
+          "link": "https://www.pagina12.com.ar/2026/12/03/el-mellizo-guillermo-a-punto-de-firmar-y-desembarcar-en-racing/",
+          "hora": "2026-12-04T00:01:00-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Cerca de cerrar a Guillermo Barros Schelotto como nuevo entrenador, Racing ya piensa en el mercado de pases: quiénes suenan",
+          "link": "https://www.ambito.com/deportes/cerca-cerrar-guillermo-barros-schelotto-como-nuevo-entrenador-racing-ya-piensa-el-mercado-pases-quienes-suenan-n6352359",
+          "hora": "2026-12-03T19:24:00-03:00"
         }
       ],
       "oficiales": [],
@@ -2234,11 +2153,11 @@
       "angulos": []
     },
     {
-      "id": "adios-pasaporte-para-deudores-la-medida-del-departamento-de",
-      "titulo": "Adiós pasaporte para deudores: la medida del Departamento de Estado de EE.UU. para personas que adeuden manutención",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-04T14:11:15-03:00",
+      "id": "el-inta-cumple-70-anos-un-repaso-por-sus-principales-logros",
+      "titulo": "Google, Nvidia, OpenAI y Anthropic acordaron con el rey Carlos III diez principios para el desarrollo de la IA",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-04T11:38:08-03:00",
       "calor": 45,
       "medios": [
         "La Nación",
@@ -2251,27 +2170,52 @@
       "notas": [
         {
           "medio": "Infobae",
-          "titulo": "El superávit comercial de Brasil sube un 33 % en noviembre por las ventas a la UE y EE.UU.",
-          "link": "https://www.infobae.com/america/agencias/2026/12/04/el-superavit-comercial-de-brasil-sube-un-33-en-noviembre-por-las-ventas-a-la-ue-y-eeuu/",
-          "hora": "2026-12-04T16:32:28-03:00"
+          "titulo": "Google, Nvidia, OpenAI y Anthropic acordaron con el rey Carlos III diez principios para el desarrollo de la IA",
+          "link": "https://www.infobae.com/tecno/2026/12/04/google-nvidia-openai-y-anthropic-acordaron-con-el-rey-carlos-iii-diez-principios-para-el-desarrollo-de-la-ia/",
+          "hora": "2026-12-04T16:42:29-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "Adiós pasaporte para deudores: la medida del Departamento de Estado de EE.UU. para personas que adeuden manutención",
-          "link": "https://www.lanacion.com.ar/estados-unidos/adios-pasaporte-para-deudores-la-medida-del-departamento-de-estado-de-eeuu-para-personas-que-adeuden-nid04122026/",
-          "hora": "2026-12-04T16:18:55-03:00"
+          "titulo": "El INTA cumple 70 años: los 10 hitos que transformaron para siempre el agro argentino",
+          "link": "https://www.lanacion.com.ar/economia/campo/el-inta-cumple-70-anos-los-10-hitos-que-transformaron-para-siempre-el-agro-argentino-nid04122026/",
+          "hora": "2026-12-04T13:27:14-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "Tras un fallido operativo y las denuncias por condiciones inhumanas, EE.UU. deportará a 18 argentinos la próxima semana",
-          "link": "https://www.lanacion.com.ar/estados-unidos/tras-un-fallido-operativo-y-las-denuncias-por-condiciones-inhumanas-eeuu-deportara-a-18-argentinos-nid04122026/",
-          "hora": "2026-12-04T14:45:10-03:00"
+          "titulo": "Point of Law, el caballo que vendió el Rey Carlos III y tres meses después ganó la carrera más importante de Australia",
+          "link": "https://www.lanacion.com.ar/deportes/turf/point-of-law-el-caballo-que-vendio-el-rey-carlos-iii-y-tres-meses-despues-gano-la-carrera-mas-nid04122026/",
+          "hora": "2026-12-04T12:06:43-03:00"
         },
         {
           "medio": "TN",
-          "titulo": "Duro desafío de Lula a Milei: “Estoy feliz porque le gané a la extrema derecha, Netanyahu perdió en Israel y Trump cayó en EE.UU.”",
-          "link": "https://tn.com.ar/videos/politica/2026/12/04/duro-desafio-de-lula-a-milei-estoy-feliz-porque-le-gane-a-la-extrema-derecha-netanyahu-perdio-en-israel-y-trump-cayo-en-eeuu/",
-          "hora": "2026-12-04T14:11:15-03:00"
+          "titulo": "El INTA cumple 70 años: 7 décadas de ciencia y desarrollo para el campo argentino",
+          "link": "https://tn.com.ar/campo/2026/12/04/el-inta-cumple-70-anos-7-decadas-de-ciencia-y-desarrollo-para-el-campo-argentino/",
+          "hora": "2026-12-04T11:38:08-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "se-casan-esteban-lamothe-y-debora-nishimoto-donde-sera-y-com",
+      "titulo": "Se casan Esteban Lamothe y Débora Nishimoto: dónde será y cómo nació su historia de amor",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-04T12:51:46-03:00",
+      "calor": 45,
+      "medios": [
+        "La Nación"
+      ],
+      "en_x": true,
+      "posicion_x": 49,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Se casan Esteban Lamothe y Débora Nishimoto: dónde será y cómo nació su historia de amor",
+          "link": "https://www.lanacion.com.ar/espectaculos/personajes/se-casan-esteban-lamothe-y-debora-nishimoto-donde-sera-y-como-nacio-su-historia-de-amor-nid04122026/",
+          "hora": "2026-12-04T12:51:46-03:00"
         }
       ],
       "oficiales": [],
@@ -2280,8 +2224,8 @@
     },
     {
       "id": "jne-rechaza-pedido-de-aclaracion-de-renovacion-popular-y-ord",
-      "titulo": "JNE rechaza pedido de aclaración de Renovación Popular y ordena al JEE Lima Centro entregar credenciales",
-      "categoria": "deportes",
+      "titulo": "Magaly Medina lanza fuerte indirecta a Andrea Llosa tras su regreso a ATV: “Hay productos muertos por los que ya no hay que apostar”",
+      "categoria": "otros",
       "prioritaria": false,
       "desde": "2026-12-04T13:37:23-03:00",
       "calor": 44,
@@ -2294,21 +2238,60 @@
       "notas": [
         {
           "medio": "Infobae",
+          "titulo": "Magaly Medina lanza fuerte indirecta a Andrea Llosa tras su regreso a ATV: “Hay productos muertos por los que ya no hay que apostar”",
+          "link": "https://www.infobae.com/peru/2026/12/04/magaly-medina-lanza-fuerte-indirecta-a-andrea-llosa-tras-su-regreso-a-atv-hay-productos-muertos-por-los-que-ya-no-hay-que-apostar/",
+          "hora": "2026-12-04T16:41:56-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Magaly Medina revela que no fue invitada a la preventa de ATV y expresa su molestia en vivo: “Invitaron al reportero, no a mí”",
+          "link": "https://www.infobae.com/peru/2026/12/04/magaly-medina-revela-que-no-fue-invitada-a-la-preventa-de-atv-y-expresa-su-molestia-en-vivo-invitaron-al-reportero-no-a-mi/",
+          "hora": "2026-12-04T16:41:31-03:00"
+        },
+        {
+          "medio": "Infobae",
           "titulo": "Magaly Medina viajó a Cusco con Alfredo Zambrano para celebrar sus 10 años de matrimonio: renovación de votos y Pía Copello entre sus invitados",
           "link": "https://www.infobae.com/peru/2026/12/04/magaly-medina-viajo-a-cusco-junto-a-alfredo-zambrano-para-celebrar-sus-10-anos-de-matrimonio-renovacion-de-votos-y-maria-pia-copello-entre-sus-amistades/",
           "hora": "2026-12-04T16:38:23-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-gobierno-de-uruguay-reconocio-que-el-pais-crecera-menos-d-2",
+      "titulo": "Javier Milei aseguró que “hubo que cambiar el modelo de país” para recuperar la producción automotriz",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-02T11:47:15-03:00",
+      "calor": 43,
+      "medios": [
+        "La Nación",
+        "Clarín",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Página/12",
+          "titulo": "Se desplomó la producción automotriz",
+          "link": "https://www.pagina12.com.ar/2026/12/04/se-desplomo-la-produccion-automotriz/",
+          "hora": "2026-12-04T16:31:33-03:00"
         },
         {
-          "medio": "Infobae",
-          "titulo": "JNE rechaza pedido de aclaración de Renovación Popular y ordena al JEE Lima Centro entregar credenciales",
-          "link": "https://www.infobae.com/peru/2026/12/04/jne-rechaza-pedido-de-aclaracion-de-renovacion-popular-y-ordena-al-jee-entregar-credenciales/",
-          "hora": "2026-12-04T15:59:48-03:00"
+          "medio": "Clarín",
+          "titulo": "La producción automotriz cayó 17,8% en noviembre y acumula -15,7% en el año",
+          "link": "https://www.clarin.com/economia/produccion-automotriz-cayo-178-noviembre-acumula-157-ano_0_ZgZJn1aH7l.html",
+          "hora": "2026-12-04T06:01:53-03:00"
         },
         {
-          "medio": "Infobae",
-          "titulo": "El argentino Facundo Medina recibió una dura sanción tras protagonizar una pelea en el fútbol alemán",
-          "link": "https://www.infobae.com/deportes/2026/12/04/el-argentino-facundo-medina-recibio-una-dura-sancion-tras-protagonizar-una-pelea-en-el-futbol-aleman/",
-          "hora": "2026-12-04T13:37:23-03:00"
+          "medio": "La Nación",
+          "titulo": "Javier Milei aseguró que “hubo que cambiar el modelo de país” para recuperar la producción automotriz",
+          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-presidente-dijo-que-la-mineria-les-va-a-dar-autonomia-a-las-nid03122026/",
+          "hora": "2026-12-03T23:05:25-03:00"
         }
       ],
       "oficiales": [],
@@ -2380,7 +2363,7 @@
           "medio": "TN",
           "titulo": "En una tensa cumbre, Milei y Lula expusieron sus diferencias y plantearon avanzar en una reconfiguración inédita del Mercosur",
           "link": "https://tn.com.ar/politica/2026/12/04/en-una-tensa-cumbre-milei-y-lula-expusieron-sus-diferencias-y-plantearon-avanzar-en-una-reconfiguracion-inedita-del-mercosur/",
-          "hora": "2026-12-04T14:41:53-03:00"
+          "hora": "2026-12-04T16:49:27-03:00"
         },
         {
           "medio": "Infobae",
@@ -2471,6 +2454,84 @@
           "titulo": "Casas más baratas, departamentos más caros: cómo evolucionan los precios de las propiedades en CABA y cuánto cuestan en dólares",
           "link": "https://www.infobae.com/economia/2026/12/04/casas-mas-baratas-departamentos-mas-caros-como-evolucionan-los-precios-de-las-propiedades-en-caba-y-cuanto-cuestan-en-dolares/",
           "hora": "2026-12-04T02:17:13-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "alan-velasco-empieza-a-dar-vuelta-su-historia-en-boca-el-res",
+      "titulo": "La Corte ratificó la protección especial de los jubilados vulnerables frente a Ganancias",
+      "categoria": "jubilaciones",
+      "prioritaria": true,
+      "desde": "2026-12-03T16:48:59-03:00",
+      "calor": 43,
+      "medios": [
+        "Infobae",
+        "Ámbito",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Chendo y Pagador, líderes de las Fuerzas Especiales Avendaño son de nacionalidad estadounidense: la FGR informa vinculación a proceso",
+          "link": "https://www.infobae.com/mexico/2026/12/04/chendo-y-pagador-lideres-de-las-fuerzas-especiales-avendano-son-de-nacionalidad-estadounidense-la-fgr-informa-vinculacion-a-proceso/",
+          "hora": "2026-12-04T16:49:34-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "La ganancia millonaria que logró Boca por el triplete: los premios que acumuló",
+          "link": "https://www.pagina12.com.ar/2026/12/04/la-ganancia-millonaria-que-logro-boca-por-el-triplete-los-premios-que-acumulo/",
+          "hora": "2026-12-04T14:29:23-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "La Corte ratificó la protección especial de los jubilados vulnerables frente a Ganancias",
+          "link": "https://www.ambito.com/politica/la-corte-ratifico-la-proteccion-especial-los-jubilados-vulnerables-frente-ganancias-n6352459",
+          "hora": "2026-12-04T08:37:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "en-que-canal-pasan-a-la-seleccion-argentina-femenina-vs-urug-2",
+      "titulo": "En qué canal pasan a la selección argentina femenina vs. Uruguay, por un amistoso de fecha FIFA",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-03T17:27:11-03:00",
+      "calor": 43,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "En qué canal pasan a la selección argentina femenina vs. Uruguay, por un amistoso de fecha FIFA",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/en-que-canal-pasan-a-la-seleccion-argentina-femenina-vs-uruguay-por-un-amistoso-de-fecha-fifa-nid04122026/",
+          "hora": "2026-12-04T16:07:30-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "La Selección Femenina tendrá una última prueba frente a Uruguay",
+          "link": "https://www.pagina12.com.ar/2026/12/03/la-seleccion-femenina-tendra-una-ultima-prueba-frente-a-uruguay/",
+          "hora": "2026-12-03T19:38:32-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "La intimidad del festejo de la selección argentina femenina tras su histórico triunfo ante Alemania: la banda que tocó en vivo",
+          "link": "https://www.infobae.com/deportes/2026/12/03/la-intimidad-del-festejo-de-la-seleccion-argentina-femenina-tras-su-historico-triunfo-ante-alemania-la-banda-que-toco-en-vivo/",
+          "hora": "2026-12-03T17:27:11-03:00"
         }
       ],
       "oficiales": [],
@@ -2673,45 +2734,6 @@
       "angulos": []
     },
     {
-      "id": "operacion-metro-surge-el-modus-operandi-del-ice-con-los-migr",
-      "titulo": "Operación Metro Surge: el modus operandi del ICE con los migrantes que terminó en deportación, revela un informe",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-04T00:01:00-03:00",
-      "calor": 43,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "Página/12"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Francia firma con los bálticos un acuerdo para cooperar contra operaciones híbridas rusas",
-          "link": "https://www.infobae.com/america/agencias/2026/12/04/francia-firma-con-los-balticos-un-acuerdo-para-cooperar-contra-operaciones-hibridas-rusas/",
-          "hora": "2026-12-04T16:16:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Operación Metro Surge: el modus operandi del ICE con los migrantes que terminó en deportación, revela un informe",
-          "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/operacion-metro-surge-el-modus-operandi-del-ice-con-los-migrantes-que-termino-en-deportacion-revela-nid04122026/",
-          "hora": "2026-12-04T12:48:03-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "El ICE de Donald Trump detuvo a otros dos argentinos: denuncian maltratos y torturas en un vuelo de deportación",
-          "link": "https://www.pagina12.com.ar/2026/12/03/el-ice-de-donald-trump-detuvo-a-otros-dos-argentinos-denuncian-maltratos-y-torturas-en-un-vuelo-de-deportacion/",
-          "hora": "2026-12-04T00:01:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "cientificos-desarrollaron-una-ia-capaz-de-evaluar-el-estado",
       "titulo": "Científicos desarrollaron una IA capaz de evaluar el estado de salud de las personas a partir de su forma de caminar",
       "categoria": "social",
@@ -2744,6 +2766,45 @@
           "titulo": "Científicos de 13 países salieron a defender los alimentos procesados y cuestionan un nuevo modelo que impulsa la OMS",
           "link": "https://www.clarin.com/sociedad/cientificos-13-paises-salieron-defender-alimentos-procesados-cuestionan-nuevo-modelo-impulsa-oms_0_1pWm4jyH3A.html",
           "hora": "2026-12-04T06:01:48-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "javier-milei-asumio-la-presidencia-pro-tempore-del-mercosur",
+      "titulo": "Javier Milei asumió la presidencia pro tempore del Mercosur en una cumbre marcada por la tensión con Lula",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-04T07:53:45-03:00",
+      "calor": 43,
+      "medios": [
+        "Infobae",
+        "Ámbito",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Milei asumió la presidencia del Mercosur: “Cuenten conmigo para buscar acuerdos, incluso donde hoy no coincidimos”",
+          "link": "https://tn.com.ar/politica/2026/12/04/milei-asume-la-presidencia-del-mercosur-en-medio-de-la-tension-con-lula-da-silva/",
+          "hora": "2026-12-04T16:20:30-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Javier Milei asumió la presidencia pro tempore del Mercosur en una cumbre marcada por la tensión con Lula",
+          "link": "https://www.infobae.com/politica/2026/12/04/cumbre-del-mercosur-en-vivo-milei-asume-la-presidencia-del-bloque-en-un-contexto-de-maxima-tension-con-brasil/",
+          "hora": "2026-12-04T14:08:12-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Argentina asumió la presidencia del Mercosur: Javier Milei abogó por la apertura comercial y renovó el reclamo por Malvinas",
+          "link": "https://www.ambito.com/politica/javier-milei-asume-la-presidencia-del-mercosur-una-agenda-apertura-comercial-y-medio-la-tension-brasil-n6352480",
+          "hora": "2026-12-04T09:27:00-03:00"
         }
       ],
       "oficiales": [],
@@ -2829,84 +2890,6 @@
       "angulos": []
     },
     {
-      "id": "consejero-del-tribunal-de-cuentas-rechaza-el-suspenso-a-vox",
-      "titulo": "Consejero del Tribunal de Cuentas rechaza el suspenso a Vox porque se ha aplicado un analisis más exhautivo que al resto",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-04T11:20:07-03:00",
-      "calor": 43,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Consejero del Tribunal de Cuentas rechaza el suspenso a Vox porque se ha aplicado un analisis más exhautivo que al resto",
-          "link": "https://www.infobae.com/espana/agencias/2026/12/04/consejero-del-tribunal-de-cuentas-rechaza-el-suspenso-a-vox-porque-se-ha-aplicado-un-analisis-mas-exhautivo-que-al-resto/",
-          "hora": "2026-12-04T15:46:42-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Caso $LIBRA: el camarista Gustavo Hornos reemplazará a Ángela Ledesma y deberá decidir si los damnificados pueden volver a ser querellantes",
-          "link": "https://www.ambito.com/politica/caso-libra-el-camarista-gustavo-hornos-reemplazara-su-angela-ledesma-y-debera-decidir-si-los-damnificados-pueden-volver-ser-querellantes-n6352637",
-          "hora": "2026-12-04T12:40:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Caso $LIBRA: se definió el tribunal que resolverá si los damnificados pueden reclamar la reapertura de la causa contra Milei",
-          "link": "https://www.lanacion.com.ar/politica/caso-libra-se-definio-el-tribunal-que-resolvera-si-los-damnificados-pueden-reclamar-la-reapertura-de-nid04122026/",
-          "hora": "2026-12-04T11:20:07-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "el-inta-cumple-70-anos-un-repaso-por-sus-principales-logros",
-      "titulo": "El INTA cumple 70 años: un repaso por sus principales logros",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-04T11:38:08-03:00",
-      "calor": 43,
-      "medios": [
-        "La Nación",
-        "Clarín",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Clarín",
-          "titulo": "El INTA cumple 70 años: un repaso por sus principales logros",
-          "link": "https://www.clarin.com/rural/inta-cumple-70-anos-repaso-principales-logros_0_HMKcCPbtZX.html",
-          "hora": "2026-12-04T15:21:36-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El INTA cumple 70 años: los 10 hitos que transformaron para siempre el agro argentino",
-          "link": "https://www.lanacion.com.ar/economia/campo/el-inta-cumple-70-anos-los-10-hitos-que-transformaron-para-siempre-el-agro-argentino-nid04122026/",
-          "hora": "2026-12-04T13:27:14-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "El INTA cumple 70 años: 7 décadas de ciencia y desarrollo para el campo argentino",
-          "link": "https://tn.com.ar/campo/2026/12/04/el-inta-cumple-70-anos-7-decadas-de-ciencia-y-desarrollo-para-el-campo-argentino/",
-          "hora": "2026-12-04T11:38:08-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "el-andorra-y-el-tenerife-volveran-a-enfrentarse-en-la-copa-d",
       "titulo": "El Andorra y el Tenerife volverán a enfrentarse en la Copa del Rey tras la trágica muerte de Jesús de Miguel",
       "categoria": "deportes",
@@ -2939,6 +2922,45 @@
           "titulo": "El Andorra y el Tenerife volverán a enfrentarse en la Copa del Rey tras la trágica muerte de Jesús de Miguel",
           "link": "https://tn.com.ar/deportes/futbol/2026/12/04/el-andorra-y-el-tenerife-volveran-a-enfrentarse-en-la-copa-del-rey-tras-la-tragica-muerte-de-jesus-de-miguel/",
           "hora": "2026-12-04T11:43:24-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-fiscal-pidio-a-la-afa-que-explique-las-transferencias-mil",
+      "titulo": "El fiscal pidió a la AFA que explique las transferencias millonarias al jefe de los árbitros, Federico Beligoy",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-04T13:06:10-03:00",
+      "calor": 43,
+      "medios": [
+        "Clarín",
+        "Infobae",
+        "La Nación"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "El fiscal pidió a la AFA que explique las transferencias millonarias al jefe de los árbitros, Federico Beligoy",
+          "link": "https://www.lanacion.com.ar/politica/el-fiscal-pidio-a-la-afa-que-explique-las-transferencias-millonarias-al-jefe-de-los-arbitros-nid04122026/",
+          "hora": "2026-12-04T16:50:17-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Federico Domínguez: “Si Milei sostiene el rumbo, Argentina puede ser un país desarrollado en diez años”",
+          "link": "https://www.infobae.com/economia/2026/12/04/federico-dominguez-si-milei-sostiene-el-rumbo-argentina-puede-ser-un-pais-desarrollado-en-diez-anos/",
+          "hora": "2026-12-04T16:03:38-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Corrupción en el fútbol: la Justicia le pidió a la AFA que informe todos los pagos y transferencias que le hizo a Beligoy",
+          "link": "https://www.clarin.com/politica/corrupcion-futbol-justicia-pidio-afa-informe-pagos-transferencias-hizo-beligoy_0_3XNZgJgHUg.html",
+          "hora": "2026-12-04T13:06:10-03:00"
         }
       ],
       "oficiales": [],
@@ -3200,19 +3222,29 @@
   ],
   "google_trends": [
     {
+      "nombre": "roma fc",
+      "trafico": "200+",
+      "link": "https://www.google.com/search?q=roma%20fc"
+    },
+    {
       "nombre": "alavés - rcd espanyol",
       "trafico": "200+",
       "link": "https://www.google.com/search?q=alav%C3%A9s%20-%20rcd%20espanyol"
     },
     {
-      "nombre": "facundo medina",
-      "trafico": "100+",
-      "link": "https://www.google.com/search?q=facundo%20medina"
+      "nombre": "ruggeri",
+      "trafico": "200+",
+      "link": "https://www.google.com/search?q=ruggeri"
     },
     {
       "nombre": "esteban lamothe",
       "trafico": "100+",
       "link": "https://www.google.com/search?q=esteban%20lamothe"
+    },
+    {
+      "nombre": "facundo medina",
+      "trafico": "100+",
+      "link": "https://www.google.com/search?q=facundo%20medina"
     },
     {
       "nombre": "bolonia - roma",
@@ -3221,17 +3253,12 @@
     },
     {
       "nombre": "al-nassr vs. al qadisiya",
-      "trafico": "100+",
+      "trafico": "200+",
       "link": "https://www.google.com/search?q=al-nassr%20vs.%20al%20qadisiya"
     },
     {
-      "nombre": "primera división de arabia saudita",
-      "trafico": "100+",
-      "link": "https://www.google.com/search?q=primera%20divisi%C3%B3n%20de%20arabia%20saudita"
-    },
-    {
       "nombre": "mattia colnaghi",
-      "trafico": "100+",
+      "trafico": "200+",
       "link": "https://www.google.com/search?q=mattia%20colnaghi"
     }
   ],
@@ -3249,7 +3276,7 @@
     {
       "fuente": "La Nación",
       "ok": true,
-      "items": 482
+      "items": 485
     },
     {
       "fuente": "Página/12",
@@ -3259,7 +3286,7 @@
     {
       "fuente": "Ámbito",
       "ok": true,
-      "items": 114
+      "items": 113
     },
     {
       "fuente": "TN",
@@ -3274,7 +3301,7 @@
     {
       "fuente": "Google Trends AR",
       "ok": true,
-      "items": 7
+      "items": 8
     },
     {
       "fuente": "INDEC (calendario)",
