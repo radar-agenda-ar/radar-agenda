@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T19:18:43-03:00",
+  "actualizado": "2026-12-08T19:36:42-03:00",
   "proxima_actualizacion": "2026-12-08T20:00:00-03:00",
   "ia_disponible": false,
   "agenda_hoy": [],
@@ -10,10 +10,10 @@
       "categoria": "politica",
       "prioritaria": true,
       "desde": "2026-12-05T21:37:40-03:00",
-      "calor": 85,
+      "calor": 74,
       "medios": [
-        "Infobae",
         "La Nación",
+        "Infobae",
         "Clarín",
         "Página/12",
         "Ámbito",
@@ -21,8 +21,14 @@
       ],
       "en_x": true,
       "posicion_x": 40,
-      "en_google": true,
+      "en_google": false,
       "notas": [
+        {
+          "medio": "Página/12",
+          "titulo": "El drama no es la UCA, es el INDEC intervenido",
+          "link": "https://www.pagina12.com.ar/2026/12/08/el-drama-no-es-la-uca-es-el-indec-intervenido/",
+          "hora": "2026-12-08T19:22:07-03:00"
+        },
         {
           "medio": "TN",
           "titulo": "El Gobierno niega un conflicto con la Iglesia por su cruce con la UCA y pide que la universidad se despegue del informe de pobreza",
@@ -100,84 +106,6 @@
           "titulo": "Del riesgo kuka al riesgo UCA: Caputo atacó al director del Observatorio que midió la pobreza",
           "link": "https://www.pagina12.com.ar/2026/12/07/del-riesgo-kuka-al-riesgo-uca-caputo-ataco-al-director-del-observatorio-que-midio-la-pobreza/",
           "hora": "2026-12-07T19:55:12-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Polémica con la UCA por los datos de pobreza: qué dice la carta de profesores y alumnos que cuestiona la medición de Agustín Salvia",
-          "link": "https://www.infobae.com/economia/2026/12/07/polemica-con-la-uca-por-los-datos-de-pobreza-que-dice-que-carta-de-profesores-y-alumnos-que-cuestiona-la-medicion-de-agustin-salvia/",
-          "hora": "2026-12-07T19:23:50-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "murio-frank-miller-legendario-creador-de-batman-the-dark-kni",
-      "titulo": "Murió Frank Miller, legendario creador de ‘Batman: The Dark Knight Returns’ y ‘Sin City’",
-      "categoria": "espectaculos",
-      "prioritaria": false,
-      "desde": "2026-12-08T13:46:44-03:00",
-      "calor": 75,
-      "medios": [
-        "Clarín",
-        "Infobae",
-        "La Nación",
-        "TN",
-        "Ámbito",
-        "Página/12"
-      ],
-      "en_x": true,
-      "posicion_x": 18,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Página/12",
-          "titulo": "Murió Frank Miller, un historietista que hizo historia",
-          "link": "https://www.pagina12.com.ar/2026/12/08/murio-frank-miller-un-historietista-que-hizo-historia/",
-          "hora": "2026-12-08T16:31:10-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Murió Frank Miller, el creador de cómics como Batman: The Dark Knight Returns, Sin City y 300",
-          "link": "https://www.lanacion.com.ar/espectaculos/personajes/murio-frank-miller-el-creador-de-comics-como-batman-the-dark-knight-returns-sin-city-y-300-nid08122026/",
-          "hora": "2026-12-08T15:56:21-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Frank Miller y el cine: el arquitecto del cómic que transformó la estética de Hollywood",
-          "link": "https://www.ambito.com/espectaculos/frank-miller-y-el-cine-el-arquitecto-del-comic-que-transformo-la-estetica-hollywood-n6353692",
-          "hora": "2026-12-08T15:13:00-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "De qué murió Frank Miller, el legendario historietista que revolucionó Batman y Daredevil",
-          "link": "https://www.ambito.com/espectaculos/de-que-murio-frank-miller-creador-batman-y-daredevil-n6353688",
-          "hora": "2026-12-08T14:25:00-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Murió Frank Miller, legendario creador de ‘Batman: The Dark Knight Returns’ y ‘Sin City’",
-          "link": "https://www.infobae.com/entretenimiento/2026/12/08/murio-frank-miller-legendario-creador-de-batman-the-dark-knight-returns-y-sin-city/",
-          "hora": "2026-12-08T14:04:26-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Murió Frank Miller, creador de los comics \"Batman: El regreso del caballero oscuro\", \"Sin City\" y \"300\"",
-          "link": "https://www.ambito.com/espectaculos/murio-frank-miller-creador-los-comics-batman-el-regreso-del-caballero-oscuro-sin-city-y-300-n6353679",
-          "hora": "2026-12-08T13:54:00-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Murió Frank Miller, el guionista y dibujante que creó \"300\" y \"Sin City\" y le dio forma al Batman más oscuro",
-          "link": "https://www.clarin.com/espectaculos/murio-frank-miller-guionista-dibujante-creo-300-city-dio-forma-batman-oscuro_0_NccBYmCrvr.html",
-          "hora": "2026-12-08T13:52:35-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Murió Frank Miller, el legendario historietista que revolucionó Batman y creó clásicos como “Sin City” y “300”",
-          "link": "https://tn.com.ar/show/2026/12/08/murio-frank-miller-el-legendario-historietista-que-revoluciono-batman-y-creo-clasicos-como-sin-city-y-300/",
-          "hora": "2026-12-08T13:46:44-03:00"
         }
       ],
       "oficiales": [],
@@ -326,12 +254,84 @@
       "angulos": []
     },
     {
+      "id": "murio-frank-miller-legendario-creador-de-batman-the-dark-kni",
+      "titulo": "Murió Frank Miller, legendario creador de ‘Batman: The Dark Knight Returns’ y ‘Sin City’",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-08T13:46:44-03:00",
+      "calor": 74,
+      "medios": [
+        "Clarín",
+        "Infobae",
+        "La Nación",
+        "TN",
+        "Ámbito",
+        "Página/12"
+      ],
+      "en_x": true,
+      "posicion_x": 18,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Página/12",
+          "titulo": "Murió Frank Miller, un historietista que hizo historia",
+          "link": "https://www.pagina12.com.ar/2026/12/08/murio-frank-miller-un-historietista-que-hizo-historia/",
+          "hora": "2026-12-08T16:31:10-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Murió Frank Miller, el creador de cómics como Batman: The Dark Knight Returns, Sin City y 300",
+          "link": "https://www.lanacion.com.ar/espectaculos/personajes/murio-frank-miller-el-creador-de-comics-como-batman-the-dark-knight-returns-sin-city-y-300-nid08122026/",
+          "hora": "2026-12-08T15:56:21-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Frank Miller y el cine: el arquitecto del cómic que transformó la estética de Hollywood",
+          "link": "https://www.ambito.com/espectaculos/frank-miller-y-el-cine-el-arquitecto-del-comic-que-transformo-la-estetica-hollywood-n6353692",
+          "hora": "2026-12-08T15:13:00-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "De qué murió Frank Miller, el legendario historietista que revolucionó Batman y Daredevil",
+          "link": "https://www.ambito.com/espectaculos/de-que-murio-frank-miller-creador-batman-y-daredevil-n6353688",
+          "hora": "2026-12-08T14:25:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Murió Frank Miller, legendario creador de ‘Batman: The Dark Knight Returns’ y ‘Sin City’",
+          "link": "https://www.infobae.com/entretenimiento/2026/12/08/murio-frank-miller-legendario-creador-de-batman-the-dark-knight-returns-y-sin-city/",
+          "hora": "2026-12-08T14:04:26-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Murió Frank Miller, creador de los comics \"Batman: El regreso del caballero oscuro\", \"Sin City\" y \"300\"",
+          "link": "https://www.ambito.com/espectaculos/murio-frank-miller-creador-los-comics-batman-el-regreso-del-caballero-oscuro-sin-city-y-300-n6353679",
+          "hora": "2026-12-08T13:54:00-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Murió Frank Miller, el guionista y dibujante que creó \"300\" y \"Sin City\" y le dio forma al Batman más oscuro",
+          "link": "https://www.clarin.com/espectaculos/murio-frank-miller-guionista-dibujante-creo-300-city-dio-forma-batman-oscuro_0_NccBYmCrvr.html",
+          "hora": "2026-12-08T13:52:35-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Murió Frank Miller, el legendario historietista que revolucionó Batman y creó clásicos como “Sin City” y “300”",
+          "link": "https://tn.com.ar/show/2026/12/08/murio-frank-miller-el-legendario-historietista-que-revoluciono-batman-y-creo-clasicos-como-sin-city-y-300/",
+          "hora": "2026-12-08T13:46:44-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "el-posteo-de-leandro-paredes-despues-de-haber-quedado-involu",
       "titulo": "El posteo de Leandro Paredes después de haber quedado involucrado junto a Miguel Merentiel en una pelea en una panchería",
       "categoria": "deportes",
       "prioritaria": false,
       "desde": "2026-12-08T11:56:37-03:00",
-      "calor": 66,
+      "calor": 67,
       "medios": [
         "Clarín",
         "Infobae",
@@ -343,16 +343,22 @@
       "en_google": true,
       "notas": [
         {
+          "medio": "TN",
+          "titulo": "Las fotos de Leandro Paredes y Miguel Merentiel en la fiesta de Carlos Tevez antes del escándalo en la panchería",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/08/las-fotos-de-leandro-paredes-y-miguel-merentiel-en-la-fiesta-de-carlos-tevez-antes-del-escandalo-en-la-pancheria/",
+          "hora": "2026-12-08T19:26:26-03:00"
+        },
+        {
           "medio": "La Nación",
           "titulo": "Paredes y Merentiel quedaron en medio de una pelea en una panchería en San Martín",
           "link": "https://www.lanacion.com.ar/deportes/futbol/paredes-y-merentiel-quedaron-en-medio-de-una-pelea-en-una-pancheria-en-san-martin-nid08122026/",
-          "hora": "2026-12-08T19:17:41-03:00"
+          "hora": "2026-12-08T19:24:16-03:00"
         },
         {
           "medio": "Infobae",
           "titulo": "Video: la pelea en la que quedó involucrado Leandro Paredes en la puerta de una panchería",
           "link": "https://www.infobae.com/deportes/2026/12/08/video-la-pelea-en-la-que-quedo-involucrado-leandro-paredes-en-la-puerta-de-una-pancheria/",
-          "hora": "2026-12-08T19:12:55-03:00"
+          "hora": "2026-12-08T19:20:14-03:00"
         },
         {
           "medio": "Infobae",
@@ -390,101 +396,44 @@
       "angulos": []
     },
     {
-      "id": "buscan-a-una-turista-de-38-anos-que-desaparecio-en-el-calafa",
-      "titulo": "Encontraron muerta a Romina Soledad Lescano Díaz, la turista desaparecida en El Calafate",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-05T23:22:31-03:00",
-      "calor": 65,
+      "id": "champions-league-barcelona-vencio-al-city-en-un-partidazo-po",
+      "titulo": "Champions League: Barcelona venció al City en un partidazo, Pochettino y Demichelis igualaron y el golpe en Múnich",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-08T16:06:34-03:00",
+      "calor": 64,
       "medios": [
         "La Nación",
-        "Clarín",
         "Infobae",
-        "TN",
-        "Página/12",
-        "Ámbito"
+        "TN"
       ],
-      "en_x": false,
-      "posicion_x": null,
+      "en_x": true,
+      "posicion_x": 4,
       "en_google": false,
       "notas": [
         {
-          "medio": "La Nación",
-          "titulo": "Qué se sabe sobre la muerte de Romina, la turista argentina que había desaparecido en El Calafate",
-          "link": "https://www.lanacion.com.ar/sociedad/que-se-sabe-de-de-romina-la-turista-argentina-desaparecida-en-el-calafate-nid07122026/",
-          "hora": "2026-12-08T19:05:58-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Encontraron muerta a Romina, la turista argentina de 38 años que había desaparecido en El Calafate",
-          "link": "https://www.lanacion.com.ar/sociedad/encontraron-muerta-a-romina-la-turista-argentina-de-38-anos-que-habia-desaparecido-en-el-calafate-nid08122026/",
-          "hora": "2026-12-08T18:58:29-03:00"
-        },
-        {
           "medio": "TN",
-          "titulo": "Comenzó el peritaje en la zona del cerro Calafate donde encontraron muerta a Romina: investigan si cayó desde un precipicio",
-          "link": "https://tn.com.ar/videos/sociedad/2026/12/08/comenzo-el-peritaje-en-la-zona-del-cerro-calafate-donde-encontraron-muerta-a-romina-investigan-si-cayo-desde-un-precipicio/",
-          "hora": "2026-12-08T17:55:22-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Encontraron muerta a Romina Lescano Díaz, la turista que buscaban en Santa Cruz",
-          "link": "https://www.ambito.com/informacion-general/desesperada-busqueda-romina-lescano-santa-cruz-ampliaron-los-rastrillajes-y-no-descartan-que-permanezca-la-montana-n6353707",
-          "hora": "2026-12-08T17:11:00-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Cómo es el lugar donde hallaron muerta a Romina Soledad Lescano Diáz, la turista desaparecida en El Calafate",
-          "link": "https://www.infobae.com/sociedad/2026/12/08/como-es-el-lugar-donde-hallaron-muerta-a-romina-soledad-lescano-diaz-la-turista-desaparecida-en-el-calafate/",
-          "hora": "2026-12-08T17:05:23-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Quién era Romina Soledad Lescano Díaz, la turista hallada muerta en el cerro Calafate: el último video en el que aparece con vida",
-          "link": "https://www.infobae.com/sociedad/2026/12/08/quien-era-romina-soledad-lescano-diaz-la-turista-hallada-muerta-en-el-cerro-calafate-el-ultimo-video-en-el-que-aparece-con-vida/",
-          "hora": "2026-12-08T16:23:22-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Encontraron el cuerpo sin vida de Romina Soledad Lescano Díaz, la turista desaparecida en El Calafate",
-          "link": "https://www.infobae.com/sociedad/policiales/2026/12/08/encontraron-muerta-a-la-turista-de-38-anos-que-habia-desaparecido-en-el-calafate/",
-          "hora": "2026-12-08T16:05:15-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Cómo es el lugar donde encontraron muerta a la turista que estaba desaparecida en El Calafate",
-          "link": "https://tn.com.ar/sociedad/2026/12/08/como-es-el-lugar-donde-encontraron-muerta-a-la-turista-que-estaba-desaparecida-en-el-calafate/",
-          "hora": "2026-12-08T16:02:14-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Encontraron muerta a Romina Soledad Lescano Díaz, la turista desaparecida en El Calafate",
-          "link": "https://www.pagina12.com.ar/2026/12/08/encontraron-muerta-a-romina-soledad-lescano-diaz-la-turista-desaparecida-en-el-calafate/",
-          "hora": "2026-12-08T15:57:24-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Encontraron el cuerpo de Romina Lescano, la turista desaparecida hace 9 días en un cerro de El Calafate",
-          "link": "https://www.clarin.com/sociedad/encontraron-cuerpo-romina-lescano-turista-desaparecida-hace-9-dias-cerro-calafate_0_zHjKElNjnd.html",
-          "hora": "2026-12-08T15:36:22-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Encontraron muerta a Romina, la turista argentina que estaba desaparecida en El Calafate",
-          "link": "https://tn.com.ar/sociedad/2026/12/08/buscan-a-la-turista-desaparecida-en-una-grieta-del-cerro-calafate/",
-          "hora": "2026-12-08T15:18:51-03:00"
+          "titulo": "Slavia Praga le ganó a Bayern Múnich 5 a 3 por la fecha 6 de la Champions League",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/08/bayern-munich-vs-slavia-praga-en-vivo-por-la-fecha-6-de-la-champions-league-hora-donde-ver-y-formaciones/",
+          "hora": "2026-12-08T19:22:52-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "Habló la mujer que vio por última vez a Romina, la turista desaparecida en El Calafate: “Empecé a mandarle mensajes”",
-          "link": "https://www.lanacion.com.ar/sociedad/hablo-la-mujer-que-vio-por-ultima-vez-a-romina-la-turista-desaparecida-en-el-calafate-empece-a-nid08122026/",
-          "hora": "2026-12-08T13:23:19-03:00"
+          "titulo": "Champions League: Barcelona venció al City en un partidazo, Pochettino y Demichelis igualaron y el golpe en Múnich",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/champions-league-en-vivo-nid08122026/",
+          "hora": "2026-12-08T19:17:45-03:00"
         },
         {
-          "medio": "TN",
-          "titulo": "El último video de Romina, la turista desaparecida en El Calafate: las cámaras de seguridad la captaron caminando al cerro",
-          "link": "https://tn.com.ar/sociedad/2026/12/08/el-ultimo-registro-de-romina-la-turista-desaparecida-en-el-calafate-las-camaras-de-seguridad-la-captaron-caminando-al-cerro/",
-          "hora": "2026-12-08T12:38:13-03:00"
+          "medio": "Infobae",
+          "titulo": "3-5. La hazaña de Jurasek, el batacazo del Bayern",
+          "link": "https://www.infobae.com/espana/agencias/2026/12/08/3-5-la-hazana-de-jurasek-el-batacazo-del-bayern/",
+          "hora": "2026-12-08T19:01:33-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El recordado local de “La Munich” de Recoleta abre con nueva propuesta: “Nos inspiramos en los clubes sociales de antes”",
+          "link": "https://www.lanacion.com.ar/lifestyle/el-recordado-local-de-la-munich-de-recoleta-abre-con-nueva-propuesta-nos-inspiramos-en-los-clubes-nid08122026/",
+          "hora": "2026-12-08T16:06:34-03:00"
         }
       ],
       "oficiales": [],
@@ -492,17 +441,80 @@
       "angulos": []
     },
     {
-      "id": "nuevo-foco-de-tension-con-brasil-quirno-cuestiono-la-doble-v",
-      "titulo": "Nuevo foco de tensión con Brasil: Quirno cuestionó la “doble vara” de Lula con los acuerdos comerciales por fuera del Mercosur",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-08T00:01:00-03:00",
-      "calor": 65,
+      "id": "un-medio-britanico-le-puso-una-nota-baja-a-franco-colapinto",
+      "titulo": "Franco Colapinto logró un buen rendimiento en la primera parte de los tests de la Fórmula 1 en Abu Dhabi",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-07T02:18:34-03:00",
+      "calor": 63,
       "medios": [
         "La Nación",
         "Infobae",
         "Clarín",
-        "Página/12",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Video: así es el ritual de Franco Colapinto antes de subirse a su Alpine de Fórmula 1",
+          "link": "https://www.infobae.com/deportes/2026/12/08/video-asi-es-el-ritual-de-franco-colapinto-antes-de-subirse-a-su-alpine-de-formula-1/",
+          "hora": "2026-12-08T18:01:28-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Williams le dedicó un posteo a Franco Colapinto y recordó un momento histórico: “Un sueño hecho realidad”",
+          "link": "https://tn.com.ar/deportes/formula-1/2026/12/08/williams-le-dedico-un-posteo-a-franco-colapinto-y-recordo-un-momento-historico-un-sueno-hecho-realidad/",
+          "hora": "2026-12-08T17:51:48-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Franco Colapinto cerró el año en Abu Dhabi: giró 117 vueltas en el test de Pirelli y quedó en el top 10",
+          "link": "https://www.clarin.com/deportes/franco-colapinto-cerro-ano-abu-dhabi-giro-117-vueltas-test-pirelli-quedo-top-10_0_4AnwetQ3jY.html",
+          "hora": "2026-12-08T13:53:17-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Franco Colapinto corrió por última vez en el año con Alpine en la F1: los detalles de su destacado rendimiento en los tests de Abu Dhabi",
+          "link": "https://www.infobae.com/deportes/2026/12/08/franco-colapinto-corrio-por-ultima-vez-en-el-ano-con-alpine-en-la-f1-los-detalles-de-su-destacado-rendimiento-en-los-tests-de-abu-dhabi/",
+          "hora": "2026-12-08T11:55:10-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Franco Colapinto logró un buen rendimiento en la primera parte de los tests de la Fórmula 1 en Abu Dhabi",
+          "link": "https://www.lanacion.com.ar/deportes/automovilismo/franco-colapinto-logro-un-buen-rendimiento-en-la-primera-parte-de-los-tests-de-la-formula-1-en-abu-nid08122026/",
+          "hora": "2026-12-08T09:40:05-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El tremendo reconocimiento de Alpine a Franco Colapinto tras su primera temporada completa en la F1",
+          "link": "https://www.infobae.com/deportes/2026/12/08/el-tremendo-reconocimiento-de-alpine-a-franco-colapinto-tras-su-primera-temporada-completa-en-la-f1/",
+          "hora": "2026-12-08T00:35:25-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Macri viajó a Abu Dhabi, habló con el presidente de Emiratos y encabezará un acto político este jueves",
+          "link": "https://www.lanacion.com.ar/politica/macri-viajo-a-abu-dhabi-hablo-con-el-presidente-de-emiratos-y-encabezara-un-acto-politico-este-nid07122026/",
+          "hora": "2026-12-07T21:33:50-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "nuevo-foco-de-tension-con-brasil-quirno-cuestiono-la-doble-v-2",
+      "titulo": "Nuevo foco de tensión con Brasil: Quirno cuestionó la “doble vara” de Lula con los acuerdos comerciales por fuera del Mercosur",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-08T00:01:00-03:00",
+      "calor": 61,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Clarín",
         "Ámbito",
         "TN"
       ],
@@ -512,7 +524,7 @@
       "notas": [
         {
           "medio": "TN",
-          "titulo": "Canadá se mostró dispuesto a negociar un acuerdo de libre comercio con Brasil por fuera del Mercosur",
+          "titulo": "Canadá se mostró dispuesto a negociar con Brasil un acuerdo de libre comercio por fuera del Mercosur",
           "link": "https://tn.com.ar/internacional/2026/12/08/canada-se-mostro-dispuesto-a-negociar-un-acuerdo-de-libre-comercio-con-brasil-por-fuera-del-mercosur/",
           "hora": "2026-12-08T18:55:23-03:00"
         },
@@ -527,12 +539,6 @@
           "titulo": "Acuerdos del sector automotriz fuera del Mercosur: cuál es la situación actual y quién dio el primer paso una década atrás",
           "link": "https://www.infobae.com/economia/2026/12/08/acuerdos-del-sector-automotriz-fuera-del-mercosur-cual-es-la-situacion-actual-y-quien-dio-el-primer-paso-una-decada-atras/",
           "hora": "2026-12-08T14:53:26-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Pese a las tensiones entre Milei y Lula, Argentina suma exportaciones de gas a Brasil a través de Bolivia",
-          "link": "https://www.clarin.com/energia-y-mineria/pese-tensiones-milei-lula-argentina-suma-exportaciones-gas-brasil-traves-bolivia_0_q9mQROOKr6.html",
-          "hora": "2026-12-08T14:32:37-03:00"
         },
         {
           "medio": "Clarín",
@@ -581,12 +587,6 @@
           "titulo": "Milei vs. Lula: tambalea el Mercosur",
           "link": "https://www.lanacion.com.ar/politica/milei-vs-lula-tambalea-el-mercosur-nid08122026/",
           "hora": "2026-12-08T03:36:00-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Aumentó el déficit comercial con Brasil",
-          "link": "https://www.pagina12.com.ar/2026/12/07/aumento-el-deficit-comercial-con-brasil/",
-          "hora": "2026-12-08T00:01:00-03:00"
         }
       ],
       "oficiales": [],
@@ -594,44 +594,56 @@
       "angulos": []
     },
     {
-      "id": "champions-league-barcelona-vencio-al-city-en-un-partidazo-po",
-      "titulo": "Champions League: Barcelona venció al City en un partidazo, Pochettino y Demichelis igualaron y el golpe en Múnich",
+      "id": "milo-j-llega-a-river-plate-como-conseguir-las-entradas-y-tod",
+      "titulo": "Cuándo y dónde juegan River vs. Rosario Central por la final del Torneo Clausura 2026",
       "categoria": "deportes",
       "prioritaria": false,
-      "desde": "2026-12-08T16:06:34-03:00",
-      "calor": 64,
+      "desde": "2026-12-06T15:58:58-03:00",
+      "calor": 59,
       "medios": [
         "La Nación",
         "Infobae",
         "TN"
       ],
-      "en_x": true,
-      "posicion_x": 4,
-      "en_google": false,
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": true,
       "notas": [
         {
-          "medio": "La Nación",
-          "titulo": "Champions League: Barcelona venció al City en un partidazo, Pochettino y Demichelis igualaron y el golpe en Múnich",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/champions-league-en-vivo-nid08122026/",
-          "hora": "2026-12-08T19:12:56-03:00"
+          "medio": "Infobae",
+          "titulo": "La AFA confirmó el árbitro para la final del Torneo Clausura entre River Plate y Rosario Central: quién estará a cargo del VAR",
+          "link": "https://www.infobae.com/deportes/2026/12/08/la-afa-confirmo-el-arbitro-para-la-final-del-torneo-clausura-entre-river-plate-y-rosario-central-quien-estara-a-cargo-del-var/",
+          "hora": "2026-12-08T17:02:29-03:00"
         },
         {
-          "medio": "Infobae",
-          "titulo": "3-5. La hazaña de Jurasek, el batacazo del Bayern",
-          "link": "https://www.infobae.com/espana/agencias/2026/12/08/3-5-la-hazana-de-jurasek-el-batacazo-del-bayern/",
-          "hora": "2026-12-08T19:01:33-03:00"
+          "medio": "La Nación",
+          "titulo": "Final del Torneo Clausura 2026: cómo está el historial entre River y Rosario Central",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/final-del-torneo-clausura-2026-como-esta-el-historial-entre-river-y-rosario-central-nid08122026/",
+          "hora": "2026-12-08T16:38:16-03:00"
         },
         {
           "medio": "TN",
-          "titulo": "Slavia Praga le ganó a Bayern Múnich 5 a 3 por la fecha 6 de la Champions League",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/08/bayern-munich-vs-slavia-praga-en-vivo-por-la-fecha-6-de-la-champions-league-hora-donde-ver-y-formaciones/",
-          "hora": "2026-12-08T18:52:34-03:00"
+          "titulo": "La AFA designó al árbitro para la final del Torneo Clausura entre River y Rosario Central",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/08/la-afa-designo-al-arbitro-para-la-final-del-torneo-clausura-entre-river-y-rosario-central/",
+          "hora": "2026-12-08T16:27:00-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "El recordado local de “La Munich” de Recoleta abre con nueva propuesta: “Nos inspiramos en los clubes sociales de antes”",
-          "link": "https://www.lanacion.com.ar/lifestyle/el-recordado-local-de-la-munich-de-recoleta-abre-con-nueva-propuesta-nos-inspiramos-en-los-clubes-nid08122026/",
-          "hora": "2026-12-08T16:06:34-03:00"
+          "titulo": "Cuándo y dónde juegan River vs. Rosario Central por la final del Torneo Clausura 2026",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/cuando-y-donde-juegan-river-vs-rosario-central-por-la-final-del-torneo-clausura-2026-nid08122026/",
+          "hora": "2026-12-08T15:06:14-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Horario del partido de River vs. Rosario Central, por la final del Torneo Clausura 2026",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/horario-del-partido-de-river-vs-rosario-central-por-la-final-del-torneo-clausura-2026-nid08122026/",
+          "hora": "2026-12-08T11:27:22-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "River y Rosario Central jugarán la final del Torneo Clausura: día, sede y todo lo que hay que saber",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/river-plate-y-rosario-central-jugaran-la-final-del-torneo-clausura-dia-sede-y-todo-lo-que-hay-que-nid07122026/",
+          "hora": "2026-12-08T09:48:46-03:00"
         }
       ],
       "oficiales": [],
@@ -774,7 +786,7 @@
           "medio": "Infobae",
           "titulo": "Tensión por la toma de dos módulos en un instituto de menores de Lomas de Zamora: dos jóvenes intentaron fugarse",
           "link": "https://www.infobae.com/sociedad/policiales/2026/12/08/tension-por-la-toma-de-modulos-en-un-instituto-de-menores-de-lomas-de-zamora/",
-          "hora": "2026-12-08T19:13:15-03:00"
+          "hora": "2026-12-08T19:28:24-03:00"
         },
         {
           "medio": "TN",
@@ -799,6 +811,116 @@
           "titulo": "Motín y tensión en un instituto de menores de Lomas de Zamora: trabajan mediadores y hay un importante operativo de seguridad",
           "link": "https://tn.com.ar/sociedad/2026/12/08/motin-en-un-instituto-de-menores-de-lomas-de-zamora-hay-mediadores-y-un-importante-operativo-de-seguridad/",
           "hora": "2026-12-08T17:58:09-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "buscan-a-una-turista-de-38-anos-que-desaparecio-en-el-calafa",
+      "titulo": "Encontraron muerta a Romina Soledad Lescano Díaz, la turista desaparecida en El Calafate",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-05T23:22:31-03:00",
+      "calor": 57,
+      "medios": [
+        "Clarín",
+        "Infobae",
+        "TN",
+        "Página/12",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Ámbito",
+          "titulo": "Encontraron muerta a Romina Lescano Díaz, la turista que buscaban en Santa Cruz",
+          "link": "https://www.ambito.com/informacion-general/desesperada-busqueda-romina-lescano-santa-cruz-ampliaron-los-rastrillajes-y-no-descartan-que-permanezca-la-montana-n6353707",
+          "hora": "2026-12-08T17:11:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Cómo es el lugar donde hallaron muerta a Romina Soledad Lescano Diáz, la turista desaparecida en El Calafate",
+          "link": "https://www.infobae.com/sociedad/2026/12/08/como-es-el-lugar-donde-hallaron-muerta-a-romina-soledad-lescano-diaz-la-turista-desaparecida-en-el-calafate/",
+          "hora": "2026-12-08T17:05:23-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Quién era Romina Soledad Lescano Díaz, la turista hallada muerta en el cerro Calafate: el último video en el que aparece con vida",
+          "link": "https://www.infobae.com/sociedad/2026/12/08/quien-era-romina-soledad-lescano-diaz-la-turista-hallada-muerta-en-el-cerro-calafate-el-ultimo-video-en-el-que-aparece-con-vida/",
+          "hora": "2026-12-08T16:23:22-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Encontraron el cuerpo sin vida de Romina Soledad Lescano Díaz, la turista desaparecida en El Calafate",
+          "link": "https://www.infobae.com/sociedad/policiales/2026/12/08/encontraron-muerta-a-la-turista-de-38-anos-que-habia-desaparecido-en-el-calafate/",
+          "hora": "2026-12-08T16:05:15-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Cómo es el lugar donde encontraron muerta a la turista que estaba desaparecida en El Calafate",
+          "link": "https://tn.com.ar/sociedad/2026/12/08/como-es-el-lugar-donde-encontraron-muerta-a-la-turista-que-estaba-desaparecida-en-el-calafate/",
+          "hora": "2026-12-08T16:02:14-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Encontraron muerta a Romina Soledad Lescano Díaz, la turista desaparecida en El Calafate",
+          "link": "https://www.pagina12.com.ar/2026/12/08/encontraron-muerta-a-romina-soledad-lescano-diaz-la-turista-desaparecida-en-el-calafate/",
+          "hora": "2026-12-08T15:57:24-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Encontraron el cuerpo de Romina Lescano, la turista desaparecida hace 9 días en un cerro de El Calafate",
+          "link": "https://www.clarin.com/sociedad/encontraron-cuerpo-romina-lescano-turista-desaparecida-hace-9-dias-cerro-calafate_0_zHjKElNjnd.html",
+          "hora": "2026-12-08T15:36:22-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Encontraron muerta a Romina, la turista argentina que estaba desaparecida en El Calafate",
+          "link": "https://tn.com.ar/sociedad/2026/12/08/buscan-a-la-turista-desaparecida-en-una-grieta-del-cerro-calafate/",
+          "hora": "2026-12-08T15:18:51-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "anthropic-bloquea-claude-para-investigar-debilidades-en-prot",
+      "titulo": "La cereza de Chile avanza en el mercado argentino y piden investigar un presunto dumping",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-08T17:01:26-03:00",
+      "calor": 57,
+      "medios": [
+        "La Nación",
+        "Clarín",
+        "Infobae"
+      ],
+      "en_x": true,
+      "posicion_x": 23,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Bolivia tramita la extradición de presunto reclutador para la guerra entre Rusia y Ucrania",
+          "link": "https://www.infobae.com/america/agencias/2026/12/08/bolivia-tramita-la-extradicion-de-presunto-reclutador-para-la-guerra-entre-rusia-y-ucrania/",
+          "hora": "2026-12-08T19:18:36-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Anthropic bloquea Claude para investigar debilidades en protocolos de cifrado",
+          "link": "https://www.clarin.com/estados-unidos/anthropic-bloquea-claude-para-investigar-debilidades-en-protocolos-de-cifrado_0_8HcMXQjBlk.html",
+          "hora": "2026-12-08T18:20:10-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "La cereza de Chile avanza en el mercado argentino y piden investigar un presunto dumping",
+          "link": "https://www.lanacion.com.ar/economia/campo/cerezas-piden-investigar-un-presunto-dumping-en-las-importaciones-desde-chile-el-mayor-jugador-del-nid08122026/",
+          "hora": "2026-12-08T17:01:26-03:00"
         }
       ],
       "oficiales": [],
@@ -863,12 +985,44 @@
       "angulos": []
     },
     {
+      "id": "yael-falcon-perez-fue-elegido-el-arbitro-para-la-final-entre",
+      "titulo": "Yael Falcón Pérez fue elegido el árbitro para la final entre Rosario Central y River: quiénes lo acompañarán",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-08T17:15:25-03:00",
+      "calor": 55,
+      "medios": [
+        "La Nación",
+        "TN"
+      ],
+      "en_x": true,
+      "posicion_x": 9,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Yael Falcón Pérez fue elegido el árbitro para la final entre Rosario Central y River: quiénes lo acompañarán",
+          "link": "https://www.lanacion.com.ar/deportes/hockey/yael-falcon-perez-fue-elegido-el-arbitro-para-rosario-central-y-river-quienes-lo-acompanaran-nid08122026/",
+          "hora": "2026-12-08T18:02:00-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "El antecedente de Yael Falcón Pérez en una final que disputó River: el día que Eduardo Coudet lo enfrentó y lo acusó de “ladrón”",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/08/el-antecedente-de-yael-falcon-perez-en-una-final-que-disputo-river-el-dia-que-eduardo-coudet-lo-enfrento-y-lo-acuso-de-ladron/",
+          "hora": "2026-12-08T17:15:25-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "como-sera-el-cronograma-de-misas-y-actividades-en-la-basilic",
       "titulo": "Cómo será el cronograma de misas y actividades en la Basílica de Luján este martes 8 de diciembre",
       "categoria": "social",
       "prioritaria": true,
       "desde": "2026-12-08T05:29:14-03:00",
-      "calor": 55,
+      "calor": 54,
       "medios": [
         "Infobae",
         "La Nación",
@@ -902,38 +1056,6 @@
           "titulo": "Cómo será el cronograma de misas y actividades en la Basílica de Luján este martes 8 de diciembre",
           "link": "https://www.infobae.com/sociedad/2026/12/07/como-sera-el-cronograma-de-misas-y-actividades-en-la-basilica-de-lujan-este-martes-8-de-diciembre/",
           "hora": "2026-12-08T05:29:14-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "yael-falcon-perez-fue-elegido-el-arbitro-para-la-final-entre",
-      "titulo": "Yael Falcón Pérez fue elegido el árbitro para la final entre Rosario Central y River: quiénes lo acompañarán",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-08T17:15:25-03:00",
-      "calor": 55,
-      "medios": [
-        "La Nación",
-        "TN"
-      ],
-      "en_x": true,
-      "posicion_x": 9,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Yael Falcón Pérez fue elegido el árbitro para la final entre Rosario Central y River: quiénes lo acompañarán",
-          "link": "https://www.lanacion.com.ar/deportes/hockey/yael-falcon-perez-fue-elegido-el-arbitro-para-rosario-central-y-river-quienes-lo-acompanaran-nid08122026/",
-          "hora": "2026-12-08T18:02:00-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "El antecedente de Yael Falcón Pérez en una final que disputó River: el día que Eduardo Coudet lo enfrentó y lo acusó de “ladrón”",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/08/el-antecedente-de-yael-falcon-perez-en-una-final-que-disputo-river-el-dia-que-eduardo-coudet-lo-enfrento-y-lo-acuso-de-ladron/",
-          "hora": "2026-12-08T17:15:25-03:00"
         }
       ],
       "oficiales": [],
@@ -1062,134 +1184,6 @@
       "angulos": []
     },
     {
-      "id": "milo-j-llega-a-river-plate-como-conseguir-las-entradas-y-tod",
-      "titulo": "Cuándo y dónde juegan River vs. Rosario Central por la final del Torneo Clausura 2026",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-06T15:58:58-03:00",
-      "calor": 52,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "Ámbito",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "La AFA confirmó el árbitro para la final del Torneo Clausura entre River Plate y Rosario Central: quién estará a cargo del VAR",
-          "link": "https://www.infobae.com/deportes/2026/12/08/la-afa-confirmo-el-arbitro-para-la-final-del-torneo-clausura-entre-river-plate-y-rosario-central-quien-estara-a-cargo-del-var/",
-          "hora": "2026-12-08T17:02:29-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Final del Torneo Clausura 2026: cómo está el historial entre River y Rosario Central",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/final-del-torneo-clausura-2026-como-esta-el-historial-entre-river-y-rosario-central-nid08122026/",
-          "hora": "2026-12-08T16:38:16-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "La AFA designó al árbitro para la final del Torneo Clausura entre River y Rosario Central",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/08/la-afa-designo-al-arbitro-para-la-final-del-torneo-clausura-entre-river-y-rosario-central/",
-          "hora": "2026-12-08T16:27:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Cuándo y dónde juegan River vs. Rosario Central por la final del Torneo Clausura 2026",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/cuando-y-donde-juegan-river-vs-rosario-central-por-la-final-del-torneo-clausura-2026-nid08122026/",
-          "hora": "2026-12-08T15:06:14-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Horario del partido de River vs. Rosario Central, por la final del Torneo Clausura 2026",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/horario-del-partido-de-river-vs-rosario-central-por-la-final-del-torneo-clausura-2026-nid08122026/",
-          "hora": "2026-12-08T11:27:22-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "River y Rosario Central jugarán la final del Torneo Clausura: día, sede y todo lo que hay que saber",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/river-plate-y-rosario-central-jugaran-la-final-del-torneo-clausura-dia-sede-y-todo-lo-que-hay-que-nid07122026/",
-          "hora": "2026-12-08T09:48:46-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Atención River y Rosario Central: fecha y hora confirmadas para la final del Torneo Clausura",
-          "link": "https://www.ambito.com/deportes/atencion-river-y-rosario-central-fecha-y-hora-confirmadas-la-final-del-torneo-clausura-n6353476",
-          "hora": "2026-12-07T19:20:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "un-medio-britanico-le-puso-una-nota-baja-a-franco-colapinto",
-      "titulo": "Franco Colapinto logró un buen rendimiento en la primera parte de los tests de la Fórmula 1 en Abu Dhabi",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-07T02:18:34-03:00",
-      "calor": 52,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "Clarín",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Video: así es el ritual de Franco Colapinto antes de subirse a su Alpine de Fórmula 1",
-          "link": "https://www.infobae.com/deportes/2026/12/08/video-asi-es-el-ritual-de-franco-colapinto-antes-de-subirse-a-su-alpine-de-formula-1/",
-          "hora": "2026-12-08T18:01:28-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Williams le dedicó un posteo a Franco Colapinto y recordó un momento histórico: “Un sueño hecho realidad”",
-          "link": "https://tn.com.ar/deportes/formula-1/2026/12/08/williams-le-dedico-un-posteo-a-franco-colapinto-y-recordo-un-momento-historico-un-sueno-hecho-realidad/",
-          "hora": "2026-12-08T17:51:48-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Franco Colapinto cerró el año en Abu Dhabi: giró 117 vueltas en el test de Pirelli y quedó en el top 10",
-          "link": "https://www.clarin.com/deportes/franco-colapinto-cerro-ano-abu-dhabi-giro-117-vueltas-test-pirelli-quedo-top-10_0_4AnwetQ3jY.html",
-          "hora": "2026-12-08T13:53:17-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Franco Colapinto corrió por última vez en el año con Alpine en la F1: los detalles de su destacado rendimiento en los tests de Abu Dhabi",
-          "link": "https://www.infobae.com/deportes/2026/12/08/franco-colapinto-corrio-por-ultima-vez-en-el-ano-con-alpine-en-la-f1-los-detalles-de-su-destacado-rendimiento-en-los-tests-de-abu-dhabi/",
-          "hora": "2026-12-08T11:55:10-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Franco Colapinto logró un buen rendimiento en la primera parte de los tests de la Fórmula 1 en Abu Dhabi",
-          "link": "https://www.lanacion.com.ar/deportes/automovilismo/franco-colapinto-logro-un-buen-rendimiento-en-la-primera-parte-de-los-tests-de-la-formula-1-en-abu-nid08122026/",
-          "hora": "2026-12-08T09:40:05-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El tremendo reconocimiento de Alpine a Franco Colapinto tras su primera temporada completa en la F1",
-          "link": "https://www.infobae.com/deportes/2026/12/08/el-tremendo-reconocimiento-de-alpine-a-franco-colapinto-tras-su-primera-temporada-completa-en-la-f1/",
-          "hora": "2026-12-08T00:35:25-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Macri viajó a Abu Dhabi, habló con el presidente de Emiratos y encabezará un acto político este jueves",
-          "link": "https://www.lanacion.com.ar/politica/macri-viajo-a-abu-dhabi-hablo-con-el-presidente-de-emiratos-y-encabezara-un-acto-politico-este-nid07122026/",
-          "hora": "2026-12-07T21:33:50-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "gaston-gaudio-exploto-tras-la-goleada-sufrida-por-independie",
       "titulo": "Los posteos del juvenil de Independiente que festejó la goleada de River por el Clausura: la contundente postura del club",
       "categoria": "deportes",
@@ -1236,43 +1230,6 @@
           "titulo": "Los posteos del juvenil de Independiente que festejó la goleada de River por el Clausura: la contundente postura del club",
           "link": "https://www.infobae.com/deportes/2026/12/07/los-posteos-del-juvenil-de-independiente-que-festejo-la-goleada-de-river-por-el-clausura-la-contundente-postura-del-club/",
           "hora": "2026-12-07T20:05:56-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "2-1-el-barcelona-derrota-al-manchester-city-con-goles-de-fer",
-      "titulo": "2-1. El Barcelona derrota al Manchester City con goles de Fermín y Raphinha",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-08T18:54:53-03:00",
-      "calor": 52,
-      "medios": [
-        "Infobae"
-      ],
-      "en_x": true,
-      "posicion_x": 3,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Un FC Barcelona a la altura de las grandes citas firma una trabajada victoria ante el Manchester City en Champions sin Pedri ni Lamine",
-          "link": "https://www.infobae.com/espana/deportes/2026/12/08/un-fc-barcelona-a-la-altura-de-las-grandes-citas-firma-una-trabajada-victoria-ante-el-manchester-city-en-champions-sin-pedri-ni-lamine/",
-          "hora": "2026-12-08T19:11:25-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "2-1. El Barcelona derrota al Manchester City con goles de Fermín y Raphinha",
-          "link": "https://www.infobae.com/america/agencias/2026/12/08/2-1-el-barcelona-derrota-al-manchester-city-con-goles-de-fermin-y-raphinha/",
-          "hora": "2026-12-08T19:01:15-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "FC Barcelona - Manchester City, el partido de Champions en directo: Raphinha bate a Donnarumma y vuelve a poner por delante a los azulgranas",
-          "link": "https://www.infobae.com/espana/deportes/2026/12/08/fc-barcelona-manchester-city-el-partido-de-champions-en-directo-una-nueva-final-adelantada-para-los-azulgranas/",
-          "hora": "2026-12-08T18:54:53-03:00"
         }
       ],
       "oficiales": [],
@@ -1338,44 +1295,12 @@
       "angulos": []
     },
     {
-      "id": "anthropic-bloquea-claude-para-investigar-debilidades-en-prot",
-      "titulo": "Anthropic bloquea Claude para investigar debilidades en protocolos de cifrado",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-08T17:01:26-03:00",
-      "calor": 51,
-      "medios": [
-        "La Nación",
-        "Clarín"
-      ],
-      "en_x": true,
-      "posicion_x": 23,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Clarín",
-          "titulo": "Anthropic bloquea Claude para investigar debilidades en protocolos de cifrado",
-          "link": "https://www.clarin.com/estados-unidos/anthropic-bloquea-claude-para-investigar-debilidades-en-protocolos-de-cifrado_0_8HcMXQjBlk.html",
-          "hora": "2026-12-08T18:20:10-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "La cereza de Chile avanza en el mercado argentino y piden investigar un presunto dumping",
-          "link": "https://www.lanacion.com.ar/economia/campo/cerezas-piden-investigar-un-presunto-dumping-en-las-importaciones-desde-chile-el-mayor-jugador-del-nid08122026/",
-          "hora": "2026-12-08T17:01:26-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "presupuesto-santilli-negocia-mas-fondos-con-los-rectores-per",
       "titulo": "Presupuesto: Santilli negocia más fondos con los rectores, pero depende del aval de Caputo y el acuerdo está lejos",
       "categoria": "politica",
       "prioritaria": true,
       "desde": "2026-12-07T02:12:49-03:00",
-      "calor": 50,
+      "calor": 51,
       "medios": [
         "La Nación",
         "Clarín",
@@ -1390,7 +1315,7 @@
           "medio": "Infobae",
           "titulo": "Presidencia de la Corte podría no ser para Lenia Batres en 2027: Diputados van por corrección a la Reforma Judicial",
           "link": "https://www.infobae.com/mexico/2026/12/08/presidencia-de-la-corte-podria-no-ser-para-lenia-batres-en-2027-diputados-van-por-correccion-a-la-reforma-judicial/",
-          "hora": "2026-12-08T19:14:59-03:00"
+          "hora": "2026-12-08T19:29:06-03:00"
         },
         {
           "medio": "Clarín",
@@ -1406,6 +1331,12 @@
         },
         {
           "medio": "La Nación",
+          "titulo": "Caso $Libra: los damnificados redoblan la pelea judicial para evitar que queden firmes los sobreseimientos",
+          "link": "https://www.lanacion.com.ar/politica/caso-libra-los-damnificados-redoblan-la-pelea-judicial-para-evitar-que-queden-firmes-los-nid08122026/",
+          "hora": "2026-12-08T11:45:44-03:00"
+        },
+        {
+          "medio": "La Nación",
           "titulo": "Santilli negocia el pago a las universidades del Presupuesto; conmoción en Bélgica por una huida de película en una cárcel",
           "link": "https://www.lanacion.com.ar/sociedad/santilli-negocia-el-pago-a-las-universidades-del-presupuesto-conmocion-en-belgica-por-una-huida-de-nid08122026/",
           "hora": "2026-12-08T08:07:15-03:00"
@@ -1415,6 +1346,178 @@
           "titulo": "Presupuesto: Santilli negocia más fondos con los rectores, pero depende del aval de Caputo y el acuerdo está lejos",
           "link": "https://www.lanacion.com.ar/politica/presupuesto-santilli-negocia-mas-fondos-con-los-rectores-pero-depende-del-aval-de-caputo-y-el-nid07122026/",
           "hora": "2026-12-07T20:51:52-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "2-1-el-barcelona-derrota-al-manchester-city-con-goles-de-fer",
+      "titulo": "Así te hemos contado la victoria del FC Barcelona ante el Manchester City en Champions",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-08T18:54:53-03:00",
+      "calor": 51,
+      "medios": [
+        "Infobae"
+      ],
+      "en_x": true,
+      "posicion_x": 3,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Así te hemos contado la victoria del FC Barcelona ante el Manchester City en Champions",
+          "link": "https://www.infobae.com/espana/deportes/2026/12/08/fc-barcelona-manchester-city-el-partido-de-champions-en-directo-una-nueva-final-adelantada-para-los-azulgranas/",
+          "hora": "2026-12-08T19:18:51-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Un FC Barcelona a la altura de las grandes citas firma una trabajada victoria ante el Manchester City en Champions sin Pedri ni Lamine",
+          "link": "https://www.infobae.com/espana/deportes/2026/12/08/un-fc-barcelona-a-la-altura-de-las-grandes-citas-firma-una-trabajada-victoria-ante-el-manchester-city-en-champions-sin-pedri-ni-lamine/",
+          "hora": "2026-12-08T19:11:25-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "2-1-el-barcelona-derrota-al-manchester-city-con-goles-de-fer-2",
+      "titulo": "2-1. El Barcelona derrota al Manchester City con goles de Fermín y Raphinha",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-08T18:54:53-03:00",
+      "calor": 51,
+      "medios": [
+        "Infobae"
+      ],
+      "en_x": true,
+      "posicion_x": 8,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Raphinha: \"Estamos físicamente muy bien y nos encontramos con confianza\"",
+          "link": "https://www.infobae.com/espana/agencias/2026/12/08/raphinha-estamos-fisicamente-muy-bien-y-nos-encontramos-con-confianza/",
+          "hora": "2026-12-08T19:30:23-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "2-1. Raphinha resume la exuberancia de un gran Barça",
+          "link": "https://www.infobae.com/espana/agencias/2026/12/08/2-1-raphinha-resume-la-exuberancia-de-un-gran-barca/",
+          "hora": "2026-12-08T19:18:01-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "2-1. El Barcelona derrota al Manchester City con goles de Fermín y Raphinha",
+          "link": "https://www.infobae.com/america/agencias/2026/12/08/2-1-el-barcelona-derrota-al-manchester-city-con-goles-de-fermin-y-raphinha/",
+          "hora": "2026-12-08T19:01:15-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "agenda-de-tv-y-streaming-del-martes-barcelona-manchester-cit-2",
+      "titulo": "Agenda de TV y streaming del martes: Barcelona - Manchester City, Aston Villa - PSG y United - Lepizig, por la Champions",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-07T17:59:08-03:00",
+      "calor": 50,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Página/12",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "1-1. Pacho y Safonov salvan al PSG de la derrota",
+          "link": "https://www.infobae.com/america/agencias/2026/12/08/1-1-pacho-y-safonov-salvan-al-psg-de-la-derrota/",
+          "hora": "2026-12-08T19:17:44-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Aston Villa empató con PSG 1 a 1 por la fecha 6 de la Champions League",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/08/aston-villa-vs-psg-en-vivo-por-la-fecha-6-de-la-champions-league-hora-donde-ver-y-formaciones/",
+          "hora": "2026-12-08T19:07:44-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "“El Estado debe privilegiar la educación pública”: la CGT criticó las becas del gobierno porteño a universidades privadas",
+          "link": "https://www.pagina12.com.ar/2026/12/08/el-estado-debe-privilegiar-la-educacion-publica-la-cgt-critico-las-becas-del-gobierno-porteno-a-universidades-privadas/",
+          "hora": "2026-12-08T12:38:02-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "De una escuela rural de Misiones y un taller de Villa Soldati: dos argentinos competirán por el “Nobel de la Educación”",
+          "link": "https://www.lanacion.com.ar/sociedad/de-una-escuela-rural-de-misiones-y-un-taller-de-villa-soldati-dos-argentinos-competiran-por-el-nobel-nid08122026/",
+          "hora": "2026-12-08T09:00:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Agenda de TV y streaming del martes: Barcelona - Manchester City, Aston Villa - PSG y United - Lepizig, por la Champions",
+          "link": "https://www.lanacion.com.ar/deportes/agenda-de-tv-y-streaming-del-martes-barcelona-manchester-city-aston-villa-psg-y-united-lepizig-por-nid07122026/",
+          "hora": "2026-12-07T20:00:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "malvinas-pablo-quirno-respondio-a-las-advertencias-del-reino-2",
+      "titulo": "Malvinas: Pablo Quirno respondió a las advertencias del Reino Unido y pidió avanzar con la Ley de Soberanía Nacional",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-07T22:26:19-03:00",
+      "calor": 50,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "TN",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Desde Sinaloa, Sheinbaum cuestiona la injerencia extranjera y defiende la soberanía nacional",
+          "link": "https://www.infobae.com/mexico/2026/12/08/desde-sinaloa-sheinbaum-cuestiona-la-injerencia-extranjera-y-defiende-la-soberania-nacional/",
+          "hora": "2026-12-08T19:10:25-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy martes 8 de diciembre: Sheinbaum entrega patrullas en Mazatlán para frenar guerra de Mayos y Chapos en Sinaloa",
+          "link": "https://www.infobae.com/mexico/2026/12/08/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-martes-8-de-diciembre/",
+          "hora": "2026-12-08T19:09:08-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Malvinas: Pablo Quirno respondió a las advertencias del Reino Unido y pidió avanzar con la Ley de Soberanía Nacional",
+          "link": "https://www.ambito.com/politica/malvinas-pablo-quirno-respondio-las-advertencias-del-reino-unido-y-pidio-avanzar-la-ley-soberania-nacional-n6353659",
+          "hora": "2026-12-08T13:05:39-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Malvinas: el Gobierno evalúa cómo avanzar con el reclamo ante el Reino Unido, mientras espera la conformación del Tribunal del Mar",
+          "link": "https://tn.com.ar/politica/2026/12/08/malvinas-tras-el-reves-el-gobierno-admite-que-puede-haber-una-prorroga-en-la-designacion-de-los-jueces-del-tribunal-del-mar/",
+          "hora": "2026-12-08T05:55:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Pablo Quirno solicitó que el proyecto de Ley de Soberanía Nacional se vote “de manera urgente”",
+          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-presidente-anticipo-un-triunfo-en-primera-vuelta-para-las-nid07122026/",
+          "hora": "2026-12-07T22:26:19-03:00"
         }
       ],
       "oficiales": [],
@@ -1467,6 +1570,37 @@
           "titulo": "Calor, humedad y lluvias en el AMBA: cuándo llegarán las tormentas y qué zonas están bajo alerta",
           "link": "https://www.infobae.com/sociedad/2026/12/08/calor-humedad-y-lluvias-en-el-amba-cuando-llegaran-las-tormentas-y-que-zonas-estan-bajo-alerta/",
           "hora": "2026-12-08T05:10:23-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "inigo-perez-estamos-muy-cerca-de-lo-que-busco-como-entrenado",
+      "titulo": "Iñigo Pérez: \"Estamos muy cerca de lo que busco como entrenador\"",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-08T19:00:58-03:00",
+      "calor": 50,
+      "medios": [
+        "Infobae"
+      ],
+      "en_x": true,
+      "posicion_x": 6,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Dani Olmo: \"Estamos un paso más cerca de terminar entre los ocho primeros\"",
+          "link": "https://www.infobae.com/america/agencias/2026/12/08/dani-olmo-estamos-un-paso-mas-cerca-de-terminar-entre-los-ocho-primeros/",
+          "hora": "2026-12-08T19:15:59-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Iñigo Pérez: \"Estamos muy cerca de lo que busco como entrenador\"",
+          "link": "https://www.infobae.com/america/agencias/2026/12/08/inigo-perez-estamos-muy-cerca-de-lo-que-busco-como-entrenador/",
+          "hora": "2026-12-08T19:00:58-03:00"
         }
       ],
       "oficiales": [],
@@ -1572,44 +1706,44 @@
       "angulos": []
     },
     {
-      "id": "atacaron-con-una-molotov-la-sede-del-partido-justicialista-e",
-      "titulo": "Atacaron con una molotov la sede del Partido Justicialista en Rosario",
-      "categoria": "politica",
+      "id": "de-las-colonias-agricolas-a-la-industria-la-historia-de-rafa",
+      "titulo": "De las colonias agrícolas a la industria: la historia de Rafaela, Sunchales y Moisés Ville",
+      "categoria": "social",
       "prioritaria": true,
       "desde": "2026-12-08T11:54:52-03:00",
       "calor": 49,
       "medios": [
-        "Clarín",
-        "Infobae",
         "La Nación",
-        "Ámbito"
+        "Infobae",
+        "Página/12",
+        "TN"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "La Nación",
-          "titulo": "Denuncian que tiraron una bomba molotov y prendieron fuego las puertas de la sede del PJ en Rosario",
-          "link": "https://www.lanacion.com.ar/politica/denuncian-que-tiraron-una-bomba-molotov-y-prendieron-fuego-las-puertas-de-la-sede-del-pj-en-rosario-nid08122026/",
-          "hora": "2026-12-08T17:24:21-03:00"
+          "medio": "TN",
+          "titulo": "Millie Bobby Brown compró una granja en 2022 y construyó un refugio para perros: 4 años después, ya encontró hogar para más de 250",
+          "link": "https://tn.com.ar/sociedad/2026/12/08/millie-bobby-brown-compro-una-granja-en-2022-y-construyo-un-refugio-para-perros-4-anos-despues-ya-encontro-hogar-para-mas-de-250/",
+          "hora": "2026-12-08T19:28:18-03:00"
         },
         {
-          "medio": "Ámbito",
-          "titulo": "Atacaron con un artefacto incendiario la sede del PJ de Rosario: buscan a los responsables",
-          "link": "https://www.ambito.com/politica/atacaron-un-artefacto-incendiario-la-sede-del-pj-rosario-buscan-los-responsables-n6353739",
-          "hora": "2026-12-08T16:34:36-03:00"
+          "medio": "Página/12",
+          "titulo": "Motosierra a los ingresos y a la industria",
+          "link": "https://www.pagina12.com.ar/2026/12/08/motosierra-a-los-ingresos-y-a-la-industria/",
+          "hora": "2026-12-08T18:31:36-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Atacaron con una molotov la sede del Partido Justicialista en Rosario",
-          "link": "https://www.infobae.com/politica/2026/12/08/atacaron-con-una-molotov-la-sede-del-partido-justicialista-en-rosario/",
-          "hora": "2026-12-08T13:53:20-03:00"
+          "titulo": "De las colonias agrícolas a la industria: la historia de Rafaela, Sunchales y Moisés Ville",
+          "link": "https://www.infobae.com/sociedad/2026/12/08/de-las-colonias-agricolas-a-la-industria-la-historia-de-rafaela-sunchales-y-moises-ville/",
+          "hora": "2026-12-08T17:40:43-03:00"
         },
         {
-          "medio": "Clarín",
-          "titulo": "Ataque en Rosario: incendiaron el frente de la sede del Partido Justicialista y denuncian \"un acto de violencia política\"",
-          "link": "https://www.clarin.com/politica/rosario-prendieron-fuego-molotov-entrada-sede-pj_0_O9Tamf1xuc.html",
+          "medio": "La Nación",
+          "titulo": "Ed Sheeran compró tierras agrícolas, construyó un estanque y plantó más de 14.000 árboles para compensar la huella de carbono de sus giras",
+          "link": "https://www.lanacion.com.ar/espectaculos/ed-sheeran-compro-tierras-agricolas-construyo-un-estanque-y-planto-mas-de-14000-arboles-para-nid05122026/",
           "hora": "2026-12-08T11:54:52-03:00"
         }
       ],
@@ -1645,58 +1779,6 @@
         }
       ],
       "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "legisladores-de-ee-uu-se-oponen-al-plan-que-refuerza-coopera",
-      "titulo": "Legisladores de EE.UU. se oponen al plan que refuerza cooperación con Israel, según medios",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-08T16:12:57-03:00",
-      "calor": 49,
-      "medios": [
-        "La Nación",
-        "Clarín",
-        "Infobae",
-        "Página/12"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Aeroméxico y Delta ampliarán su conectividad con EE.UU. con tres nuevas rutas en 2027",
-          "link": "https://www.infobae.com/america/agencias/2026/12/08/aeromexico-y-delta-ampliaran-su-conectividad-con-eeuu-con-tres-nuevas-rutas-en-2027/",
-          "hora": "2026-12-08T18:32:10-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Legisladores de EE.UU. se oponen al plan que refuerza cooperación con Israel, según medios",
-          "link": "https://www.clarin.com/estados-unidos/legisladores-de-ee-uu-se-oponen-al-plan-que-refuerza-cooperacion-con-israel-segun-medios_0_4T64TYdF95.html",
-          "hora": "2026-12-08T18:00:09-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "La aliada clave de Mamdani que acelera su camino a la presidencia de EE.UU. con un paso clave en Washington",
-          "link": "https://www.lanacion.com.ar/estados-unidos/washington/alexandria-ocas-aliada-clave-de-mamdani-que-acelera-su-camino-a-la-presidencia-de-eeuu-con-un-paso-nid08122026/",
-          "hora": "2026-12-08T16:25:36-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Alexandria Ocasio-Cortez anunció que competirá por el Senado en EE.UU. en 2028",
-          "link": "https://www.pagina12.com.ar/2026/12/08/alexandria-ocasio-cortez-anuncio-que-competira-por-el-senado-en-eeuu-en-2028/",
-          "hora": "2026-12-08T16:12:57-03:00"
-        }
-      ],
-      "oficiales": [
-        {
-          "fuente": "CEPA",
-          "titulo": "Consideraciones sobre el Acuerdo de Comercio e Inversión Recíprocos entre Argentina y EE.UU.",
-          "link": "https://centrocepa.com.ar/documentos/informes/904-consideraciones-sobre-el-acuerdo-de-comercio-e-inversion-reciprocos-entre-argentina-y-ee-uu"
-        }
-      ],
       "resumen": null,
       "angulos": []
     },
@@ -1753,16 +1835,16 @@
       "angulos": []
     },
     {
-      "id": "malvinas-pablo-quirno-respondio-a-las-advertencias-del-reino",
-      "titulo": "Malvinas: Pablo Quirno respondió a las advertencias del Reino Unido y pidió avanzar con la Ley de Soberanía Nacional",
+      "id": "atacaron-con-una-molotov-la-sede-del-partido-justicialista-e",
+      "titulo": "Atacaron con una molotov la sede del Partido Justicialista en Rosario",
       "categoria": "politica",
       "prioritaria": true,
-      "desde": "2026-12-07T22:26:19-03:00",
+      "desde": "2026-12-08T11:54:52-03:00",
       "calor": 48,
       "medios": [
-        "La Nación",
+        "Clarín",
         "Infobae",
-        "TN",
+        "La Nación",
         "Ámbito"
       ],
       "en_x": false,
@@ -1770,137 +1852,28 @@
       "en_google": false,
       "notas": [
         {
-          "medio": "Infobae",
-          "titulo": "Caen el real y la Bolsa de San Pablo tras anuncios recorte fiscal de Lula que no conformaron a los inversores",
-          "link": "https://www.infobae.com/economia/2026/12/08/caen-el-real-y-la-bolsa-de-san-pablo-tras-anuncios-recorte-fiscal-de-lula-que-no-conformaron-a-los-inversores/",
-          "hora": "2026-12-08T16:49:59-03:00"
+          "medio": "La Nación",
+          "titulo": "Denuncian que tiraron una bomba molotov y prendieron fuego las puertas de la sede del PJ en Rosario",
+          "link": "https://www.lanacion.com.ar/politica/denuncian-que-tiraron-una-bomba-molotov-y-prendieron-fuego-las-puertas-de-la-sede-del-pj-en-rosario-nid08122026/",
+          "hora": "2026-12-08T17:24:21-03:00"
         },
         {
           "medio": "Ámbito",
-          "titulo": "Malvinas: Pablo Quirno respondió a las advertencias del Reino Unido y pidió avanzar con la Ley de Soberanía Nacional",
-          "link": "https://www.ambito.com/politica/malvinas-pablo-quirno-respondio-las-advertencias-del-reino-unido-y-pidio-avanzar-la-ley-soberania-nacional-n6353659",
-          "hora": "2026-12-08T13:05:39-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Malvinas: el Gobierno evalúa cómo avanzar con el reclamo ante el Reino Unido, mientras espera la conformación del Tribunal del Mar",
-          "link": "https://tn.com.ar/politica/2026/12/08/malvinas-tras-el-reves-el-gobierno-admite-que-puede-haber-una-prorroga-en-la-designacion-de-los-jueces-del-tribunal-del-mar/",
-          "hora": "2026-12-08T05:55:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Pablo Quirno solicitó que el proyecto de Ley de Soberanía Nacional se vote “de manera urgente”",
-          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-presidente-anticipo-un-triunfo-en-primera-vuelta-para-las-nid07122026/",
-          "hora": "2026-12-07T22:26:19-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "river-de-la-final-del-apertura-a-la-del-clausura-una-voragin",
-      "titulo": "River, de la final del Apertura a la del Clausura: una vorágine que se llevó puesta a técnicos y jugadores",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-08T00:01:00-03:00",
-      "calor": 48,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "Página/12",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Rosario Central prepara la final contra River: los cinco jugadores con molestias físicas que preocupan al cuerpo técnico",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/08/rosario-central-prepara-la-final-contra-river-los-cinco-jugadores-con-molestias-fisicas-que-preocupan-al-cuerpo-tecnico/",
-          "hora": "2026-12-08T15:44:43-03:00"
+          "titulo": "Atacaron con un artefacto incendiario la sede del PJ de Rosario: buscan a los responsables",
+          "link": "https://www.ambito.com/politica/atacaron-un-artefacto-incendiario-la-sede-del-pj-rosario-buscan-los-responsables-n6353739",
+          "hora": "2026-12-08T16:34:36-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "El incómodo desplante de Isack Hadjar en la foto de fin de año de Red Bull que sorprendió a la Fórmula 1: “Fui una molestia para todos”",
-          "link": "https://www.infobae.com/deportes/2026/12/08/el-incomodo-desplante-de-isack-hadjar-en-la-foto-de-fin-de-ano-de-red-bull-que-sorprendio-a-la-formula-1-fui-una-molestia-para-todos/",
-          "hora": "2026-12-08T15:19:27-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "River, de la final del Apertura a la del Clausura: una vorágine que se llevó puesta a técnicos y jugadores",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/river-de-la-final-del-apertura-a-la-del-clausura-una-voragine-que-se-llevo-puesta-a-tecnicos-y-nid08122026/",
-          "hora": "2026-12-08T09:51:06-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Nacida por subrogación: “Fui diseñada por contrato”",
-          "link": "https://www.pagina12.com.ar/2026/12/07/nacida-por-subrogacion-fui-disenada-por-contrato/",
-          "hora": "2026-12-08T00:01:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "ataques-de-abejas-y-deshidratacion-extrema-el-dramatico-rela",
-      "titulo": "Ataques de abejas y deshidratación extrema: el dramático relato de uno de los seis pescadores rescatados en Córdoba",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-08T05:08:13-03:00",
-      "calor": 48,
-      "medios": [
-        "Infobae",
-        "La Nación",
-        "Clarín"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Ataques de abejas y deshidratación extrema: el dramático relato de uno de los seis pescadores rescatados en Córdoba",
-          "link": "https://www.infobae.com/sociedad/2026/12/08/ataques-de-abejas-y-deshidratacion-extrema-el-dramatico-relato-de-uno-de-los-seis-pescadores-rescatados-en-cordoba/",
-          "hora": "2026-12-08T18:29:37-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El crudo relato de uno de los pescadores rescatados en Córdoba: “Tomaba mi propia transpiración”",
-          "link": "https://www.lanacion.com.ar/sociedad/el-crudo-relato-de-uno-de-los-pescadores-rescatados-en-cordoba-tomaba-mi-propia-transpiracion-nid08122026/",
-          "hora": "2026-12-08T16:13:56-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Hallaron a los cinco amigos que habían salido a pescar en Córdoba el sábado y no habían regresado",
-          "link": "https://www.lanacion.com.ar/sociedad/seis-amigos-salieron-a-pescar-en-cordoba-y-no-volvieron-no-se-sabe-nada-de-ellos-desde-el-sabado-nid08122026/",
-          "hora": "2026-12-08T15:04:59-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Hallaron con vida a los seis pescadores que estuvieron casi tres días perdidos en las sierras de Córdoba",
-          "link": "https://www.infobae.com/sociedad/2026/12/08/hallaron-con-vida-a-los-seis-pescadores-que-estuvieron-casi-tres-dias-perdidos-en-las-sierras-de-cordoba/",
-          "hora": "2026-12-08T10:56:20-03:00"
+          "titulo": "Atacaron con una molotov la sede del Partido Justicialista en Rosario",
+          "link": "https://www.infobae.com/politica/2026/12/08/atacaron-con-una-molotov-la-sede-del-partido-justicialista-en-rosario/",
+          "hora": "2026-12-08T13:53:20-03:00"
         },
         {
           "medio": "Clarín",
-          "titulo": "Los seis pescadores rescatados en Córdoba: cómo sobrevivieron a una crecida, un ataque de abejas y la falta de agua",
-          "link": "https://www.clarin.com/sociedad/tomaba-propia-transpiracion-estremecedor-relato-pescadores-rescatados-cordoba_0_rHN6akB5Kj.html",
-          "hora": "2026-12-08T10:18:38-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Tragedia en Córdoba: un hombre murió tras ser atacado por un enjambre de abejas mientras desmalezaba una banquina",
-          "link": "https://www.lanacion.com.ar/sociedad/tragedia-en-cordoba-un-hombre-murio-tras-ser-atacado-por-un-enjambre-de-abejas-mientras-desmalezaba-nid08122026/",
-          "hora": "2026-12-08T08:45:14-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Buscan a seis hombres que fueron a pescar y desaparecieron en un río de Córdoba",
-          "link": "https://www.infobae.com/sociedad/2026/12/08/buscan-a-seis-hombres-que-fueron-a-pescar-y-desaparecieron-en-un-rio-de-cordoba/",
-          "hora": "2026-12-08T05:08:13-03:00"
+          "titulo": "Ataque en Rosario: incendiaron el frente de la sede del Partido Justicialista y denuncian \"un acto de violencia política\"",
+          "link": "https://www.clarin.com/politica/rosario-prendieron-fuego-molotov-entrada-sede-pj_0_O9Tamf1xuc.html",
+          "hora": "2026-12-08T11:54:52-03:00"
         }
       ],
       "oficiales": [],
@@ -1958,6 +1931,61 @@
           "titulo": "Reapareció el elefante marino que nació en Mar del Plata ante cientos de turistas que disfrutaban del fin de semana largo",
           "link": "https://www.infobae.com/sociedad/2026/12/08/reaparecio-el-elefante-marino-que-nacio-en-mar-del-plata-ante-cientos-de-turistas-que-disfrutaban-del-fin-de-semana-largo/",
           "hora": "2026-12-08T08:03:07-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "alineaciones-de-universitario-vs-alianza-lima-hoy-titulares",
+      "titulo": "Alineaciones de Universitario vs Alianza Lima HOY: titulares confirmados para el partido por final ida de Liga 1 2026",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-08T18:34:31-03:00",
+      "calor": 47,
+      "medios": [
+        "Infobae"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Universitario vs Alianza Lima EN VIVO HOY: minuto a minuto del partido en el Monumental por final ida de Liga 1 2026",
+          "link": "https://www.infobae.com/peru/deportes/2026/12/08/universitario-vs-alianza-lima-en-vivo-hoy-minuto-a-minuto-partido-estadio-monumental-final-ida-liga-1-2026-goles-resumen-resultado/",
+          "hora": "2026-12-08T19:31:29-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Resultados del Mundial de Clubes de vóley 2026 HOY: así va Alianza Lima en la fase de grupos",
+          "link": "https://www.infobae.com/peru/deportes/2026/12/08/resultados-del-mundial-de-clubes-de-voley-2026-hoy-asi-va-alianza-lima-en-la-fase-de-grupos/",
+          "hora": "2026-12-08T19:28:32-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Alianza Lima vs Osasco EN VIVO HOY: punto a punto del debut ‘blanquiazul’ en el Mundial de Clubes de Vóley 2026",
+          "link": "https://www.infobae.com/peru/deportes/2026/12/08/alianza-lima-vs-osasco-en-vivo-hoy-punto-a-punto-partido-fecha-1-grupo-a-mundial-de-clubes-de-voley-2026-resumen-resultado/",
+          "hora": "2026-12-08T19:25:38-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Millonarios vs. Deportivo Cali - EN VIVO Cuadrangulares Liga BetPlay: siga aquí el minuto a minuto en El Campín",
+          "link": "https://www.infobae.com/colombia/deportes/2026/12/08/millonarios-vs-deportivo-cali-en-vivo-cuadrangulares-liga-betplay-siga-aqui-el-minuto-a-minuto-en-el-campin/",
+          "hora": "2026-12-08T19:15:06-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "América vs. Bucaramanga EN VIVO: el partido que puede definir al primer finalista de los cuadrangulares de la Liga BetPlay, con Millonarios en la pelea",
+          "link": "https://www.infobae.com/colombia/deportes/2026/12/08/america-vs-bucaramanga-en-vivo-cuadrangulares-liga-betplay-siga-aqui-el-minuto-a-minuto-del-partido-en-el-pascual-guerrero/",
+          "hora": "2026-12-08T19:11:26-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Alineaciones de Universitario vs Alianza Lima HOY: titulares confirmados para el partido por final ida de Liga 1 2026",
+          "link": "https://www.infobae.com/peru/deportes/2026/12/07/alineaciones-universitario-vs-alianza-lima-equipos-titulares-partido-estadio-monumental-final-ida-liga-1-2026/",
+          "hora": "2026-12-08T18:34:31-03:00"
         }
       ],
       "oficiales": [],
@@ -2165,153 +2193,6 @@
       "angulos": []
     },
     {
-      "id": "agenda-de-tv-y-streaming-del-martes-barcelona-manchester-cit-2",
-      "titulo": "Agenda de TV y streaming del martes: Barcelona - Manchester City, Aston Villa - PSG y United - Lepizig, por la Champions",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-07T17:59:08-03:00",
-      "calor": 46,
-      "medios": [
-        "La Nación",
-        "Página/12",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Manchester United empató con Leipzig 1 a 1 por la fecha 6 de la Champions League",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/08/manchester-united-vs-leipzig-en-vivo-por-la-fecha-6-de-la-champions-league-hora-donde-ver-y-formaciones/",
-          "hora": "2026-12-08T19:07:46-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Aston Villa empató con PSG 1 a 1 por la fecha 6 de la Champions League",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/08/aston-villa-vs-psg-en-vivo-por-la-fecha-6-de-la-champions-league-hora-donde-ver-y-formaciones/",
-          "hora": "2026-12-08T19:07:44-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "“El Estado debe privilegiar la educación pública”: la CGT criticó las becas del gobierno porteño a universidades privadas",
-          "link": "https://www.pagina12.com.ar/2026/12/08/el-estado-debe-privilegiar-la-educacion-publica-la-cgt-critico-las-becas-del-gobierno-porteno-a-universidades-privadas/",
-          "hora": "2026-12-08T12:38:02-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "De una escuela rural de Misiones y un taller de Villa Soldati: dos argentinos competirán por el “Nobel de la Educación”",
-          "link": "https://www.lanacion.com.ar/sociedad/de-una-escuela-rural-de-misiones-y-un-taller-de-villa-soldati-dos-argentinos-competiran-por-el-nobel-nid08122026/",
-          "hora": "2026-12-08T09:00:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Agenda de TV y streaming del martes: Barcelona - Manchester City, Aston Villa - PSG y United - Lepizig, por la Champions",
-          "link": "https://www.lanacion.com.ar/deportes/agenda-de-tv-y-streaming-del-martes-barcelona-manchester-city-aston-villa-psg-y-united-lepizig-por-nid07122026/",
-          "hora": "2026-12-07T20:00:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "un-negocio-nuevo-para-vaca-muerta-vista-se-asocia-a-una-firm",
-      "titulo": "¿Un negocio nuevo para Vaca Muerta?: Vista se asocia a una firma de Estados Unidos para evaluar proyectos de metanol",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-08T12:47:19-03:00",
-      "calor": 46,
-      "medios": [
-        "Clarín",
-        "Infobae",
-        "La Nación"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Costa Rica realiza el mayor decomiso de drogas en una sola operación: incautó 14.5 toneladas con apoyo de Estados Unidos y Colombia",
-          "link": "https://www.infobae.com/costa-rica/2026/12/08/costa-rica-realiza-el-mayor-decomiso-de-drogas-en-una-sola-operacion-incauto-145-toneladas-con-apoyo-de-estados-unidos-y-colombia/",
-          "hora": "2026-12-08T18:56:45-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Confirmado: el Uscis anunció que rechazará este formulario después del 20 de diciembre de 2026 en Estados Unidos",
-          "link": "https://www.lanacion.com.ar/estados-unidos/visas-y-tramites/confirmado-el-uscis-anuncio-que-rechazara-este-formulario-despues-del-20-de-diciembre-de-2026-en-nid08122026/",
-          "hora": "2026-12-08T18:45:00-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Estados Unidos confirmó un ciberataque contra el sistema con el que paga a sus diplomáticos en el extranjero",
-          "link": "https://www.infobae.com/estados-unidos/2026/12/08/estados-unidos-confirmo-un-ciberataque-contra-el-sistema-con-el-que-paga-a-sus-diplomaticos-en-el-extranjero/",
-          "hora": "2026-12-08T18:40:31-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Bessent advirtió a Irán con una respuesta “devastadora” si ataca a fuerzas de Estados Unidos o a sus aliados",
-          "link": "https://www.infobae.com/america/mundo/2026/12/08/bessent-advirtio-a-iran-con-una-respuesta-devastadora-si-ataca-a-fuerzas-de-estados-unidos-o-a-sus-aliados/",
-          "hora": "2026-12-08T18:21:40-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "¿Un negocio nuevo para Vaca Muerta?: Vista se asocia a una firma de Estados Unidos para evaluar proyectos de metanol",
-          "link": "https://www.clarin.com/energia-y-mineria/negocio-nuevo-vaca-muerta-vista-asocia-firma-estados-unidos-evaluar-proyectos-metanol_0_u7H2q2UTEB.html",
-          "hora": "2026-12-08T12:47:19-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "la-justicia-intervino-el-sindicato-de-trabajadores-rurales-y",
-      "titulo": "La Justicia intervino el sindicato de trabajadores rurales y apartó a Voytenco en medio de graves denuncias",
-      "categoria": "trabajo",
-      "prioritaria": true,
-      "desde": "2026-12-07T18:48:57-03:00",
-      "calor": 45,
-      "medios": [
-        "Infobae",
-        "La Nación",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "El secretario general de la OEA rechaza acusaciones de mal manejo de recursos",
-          "link": "https://www.infobae.com/america/agencias/2026/12/08/el-secretario-general-de-la-oea-rechaza-acusaciones-de-mal-manejo-de-recursos/",
-          "hora": "2026-12-08T18:16:46-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "La Justicia intervino el gremio de los trabajadores rurales e investiga a su jefe por administración fraudulenta",
-          "link": "https://www.lanacion.com.ar/politica/la-justicia-intervino-el-gremio-de-los-trabajadores-rurales-e-investiga-a-su-jefe-por-administracion-nid08122026/",
-          "hora": "2026-12-08T10:35:02-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "La justicia desplazó al secretario general de UATRE en medio de una investigación",
-          "link": "https://www.ambito.com/politica/la-justicia-desplazo-al-secretario-general-uatre-medio-una-investigacion-n6353491",
-          "hora": "2026-12-07T20:58:00-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "La Justicia intervino el sindicato de trabajadores rurales y apartó a Voytenco en medio de graves denuncias",
-          "link": "https://www.infobae.com/politica/2026/12/07/la-justicia-intervino-el-sindicato-de-trabajadores-rurales-y-aparto-a-voytenco-en-medio-de-graves-acusaciones/",
-          "hora": "2026-12-07T20:36:37-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "zohran-mamdani-alcalde-de-nueva-york-es-hora-de-cobrar-impue",
       "titulo": "Zohran Mamdani, alcalde de Nueva York: “Es hora de cobrar impuestos a los ricos y reducir los costos de los trabajadores”",
       "categoria": "trabajo",
@@ -2357,51 +2238,6 @@
       "angulos": []
     },
     {
-      "id": "el-principal-diario-de-chile-cuestiono-la-estrategia-de-mile",
-      "titulo": "El principal diario de Chile cuestionó la estrategia de Milei y pidió que la disputa no contamine la relación bilateral",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-07T20:59:31-03:00",
-      "calor": 45,
-      "medios": [
-        "Infobae",
-        "La Nación",
-        "Clarín"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Clarín",
-          "titulo": "A la par que avanza el acuerdo electoral con LLA, en el gobierno porteño reconocen los efectos de la crisis económica",
-          "link": "https://www.clarin.com/politica/par-avanza-acuerdo-electoral-lla-gobierno-porteno-reconocen-efectos-crisis-economica_0_SaABqTGpqU.html",
-          "hora": "2026-12-08T18:12:07-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El principal diario de Chile cuestionó la estrategia de Milei y pidió que la disputa no contamine la relación bilateral",
-          "link": "https://www.lanacion.com.ar/el-mundo/el-principal-diario-de-chile-cuestiono-la-estrategia-de-milei-y-pidio-que-la-disputa-no-contamine-la-nid08122026/",
-          "hora": "2026-12-08T17:32:07-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "La odisea de cruzar a Chile: buscan privatizar el principal paso terrestre y mudar trámites a 100 kilómetros de la frontera",
-          "link": "https://www.lanacion.com.ar/sociedad/la-odisea-de-cruzar-a-chile-buscan-privatizar-el-principal-paso-terrestre-y-mudar-tramites-a-100-nid08122026/",
-          "hora": "2026-12-08T16:00:02-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Argentina y México acordaron autorizar una importación excepcional de autos sin arancel, pero el acuerdo bilateral no avanza",
-          "link": "https://www.infobae.com/economia/2026/12/07/mexico-accedio-a-autorizar-una-importacion-excepcional-de-autos-sin-arancel-pero-el-acuerdo-bilateral-no-avanza/",
-          "hora": "2026-12-07T20:59:31-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "panama-fortalece-la-lucha-contra-la-tala-ilegal-y-suma-76-re",
       "titulo": "Panamá fortalece la lucha contra la tala ilegal y suma 76 retenciones y decomisos de madera desde el 2024",
       "categoria": "economia",
@@ -2439,6 +2275,51 @@
           "medio": "Página/12",
           "titulo": "Cae la recaudación provincial",
           "link": "https://www.pagina12.com.ar/2026/12/07/cae-la-recaudacion-provincial/",
+          "hora": "2026-12-08T00:01:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "river-de-la-final-del-apertura-a-la-del-clausura-una-voragin",
+      "titulo": "Se lanzó la disputa en el Gobierno por las listas electorales: la puja entre Karina Milei y Santiago Caputo",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-08T00:01:00-03:00",
+      "calor": 45,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Tras el desplante de Karina Milei, el Presidente invitó a la agrupación militante que responde a Santiago Caputo al acto en el BCRA",
+          "link": "https://www.lanacion.com.ar/politica/tras-el-desplante-de-karina-milei-el-presidente-invito-a-la-agrupacion-militante-que-responde-a-nid08122026/",
+          "hora": "2026-12-08T18:49:05-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El incómodo desplante de Isack Hadjar en la foto de fin de año de Red Bull que sorprendió a la Fórmula 1: “Fui una molestia para todos”",
+          "link": "https://www.infobae.com/deportes/2026/12/08/el-incomodo-desplante-de-isack-hadjar-en-la-foto-de-fin-de-ano-de-red-bull-que-sorprendio-a-la-formula-1-fui-una-molestia-para-todos/",
+          "hora": "2026-12-08T15:19:27-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Se lanzó la disputa en el Gobierno por las listas electorales: la puja entre Karina Milei y Santiago Caputo",
+          "link": "https://www.infobae.com/politica/2026/12/08/se-lanzo-la-disputa-en-el-gobierno-por-las-listas-electorales-la-puja-entre-karina-milei-y-santiago-caputo/",
+          "hora": "2026-12-08T02:29:49-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Nacida por subrogación: “Fui diseñada por contrato”",
+          "link": "https://www.pagina12.com.ar/2026/12/07/nacida-por-subrogacion-fui-disenada-por-contrato/",
           "hora": "2026-12-08T00:01:00-03:00"
         }
       ],
@@ -2492,6 +2373,141 @@
       "angulos": []
     },
     {
+      "id": "ataques-de-abejas-y-deshidratacion-extrema-el-dramatico-rela",
+      "titulo": "Ataques de abejas y deshidratación extrema: el dramático relato de uno de los seis pescadores rescatados en Córdoba",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-08T05:08:13-03:00",
+      "calor": 45,
+      "medios": [
+        "Clarín",
+        "Infobae",
+        "La Nación"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Ataques de abejas y deshidratación extrema: el dramático relato de uno de los seis pescadores rescatados en Córdoba",
+          "link": "https://www.infobae.com/sociedad/2026/12/08/ataques-de-abejas-y-deshidratacion-extrema-el-dramatico-relato-de-uno-de-los-seis-pescadores-rescatados-en-cordoba/",
+          "hora": "2026-12-08T18:29:37-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El crudo relato de uno de los pescadores rescatados en Córdoba: “Tomaba mi propia transpiración”",
+          "link": "https://www.lanacion.com.ar/sociedad/el-crudo-relato-de-uno-de-los-pescadores-rescatados-en-cordoba-tomaba-mi-propia-transpiracion-nid08122026/",
+          "hora": "2026-12-08T16:13:56-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Hallaron con vida a los seis pescadores que estuvieron casi tres días perdidos en las sierras de Córdoba",
+          "link": "https://www.infobae.com/sociedad/2026/12/08/hallaron-con-vida-a-los-seis-pescadores-que-estuvieron-casi-tres-dias-perdidos-en-las-sierras-de-cordoba/",
+          "hora": "2026-12-08T10:56:20-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Los seis pescadores rescatados en Córdoba: cómo sobrevivieron a una crecida, un ataque de abejas y la falta de agua",
+          "link": "https://www.clarin.com/sociedad/tomaba-propia-transpiracion-estremecedor-relato-pescadores-rescatados-cordoba_0_rHN6akB5Kj.html",
+          "hora": "2026-12-08T10:18:38-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "de-paul-mccartney-a-elton-john-las-historias-detras-de-5-can",
+      "titulo": "De Paul McCartney a Elton John: las historias detrás de 5 canciones de rock que se convirtieron en clásicos navideños",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-08T06:00:01-03:00",
+      "calor": 45,
+      "medios": [
+        "Infobae",
+        "Ámbito",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "La historia detrás del “imbécil” que llevó impreso en la camiseta el argentino Nicolás Laprovittola",
+          "link": "https://www.infobae.com/deportes/2026/12/08/la-historia-detras-del-imbecil-que-llevo-impreso-en-la-camiseta-el-argentino-nicolas-laprovittola/",
+          "hora": "2026-12-08T19:31:09-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "La fuerte frase de Moria Casán sobre el casamiento de Tini Stoessel y Rodrigo De Paul",
+          "link": "https://tn.com.ar/show/famosos/2026/12/08/la-fuerte-frase-de-moria-casan-sobre-el-casamiento-de-tini-stoessel-y-rodrigo-de-paul/",
+          "hora": "2026-12-08T13:40:02-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Paul McCartney reveló como es su relación con la muerte y aseguró que \"no le ve sentido a preocuparse\"",
+          "link": "https://www.ambito.com/espectaculos/paul-mccartney-revelo-como-es-su-relacion-la-muerte-y-aseguro-que-no-le-ve-sentido-preocuparse-n6353572",
+          "hora": "2026-12-08T11:30:16-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "De Paul McCartney a Elton John: las historias detrás de 5 canciones de rock que se convirtieron en clásicos navideños",
+          "link": "https://www.infobae.com/entretenimiento/2026/12/08/de-paul-mccartney-a-elton-john-las-historias-detras-de-5-canciones-de-rock-que-se-convirtieron-en-clasicos-navidenos/",
+          "hora": "2026-12-08T06:00:01-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "un-negocio-nuevo-para-vaca-muerta-vista-se-asocia-a-una-firm",
+      "titulo": "¿Un negocio nuevo para Vaca Muerta?: Vista se asocia a una firma de Estados Unidos para evaluar proyectos de metanol",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-08T12:47:19-03:00",
+      "calor": 45,
+      "medios": [
+        "Clarín",
+        "Infobae",
+        "La Nación"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Costa Rica realiza el mayor decomiso de drogas en una sola operación: incautó 14.5 toneladas con apoyo de Estados Unidos y Colombia",
+          "link": "https://www.infobae.com/costa-rica/2026/12/08/costa-rica-realiza-el-mayor-decomiso-de-drogas-en-una-sola-operacion-incauto-145-toneladas-con-apoyo-de-estados-unidos-y-colombia/",
+          "hora": "2026-12-08T18:56:45-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Confirmado: el Uscis anunció que rechazará este formulario después del 20 de diciembre de 2026 en Estados Unidos",
+          "link": "https://www.lanacion.com.ar/estados-unidos/visas-y-tramites/confirmado-el-uscis-anuncio-que-rechazara-este-formulario-despues-del-20-de-diciembre-de-2026-en-nid08122026/",
+          "hora": "2026-12-08T18:45:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Estados Unidos confirmó un ciberataque contra el sistema con el que paga a sus diplomáticos en el extranjero",
+          "link": "https://www.infobae.com/estados-unidos/2026/12/08/estados-unidos-confirmo-un-ciberataque-contra-el-sistema-con-el-que-paga-a-sus-diplomaticos-en-el-extranjero/",
+          "hora": "2026-12-08T18:40:31-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "¿Un negocio nuevo para Vaca Muerta?: Vista se asocia a una firma de Estados Unidos para evaluar proyectos de metanol",
+          "link": "https://www.clarin.com/energia-y-mineria/negocio-nuevo-vaca-muerta-vista-asocia-firma-estados-unidos-evaluar-proyectos-metanol_0_u7H2q2UTEB.html",
+          "hora": "2026-12-08T12:47:19-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "suba-de-salarios-por-decreto-milei-critico-la-propuesta-del",
       "titulo": "¿Suba de salarios por decreto? Milei criticó la propuesta del funcionario de confianza de Kicillof",
       "categoria": "trabajo",
@@ -2530,51 +2546,6 @@
           "titulo": "¿Suba de salarios por decreto? Milei criticó la propuesta del funcionario de confianza de Kicillof",
           "link": "https://www.infobae.com/politica/2026/12/08/suba-de-salarios-por-decreto-milei-critico-la-propuesta-del-funcionario-de-confianza-de-kicillof/",
           "hora": "2026-12-08T13:18:19-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "cuanto-ejercicio-se-recomienda-para-cuidar-la-salud-mental-s",
-      "titulo": "Cuánto ejercicio se recomienda para cuidar la salud mental, según Daniel López Rosetti",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-08T13:42:08-03:00",
-      "calor": 45,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "¿Qué sucede con Daniel Ortega? Dos episodios reavivan los rumores sobre su salud",
-          "link": "https://www.infobae.com/nicaragua/2026/12/08/que-sucede-con-daniel-ortega-dos-episodios-reavivan-los-rumores-sobre-su-salud/",
-          "hora": "2026-12-08T18:49:19-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Cuánto ejercicio se recomienda para cuidar la salud mental, según Daniel López Rosetti",
-          "link": "https://www.lanacion.com.ar/sociedad/cuanto-ejercicio-se-recomienda-para-cuidar-la-salud-mental-segun-daniel-lopez-rosetti-nid08122026/",
-          "hora": "2026-12-08T17:54:00-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "La ciencia identificó 4 formas de pensar: qué distingue a quienes se preocupan por el dinero, el trabajo, la salud o el prójimo",
-          "link": "https://tn.com.ar/sociedad/2026/12/08/la-ciencia-identifico-4-formas-de-pensar-que-distingue-a-quienes-se-preocupan-por-el-dinero-el-trabajo-la-salud-o-el-projimo/",
-          "hora": "2026-12-08T16:48:48-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Daniel López Rosetti, médico, y su reflexión sobre el impacto de las emociones en nuestra forma de pensar: “Somos seres emocionales que razonan”",
-          "link": "https://www.lanacion.com.ar/sociedad/daniel-lopez-rosetti-medico-y-su-reflexion-sobre-el-impacto-de-las-emociones-en-nuestra-forma-de-nid07122026/",
-          "hora": "2026-12-08T13:42:08-03:00"
         }
       ],
       "oficiales": [],
@@ -2638,6 +2609,49 @@
           "titulo": "Lilia Lemoine dijo que se usó la inteligencia artificial para el último libro de Milei y la editorial salió a hacer una aclaración",
           "link": "https://www.lanacion.com.ar/politica/lilia-lemoine-dijo-que-se-uso-la-inteligencia-artificial-para-el-ultimo-libro-de-milei-y-la-nid08122026/",
           "hora": "2026-12-08T16:24:39-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "boca-vs-talleres-por-la-final-de-reserva-horario-y-donde-ver",
+      "titulo": "Boca vs. Talleres, por la final de Reserva: horario y dónde ver por TV o streaming",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-08T12:12:28-03:00",
+      "calor": 44,
+      "medios": [
+        "La Nación"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Por dónde pasan los partidos de las Leonas y qué canal los transmite en vivo",
+          "link": "https://www.lanacion.com.ar/deportes/hockey/por-donde-pasan-los-partidos-de-las-leonas-y-que-canal-los-transmite-en-vivo-nid08122026/",
+          "hora": "2026-12-08T13:14:14-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Por dónde pasan la final de Reserva entre Boca y Talleres y qué canal lo transmite en vivo",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/por-donde-pasan-la-final-de-reserva-entre-boca-y-talleres-y-que-canal-lo-transmite-en-vivo-nid08122026/",
+          "hora": "2026-12-08T13:05:28-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Boca vs. Talleres, por la final de Reserva: horario y dónde ver por TV o streaming",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/boca-vs-talleres-por-la-final-de-reserva-horario-y-donde-ver-por-tv-o-streaming-nid08122026/",
+          "hora": "2026-12-08T12:32:09-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Barcelona vs. Manchester City: dónde ver y qué canal lo transmite en vivo",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/barcelona-vs-manchester-city-donde-ver-y-que-canal-lo-transmite-en-vivo-nid08122026/",
+          "hora": "2026-12-08T12:12:28-03:00"
         }
       ],
       "oficiales": [],
@@ -2787,62 +2801,6 @@
       "angulos": []
     },
     {
-      "id": "euro-hoy-en-guatemala-cotizacion-de-cierre-del-8-de-diciembr",
-      "titulo": "Euro hoy en Guatemala: cotización de cierre del 8 de diciembre",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-08T07:45:14-03:00",
-      "calor": 43,
-      "medios": [
-        "Clarín",
-        "Infobae"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Euro hoy en Guatemala: cotización de cierre del 8 de diciembre",
-          "link": "https://www.infobae.com/noticias/2026/12/08/euro-hoy-en-guatemala-cotizacion-de-cierre-del-8-de-diciembre/",
-          "hora": "2026-12-08T18:17:12-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Precio del euro hoy en Canadá: cotización de cierre del 8 de diciembre",
-          "link": "https://www.infobae.com/noticias/2026/12/08/precio-del-euro-hoy-en-canada-cotizacion-de-cierre-del-8-de-diciembre/",
-          "hora": "2026-12-08T18:16:55-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Dólar hoy en Guatemala: cotización de cierre del 8 de diciembre",
-          "link": "https://www.infobae.com/noticias/2026/12/08/dolar-hoy-en-guatemala-cotizacion-de-cierre-del-8-de-diciembre/",
-          "hora": "2026-12-08T18:16:39-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Dólar hoy en Canadá: cotización de cierre del 8 de diciembre",
-          "link": "https://www.infobae.com/noticias/2026/12/08/dolar-hoy-en-canada-cotizacion-de-cierre-del-8-de-diciembre/",
-          "hora": "2026-12-08T18:16:21-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Euro hoy en Venezuela: precio y cotización de la divisa este martes 8 de diciembre de 2026",
-          "link": "https://www.clarin.com/economia/euro-hoy-en-venezuela-precio-y-cotizacion-de-la-divisa-este-martes-8-de-diciembre-de-2026_0_GbhLnI4DNf.html",
-          "hora": "2026-12-08T07:45:15-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Euro hoy en Uruguay: precio y cotización de la divisa este martes 8 de diciembre de 2026",
-          "link": "https://www.clarin.com/economia/euro-hoy-en-uruguay-precio-y-cotizacion-de-la-divisa-este-martes-8-de-diciembre-de-2026_0_zpZJ0VWXVj.html",
-          "hora": "2026-12-08T07:45:14-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "paritaria-cuanto-gana-el-personal-de-las-fuerzas-armadas-arg",
       "titulo": "Paritaria: cuánto gana el personal de las Fuerzas Armadas Argentinas en diciembre de 2026 con el aumento y el aguinaldo",
       "categoria": "trabajo",
@@ -2944,88 +2902,6 @@
       "angulos": []
     },
     {
-      "id": "sindarov-celebra-su-21-cumpleanos-con-victoria-y-esta-a-medi",
-      "titulo": "Sindarov celebra su 21 cumpleaños con victoria y está a medio punto de ser campeón mundial",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-08T09:26:00-03:00",
-      "calor": 43,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Sindarov celebra su 21 cumpleaños con victoria y está a medio punto de ser campeón mundial",
-          "link": "https://www.infobae.com/espana/agencias/2026/12/08/sindarov-celebra-su-21-cumpleanos-con-victoria-y-esta-a-medio-punto-de-ser-campeon-mundial/",
-          "hora": "2026-12-08T18:31:02-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Javokhir Sindarov quedó a un paso de la corona: ganó la duodécima partida ante el campeón Dommaraju Gukesh",
-          "link": "https://www.lanacion.com.ar/deportes/ajedrez/javokhir-sindarov-quedo-a-un-paso-de-la-corona-gano-la-duodecima-partida-ante-el-campeon-dommaraju-nid08122026/",
-          "hora": "2026-12-08T16:21:25-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Argentina cayó ocho puntos en el índice mundial de libertades cívicas y se aleja de sus niveles históricos",
-          "link": "https://www.ambito.com/politica/argentina-cayo-ocho-puntos-el-indice-mundial-libertades-civicas-y-se-aleja-sus-niveles-historicos-n6353555",
-          "hora": "2026-12-08T09:26:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "boca-vs-talleres-por-la-final-de-reserva-horario-y-donde-ver",
-      "titulo": "Boca vs. Talleres, por la final de Reserva: horario y dónde ver por TV o streaming",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-08T12:12:28-03:00",
-      "calor": 43,
-      "medios": [
-        "La Nación"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": true,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Por dónde pasan los partidos de las Leonas y qué canal los transmite en vivo",
-          "link": "https://www.lanacion.com.ar/deportes/hockey/por-donde-pasan-los-partidos-de-las-leonas-y-que-canal-los-transmite-en-vivo-nid08122026/",
-          "hora": "2026-12-08T13:14:14-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Por dónde pasan la final de Reserva entre Boca y Talleres y qué canal lo transmite en vivo",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/por-donde-pasan-la-final-de-reserva-entre-boca-y-talleres-y-que-canal-lo-transmite-en-vivo-nid08122026/",
-          "hora": "2026-12-08T13:05:28-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Boca vs. Talleres, por la final de Reserva: horario y dónde ver por TV o streaming",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/boca-vs-talleres-por-la-final-de-reserva-horario-y-donde-ver-por-tv-o-streaming-nid08122026/",
-          "hora": "2026-12-08T12:32:09-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Barcelona vs. Manchester City: dónde ver y qué canal lo transmite en vivo",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/barcelona-vs-manchester-city-donde-ver-y-que-canal-lo-transmite-en-vivo-nid08122026/",
-          "hora": "2026-12-08T12:12:28-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "chile-prohibe-banarse-en-mas-de-10-playas-por-la-presencia-d",
       "titulo": "Chile prohíbe bañarse en más de 10 playas por la presencia de carabelas portuguesas",
       "categoria": "social",
@@ -3061,6 +2937,51 @@
         }
       ],
       "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "legisladores-de-ee-uu-se-oponen-al-plan-que-refuerza-coopera",
+      "titulo": "Legisladores de EE.UU. se oponen al plan que refuerza cooperación con Israel, según medios",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-08T16:12:57-03:00",
+      "calor": 43,
+      "medios": [
+        "La Nación",
+        "Clarín",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Clarín",
+          "titulo": "Legisladores de EE.UU. se oponen al plan que refuerza cooperación con Israel, según medios",
+          "link": "https://www.clarin.com/estados-unidos/legisladores-de-ee-uu-se-oponen-al-plan-que-refuerza-cooperacion-con-israel-segun-medios_0_4T64TYdF95.html",
+          "hora": "2026-12-08T18:00:09-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "La aliada clave de Mamdani que acelera su camino a la presidencia de EE.UU. con un paso clave en Washington",
+          "link": "https://www.lanacion.com.ar/estados-unidos/washington/alexandria-ocas-aliada-clave-de-mamdani-que-acelera-su-camino-a-la-presidencia-de-eeuu-con-un-paso-nid08122026/",
+          "hora": "2026-12-08T16:25:36-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Alexandria Ocasio-Cortez anunció que competirá por el Senado en EE.UU. en 2028",
+          "link": "https://www.pagina12.com.ar/2026/12/08/alexandria-ocasio-cortez-anuncio-que-competira-por-el-senado-en-eeuu-en-2028/",
+          "hora": "2026-12-08T16:12:57-03:00"
+        }
+      ],
+      "oficiales": [
+        {
+          "fuente": "CEPA",
+          "titulo": "Consideraciones sobre el Acuerdo de Comercio e Inversión Recíprocos entre Argentina y EE.UU.",
+          "link": "https://centrocepa.com.ar/documentos/informes/904-consideraciones-sobre-el-acuerdo-de-comercio-e-inversion-reciprocos-entre-argentina-y-ee-uu"
+        }
+      ],
       "resumen": null,
       "angulos": []
     },
@@ -3104,38 +3025,24 @@
       "angulos": []
     },
     {
-      "id": "buscan-a-un-joven-de-23-anos-que-entro-a-nadar-en-un-sector",
-      "titulo": "Buscan a un joven de 23 años que entró a nadar en un sector no habilitado del río Limay y desapareció",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-08T04:04:59-03:00",
+      "id": "ferro-sera-sede-de-la-basketball-champions-league-americas-l",
+      "titulo": "Ferro será sede de la Basketball Champions League Américas: los rivales y todo lo que hay que saber",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-08T12:04:35-03:00",
       "calor": 42,
       "medios": [
-        "Infobae",
-        "La Nación",
-        "Clarín"
+        "Infobae"
       ],
-      "en_x": false,
-      "posicion_x": null,
+      "en_x": true,
+      "posicion_x": 19,
       "en_google": false,
       "notas": [
         {
-          "medio": "Clarín",
-          "titulo": "Buscan a un joven que entró a nadar en el río Limay y no salió: drones, buzos y 25 policías participan del operativo",
-          "link": "https://www.clarin.com/sociedad/buscan-joven-entro-nadar-rio-limay-salio-drones-buzos-25-policias-participan-operativo_0_2IMHqSHEVs.html",
-          "hora": "2026-12-08T15:36:28-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Era la “reina cripto”, desapareció con el dinero de miles de personas, y hoy es una de las 10 más buscadas por el FBI",
-          "link": "https://www.lanacion.com.ar/tecnologia/era-la-reina-cripto-desaparecio-con-el-dinero-de-miles-de-personas-y-hoy-es-una-de-las-10-mas-nid08122026/",
-          "hora": "2026-12-08T15:10:51-03:00"
-        },
-        {
           "medio": "Infobae",
-          "titulo": "Buscan a un joven de 23 años que entró a nadar en un sector no habilitado del río Limay y desapareció",
-          "link": "https://www.infobae.com/sociedad/2026/12/08/buscan-a-un-joven-de-23-anos-que-entro-a-nadar-en-un-sector-no-habilitado-del-rio-limay-y-desaparecio/",
-          "hora": "2026-12-08T04:04:59-03:00"
+          "titulo": "Ferro será sede de la Basketball Champions League Américas: los rivales y todo lo que hay que saber",
+          "link": "https://www.infobae.com/deportes/2026/12/08/ferro-sera-sede-de-la-basketball-champions-league-americas-los-rivales-y-todos-lo-que-hay-que-saber/",
+          "hora": "2026-12-08T12:04:35-03:00"
         }
       ],
       "oficiales": [],
@@ -3397,13 +3304,28 @@
   ],
   "google_trends": [
     {
+      "nombre": "alianza lima",
+      "trafico": "100+",
+      "link": "https://www.google.com/search?q=alianza%20lima"
+    },
+    {
+      "nombre": "williams racing",
+      "trafico": "200+",
+      "link": "https://www.google.com/search?q=williams%20racing"
+    },
+    {
+      "nombre": "yael falcón pérez",
+      "trafico": "500+",
+      "link": "https://www.google.com/search?q=yael%20falc%C3%B3n%20p%C3%A9rez"
+    },
+    {
       "nombre": "cherki",
       "trafico": "100+",
       "link": "https://www.google.com/search?q=cherki"
     },
     {
       "nombre": "boca vs talleres reserva",
-      "trafico": "500+",
+      "trafico": "1000+",
       "link": "https://www.google.com/search?q=boca%20vs%20talleres%20reserva"
     },
     {
@@ -3420,16 +3342,6 @@
       "nombre": "ricardo fort",
       "trafico": "200+",
       "link": "https://www.google.com/search?q=ricardo%20fort"
-    },
-    {
-      "nombre": "uca",
-      "trafico": "200+",
-      "link": "https://www.google.com/search?q=uca"
-    },
-    {
-      "nombre": "pep guardiola",
-      "trafico": "100+",
-      "link": "https://www.google.com/search?q=pep%20guardiola"
     }
   ],
   "estado_fuentes": [
@@ -3471,7 +3383,7 @@
     {
       "fuente": "Google Trends AR",
       "ok": true,
-      "items": 7
+      "items": 8
     },
     {
       "fuente": "INDEC (calendario)",
