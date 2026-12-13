@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T23:46:27-03:00",
+  "actualizado": "2026-12-13T00:15:21-03:00",
   "proxima_actualizacion": "2026-12-13T08:00:00-03:00",
   "ia_disponible": false,
   "agenda_hoy": [],
@@ -34,16 +34,16 @@
           "hora": "2026-12-12T21:13:58-03:00"
         },
         {
+          "medio": "Clarín",
+          "titulo": "River vs Central vio el debut del VAR semiautomático: dos golazos anulados por offside, las polémicas de la final",
+          "link": "https://www.clarin.com/deportes/river-vs-central-vio-debut-var-semiautomatico-golazos-anulados-offside-polemicas-final_0_sJ4z8JkZl6.html",
+          "hora": "2026-12-12T20:52:01-03:00"
+        },
+        {
           "medio": "TN",
           "titulo": "El VAR le anuló un gol a Rosario Central ante River y desató la polémica en la final del Torneo Clausura",
           "link": "https://tn.com.ar/deportes/futbol/2026/12/12/el-var-le-anulo-un-gol-a-rosario-central-ante-river-y-desato-la-polemica-en-la-final-del-torneo-clausura/",
           "hora": "2026-12-12T20:47:11-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El confuso punto que dejó dudas hasta en el Ojo de Halcón y desató una polémica en el Next Gen ATP Finals: “Lo revisé diez veces”",
-          "link": "https://www.infobae.com/deportes/2026/12/12/llamen-al-supervisor-el-polemico-punto-en-el-next-gen-atp-finals-de-tenis-que-da-vuelta-al-mundo/",
-          "hora": "2026-12-12T14:42:06-03:00"
         },
         {
           "medio": "Clarín",
@@ -153,19 +153,104 @@
       "angulos": []
     },
     {
-      "id": "un-grupo-de-argentinos-deportados-por-el-ice-llego-al-pais-l",
-      "titulo": "Un grupo de argentinos deportados por el ICE llegó al país luego de estar horas varado en Ecuador por problemas técnicos",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-12T00:01:00-03:00",
+      "id": "mundial-de-futbol-femenino-brasil-2027-argentina-quedo-en-el",
+      "titulo": "Correa y Di María: dos guerreros, una final, y los socios para el primer título del ciclo Scaloni en la selección",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-11T14:41:18-03:00",
+      "calor": 59,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "TN"
+      ],
+      "en_x": true,
+      "posicion_x": 11,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Marley mostró la particular técnica que usa para que su hija Milenka deje de llorar",
+          "link": "https://tn.com.ar/show/famosos/2026/12/12/marley-mostro-la-particular-tecnica-que-usa-para-que-su-hija-milenka-deje-de-llorar/",
+          "hora": "2026-12-12T20:12:17-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Las sorprendentes revelaciones de Enzo Fernández: el particular pedido de Haaland y qué respondió sobre la 10 de la selección argentina",
+          "link": "https://www.infobae.com/deportes/2026/12/12/las-sorprendentes-revelaciones-de-enzo-fernandez-el-particular-pedido-de-haaland-y-que-respondio-sobre-la-10-de-la-seleccion-argentina/",
+          "hora": "2026-12-12T10:43:21-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Correa y Di María: dos guerreros, una final, y los socios para el primer título del ciclo Scaloni en la selección",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/correa-y-di-maria-dos-guerreros-una-final-y-los-socios-para-el-primer-titulo-del-ciclo-scaloni-en-la-nid12122026/",
+          "hora": "2026-12-12T01:42:51-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "asi-quedo-la-tabla-historica-de-campeones-del-futbol-argenti",
+      "titulo": "Así quedó la tabla histórica de campeones del fútbol argentino, tras el título de River en el Torneo Clausura 2026",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-12T00:01:01-03:00",
       "calor": 59,
       "medios": [
         "Clarín",
         "Infobae",
         "La Nación",
-        "Página/12",
+        "TN"
+      ],
+      "en_x": true,
+      "posicion_x": 34,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Así quedó la tabla histórica de campeones del fútbol argentino, tras el título de River en el Torneo Clausura 2026",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/asi-quedo-la-tabla-historica-de-campeones-del-futbol-argentino-tras-el-titulo-de-river-en-el-torneo-nid12122026/",
+          "hora": "2026-12-12T23:15:25-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Así quedó la tabla de títulos del fútbol argentino tras la consagración de River Plate en el Torneo Clausura",
+          "link": "https://www.infobae.com/deportes/2026/12/13/asi-quedo-la-tabla-de-titulos-del-futbol-argentino-tras-la-consagracion-de-river-plate-en-el-torneo-clausura/",
+          "hora": "2026-12-12T23:11:08-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "River campeón del Torneo Clausura: cómo quedó el historial de títulos en el fútbol argentino y la distancia con Boca",
+          "link": "https://www.clarin.com/deportes/river-campeon-torneo-clausura-quedo-historial-titulos-futbol-argentino-distancia-boca_0_BBBoS6tm8w.html",
+          "hora": "2026-12-12T22:16:43-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "River le recortó distancias a Boca: así quedó la tabla histórica de títulos del fútbol argentino tras la final del Torneo Clausura",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/river-le-recorto-distancias-a-boca-asi-quedo-la-tabla-historica-de-titulos-del-futbol-argentino-tras-la-final-del-torneo-clausura/",
+          "hora": "2026-12-12T22:01:11-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "un-grupo-de-argentinos-deportados-por-el-ice-llego-al-pais-l",
+      "titulo": "Un grupo de argentinos deportados por el ICE llegó al país luego de estar horas varado en Ecuador por problemas técnicos",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-12T00:01:00-03:00",
+      "calor": 58,
+      "medios": [
+        "Clarín",
+        "Infobae",
+        "La Nación",
         "TN",
-        "Ámbito"
+        "Ámbito",
+        "Página/12"
       ],
       "en_x": false,
       "posicion_x": null,
@@ -206,12 +291,6 @@
           "titulo": "Un grupo de argentinos deportados por el ICE estuvo varado en Ecuador: qué pasó durante el vuelo",
           "link": "https://www.clarin.com/sociedad/grupo-argentinos-deportados-ice-quedo-varado-ecuador-paso-vuelo_0_rV9n6ZG56m.html",
           "hora": "2026-12-12T13:25:29-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Estados Unidos: doce argentinos deportados por el ICE llegarán al país este sábado",
-          "link": "https://www.pagina12.com.ar/2026/12/11/estados-unidos-doce-argentinos-deportados-por-el-ice-llegaran-al-pais-este-sabado/",
-          "hora": "2026-12-12T00:01:00-03:00"
         }
       ],
       "oficiales": [],
@@ -297,20 +376,26 @@
     },
     {
       "id": "river-plate-jugara-la-copa-libertadores-2027-se-definieron-l",
-      "titulo": "River Plate jugará la Copa Libertadores 2027: se definieron los 7 clubes argentinos clasificados al torneo internacional",
+      "titulo": "River campeón: todos los equipos argentinos clasificados a las copas Libertadores y Sudamericana 2027",
       "categoria": "deportes",
       "prioritaria": false,
       "desde": "2026-12-12T18:57:11-03:00",
       "calor": 57,
       "medios": [
-        "La Nación",
         "Infobae",
+        "La Nación",
         "Ámbito"
       ],
       "en_x": true,
       "posicion_x": 22,
       "en_google": false,
       "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "River campeón: todos los equipos argentinos clasificados a las copas Libertadores y Sudamericana 2027",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/river-campeon-todos-los-equipos-argentinos-clasificados-a-las-copas-libertadores-y-sudamericana-2027-nid12122026/",
+          "hora": "2026-12-12T23:54:16-03:00"
+        },
         {
           "medio": "Ámbito",
           "titulo": "Con River campeón, así quedaron los clasificados argentinos a la Copa Libertadores 2027",
@@ -322,12 +407,6 @@
           "titulo": "River Plate jugará la Copa Libertadores 2027: se definieron los 7 clubes argentinos clasificados al torneo internacional",
           "link": "https://www.infobae.com/deportes/2026/12/13/river-plate-jugara-la-copa-libertadores-2027-se-definieron-los-7-clubes-argentinos-clasificados-al-torneo-internacional/",
           "hora": "2026-12-12T21:56:29-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Así quedó conformada la final de la Copa Internacional 2026",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/asi-quedo-conformada-la-final-de-la-copa-internacional-2026-nid12122026/",
-          "hora": "2026-12-12T18:57:11-03:00"
         }
       ],
       "oficiales": [],
@@ -404,7 +483,7 @@
       "categoria": "deportes",
       "prioritaria": false,
       "desde": "2026-12-12T18:18:55-03:00",
-      "calor": 55,
+      "calor": 54,
       "medios": [
         "Clarín",
         "Infobae",
@@ -469,7 +548,7 @@
       "categoria": "politica",
       "prioritaria": true,
       "desde": "2026-12-12T00:01:00-03:00",
-      "calor": 54,
+      "calor": 52,
       "medios": [
         "La Nación",
         "Infobae",
@@ -483,7 +562,7 @@
       "notas": [
         {
           "medio": "Clarín",
-          "titulo": "Diputados y dirigentes latinoamericanos apoyan a Cristina Kirchner en su reclamo a la ONU: por qué no firmaron Kicillof, ni Massa",
+          "titulo": "Diputados y dirigentes latinoamericanos apoyan con una carta el reclamo de Cristina Kirchner a la ONU: por qué no firmaron Kicillof, ni Massa",
           "link": "https://www.clarin.com/politica/diputados-dirigentes-latinoamericanos-apoyan-cristina-kirchner-reclamo-onu-firmaron-kicillof-massa_0_a1alpnyZau.html",
           "hora": "2026-12-12T18:37:44-03:00"
         },
@@ -516,12 +595,6 @@
           "titulo": "La Argentina se encareció en dólares en septiembre y consolidó las comunicaciones más caras de América Latina",
           "link": "https://www.lanacion.com.ar/economia/la-argentina-se-encarecio-en-dolares-en-septiembre-y-consolido-las-comunicaciones-mas-caras-de-nid12122026/",
           "hora": "2026-12-12T12:07:50-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "El reclamo por la tobillera y las visitas de Cristina Kirchner vuelven a Casación",
-          "link": "https://www.pagina12.com.ar/2026/12/11/el-reclamo-por-la-tobillera-y-las-visitas-de-cristina-kirchner-vuelven-a-casacion/",
-          "hora": "2026-12-12T00:01:00-03:00"
         }
       ],
       "oficiales": [],
@@ -529,155 +602,112 @@
       "angulos": []
     },
     {
-      "id": "mundial-de-futbol-femenino-brasil-2027-argentina-quedo-en-el",
-      "titulo": "Correa y Di María: dos guerreros, una final, y los socios para el primer título del ciclo Scaloni en la selección",
+      "id": "liverpool-empato-con-leeds-0-a-0-por-la-fecha-15-de-la-premi",
+      "titulo": "Brighton vs Everton en vivo por la fecha 15 de la Premier League: hora, dónde ver y formaciones",
       "categoria": "deportes",
       "prioritaria": false,
-      "desde": "2026-12-11T14:41:18-03:00",
-      "calor": 53,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "Página/12"
-      ],
-      "en_x": true,
-      "posicion_x": 11,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Las sorprendentes revelaciones de Enzo Fernández: el particular pedido de Haaland y qué respondió sobre la 10 de la selección argentina",
-          "link": "https://www.infobae.com/deportes/2026/12/12/las-sorprendentes-revelaciones-de-enzo-fernandez-el-particular-pedido-de-haaland-y-que-respondio-sobre-la-10-de-la-seleccion-argentina/",
-          "hora": "2026-12-12T10:43:21-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Correa y Di María: dos guerreros, una final, y los socios para el primer título del ciclo Scaloni en la selección",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/correa-y-di-maria-dos-guerreros-una-final-y-los-socios-para-el-primer-titulo-del-ciclo-scaloni-en-la-nid12122026/",
-          "hora": "2026-12-12T01:42:51-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "La Selección Argentina ya tiene grupo para el Mundial femenino de Brasil 2027",
-          "link": "https://www.pagina12.com.ar/2026/12/11/la-seleccion-argentina-ya-tiene-grupo-para-el-mundial-femenino-de-brasil-2027/",
-          "hora": "2026-12-12T00:01:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "asi-quedo-la-tabla-historica-de-campeones-del-futbol-argenti",
-      "titulo": "Así quedó la tabla histórica de campeones del fútbol argentino, tras el título de River en el Torneo Clausura 2026",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-12T00:01:01-03:00",
-      "calor": 53,
-      "medios": [
-        "Clarín",
-        "Infobae",
-        "La Nación",
-        "Página/12",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Así quedó la tabla histórica de campeones del fútbol argentino, tras el título de River en el Torneo Clausura 2026",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/asi-quedo-la-tabla-historica-de-campeones-del-futbol-argentino-tras-el-titulo-de-river-en-el-torneo-nid12122026/",
-          "hora": "2026-12-12T23:15:25-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Así quedó la tabla de títulos del fútbol argentino tras la consagración de River Plate en el Torneo Clausura",
-          "link": "https://www.infobae.com/deportes/2026/12/13/asi-quedo-la-tabla-de-titulos-del-futbol-argentino-tras-la-consagracion-de-river-plate-en-el-torneo-clausura/",
-          "hora": "2026-12-12T23:11:08-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "River campeón del Torneo Clausura: cómo quedó el historial de títulos en el fútbol argentino y la distancia con Boca",
-          "link": "https://www.clarin.com/deportes/river-campeon-torneo-clausura-quedo-historial-titulos-futbol-argentino-distancia-boca_0_BBBoS6tm8w.html",
-          "hora": "2026-12-12T22:16:43-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "River le recortó distancias a Boca: así quedó la tabla histórica de títulos del fútbol argentino tras la final del Torneo Clausura",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/river-le-recorto-distancias-a-boca-asi-quedo-la-tabla-historica-de-titulos-del-futbol-argentino-tras-la-final-del-torneo-clausura/",
-          "hora": "2026-12-12T22:01:11-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Fútbol Femenino: Boca dio otra vuelta olímpica",
-          "link": "https://www.pagina12.com.ar/2026/12/12/futbol-femenino-boca-dio-otra-vuelta-olimpica/",
-          "hora": "2026-12-12T00:01:01-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "las-historias-detras-del-vuelo-de-deportacion-desde-estados",
-      "titulo": "Aumentos salariales iguales para todos: por qué algunas empresas de Estados Unidos reemplazan los incrementos por mérito",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-11T02:52:16-03:00",
+      "desde": "2026-12-12T00:01:00-03:00",
       "calor": 52,
       "medios": [
         "Clarín",
-        "Infobae",
-        "Página/12",
-        "Ámbito"
+        "TN",
+        "Página/12"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "Infobae",
-          "titulo": "Productores mexicanos cierran filas con Sheinbaum ante tensiones comerciales con Estados Unidos",
-          "link": "https://www.infobae.com/mexico/2026/12/13/productores-mexicanos-cierran-filas-con-sheinbaum-ante-tensiones-comerciales-con-estados-unidos/",
-          "hora": "2026-12-12T22:54:56-03:00"
+          "medio": "TN",
+          "titulo": "Sunderland vs Nottingham en vivo por la fecha 15 de la Premier League: hora, dónde ver y formaciones",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/13/sunderland-vs-nottingham-en-vivo-por-la-fecha-15-de-la-premier-league-hora-donde-ver-y-formaciones/",
+          "hora": "2026-12-13T00:00:51-03:00"
         },
         {
-          "medio": "Clarín",
-          "titulo": "Aumentos salariales iguales para todos: por qué algunas empresas de Estados Unidos reemplazan los incrementos por mérito",
-          "link": "https://www.clarin.com/estados-unidos/aumentos-salariales-iguales-empresas-estados-unidos-reemplazan-incrementos-merito_0_oaauhEEeHd.html",
-          "hora": "2026-12-12T22:04:09-03:00"
+          "medio": "TN",
+          "titulo": "Arsenal vs Bournemouth en vivo por la fecha 15 de la Premier League: hora, dónde ver y formaciones",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/13/arsenal-vs-bournemouth-en-vivo-por-la-fecha-15-de-la-premier-league-hora-donde-ver-y-formaciones/",
+          "hora": "2026-12-13T00:00:50-03:00"
         },
         {
-          "medio": "Ámbito",
-          "titulo": "Javier Milei viaja a EEUU para el G20, con expectativa por una reunión con Donald Trump y en medio de la tensión con el Reino Unido",
-          "link": "https://www.ambito.com/politica/javier-milei-viaja-eeuu-el-g20-expectativa-una-reunion-donald-trump-y-medio-la-tension-el-reino-unido-n6355292",
-          "hora": "2026-12-12T21:48:00-03:00"
+          "medio": "TN",
+          "titulo": "Inter vs Torino en vivo por la fecha 15 de la Serie A de Italia: hora, dónde ver y formaciones",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/13/inter-vs-torino-en-vivo-por-la-fecha-15-de-la-serie-a-de-italia-hora-donde-ver-y-formaciones/",
+          "hora": "2026-12-13T00:00:50-03:00"
         },
         {
-          "medio": "Clarín",
-          "titulo": "Milei viaja por vigésima vez a Estados Unidos y busca otra foto con Donald Trump",
-          "link": "https://www.clarin.com/politica/milei-viaja-vigesima-vez-estados-unidos-busca-foto-donald-trump_0_R3vhkrWRcR.html",
-          "hora": "2026-12-12T19:45:04-03:00"
+          "medio": "TN",
+          "titulo": "Brighton vs Everton en vivo por la fecha 15 de la Premier League: hora, dónde ver y formaciones",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/13/brighton-vs-everton-en-vivo-por-la-fecha-15-de-la-premier-league-hora-donde-ver-y-formaciones/",
+          "hora": "2026-12-13T00:00:49-03:00"
         },
         {
-          "medio": "Infobae",
-          "titulo": "Las películas Drácula y Frankenstein de Universal pasan al dominio público en Estados Unidos a partir de 2027",
-          "link": "https://www.infobae.com/estados-unidos/2026/12/12/las-peliculas-dracula-y-frankenstein-de-universal-pasan-al-dominio-publico-en-estados-unidos-a-partir-de-2027/",
-          "hora": "2026-12-12T13:58:16-03:00"
+          "medio": "TN",
+          "titulo": "Lazio vs Roma en vivo por la fecha 15 de la Serie A de Italia: hora, dónde ver y formaciones",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/13/lazio-vs-roma-en-vivo-por-la-fecha-15-de-la-serie-a-de-italia-hora-donde-ver-y-formaciones/",
+          "hora": "2026-12-13T00:00:49-03:00"
         },
         {
-          "medio": "Clarín",
-          "titulo": "De gira en Estados Unidos, el Gobierno sale a ofrecer empresas públicas para privatizar y sumar dólares",
-          "link": "https://www.clarin.com/economia/gira-estados-unidos-gobierno-salio-ofrecer-empresas-publicas-privatizar-sumar-dolares_0_zm4q35oWxO.html",
-          "hora": "2026-12-12T11:57:00-03:00"
+          "medio": "TN",
+          "titulo": "Mainz vs Friburgo en vivo por la fecha 13 de la Bundesliga de Alemania: hora, dónde ver y formaciones",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/13/mainz-vs-friburgo-en-vivo-por-la-fecha-13-de-la-bundesliga-de-alemania-hora-donde-ver-y-formaciones/",
+          "hora": "2026-12-13T00:00:45-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Como le ganó a Bologna 2 a 1 por la fecha 15 de la Serie A de Italia",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/como-vs-bologna-en-vivo-por-la-fecha-15-de-la-serie-a-de-italia-hora-donde-ver-y-formaciones/",
+          "hora": "2026-12-12T20:29:27-03:00"
         },
         {
           "medio": "Página/12",
-          "titulo": "Las historias detrás del vuelo de deportación desde Estados Unidos",
-          "link": "https://www.pagina12.com.ar/2026/12/11/las-historias-detras-del-vuelo-de-deportacion-desde-estados-unidos/",
-          "hora": "2026-12-12T00:01:00-03:00"
+          "titulo": "Premier League: hubo show de fútbol en el Etihad Stadium",
+          "link": "https://www.pagina12.com.ar/2026/12/12/premier-league-hubo-show-de-futbol-en-el-etihad-stadium/",
+          "hora": "2026-12-12T18:45:56-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Borussia Mönchengladbach empató con Eintracht Frankfurt 2 a 2 por la fecha 13 de la Bundesliga de Alemania",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/borussia-monchengladbach-vs-eintracht-frankfurt-en-vivo-por-la-fecha-13-de-la-bundesliga-de-alemania-hora-donde-ver-y-formaciones/",
+          "hora": "2026-12-12T16:24:29-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Liverpool no encuentra el rumbo: empató con Leeds en Anfield y se aleja de la pelea por la Premier League",
+          "link": "https://www.clarin.com/deportes/liverpool-vs-leeds-united-vivo-minuto-minuto-partido-premier-league_0_nq79YHtTvm.html",
+          "hora": "2026-12-12T12:13:15-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "ariadna-montiel-responde-a-alvarez-maynez-mc-termino-con-las",
+      "titulo": "Ariadna Montiel responde a Álvarez Máynez: MC terminó con las mismas mañanas del viejo régimen",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-12T09:06:52-03:00",
+      "calor": 52,
+      "medios": [
+        "Infobae",
+        "TN"
+      ],
+      "en_x": true,
+      "posicion_x": 21,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "La revelación de Gonzalo Montiel tras la consagración de River: “Jugué la final desgarrado”",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/la-revelacion-de-gonzalo-montiel-tras-la-consagracion-de-river-jugue-la-final-desgarrado/",
+          "hora": "2026-12-12T23:52:54-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Ariadna Montiel responde a Álvarez Máynez: MC terminó con las mismas mañanas del viejo régimen",
+          "link": "https://www.infobae.com/mexico/2026/12/13/ariadna-montiel-responde-a-alvarez-maynez-mc-termino-con-las-mismas-mananas-del-viejo-regimen/",
+          "hora": "2026-12-12T22:21:00-03:00"
         }
       ],
       "oficiales": [],
@@ -690,7 +720,7 @@
       "categoria": "deportes",
       "prioritaria": false,
       "desde": "2026-12-12T02:41:53-03:00",
-      "calor": 52,
+      "calor": 51,
       "medios": [
         "Infobae",
         "La Nación",
@@ -732,12 +762,6 @@
           "hora": "2026-12-12T18:08:00-03:00"
         },
         {
-          "medio": "La Nación",
-          "titulo": "En fotos. Todos los personajes, los looks de alto impacto y la emoción de la gran final del Abierto de Polo de Palermo",
-          "link": "https://www.lanacion.com.ar/revista-hola/en-fotos-todos-los-personajes-los-looks-de-alto-impacto-y-la-emocion-de-la-gran-final-del-abierto-de-nid12122026/",
-          "hora": "2026-12-12T17:57:01-03:00"
-        },
-        {
           "medio": "Infobae",
           "titulo": "La Natividad La Dolfina y La Zeta Kazak se enfrentarán en la final del Abierto Argentino de Polo: todo lo que hay que saber",
           "link": "https://www.infobae.com/deportes/2026/12/12/la-natividad-la-dolfina-y-la-zeta-kazak-se-enfrentaran-en-la-final-del-abierto-argentino-de-polo-todo-lo-que-hay-que-saber/",
@@ -749,70 +773,24 @@
       "angulos": []
     },
     {
-      "id": "ariadna-montiel-responde-a-alvarez-maynez-mc-termino-con-las",
-      "titulo": "Ariadna Montiel responde a Álvarez Máynez: MC terminó con las mismas mañanas del viejo régimen",
+      "id": "video-los-hinchas-de-river-silbaron-a-chiqui-tapia-cuando-en",
+      "titulo": "Video: los hinchas de River silbaron a Chiqui Tapia cuando entregó el trofeo del Torneo Clausura",
       "categoria": "deportes",
       "prioritaria": false,
-      "desde": "2026-12-12T09:06:52-03:00",
-      "calor": 52,
+      "desde": "2026-12-12T22:40:39-03:00",
+      "calor": 49,
       "medios": [
-        "Clarín",
-        "Infobae"
-      ],
-      "en_x": true,
-      "posicion_x": 21,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Ariadna Montiel responde a Álvarez Máynez: MC terminó con las mismas mañanas del viejo régimen",
-          "link": "https://www.infobae.com/mexico/2026/12/13/ariadna-montiel-responde-a-alvarez-maynez-mc-termino-con-las-mismas-mananas-del-viejo-regimen/",
-          "hora": "2026-12-12T22:21:00-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Diego Simeone descartó a Julián Alvarez para enfrentar a Valencia: \"No va a poder acompañarnos\"",
-          "link": "https://www.clarin.com/deportes/diego-simeone-descarto-julian-alvarez-enfrentar-valencia-va-poder-acompanarnos_0_i7gsdIGND5.html",
-          "hora": "2026-12-12T09:06:52-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "mamelodi-sundowns-hace-historia-en-la-copa-intercontinental",
-      "titulo": "Mamelodi Sundowns hace historia en la Copa Intercontinental, eliminó al Palmeiras por penales y jugará contra PSG",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-12T11:10:06-03:00",
-      "calor": 51,
-      "medios": [
-        "Clarín",
-        "Infobae",
         "TN"
       ],
       "en_x": true,
-      "posicion_x": 37,
+      "posicion_x": 7,
       "en_google": false,
       "notas": [
         {
           "medio": "TN",
-          "titulo": "Sorpresa en la Copa Intercontinental: Palmeiras perdió la semifinal contra el Mamelodi Sundowns por penales",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/sorpresa-en-la-copa-intercontinental-palmeiras-perdio-la-semifinal-contra-el-mamelodi-sundowns-por-penales/",
-          "hora": "2026-12-12T18:32:39-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Histórico: Mamelodi Sundowns venció por penales a Palmeiras y enfrentará a PSG en la final de la Copa Intercontinental",
-          "link": "https://www.infobae.com/deportes/2026/12/12/historico-mamelodi-sundowns-vencio-por-penales-a-palmeiras-y-enfrentara-a-psg-en-la-final-de-la-copa-intercontinental/",
-          "hora": "2026-12-12T17:32:03-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Mamelodi Sundowns hace historia en la Copa Intercontinental, eliminó al Palmeiras por penales y jugará contra PSG",
-          "link": "https://www.clarin.com/deportes/palmeiras-vs-mamelodi-sundowns-copa-intercontinental-vivo-hora-juegan-formaciones-ver-partido_0_DHngFRWLQk.html",
-          "hora": "2026-12-12T11:10:06-03:00"
+          "titulo": "Video: los hinchas de River silbaron a Chiqui Tapia cuando entregó el trofeo del Torneo Clausura",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/video-los-hinchas-de-river-silbaron-a-chiqui-tapia-cuando-entrego-el-trofeo-del-torneo-clausura/",
+          "hora": "2026-12-12T22:40:39-03:00"
         }
       ],
       "oficiales": [],
@@ -820,89 +798,51 @@
       "angulos": []
     },
     {
-      "id": "matias-biscay-asumio-en-huracan-y-explico-por-que-dejo-a-gal",
-      "titulo": "Marcelo Gallardo estuvo en el estadio para ver la final del Clausura entre River y Rosario Central",
+      "id": "manchester-city-y-chelsea-empataron-en-un-partidazo-dibu-mar",
+      "titulo": "Manchester City y Chelsea empataron en un partidazo: Dibu Martínez pasó de figura a protagonista de un insólito gol en contra",
       "categoria": "deportes",
       "prioritaria": false,
-      "desde": "2026-12-11T08:09:24-03:00",
-      "calor": 49,
+      "desde": "2026-12-12T11:20:02-03:00",
+      "calor": 48,
       "medios": [
-        "Página/12",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": true,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Video: la reacción de Marcelo Gallardo a la consagración de River contra Rosario Central",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/video-la-reaccion-de-marcelo-gallardo-a-la-consagracion-de-river-contra-rosario-central/",
-          "hora": "2026-12-12T22:15:30-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Marcelo Gallardo estuvo en el estadio para ver la final del Clausura entre River y Rosario Central",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/marcelo-gallardo-estuvo-en-el-estadio-para-ver-la-final-del-clausura-entre-river-y-rosario-central/",
-          "hora": "2026-12-12T21:05:40-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Matías Biscay y su separación de Marcelo Gallardo: “No estaba dispuesto”",
-          "link": "https://www.pagina12.com.ar/2026/12/11/matias-biscay-y-su-separacion-de-marcelo-gallardo-no-estaba-dispuesto/",
-          "hora": "2026-12-12T00:01:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "milei-volvio-a-mostrarse-confiado-en-la-reeleccion-y-dijo-qu",
-      "titulo": "Milei volvió a mostrarse confiado en la reelección y dijo que la mesa política definirá su candidato a vice",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-12T11:47:35-03:00",
-      "calor": 49,
-      "medios": [
-        "Infobae",
+        "Clarín",
         "La Nación",
-        "Ámbito",
-        "Página/12"
+        "Infobae",
+        "TN"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
+          "medio": "TN",
+          "titulo": "Manchester City empató con Chelsea 3 a 3 por la fecha 15 de la Premier League",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/manchester-city-vs-chelsea-en-vivo-por-la-fecha-15-de-la-premier-league-hora-donde-ver-y-formaciones/",
+          "hora": "2026-12-12T19:56:27-03:00"
+        },
+        {
           "medio": "Infobae",
-          "titulo": "“No tengo dudas”: Milei volvió a mostrarse confiado en su reelección y defendió la baja de la inflación",
-          "link": "https://www.infobae.com/politica/2026/12/12/no-tengo-dudas-milei-volvio-a-mostrarse-confiado-en-su-reeleccion-y-defendio-la-baja-de-la-inflacion/",
-          "hora": "2026-12-12T20:32:18-03:00"
+          "titulo": "Un compañero chocó al Dibu Martínez y anotó un gol en contra: el insólito blooper rodeado de polémica que le dio el empate al Manchester City sobre la hora",
+          "link": "https://www.infobae.com/deportes/2026/12/12/un-companero-empujo-al-dibu-martinez-y-anoto-un-gol-en-contra-el-insolito-blooper-rodeado-de-polemica-que-le-dio-el-empate-al-manchester-city-sobre-la-hora/",
+          "hora": "2026-12-12T17:58:25-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Dos enormes tapadas a Haaland, un cachetazo al ángulo y una gran reacción sobre la hora: Dibu Martínez brilló, pero no pudo evitar el empate",
+          "link": "https://www.infobae.com/deportes/2026/12/12/dos-brillantes-tapadas-a-haaland-un-cachetazo-al-angulo-y-una-gran-reaccion-sobre-la-hora-dibu-martinez-brillo-pero-no-pudo-evitar-el-empate/",
+          "hora": "2026-12-12T17:08:04-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "Milei volvió a mostrarse confiado en la reelección y dijo que la mesa política definirá su candidato a vice",
-          "link": "https://www.lanacion.com.ar/politica/milei-volvio-a-mostrarse-confiado-en-la-reeleccion-y-dijo-que-la-mesa-politica-definira-su-candidato-nid12122026/",
-          "hora": "2026-12-12T19:24:19-03:00"
+          "titulo": "Manchester City y Chelsea igualaron 3 a 3 en un partidazo, con Dibu Martínez como protagonista con grandes atajadas y un blooper",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/manchester-city-y-chelsea-igualaron-3-a-3-en-un-partidazo-con-dibu-martinez-como-protagonista-con-nid12122026/",
+          "hora": "2026-12-12T17:04:52-03:00"
         },
         {
-          "medio": "Página/12",
-          "titulo": "Milei confía en su reelección, pero pone en duda quién será su vice",
-          "link": "https://www.pagina12.com.ar/2026/12/12/milei-confia-en-su-reeleccion-pero-pone-en-duda-quien-sera-su-vice/",
-          "hora": "2026-12-12T19:03:40-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Cierre de fórmulas para la Gobernación de Neuquén: Rolando Figueroa despejó a sus principales rivales en su camino a la reelección",
-          "link": "https://www.ambito.com/ambito-nacional/cierre-formulas-la-gobernacion-neuquen-rolando-figueroa-despejo-sus-principales-rivales-su-camino-la-reeleccion-n6355237",
-          "hora": "2026-12-12T18:09:00-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Rolando Figueroa presentó su lista de candidatos para la reelección en Neuquén y sorprendió a su vice: “Ni siquiera lo sabe”",
-          "link": "https://www.infobae.com/politica/2026/12/12/rolando-figueroa-presento-su-lista-de-candidatos-para-la-reeleccion-en-neuquen-y-sorprendio-a-su-vice-ni-siquiera-lo-sabe/",
-          "hora": "2026-12-12T11:47:35-03:00"
+          "medio": "Clarín",
+          "titulo": "Manchester City y Chelsea empataron en un partidazo: Dibu Martínez pasó de figura a protagonista de un insólito gol en contra",
+          "link": "https://www.clarin.com/deportes/manchester-city-vs-chelsea-premier-league-vivo-hora-juegan-formaciones-ver-partido_0_fZu55OahFD.html",
+          "hora": "2026-12-12T11:20:02-03:00"
         }
       ],
       "oficiales": [],
@@ -915,7 +855,7 @@
       "categoria": "politica",
       "prioritaria": true,
       "desde": "2026-12-12T11:48:51-03:00",
-      "calor": 49,
+      "calor": 48,
       "medios": [
         "Clarín",
         "Infobae",
@@ -955,62 +895,6 @@
           "titulo": "Mirtha Legrand será distinguida en la Embajada de España tras más de ocho décadas de carrera (y contando)",
           "link": "https://www.clarin.com/espectaculos/mirtha-legrand-distinguida-embajada-espana-decadas-carrera-contando_0_8s628e5GC4.html",
           "hora": "2026-12-12T11:48:51-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "la-increible-situacion-que-fallo-sebastian-driussi-y-que-le",
-      "titulo": "La increíble situación que falló Sebastián Driussi y que le impidió a River ponerse en ventaja ante Rosario Central",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-12T14:13:08-03:00",
-      "calor": 49,
-      "medios": [
-        "La Nación"
-      ],
-      "en_x": true,
-      "posicion_x": 8,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "La increíble situación que falló Sebastián Driussi y que le impidió a River ponerse en ventaja ante Rosario Central",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/la-increible-situacion-que-fallo-sebastian-driussi-y-que-le-impidio-a-river-ponerse-en-ventaja-ante-nid12122026/",
-          "hora": "2026-12-12T20:08:29-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "En el increíble 3-3 entre Levante y Alavés, un defensor argentino terminó siendo el improvisado arquero",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/en-el-increible-3-3-entre-levante-y-alaves-un-defensor-argentino-termino-siendo-el-improvisado-nid12122026/",
-          "hora": "2026-12-12T14:13:08-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "video-los-hinchas-de-river-silbaron-a-chiqui-tapia-cuando-en",
-      "titulo": "Video: los hinchas de River silbaron a Chiqui Tapia cuando entregó el trofeo del Torneo Clausura",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-12T22:40:39-03:00",
-      "calor": 49,
-      "medios": [
-        "TN"
-      ],
-      "en_x": true,
-      "posicion_x": 7,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Video: los hinchas de River silbaron a Chiqui Tapia cuando entregó el trofeo del Torneo Clausura",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/video-los-hinchas-de-river-silbaron-a-chiqui-tapia-cuando-entrego-el-trofeo-del-torneo-clausura/",
-          "hora": "2026-12-12T22:40:39-03:00"
         }
       ],
       "oficiales": [],
@@ -1064,45 +948,30 @@
       "angulos": []
     },
     {
-      "id": "murio-miguel-fontes-el-rey-de-los-enanos-actor-de-cine-y-tel",
-      "titulo": "Murió Miguel Fontes, \"el Rey de los Enanos\": actor de cine y televisión junto a grandes cómicos e ícono de Nave Jungla",
-      "categoria": "espectaculos",
+      "id": "la-increible-situacion-que-fallo-sebastian-driussi-y-que-le",
+      "titulo": "La increíble situación que falló Sebastián Driussi y que le impidió a River ponerse en ventaja ante Rosario Central",
+      "categoria": "deportes",
       "prioritaria": false,
-      "desde": "2026-12-12T16:02:49-03:00",
+      "desde": "2026-12-12T14:13:08-03:00",
       "calor": 48,
       "medios": [
-        "Clarín",
-        "La Nación",
-        "Infobae",
-        "TN"
+        "La Nación"
       ],
-      "en_x": false,
-      "posicion_x": null,
+      "en_x": true,
+      "posicion_x": 8,
       "en_google": false,
       "notas": [
         {
-          "medio": "Infobae",
-          "titulo": "Eva Rey recordó la propuesta subida de tono, pasada de tragos, que le hizo a Rafael Novoa y la respuesta del actor: “Me giré y listo”",
-          "link": "https://www.infobae.com/colombia/2026/12/13/eva-rey-recordo-la-propuesta-subida-de-tono-pasada-de-tragos-que-le-hizo-a-rafael-novoa-y-la-respuesta-del-actor-me-gire-y-listo/",
-          "hora": "2026-12-12T21:32:35-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Murió Miguel Fontes, el icónico “Rey de los Enanos” y figura del espectáculo argentino",
-          "link": "https://tn.com.ar/show/famosos/2026/12/12/murio-miguel-fontes-el-iconico-rey-de-los-enanos-y-figura-del-espectaculo-argentino/",
-          "hora": "2026-12-12T18:06:24-03:00"
+          "medio": "La Nación",
+          "titulo": "La increíble situación que falló Sebastián Driussi y que le impidió a River ponerse en ventaja ante Rosario Central",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/la-increible-situacion-que-fallo-sebastian-driussi-y-que-le-impidio-a-river-ponerse-en-ventaja-ante-nid12122026/",
+          "hora": "2026-12-12T20:08:29-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "Murió Miguel Fontes: trabajó en cine, teatro y televisión, y fue una figura clave en un icónico local nocturno de los 90",
-          "link": "https://www.lanacion.com.ar/espectaculos/personajes/murio-miguel-fontes-trabajo-en-cine-teatro-y-television-y-fue-una-figura-clave-en-un-iconico-local-nid12122026/",
-          "hora": "2026-12-12T17:39:26-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Murió Miguel Fontes, \"el Rey de los Enanos\": actor de cine y televisión junto a grandes cómicos e ícono de Nave Jungla",
-          "link": "https://www.clarin.com/espectaculos/murio-miguel-fontes-rey-enanos-actor-cine-television-junto-grandes-comicos-icono-nave-jungla_0_xZDSHCVNzM.html",
-          "hora": "2026-12-12T16:02:49-03:00"
+          "titulo": "En el increíble 3-3 entre Levante y Alavés, un defensor argentino terminó siendo el improvisado arquero",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/en-el-increible-3-3-entre-levante-y-alaves-un-defensor-argentino-termino-siendo-el-improvisado-nid12122026/",
+          "hora": "2026-12-12T14:13:08-03:00"
         }
       ],
       "oficiales": [],
@@ -1110,108 +979,56 @@
       "angulos": []
     },
     {
-      "id": "liverpool-empato-con-leeds-0-a-0-por-la-fecha-15-de-la-premi",
-      "titulo": "Liverpool empató con Leeds 0 a 0 por la fecha 15 de la Premier League",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-12T00:01:00-03:00",
+      "id": "las-historias-detras-del-vuelo-de-deportacion-desde-estados",
+      "titulo": "Aumentos salariales iguales para todos: por qué algunas empresas de Estados Unidos reemplazan los incrementos por mérito",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-11T02:52:16-03:00",
       "calor": 47,
       "medios": [
         "Clarín",
-        "Página/12",
-        "TN"
+        "Infobae",
+        "Ámbito"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "TN",
-          "titulo": "Manchester City empató con Chelsea 3 a 3 por la fecha 15 de la Premier League",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/manchester-city-vs-chelsea-en-vivo-por-la-fecha-15-de-la-premier-league-hora-donde-ver-y-formaciones/",
-          "hora": "2026-12-12T19:56:27-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Premier League: hubo show de fútbol en el Etihad Stadium",
-          "link": "https://www.pagina12.com.ar/2026/12/12/premier-league-hubo-show-de-futbol-en-el-etihad-stadium/",
-          "hora": "2026-12-12T18:45:56-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Brentford le ganó a Fulham 2 a 0 por la fecha 15 de la Premier League",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/fulham-vs-brentford-en-vivo-por-la-fecha-15-de-la-premier-league-hora-donde-ver-y-formaciones/",
-          "hora": "2026-12-12T14:54:28-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Liverpool empató con Leeds 0 a 0 por la fecha 15 de la Premier League",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/liverpool-vs-leeds-en-vivo-por-la-fecha-15-de-la-premier-league-hora-donde-ver-y-formaciones/",
-          "hora": "2026-12-12T14:52:27-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Newcastle le ganó a Ipswich 3 a 0 por la fecha 15 de la Premier League",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/ipswich-vs-newcastle-en-vivo-por-la-fecha-15-de-la-premier-league-hora-donde-ver-y-formaciones/",
-          "hora": "2026-12-12T14:39:28-03:00"
+          "medio": "Infobae",
+          "titulo": "Productores mexicanos cierran filas con Sheinbaum ante tensiones comerciales con Estados Unidos",
+          "link": "https://www.infobae.com/mexico/2026/12/13/productores-mexicanos-cierran-filas-con-sheinbaum-ante-tensiones-comerciales-con-estados-unidos/",
+          "hora": "2026-12-12T22:54:56-03:00"
         },
         {
           "medio": "Clarín",
-          "titulo": "Liverpool no encuentra el rumbo: empató con Leeds en Anfield y se aleja de la pelea por la Premier League",
-          "link": "https://www.clarin.com/deportes/liverpool-vs-leeds-united-vivo-minuto-minuto-partido-premier-league_0_nq79YHtTvm.html",
-          "hora": "2026-12-12T12:13:15-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Dibu contra Enzo en la Premier League",
-          "link": "https://www.pagina12.com.ar/2026/12/11/dibu-contra-enzo-en-la-premier-league/",
-          "hora": "2026-12-12T00:01:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "ley-de-competitividad-financiera-que-dicen-los-especialistas",
-      "titulo": "Nuevo mensaje del diputado español Enrique Santiago tras haber sido deportado de la Argentina",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-11T10:41:49-03:00",
-      "calor": 46,
-      "medios": [
-        "La Nación",
-        "Página/12",
-        "Ámbito",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Arruabarrena fue a ver al Villarreal y el club español le dedicó un mensaje: “Siempre será tu casa”",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/arruabarrena-fue-a-ver-al-villarreal-y-el-club-espanol-le-dedico-un-mensaje-siempre-sera-tu-casa/",
-          "hora": "2026-12-12T17:16:15-03:00"
+          "titulo": "Aumentos salariales iguales para todos: por qué algunas empresas de Estados Unidos reemplazan los incrementos por mérito",
+          "link": "https://www.clarin.com/estados-unidos/aumentos-salariales-iguales-empresas-estados-unidos-reemplazan-incrementos-merito_0_oaauhEEeHd.html",
+          "hora": "2026-12-12T22:04:09-03:00"
         },
         {
           "medio": "Ámbito",
-          "titulo": "\"Javier Milei no quedará impune\": el mensaje de Enrique Santiago luego de ser deportado de la Argentina",
-          "link": "https://www.ambito.com/mundo/javier-milei-no-quedara-impune-el-mensaje-enrique-santiago-luego-ser-deportado-la-argentina-n6355144",
-          "hora": "2026-12-12T11:44:00-03:00"
+          "titulo": "Javier Milei viaja a EEUU para el G20, con expectativa por una reunión con Donald Trump y en medio de la tensión con el Reino Unido",
+          "link": "https://www.ambito.com/politica/javier-milei-viaja-eeuu-el-g20-expectativa-una-reunion-donald-trump-y-medio-la-tension-el-reino-unido-n6355292",
+          "hora": "2026-12-12T21:48:00-03:00"
         },
         {
-          "medio": "La Nación",
-          "titulo": "Nuevo mensaje del diputado español Enrique Santiago tras haber sido deportado de la Argentina",
-          "link": "https://www.lanacion.com.ar/el-mundo/nuevo-mensaje-del-diputado-espanol-enrique-santiago-tras-haber-sido-deportado-de-la-argentina-nid12122026/",
-          "hora": "2026-12-12T10:49:59-03:00"
+          "medio": "Clarín",
+          "titulo": "Milei viaja por vigésima vez a Estados Unidos y busca otra foto con Donald Trump",
+          "link": "https://www.clarin.com/politica/milei-viaja-vigesima-vez-estados-unidos-busca-foto-donald-trump_0_R3vhkrWRcR.html",
+          "hora": "2026-12-12T19:45:04-03:00"
         },
         {
-          "medio": "Página/12",
-          "titulo": "Dalbón denuncia al presidente por la expulsión del diputado español",
-          "link": "https://www.pagina12.com.ar/2026/12/12/dalbon-denuncia-al-presidente-por-la-expulsion-del-diputado-espanol/",
-          "hora": "2026-12-12T00:01:00-03:00"
+          "medio": "Infobae",
+          "titulo": "Las películas Drácula y Frankenstein de Universal pasan al dominio público en Estados Unidos a partir de 2027",
+          "link": "https://www.infobae.com/estados-unidos/2026/12/12/las-peliculas-dracula-y-frankenstein-de-universal-pasan-al-dominio-publico-en-estados-unidos-a-partir-de-2027/",
+          "hora": "2026-12-12T13:58:16-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "De gira en Estados Unidos, el Gobierno sale a ofrecer empresas públicas para privatizar y sumar dólares",
+          "link": "https://www.clarin.com/economia/gira-estados-unidos-gobierno-salio-ofrecer-empresas-publicas-privatizar-sumar-dolares_0_zm4q35oWxO.html",
+          "hora": "2026-12-12T11:57:00-03:00"
         }
       ],
       "oficiales": [],
@@ -1219,50 +1036,56 @@
       "angulos": []
     },
     {
-      "id": "que-ver-en-netflix-las-mejores-peliculas-y-series-para-disfr",
-      "titulo": "Qué ver en Netflix: las mejores películas y series para disfrutar este fin de semana del 12 y 13 de diciembre",
-      "categoria": "espectaculos",
-      "prioritaria": false,
-      "desde": "2026-12-12T07:15:04-03:00",
-      "calor": 46,
+      "id": "buenos-aires-lawn-tennis-club-y-la-asociacion-deportes-racio",
+      "titulo": "Buenos Aires Lawn Tennis Club y la Asociación Deportes Racionales son los finalistas del Interclubes Pro AAT femenino",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-12T07:47:23-03:00",
+      "calor": 47,
       "medios": [
-        "Clarín",
         "La Nación",
-        "Infobae"
+        "Infobae",
+        "TN"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "Infobae",
-          "titulo": "Utilizar Xuper TV en diciembre 2026 para ver películas gratis de Navidad: qué riesgos tiene",
-          "link": "https://www.infobae.com/tecno/2026/12/13/utilizar-xuper-tv-en-diciembre-2026-para-ver-peliculas-gratis-de-navidad-que-riesgos-tiene/",
-          "hora": "2026-12-12T22:40:44-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Qué ver en Netflix: las mejores películas y series para disfrutar este fin de semana del 12 y 13 de diciembre",
-          "link": "https://www.lanacion.com.ar/espectaculos/que-ver-en-netflix-las-mejores-peliculas-y-series-para-disfrutar-este-fin-de-semana-del-12-y-13-de-nid11122026/",
-          "hora": "2026-12-12T20:36:51-03:00"
+          "medio": "TN",
+          "titulo": "Hay alerta naranja por tormentas para este domingo 13 de diciembre en Buenos Aires: las zonas afectadas",
+          "link": "https://tn.com.ar/clima/alertas/2026/12/13/hay-alerta-naranja-por-tormentas-para-este-domingo-13-de-diciembre-en-buenos-aires-las-zonas-afectadas/",
+          "hora": "2026-12-13T00:02:12-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "El giro en la carrera de Millie Bobby Brown tras ‘Stranger Things’ y ‘Enola Holmes’: así será su próxima película en Netflix",
-          "link": "https://www.infobae.com/entretenimiento/2026/12/12/el-giro-en-la-carrera-de-millie-bobby-brown-tras-stranger-things-y-enola-holmes-asi-sera-su-proxima-pelicula-en-netflix/",
-          "hora": "2026-12-12T18:47:03-03:00"
+          "titulo": "Harrods y Deportes Racionales jugarán la final del Interclubes Pro AAT masculino",
+          "link": "https://www.infobae.com/deportes/2026/12/13/harrods-y-deportes-racionales-jugaran-la-final-del-interclubes-pro-aat-masculino/",
+          "hora": "2026-12-12T21:17:09-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "River vs. Rosario Central: horario, TV y cómo ver la final del Clausura 2026",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/river-vs-rosario-central-horario-tv-y-como-ver-la-final-del-clausura-2026-nid12122026/",
-          "hora": "2026-12-12T16:00:01-03:00"
+          "titulo": "El mapa completo del recorrido del TramBus en Buenos Aires: una por una, todas las estaciones",
+          "link": "https://www.lanacion.com.ar/sociedad/el-mapa-completo-del-recorrido-del-trambus-en-buenos-aires-una-por-una-todas-las-estaciones-nid11122026/",
+          "hora": "2026-12-12T16:21:16-03:00"
         },
         {
-          "medio": "Clarín",
-          "titulo": "Qué ver en Disney+ hoy: las 10 series y películas que lideran el ranking este sábado 12 de diciembre de 2026 en Argentina",
-          "link": "https://www.clarin.com/espectaculos/que-ver-en-disney-hoy-las-10-series-y-peliculas-que-lideran-el-ranking-este-sabado-12-de-diciembre-de-2026-en-argentina_0_BxlDHvKihq.html",
-          "hora": "2026-12-12T07:15:04-03:00"
+          "medio": "Infobae",
+          "titulo": "Buenos Aires Lawn Tennis Club y la Asociación Deportes Racionales son los finalistas del Interclubes Pro AAT femenino",
+          "link": "https://www.infobae.com/deportes/2026/12/12/buenos-aires-lawn-tennis-club-y-la-asociacion-deportes-racionales-son-los-finalistas-del-interclubes-pro-aat-femenino/",
+          "hora": "2026-12-12T10:09:20-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Generación: los ídolos de internet desembarcaron en Buenos Aires y el mundo digital cobró vida fuera de las pantallas",
+          "link": "https://www.lanacion.com.ar/espectaculos/personajes/generacion-los-idolos-de-internet-desembarcaron-en-buenos-aires-y-el-mundo-digital-cobro-vida-fuera-nid11122026/",
+          "hora": "2026-12-12T09:52:42-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Las tasas de la polémica. Nueve claves sobre los caminos rurales de la provincia de Buenos Aires",
+          "link": "https://www.lanacion.com.ar/economia/campo/las-tasas-de-la-polemica-nueve-claves-sobre-los-caminos-de-la-provincia-de-buenos-aires-nid12122026/",
+          "hora": "2026-12-12T07:47:23-03:00"
         }
       ],
       "oficiales": [],
@@ -1270,50 +1093,107 @@
       "angulos": []
     },
     {
-      "id": "al-menos-16-detenidos-en-disturbios-en-una-manifestacion-con",
-      "titulo": "Al menos 16 detenidos en disturbios en una manifestación contra Eisenkot en Tel Aviv",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-12T09:27:23-03:00",
+      "id": "carles-puigdemont-volvio-a-cataluna-nueve-anos-despues-de-su",
+      "titulo": "Más de 1.000 días: Bausili y Caputo entraron al selecto club de las duplas más estables BCRA-Ministerio de Economía",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-12T00:01:00-03:00",
       "calor": 46,
       "medios": [
         "Infobae",
         "La Nación",
-        "TN"
+        "Ámbito"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "Infobae",
-          "titulo": "Mohamed VI felicita a Eisenkot por su elección y pide un \"nuevo capítulo\" frente a los \"excesos\" de Netanyahu",
-          "link": "https://www.infobae.com/america/agencias/2026/12/13/mohamed-vi-felicita-a-eisenkot-por-su-eleccion-y-pide-un-nuevo-capitulo-frente-a-los-excesos-de-netanyahu/",
-          "hora": "2026-12-12T22:15:33-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Al menos 16 detenidos en disturbios en una manifestación contra Eisenkot en Tel Aviv",
-          "link": "https://www.infobae.com/america/agencias/2026/12/13/al-menos-16-detenidos-en-disturbios-en-una-manifestacion-contra-eisenkot-en-tel-aviv/",
-          "hora": "2026-12-12T21:45:31-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Protestas en Tel Aviv contra el nuevo gobierno de Israel: hubo disturbios y la policía detuvo a cinco personas",
-          "link": "https://tn.com.ar/internacional/2026/12/12/protestas-contra-el-nuevo-gobierno-en-israel-hubo-disturbios-en-tel-aviv-y-la-policia-detuvo-a-cinco-personas/",
-          "hora": "2026-12-12T20:07:37-03:00"
+          "medio": "La Nación",
+          "titulo": "Nueva Carta Orgánica del BCRA: entre la épica y la dominancia fiscal",
+          "link": "https://www.lanacion.com.ar/economia/nueva-carta-organica-del-bcra-entre-la-epica-y-la-dominancia-fiscal-nid13122026/",
+          "hora": "2026-12-13T00:01:00-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "Quién es Eitan Ginzburg, el abogado argentino que asumió como ministro de Salud en el gobierno de Eisenkot en Israel",
-          "link": "https://www.lanacion.com.ar/el-mundo/quien-es-eitan-ginzburg-el-abogado-argentino-que-asumio-como-ministro-de-salud-en-el-gobierno-de-nid12122026/",
-          "hora": "2026-12-12T17:30:12-03:00"
+          "titulo": "Qué previsiones de crecimiento manejan los economistas para 2027 y cómo empujar la actividad más allá del año electoral",
+          "link": "https://www.lanacion.com.ar/economia/que-previsiones-de-crecimiento-manejan-los-economistas-para-2027-y-que-se-podria-hacer-para-empujar-nid13122026/",
+          "hora": "2026-12-13T00:01:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Elecciones en 2027 y la economía de acá en más",
+          "link": "https://www.lanacion.com.ar/economia/elecciones-en-2027-y-la-economia-de-aca-en-mas-nid12122026/",
+          "hora": "2026-12-12T19:00:00-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Quién es Eitan Ginzburg, el argentino que asumió como ministro de Salud en el nuevo gobierno israelí",
-          "link": "https://www.infobae.com/politica/2026/12/12/quien-es-eitan-ginzburg-el-argentino-que-asumio-como-ministro-de-salud-en-el-nuevo-gobierno-israeli/",
-          "hora": "2026-12-12T09:27:23-03:00"
+          "titulo": "Más de 1.000 días: Bausili y Caputo entraron al selecto club de las duplas más estables BCRA-Ministerio de Economía",
+          "link": "https://www.infobae.com/economia/2026/12/12/mas-de-1000-dias-bausili-y-caputo-entraron-al-selecto-club-de-las-duplas-mas-estables-bcra-ministerio-de-economia/",
+          "hora": "2026-12-12T17:13:06-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Economía 2027: qué proyecta la city para el dólar, la inflación y el crecimiento en un año electoral",
+          "link": "https://www.ambito.com/economia/2027-que-proyecta-la-city-el-dolar-la-inflacion-y-el-crecimiento-un-ano-electoral-n6354969",
+          "hora": "2026-12-12T07:00:00-03:00"
+        }
+      ],
+      "oficiales": [
+        {
+          "fuente": "CEPA",
+          "titulo": "Tres años de Milei: el balance de la economía real",
+          "link": "https://centrocepa.com.ar/documentos/informes/906-tres-anos-de-milei-el-balance-de-la-economia-real"
+        }
+      ],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "violento-temporal-en-cordoba-y-san-luis-cayo-granizo-y-resca",
+      "titulo": "Violento temporal en Córdoba y San Luis: cayó granizo y rescataron a un hombre y a su hijo arrastrados el agua",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-12T20:15:39-03:00",
+      "calor": 46,
+      "medios": [
+        "Clarín",
+        "TN",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Hay alerta amarilla por tormentas para este domingo 13 de diciembre en San Luis: las zonas afectadas",
+          "link": "https://tn.com.ar/clima/alertas/2026/12/13/hay-alerta-amarilla-por-tormentas-para-este-domingo-13-de-diciembre-en-san-luis-las-zonas-afectadas/",
+          "hora": "2026-12-13T00:02:53-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Importaciones: Luis Caputo elimina medidas antidumping pese a las advertencias de sus propios organismos",
+          "link": "https://www.ambito.com/economia/importaciones-luis-caputo-elimina-medidas-antidumping-pese-las-advertencias-sus-propios-organismos-n6355210",
+          "hora": "2026-12-13T00:00:00-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Violento temporal en Córdoba y San Luis: cayó granizo y rescataron a un hombre y a su hijo arrastrados el agua",
+          "link": "https://www.clarin.com/sociedad/violento-temporal-cordoba-san-luis-cayo-granizo-rescataron-hombre-hijo-arrastrados-agua_0_YfvaVRPD3k.html",
+          "hora": "2026-12-12T21:28:22-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Un hombre amenazó a su madre con un cuchillo y su hermanastro le disparó en una rodilla: los dos quedaron detenidos",
+          "link": "https://tn.com.ar/policiales/2026/12/12/un-hombre-amenazo-a-su-madre-con-un-cuchillo-y-su-hermanastro-le-disparo-en-una-rodilla-los-dos-quedaron-detenidos/",
+          "hora": "2026-12-12T20:59:04-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Pánico en Córdoba por un hombre que amenazaba a los vecinos con un cuchillo: el video",
+          "link": "https://tn.com.ar/policiales/2026/12/12/panico-en-cordoba-por-un-hombre-que-amenazaba-a-los-vecinos-con-un-cuchillo-el-video/",
+          "hora": "2026-12-12T20:15:39-03:00"
         }
       ],
       "oficiales": [],
@@ -1346,12 +1226,12 @@
       "angulos": []
     },
     {
-      "id": "carlos-gutierrez-veterinario-cuando-un-gato-se-acerca-con-la",
-      "titulo": "Carlos Gutiérrez, veterinario: “Cuando un gato se acerca con la cola levantada, eso es un signo de que viene, por ejemplo, a saludarte”",
+      "id": "carlos-algeri-el-escritor-que-cultivo-una-amistad-literaria",
+      "titulo": "Carlos Algeri: el escritor que cultivó una amistad literaria con Osvaldo Soriano",
       "categoria": "otros",
       "prioritaria": false,
-      "desde": "2026-12-12T20:36:39-03:00",
-      "calor": 45,
+      "desde": "2026-12-13T00:01:00-03:00",
+      "calor": 46,
       "medios": [
         "La Nación"
       ],
@@ -1361,9 +1241,144 @@
       "notas": [
         {
           "medio": "La Nación",
-          "titulo": "Carlos Gutiérrez, veterinario: “Cuando un gato se acerca con la cola levantada, eso es un signo de que viene, por ejemplo, a saludarte”",
-          "link": "https://www.lanacion.com.ar/lifestyle/mascotas/carlos-gutierrez-veterinario-cuando-un-gato-se-acerca-con-la-cola-levantada-eso-es-un-signo-de-que-nid10122026/",
-          "hora": "2026-12-12T20:36:39-03:00"
+          "titulo": "Carlos Algeri: el escritor que cultivó una amistad literaria con Osvaldo Soriano",
+          "link": "https://www.lanacion.com.ar/conversaciones-de-domingo/carlos-algeri-el-escritor-que-cultivo-una-amistad-literaria-con-osvaldo-soriano-nid13122026/",
+          "hora": "2026-12-13T00:01:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "duro-comunicado-contra-santiago-caputo-de-lla-de-santa-cruz",
+      "titulo": "Duro comunicado contra Santiago Caputo de LLA de Santa Cruz por la muerte de Maximiliano Kruger, el funcionario del PAMI",
+      "categoria": "jubilaciones",
+      "prioritaria": true,
+      "desde": "2026-12-12T03:44:35-03:00",
+      "calor": 45,
+      "medios": [
+        "La Nación",
+        "Clarín",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Hay alerta naranja por lluvias para este domingo 13 de diciembre en Santa Cruz: las zonas afectadas",
+          "link": "https://tn.com.ar/clima/alertas/2026/12/13/hay-alerta-naranja-por-lluvias-para-este-domingo-13-de-diciembre-en-santa-cruz-las-zonas-afectadas/",
+          "hora": "2026-12-13T00:03:34-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Los primeros indicios refuerzan la hipótesis del suicidio en la muerte del funcionario del PAMI",
+          "link": "https://www.lanacion.com.ar/politica/los-primeros-indicios-refuerzan-la-hipotesis-del-suicidio-en-la-muerte-del-funcionario-del-pami-nid12122026/",
+          "hora": "2026-12-12T19:46:17-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Coimas, un allanamiento y una muerte dudosa: el escándalo en Santa Cruz que sacude al Gobierno de Milei",
+          "link": "https://www.clarin.com/politica/coimas-allanamiento-muerte-dudosa-escandalo-santa-cruz-sacude-gobierno-milei_0_SIwxIgHDds.html",
+          "hora": "2026-12-12T16:35:38-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Duro comunicado contra Santiago Caputo de LLA de Santa Cruz por la muerte de Maximiliano Kruger, el funcionario del PAMI",
+          "link": "https://www.lanacion.com.ar/politica/duro-comunicado-de-la-libertad-avanza-de-santa-cruz-por-la-muerte-de-maximiliano-kruger-nid11122026/",
+          "hora": "2026-12-12T03:44:35-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "cartas-de-lectores-a-quien-le-importa-realmente-la-pobreza-u",
+      "titulo": "Cartas de lectores: ¿A quién le importa realmente la pobreza?, un primer paso, presupuesto",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-12T18:11:52-03:00",
+      "calor": 45,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Cartas de lectores: ¿A quién le importa realmente la pobreza?, un primer paso, presupuesto",
+          "link": "https://www.lanacion.com.ar/opinion/carta-de-lectores/cartas-de-lectores-a-quien-le-importa-realmente-la-pobreza-un-primer-paso-presupuesto-nid13122026/",
+          "hora": "2026-12-13T00:05:00-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Con el Presupuesto, Reforma Política y Malvinas como protagonistas, se viene una semana de doble sesión",
+          "link": "https://www.ambito.com/politica/con-el-presupuesto-reforma-y-malvinas-como-protagonistas-se-viene-una-semana-doble-sesion-n6354873",
+          "hora": "2026-12-13T00:00:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Bloqueos, accidentes y manifestaciones hoy sábado 12 de diciembre: Evento en Auditorio Nacional afectaría circulación en Paseo de la Reforma",
+          "link": "https://www.infobae.com/mexico/2026/12/12/bloqueos-accidentes-y-manifestaciones-hoy-sabado-12-de-diciembre/",
+          "hora": "2026-12-12T22:26:33-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Presupuesto 2027: si el Gobierno cumple con lo acordado, las transferencias a las universidades crecerán 27,6% real",
+          "link": "https://www.infobae.com/economia/2026/12/12/presupuesto-2027-si-el-gobierno-cumple-con-lo-acordado-las-transferencias-a-las-universidades-creceran-276-real/",
+          "hora": "2026-12-12T18:11:52-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "la-sonda-voyager-1-de-la-nasa-volvio-a-enviar-datos-a-la-tie",
+      "titulo": "La sonda Voyager 1 de la NASA volvió a enviar datos a la Tierra luego de tres semanas de incertidumbre",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-12T18:45:26-03:00",
+      "calor": 45,
+      "medios": [
+        "La Nación",
+        "TN",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Entre el impacto de la Fed y la expectativa sobre la deuda",
+          "link": "https://www.lanacion.com.ar/economia/entre-el-impacto-de-la-fed-y-la-expectativa-sobre-la-deuda-nid13122026/",
+          "hora": "2026-12-13T00:01:00-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "La Fed que se viene en 2027: tasas más altas y un escenario de mayor incertidumbre para Wall Street",
+          "link": "https://www.ambito.com/opiniones/la-fed-que-se-viene-2027-tasas-mas-altas-y-un-escenario-mayor-incertidumbre-wall-street-n6355100",
+          "hora": "2026-12-13T00:00:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "La sonda Voyager 1 de la NASA volvió a enviar datos a la Tierra luego de tres semanas de incertidumbre",
+          "link": "https://www.lanacion.com.ar/ciencia/la-sonda-voyager-1-de-la-nasa-volvio-a-enviar-datos-a-la-tierra-luego-de-tres-semanas-de-nid12122026/",
+          "hora": "2026-12-12T20:37:40-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "La NASA puso fin a la misión Mars Odyssey luego de 25 años de exploración en Marte",
+          "link": "https://tn.com.ar/tecno/novedades/2026/12/12/la-nasa-puso-fin-a-la-mision-mars-odyssey-luego-de-25-anos-de-exploracion-en-marte/",
+          "hora": "2026-12-12T18:45:26-03:00"
         }
       ],
       "oficiales": [],
@@ -1396,44 +1411,44 @@
       "angulos": []
     },
     {
-      "id": "se-entrego-un-adolescente-por-el-ataque-al-joven-que-cayo-de",
-      "titulo": "Se entregó un adolescente por el ataque al joven que cayó de su moto y fue robado mientras estaba inconsciente en Castelar",
-      "categoria": "social",
+      "id": "milei-volvio-a-mostrarse-confiado-en-la-reeleccion-y-dijo-qu",
+      "titulo": "Milei volvió a mostrarse confiado en la reelección y dijo que la mesa política definirá su candidato a vice",
+      "categoria": "politica",
       "prioritaria": true,
-      "desde": "2026-12-12T14:31:30-03:00",
+      "desde": "2026-12-12T11:47:35-03:00",
       "calor": 44,
       "medios": [
         "Infobae",
         "La Nación",
-        "TN"
+        "Página/12"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "La Nación",
-          "titulo": "Se buscan voluntarios para vivir gratis en Bariloche a cambio de 28 horas de trabajo semanales: cómo aplicar",
-          "link": "https://www.lanacion.com.ar/lifestyle/se-buscan-voluntarios-para-vivir-gratis-en-bariloche-a-cambio-de-28-horas-de-trabajo-semanales-como-nid10122026/",
-          "hora": "2026-12-12T20:36:48-03:00"
+          "medio": "Infobae",
+          "titulo": "“No tengo dudas”: Milei volvió a mostrarse confiado en su reelección y defendió la baja de la inflación",
+          "link": "https://www.infobae.com/politica/2026/12/12/no-tengo-dudas-milei-volvio-a-mostrarse-confiado-en-su-reeleccion-y-defendio-la-baja-de-la-inflacion/",
+          "hora": "2026-12-12T20:32:18-03:00"
         },
         {
-          "medio": "TN",
-          "titulo": "Buscan a una adolescente de 16 años que desapareció hace una semana en Bariloche",
-          "link": "https://tn.com.ar/sociedad/2026/12/12/buscan-a-una-adolescente-de-16-anos-que-desaparecio-hace-una-semana-en-bariloche/",
-          "hora": "2026-12-12T19:37:11-03:00"
+          "medio": "La Nación",
+          "titulo": "Milei volvió a mostrarse confiado en la reelección y dijo que la mesa política definirá su candidato a vice",
+          "link": "https://www.lanacion.com.ar/politica/milei-volvio-a-mostrarse-confiado-en-la-reeleccion-y-dijo-que-la-mesa-politica-definira-su-candidato-nid12122026/",
+          "hora": "2026-12-12T19:24:19-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Milei confía en su reelección, pero pone en duda quién será su vice",
+          "link": "https://www.pagina12.com.ar/2026/12/12/milei-confia-en-su-reeleccion-pero-pone-en-duda-quien-sera-su-vice/",
+          "hora": "2026-12-12T19:03:40-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Se entregó un adolescente por el ataque al joven que cayó de su moto y fue robado mientras estaba inconsciente en Castelar",
-          "link": "https://www.infobae.com/sociedad/policiales/2026/12/12/se-entrego-un-adolescente-por-el-ataque-al-joven-que-cayo-de-su-moto-y-fue-robado-mientras-estaba-inconsciente-en-castelar/",
-          "hora": "2026-12-12T18:10:53-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Giro en el caso del joven atacado por motochorros en Castelar: un menor confesó su participación y liberaron a un detenido",
-          "link": "https://tn.com.ar/policiales/2026/12/12/giro-en-el-caso-del-joven-atacado-por-motochorros-en-castelar-un-menor-confeso-su-participacion-y-liberaron-a-un-detenido/",
-          "hora": "2026-12-12T14:31:30-03:00"
+          "titulo": "Rolando Figueroa presentó su lista de candidatos para la reelección en Neuquén y sorprendió a su vice: “Ni siquiera lo sabe”",
+          "link": "https://www.infobae.com/politica/2026/12/12/rolando-figueroa-presento-su-lista-de-candidatos-para-la-reeleccion-en-neuquen-y-sorprendio-a-su-vice-ni-siquiera-lo-sabe/",
+          "hora": "2026-12-12T11:47:35-03:00"
         }
       ],
       "oficiales": [],
@@ -1441,134 +1456,50 @@
       "angulos": []
     },
     {
-      "id": "un-temporal-con-lluvias-intensas-y-fuertes-vientos-provoco-d-2",
-      "titulo": "Hay alerta naranja y amarilla por tormentas, viento y nevadas para este sábado 12 de diciembre: las provincias afectadas",
+      "id": "malvinas-aseguran-que-el-reino-unido-prepara-represalias-con-2-2",
+      "titulo": "Los artículos clave de la Ley Malvinas que siguen en duda y podrían volver a encender la interna libertaria",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-11T11:37:50-03:00",
+      "calor": 43,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Ámbito",
+          "titulo": "Operativo primera vuelta: el fantasma del balotaje acelera la interna libertaria y les sube el precio a los aliados",
+          "link": "https://www.ambito.com/politica/operativo-primera-vuelta-el-fantasma-del-balotaje-acelera-la-interna-libertaria-y-les-sube-el-precio-los-aliados-n6355015",
+          "hora": "2026-12-13T00:00:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El oficialismo convocó a una megasesión el miércoles para tratar la suspensión de la PASO e incluyó la ley Malvinas",
+          "link": "https://www.lanacion.com.ar/politica/el-oficialismo-convoco-a-una-megasesion-el-miercoles-para-tratar-la-suspension-de-la-paso-e-incluyo-nid11122026/",
+          "hora": "2026-12-12T04:06:40-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Los artículos clave de la Ley Malvinas que siguen en duda y podrían volver a encender la interna libertaria",
+          "link": "https://www.infobae.com/politica/2026/12/12/los-articulos-clave-de-la-ley-malvinas-que-siguen-en-duda-y-podrian-volver-a-encender-la-interna-libertaria/",
+          "hora": "2026-12-12T02:07:01-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "de-san-telmo-a-baradero-como-una-pareja-convirtio-15-000-met",
+      "titulo": "De San Telmo a Baradero: cómo una pareja convirtió 15.000 metros cuadrados en su nuevo hogar",
       "categoria": "social",
       "prioritaria": true,
-      "desde": "2026-12-10T06:48:10-03:00",
-      "calor": 43,
-      "medios": [
-        "Infobae",
-        "La Nación",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Alerta naranja por tormentas para este sábado 12 de diciembre en Paraná, Entre Ríos",
-          "link": "https://tn.com.ar/clima/alertas/2026/12/12/alerta-naranja-por-tormentas-para-este-sabado-12-de-diciembre-en-parana-entre-rios/",
-          "hora": "2026-12-12T19:30:54-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Alerta naranja por tormentas para este sábado 12 de diciembre en la ciudad de Santa Fe",
-          "link": "https://tn.com.ar/clima/alertas/2026/12/12/alerta-naranja-por-tormentas-para-este-sabado-12-de-diciembre-en-la-ciudad-de-santa-fe/",
-          "hora": "2026-12-12T19:30:28-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Hay alerta naranja y amarilla por tormentas, viento y nevadas para este sábado 12 de diciembre: las provincias afectadas",
-          "link": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-zonda-y-nevadas-para-este-sabado-12-de-diciembre-las-nid12122026/",
-          "hora": "2026-12-12T08:11:05-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Se espera el regreso de las lluvias al AMBA mientras más de la mitad del país estará bajo alerta por tormentas",
-          "link": "https://www.infobae.com/sociedad/2026/12/12/se-espera-el-regreso-de-las-lluvias-al-amba-mientras-mas-de-la-mitad-del-pais-estara-bajo-alerta-por-tormentas/",
-          "hora": "2026-12-12T06:54:50-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "con-criticas-a-la-ue-elogios-a-meloni-y-la-mira-en-francia-a",
-      "titulo": "Con críticas a la UE, elogios a Meloni y la mira en Francia, Abascal reivindicó el avance de la ultraderecha en Europa",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-12T00:01:00-03:00",
-      "calor": 43,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "Página/12"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Los Leones extendieron su serie triunfal ante Francia",
-          "link": "https://www.infobae.com/espana/agencias/2026/12/13/los-leones-extendieron-su-serie-triunfal-ante-francia/",
-          "hora": "2026-12-12T21:45:14-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Con críticas a la UE, elogios a Meloni y la mira en Francia, Abascal reivindicó el avance de la ultraderecha en Europa",
-          "link": "https://www.lanacion.com.ar/el-mundo/con-criticas-a-la-ue-elogios-a-meloni-y-la-mira-en-francia-abascal-reivindico-el-avance-de-la-nid12122026/",
-          "hora": "2026-12-12T18:14:43-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Las Leonas y Los Leones se despiden de Córdoba",
-          "link": "https://www.pagina12.com.ar/2026/12/11/las-leonas-y-los-leones-se-despiden-de-cordoba/",
-          "hora": "2026-12-12T00:01:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "el-asesinato-de-jonbenet-ramsey-estreno-su-propia-serie-en-n",
-      "titulo": "El asesinato de JonBenét Ramsey estrenó su propia serie en Netflix: qué pasó con sus padres y su hermano a 30 años del caso",
-      "categoria": "espectaculos",
-      "prioritaria": false,
-      "desde": "2026-12-12T00:01:00-03:00",
-      "calor": 43,
-      "medios": [
-        "Infobae",
-        "La Nación",
-        "Página/12"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "El asesinato de JonBenét Ramsey estrenó su propia serie en Netflix: qué pasó con sus padres y su hermano a 30 años del caso",
-          "link": "https://www.lanacion.com.ar/espectaculos/el-asesinato-de-jonbenet-ramsey-estreno-su-propia-serie-en-netflix-que-paso-con-sus-padres-y-su-nid11122026/",
-          "hora": "2026-12-12T20:36:11-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "¿Quién mató a JonBenét Ramsey? Los sospechosos del caso que ningún fiscal pudo probar",
-          "link": "https://www.infobae.com/entretenimiento/2026/12/12/quien-mato-a-jonbenet-ramsey-los-sospechosos-del-caso-que-ningun-fiscal-pudo-probar/",
-          "hora": "2026-12-12T10:00:14-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "La expedición del Conicet en el Mar Argentino ahora tiene su propia serie",
-          "link": "https://www.pagina12.com.ar/2026/12/11/la-expedicion-del-conicet-en-el-mar-argentino-ahora-tiene-su-propia-serie/",
-          "hora": "2026-12-12T00:01:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "iran-fustigo-a-rafael-grossi-y-se-sumo-a-la-polemica-por-una",
-      "titulo": "Irán fustigó a Rafael Grossi y se sumó a la polémica por unas declaraciones sobre la guerra en Medio Oriente",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-12T02:40:56-03:00",
+      "desde": "2026-12-12T04:00:00-03:00",
       "calor": 43,
       "medios": [
         "Infobae",
@@ -1581,21 +1512,21 @@
       "notas": [
         {
           "medio": "La Nación",
-          "titulo": "Irán fustigó a Rafael Grossi y se sumó a la polémica por unas declaraciones sobre la guerra en Medio Oriente",
-          "link": "https://www.lanacion.com.ar/el-mundo/iran-fustigo-a-rafael-grossi-y-se-sumo-a-la-polemica-por-unas-declaraciones-sobre-la-guerra-en-medio-nid12122026/",
-          "hora": "2026-12-12T21:36:16-03:00"
+          "titulo": "Un departamento en pésimo estado, pero dentro de un edificio espectacular, se convirtió en la gran oportunidad para hacer su hogar",
+          "link": "https://www.lanacion.com.ar/revista-living/un-departamento-en-pesimo-estado-pero-en-un-espectacular-edificio-de-monserrat-se-convirtio-una-nid12122026/",
+          "hora": "2026-12-13T00:00:00-03:00"
         },
         {
           "medio": "TN",
-          "titulo": "El abogado de Romina Uhrig reveló de qué vive la ex “Gran Hermano” en medio de la polémica por su situación económica",
-          "link": "https://tn.com.ar/show/famosos/2026/12/12/el-abogado-de-romina-uhrig-revelo-de-que-vive-la-ex-gran-hermano-en-medio-de-la-polemica-por-su-situacion-economica/",
-          "hora": "2026-12-12T13:56:33-03:00"
+          "titulo": "El pésimo estado del césped complicó a River y Rosario Central en la final del Torneo Clausura",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/el-pesimo-estado-del-cesped-complico-a-river-y-rosario-central-en-la-final-del-torneo-clausura/",
+          "hora": "2026-12-12T19:40:05-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Distanciados y en medio de polémicas, Vilas y Clerc acariciaron hace 45 años la gloria en la primera final de Argentina en la Copa Davis",
-          "link": "https://www.infobae.com/deportes/2026/12/12/distanciados-y-en-medio-de-polemicas-vilas-y-clerc-acariciaron-hace-45-anos-la-gloria-en-la-primera-final-de-argentina-en-la-copa-davis/",
-          "hora": "2026-12-12T02:40:56-03:00"
+          "titulo": "De San Telmo a Baradero: cómo una pareja convirtió 15.000 metros cuadrados en su nuevo hogar",
+          "link": "https://www.infobae.com/sociedad/2026/12/12/de-san-telmo-a-baradero-como-una-pareja-convirtio-15000-metros-cuadrados-en-su-nuevo-hogar/",
+          "hora": "2026-12-12T04:00:00-03:00"
         }
       ],
       "oficiales": [],
@@ -1603,16 +1534,72 @@
       "angulos": []
     },
     {
-      "id": "investigan-por-instigar-revueltas-a-ocho-empleados-del-insti",
-      "titulo": "Investigan por instigar revueltas a ocho empleados del instituto de menores que fue escenario de un motín",
-      "categoria": "trabajo",
+      "id": "al-menos-16-detenidos-en-disturbios-en-una-manifestacion-con",
+      "titulo": "Al menos 16 detenidos en disturbios en una manifestación contra Eisenkot en Tel Aviv",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-12T09:27:23-03:00",
+      "calor": 43,
+      "medios": [
+        "Infobae",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Miles de personas se manifestaron a favor y en contra del nuevo gobierno de Eisenkot en Tel Aviv: al menos 30 detenidos",
+          "link": "https://www.infobae.com/america/mundo/2026/12/12/protestas-en-israel-miles-de-personas-se-manifestaron-a-favor-y-en-contra-del-nuevo-gobierno-de-eisenkot-en-tel-aviv/",
+          "hora": "2026-12-12T23:53:51-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Dos muertos y otras tres personas en estado crítico tras asistir a un festival de música electrónica en Australia",
+          "link": "https://www.infobae.com/america/mundo/2026/12/13/dos-muertos-y-otras-tres-personas-en-estado-critico-tras-asistir-a-un-festival-de-musica-electronica-en-australia/",
+          "hora": "2026-12-12T23:46:58-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Al menos dos muertos y tres personas en estado crítico en Sídney tras una presunta sobredosis",
+          "link": "https://www.infobae.com/america/agencias/2026/12/13/al-menos-dos-muertos-y-tres-personas-en-estado-critico-en-sidney-tras-una-presunta-sobredosis/",
+          "hora": "2026-12-12T23:30:48-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Mohamed VI felicita a Eisenkot por su elección y pide un \"nuevo capítulo\" frente a los \"excesos\" de Netanyahu",
+          "link": "https://www.infobae.com/america/agencias/2026/12/13/mohamed-vi-felicita-a-eisenkot-por-su-eleccion-y-pide-un-nuevo-capitulo-frente-a-los-excesos-de-netanyahu/",
+          "hora": "2026-12-12T22:15:33-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Al menos 16 detenidos en disturbios en una manifestación contra Eisenkot en Tel Aviv",
+          "link": "https://www.infobae.com/america/agencias/2026/12/13/al-menos-16-detenidos-en-disturbios-en-una-manifestacion-contra-eisenkot-en-tel-aviv/",
+          "hora": "2026-12-12T21:45:31-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Protestas en Tel Aviv contra el nuevo gobierno de Israel: hubo disturbios y la policía detuvo a cinco personas",
+          "link": "https://tn.com.ar/internacional/2026/12/12/protestas-contra-el-nuevo-gobierno-en-israel-hubo-disturbios-en-tel-aviv-y-la-policia-detuvo-a-cinco-personas/",
+          "hora": "2026-12-12T20:07:37-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "tras-el-extrano-episodio-en-su-casa-fernandez-diaz-revelo-ot",
+      "titulo": "Tras el extraño episodio en su casa, Fernández Díaz reveló otros hechos sugestivos",
+      "categoria": "social",
       "prioritaria": true,
-      "desde": "2026-12-12T14:01:04-03:00",
+      "desde": "2026-12-12T13:13:18-03:00",
       "calor": 43,
       "medios": [
+        "Clarín",
         "La Nación",
-        "Infobae",
-        "Página/12"
+        "Infobae"
       ],
       "en_x": false,
       "posicion_x": null,
@@ -1620,21 +1607,21 @@
       "notas": [
         {
           "medio": "Infobae",
-          "titulo": "JD Vance insta a los líderes empresariales a contratar trabajadores estadounidenses",
-          "link": "https://www.infobae.com/america/agencias/2026/12/13/jd-vance-insta-a-los-lideres-empresariales-a-contratar-trabajadores-estadounidenses/",
-          "hora": "2026-12-12T22:45:28-03:00"
+          "titulo": "El dictador cubano Miguel Díaz-Canel desafió a EEUU: “No haremos concesiones; estamos dispuestos a pagar el máximo precio”",
+          "link": "https://www.infobae.com/cuba/2026/12/13/el-dictador-cubano-miguel-diaz-canel-desafio-a-eeuu-no-haremos-concesiones-estamos-dispuestos-a-pagar-el-maximo-precio/",
+          "hora": "2026-12-12T23:06:19-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "Investigan por instigar revueltas a ocho empleados del instituto de menores que fue escenario de un motín",
-          "link": "https://www.lanacion.com.ar/seguridad/investigan-por-instigar-revueltas-a-ocho-empleados-del-instituto-de-menores-que-fue-escenario-de-un-nid12122026/",
-          "hora": "2026-12-12T19:29:23-03:00"
+          "titulo": "Tras el extraño episodio en su casa, Fernández Díaz reveló otros hechos sugestivos",
+          "link": "https://www.lanacion.com.ar/sociedad/tras-el-extrano-episodio-en-su-casa-fernandez-diaz-revelo-otros-hechos-sugestivos-nid12122026/",
+          "hora": "2026-12-12T18:51:27-03:00"
         },
         {
-          "medio": "Página/12",
-          "titulo": "Tras el motín en el Instituto de Menores de Lomas de Zamora, la Justicia apartó a ocho trabajadores",
-          "link": "https://www.pagina12.com.ar/2026/12/12/tras-el-motin-en-el-instituto-de-menores-de-lomas-de-zamora-la-justicia-aparto-a-ocho-trabajadores/",
-          "hora": "2026-12-12T14:01:04-03:00"
+          "medio": "Clarín",
+          "titulo": "“Un hecho sofisticado y escalofriante”: Jorge Fernández Díaz dio detalles sobre el extraño episodio en su casa y reveló que hackearon su celular",
+          "link": "https://www.clarin.com/sociedad/hecho-extrano-sofisticado-escalofriante-jorge-fernandez-diaz-dio-detalles-extrano-episodio-casa-revelo-hackearon-celular_0_AGDMRiObOT.html",
+          "hora": "2026-12-12T13:13:18-03:00"
         }
       ],
       "oficiales": [],
@@ -1681,38 +1668,38 @@
       "angulos": []
     },
     {
-      "id": "sergio-massa-se-reunio-con-productores-rurales-en-chacabuco",
-      "titulo": "Sergio Massa se reunió con productores rurales en Chacabuco para dialogar sobre la situación del agro bonaerense",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-12T18:22:41-03:00",
+      "id": "los-problemas-del-campo-de-juego-del-unico-de-la-plata-que-i",
+      "titulo": "Los problemas del campo de juego del Único de La Plata que influyeron en la final entre River Plate y Rosario Central",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-12T19:04:44-03:00",
       "calor": 43,
       "medios": [
         "Clarín",
         "Infobae",
-        "La Nación"
+        "Página/12"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "La Nación",
-          "titulo": "Sergio Massa envió al Grupo de Puebla un mensaje hecho con IA para advertir sobre campañas falsas",
-          "link": "https://www.lanacion.com.ar/politica/massa-envio-al-grupo-de-puebla-un-mensaje-hecho-con-ia-para-advertir-sobre-campanas-falsas-nid12122026/",
-          "hora": "2026-12-12T20:36:40-03:00"
+          "medio": "Página/12",
+          "titulo": "River festejó en el campo minado de La Plata",
+          "link": "https://www.pagina12.com.ar/2026/12/13/river-festejo-en-el-campo-minado-de-la-plata/",
+          "hora": "2026-12-12T22:32:01-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Sergio Massa se reunió con productores rurales en Chacabuco para dialogar sobre la situación del agro bonaerense",
-          "link": "https://www.infobae.com/politica/2026/12/12/sergio-massa-se-reunio-con-productores-rurales-en-chacabuco-para-dialogar-sobre-la-situacion-del-agro-bonaerense/",
-          "hora": "2026-12-12T19:24:06-03:00"
+          "titulo": "Los problemas del campo de juego del Único de La Plata que influyeron en la final entre River Plate y Rosario Central",
+          "link": "https://www.infobae.com/deportes/2026/12/12/los-problemas-del-campo-de-juego-del-unico-de-la-plata-que-influyeron-en-la-final-entre-river-plate-y-rosario-central/",
+          "hora": "2026-12-12T20:01:37-03:00"
         },
         {
           "medio": "Clarín",
-          "titulo": "En tono electoral, Sergio Massa se reunió con productores rurales en la Provincia",
-          "link": "https://www.clarin.com/politica/tono-electoral-sergio-massa-reunio-productores-rurales-provincia_0_nFoUNHrNtB.html",
-          "hora": "2026-12-12T18:22:41-03:00"
+          "titulo": "La final del Clausura, ¿o la copa Potrero?: River y Rosario Central juegan en un campo de juego deplorable",
+          "link": "https://www.clarin.com/deportes/final-clausura-copa-potrero-river-rosario-central-juegan-campo-juego-deplorable_0_dzdOZjIV2K.html",
+          "hora": "2026-12-12T19:04:44-03:00"
         }
       ],
       "oficiales": [],
@@ -1720,83 +1707,67 @@
       "angulos": []
     },
     {
-      "id": "que-cambio-impulsa-la-inteligencia-artificial-en-el-diseno-d",
-      "titulo": "Detectan con ayuda de Inteligencia Artificial un posible planeta enano más allá de Neptuno",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-11T11:57:52-03:00",
-      "calor": 42,
-      "medios": [
-        "Página/12",
-        "TN",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Ámbito",
-          "titulo": "Detectan con ayuda de Inteligencia Artificial un posible planeta enano más allá de Neptuno",
-          "link": "https://www.ambito.com/tecnologia/detectan-ayuda-inteligencia-artificial-un-posible-planeta-enano-mas-alla-neptuno-n6354943",
-          "hora": "2026-12-12T20:00:00-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "El 83% de los empleadores prioriza estas habilidades por encima del manejo de inteligencia artificial",
-          "link": "https://tn.com.ar/sociedad/2026/12/12/el-83-de-los-empleadores-prioriza-estas-habilidades-por-encima-del-manejo-de-inteligencia-artificial/",
-          "hora": "2026-12-12T13:45:50-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Los médicos también usan la inteligencia artificial: esto es lo que más le preguntan",
-          "link": "https://www.pagina12.com.ar/2026/12/11/los-medicos-tambien-usan-la-inteligencia-artificial-esto-es-lo-que-mas-le-preguntan/",
-          "hora": "2026-12-12T00:01:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "manchester-city-y-chelsea-empataron-en-un-partidazo-dibu-mar",
-      "titulo": "Manchester City y Chelsea empataron en un partidazo: Dibu Martínez pasó de figura a protagonista de un insólito gol en contra",
-      "categoria": "deportes",
+      "id": "bill-gates-elon-musk-y-mark-zuckerberg-cuantos-hijos-tienen",
+      "titulo": "Bill Gates, Elon Musk y Mark Zuckerberg: cuántos hijos tienen y cómo reparten su fortuna",
+      "categoria": "otros",
       "prioritaria": false,
-      "desde": "2026-12-12T11:20:02-03:00",
-      "calor": 42,
+      "desde": "2026-12-12T23:01:55-03:00",
+      "calor": 43,
       "medios": [
-        "Clarín",
-        "La Nación",
         "Infobae"
       ],
       "en_x": false,
       "posicion_x": null,
-      "en_google": false,
+      "en_google": true,
       "notas": [
         {
           "medio": "Infobae",
-          "titulo": "Un compañero chocó al Dibu Martínez y anotó un gol en contra: el insólito blooper rodeado de polémica que le dio el empate al Manchester City sobre la hora",
-          "link": "https://www.infobae.com/deportes/2026/12/12/un-companero-empujo-al-dibu-martinez-y-anoto-un-gol-en-contra-el-insolito-blooper-rodeado-de-polemica-que-le-dio-el-empate-al-manchester-city-sobre-la-hora/",
-          "hora": "2026-12-12T17:58:25-03:00"
+          "titulo": "Cofundador de Anthropic sigue los pasos de Musk: donará acciones a casi 20 millones de niños",
+          "link": "https://www.infobae.com/tecno/2026/12/13/cofundador-de-anthropic-sigue-los-pasos-de-musk-donara-acciones-a-casi-20-millones-de-ninos/",
+          "hora": "2026-12-12T23:51:29-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Dos enormes tapadas a Haaland, un cachetazo al ángulo y una gran reacción sobre la hora: Dibu Martínez brilló, pero no pudo evitar el empate",
-          "link": "https://www.infobae.com/deportes/2026/12/12/dos-brillantes-tapadas-a-haaland-un-cachetazo-al-angulo-y-una-gran-reaccion-sobre-la-hora-dibu-martinez-brillo-pero-no-pudo-evitar-el-empate/",
-          "hora": "2026-12-12T17:08:04-03:00"
+          "titulo": "Bill Gates, Elon Musk y Mark Zuckerberg: cuántos hijos tienen y cómo reparten su fortuna",
+          "link": "https://www.infobae.com/tecno/2026/12/13/bill-gates-elon-musk-y-mark-zuckerberg-cuantos-hijos-tienen-y-como-reparten-su-fortuna/",
+          "hora": "2026-12-12T23:34:44-03:00"
         },
         {
-          "medio": "La Nación",
-          "titulo": "Manchester City y Chelsea igualaron 3 a 3 en un partidazo, con Dibu Martínez como protagonista con grandes atajadas y un blooper",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/manchester-city-y-chelsea-igualaron-3-a-3-en-un-partidazo-con-dibu-martinez-como-protagonista-con-nid12122026/",
-          "hora": "2026-12-12T17:04:52-03:00"
+          "medio": "Infobae",
+          "titulo": "“Es sumamente inusual”: Bill Gates cuestiona presión de Trump para el regreso de Jensen Huang a Nvidia",
+          "link": "https://www.infobae.com/tecno/2026/12/13/es-sumamente-inusual-bill-gates-cuestiona-presion-de-trump-para-el-regreso-de-jensen-huang-a-nvidia/",
+          "hora": "2026-12-12T23:01:55-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "matias-biscay-asumio-en-huracan-y-explico-por-que-dejo-a-gal",
+      "titulo": "Marcelo Gallardo estuvo en el estadio para ver la final del Clausura entre River y Rosario Central",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-11T08:09:24-03:00",
+      "calor": 42,
+      "medios": [
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Video: la reacción de Marcelo Gallardo a la consagración de River contra Rosario Central",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/video-la-reaccion-de-marcelo-gallardo-a-la-consagracion-de-river-contra-rosario-central/",
+          "hora": "2026-12-12T22:15:30-03:00"
         },
         {
-          "medio": "Clarín",
-          "titulo": "Manchester City y Chelsea empataron en un partidazo: Dibu Martínez pasó de figura a protagonista de un insólito gol en contra",
-          "link": "https://www.clarin.com/deportes/manchester-city-vs-chelsea-premier-league-vivo-hora-juegan-formaciones-ver-partido_0_fZu55OahFD.html",
-          "hora": "2026-12-12T11:20:02-03:00"
+          "medio": "TN",
+          "titulo": "Marcelo Gallardo estuvo en el estadio para ver la final del Clausura entre River y Rosario Central",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/marcelo-gallardo-estuvo-en-el-estadio-para-ver-la-final-del-clausura-entre-river-y-rosario-central/",
+          "hora": "2026-12-12T21:05:40-03:00"
         }
       ],
       "oficiales": [],
@@ -1843,6 +1814,84 @@
       "angulos": []
     },
     {
+      "id": "se-entrego-un-adolescente-por-el-ataque-al-joven-que-cayo-de",
+      "titulo": "Se buscan voluntarios para vivir gratis en Bariloche a cambio de 28 horas de trabajo semanales: cómo aplicar",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-12T14:31:30-03:00",
+      "calor": 42,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Se buscan voluntarios para vivir gratis en Bariloche a cambio de 28 horas de trabajo semanales: cómo aplicar",
+          "link": "https://www.lanacion.com.ar/lifestyle/se-buscan-voluntarios-para-vivir-gratis-en-bariloche-a-cambio-de-28-horas-de-trabajo-semanales-como-nid10122026/",
+          "hora": "2026-12-12T20:36:48-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Buscan a una adolescente de 16 años que desapareció hace una semana en Bariloche",
+          "link": "https://tn.com.ar/sociedad/2026/12/12/buscan-a-una-adolescente-de-16-anos-que-desaparecio-hace-una-semana-en-bariloche/",
+          "hora": "2026-12-12T19:37:11-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Se entregó un adolescente por el ataque al joven que cayó de su moto y fue robado mientras estaba inconsciente en Castelar",
+          "link": "https://www.infobae.com/sociedad/policiales/2026/12/12/se-entrego-un-adolescente-por-el-ataque-al-joven-que-cayo-de-su-moto-y-fue-robado-mientras-estaba-inconsciente-en-castelar/",
+          "hora": "2026-12-12T18:10:53-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "sergio-massa-se-reunio-con-productores-rurales-en-chacabuco",
+      "titulo": "Sergio Massa se reunió con productores rurales en Chacabuco para dialogar sobre la situación del agro bonaerense",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-12T18:22:41-03:00",
+      "calor": 42,
+      "medios": [
+        "Clarín",
+        "Infobae",
+        "La Nación"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Sergio Massa envió al Grupo de Puebla un mensaje hecho con IA para advertir sobre campañas falsas",
+          "link": "https://www.lanacion.com.ar/politica/massa-envio-al-grupo-de-puebla-un-mensaje-hecho-con-ia-para-advertir-sobre-campanas-falsas-nid12122026/",
+          "hora": "2026-12-12T20:36:40-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Sergio Massa se reunió con productores rurales en Chacabuco para dialogar sobre la situación del agro bonaerense",
+          "link": "https://www.infobae.com/politica/2026/12/12/sergio-massa-se-reunio-con-productores-rurales-en-chacabuco-para-dialogar-sobre-la-situacion-del-agro-bonaerense/",
+          "hora": "2026-12-12T19:24:06-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "En tono electoral, Sergio Massa se reunió con productores rurales en la Provincia",
+          "link": "https://www.clarin.com/politica/tono-electoral-sergio-massa-reunio-productores-rurales-provincia_0_nFoUNHrNtB.html",
+          "hora": "2026-12-12T18:22:41-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "titulos-de-river-una-por-una-todas-las-consagraciones-del-mi",
       "titulo": "Títulos de River: una por una, todas las consagraciones del Millonario, tras ganar el Torneo Clausura 2026",
       "categoria": "deportes",
@@ -1861,76 +1910,6 @@
           "titulo": "Títulos de River: una por una, todas las consagraciones del Millonario, tras ganar el Torneo Clausura 2026",
           "link": "https://www.lanacion.com.ar/deportes/futbol/titulos-de-river-una-por-una-todas-las-consagraciones-del-millonario-tras-ganar-el-torneo-clausura-nid12122026/",
           "hora": "2026-12-12T22:50:02-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "bill-gates-elon-musk-y-mark-zuckerberg-cuantos-hijos-tienen",
-      "titulo": "Bill Gates, Elon Musk y Mark Zuckerberg: cuántos hijos tienen y cómo reparten su fortuna",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-12T23:01:55-03:00",
-      "calor": 42,
-      "medios": [
-        "Infobae"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": true,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Bill Gates, Elon Musk y Mark Zuckerberg: cuántos hijos tienen y cómo reparten su fortuna",
-          "link": "https://www.infobae.com/tecno/2026/12/13/bill-gates-elon-musk-y-mark-zuckerberg-cuantos-hijos-tienen-y-como-reparten-su-fortuna/",
-          "hora": "2026-12-12T23:34:44-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "“Es sumamente inusual”: Bill Gates cuestiona presión de Trump para el regreso de Jensen Huang a Nvidia",
-          "link": "https://www.infobae.com/tecno/2026/12/13/es-sumamente-inusual-bill-gates-cuestiona-presion-de-trump-para-el-regreso-de-jensen-huang-a-nvidia/",
-          "hora": "2026-12-12T23:01:55-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "dia-del-hincha-de-boca-mientras-river-y-central-definen-al-c",
-      "titulo": "Día del Hincha de Boca: mientras River y Central definen al campeón, cómo será el festejo en La Bombonera",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-12T02:40:20-03:00",
-      "calor": 41,
-      "medios": [
-        "Infobae",
-        "Clarín",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Boca festejó el Día del Hincha en La Bombonera: exhibieron los tres títulos ganados en el año",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/boca-abrio-las-puertas-de-la-bombonera-para-festejar-el-dia-del-hincha/",
-          "hora": "2026-12-12T17:40:12-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Día del Hincha de Boca: mientras River y Central definen al campeón, cómo será el festejo en La Bombonera",
-          "link": "https://www.clarin.com/deportes/dia-hincha-boca-river-central-definen-campeon-festejo-bombonera_0_YqnwtOr8Uh.html",
-          "hora": "2026-12-12T10:19:55-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Todo lo que hay que saber sobre la celebración del Día del Hincha de Boca",
-          "link": "https://www.infobae.com/deportes/2026/12/12/todo-lo-que-hay-que-saber-sobre-la-celebracion-del-dia-del-hincha-de-boca/",
-          "hora": "2026-12-12T02:40:20-03:00"
         }
       ],
       "oficiales": [],
@@ -1977,15 +1956,14 @@
       "angulos": []
     },
     {
-      "id": "un-jubilado-de-85-anos-murio-en-su-casa-tras-ser-atacado-por",
-      "titulo": "Un jubilado de 85 años murió en su casa tras ser atacado por tres perros pitbull",
-      "categoria": "jubilaciones",
-      "prioritaria": true,
-      "desde": "2026-12-12T14:12:31-03:00",
+      "id": "mamelodi-sundowns-hace-historia-en-la-copa-intercontinental",
+      "titulo": "Histórico: Mamelodi Sundowns venció por penales a Palmeiras y enfrentará a PSG en la final de la Copa Intercontinental",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-12T11:10:06-03:00",
       "calor": 41,
       "medios": [
         "Infobae",
-        "Página/12",
         "TN"
       ],
       "en_x": false,
@@ -1994,21 +1972,33 @@
       "notas": [
         {
           "medio": "Infobae",
-          "titulo": "Tres perros de raza pitbull atacaron y mataron a un hombre de 85 años en Chacabuco",
-          "link": "https://www.infobae.com/sociedad/2026/12/12/tres-perros-de-raza-pitbull-atacaron-y-mataron-a-un-hombre-de-85-anos-en-chacabuco/",
-          "hora": "2026-12-12T18:44:16-03:00"
+          "titulo": "Carlos Carrillo cuestionó a Gustavo Petro por su postura sobre la conformación del Pacto Histórico: “Quiere una organización sin debate”",
+          "link": "https://www.infobae.com/colombia/2026/12/13/carlos-carrillo-cuestiono-a-gustavo-petro-por-su-postura-sobre-la-conformacion-del-pacto-historico-quiere-una-organizacion-sin-debate/",
+          "hora": "2026-12-12T23:09:43-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Liquidador del Ministerio de la Igualdad denunció 38 nuevos casos de presunta corrupción durante el gobierno Petro: esto encontró",
+          "link": "https://www.infobae.com/colombia/2026/12/13/liquidador-del-ministerio-de-la-igualdad-denuncio-38-nuevos-casos-de-presunta-corrupcion-durante-el-gobierno-petro-esto-encontro/",
+          "hora": "2026-12-12T22:05:27-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Récord histórico: agroindustria, energía y minería ingresaron más de USD 53.000 millones en solo diez meses",
+          "link": "https://www.infobae.com/economia/2026/12/12/record-historico-agroindustria-energia-y-mineria-ingresaron-mas-de-usd-53000-millones-en-solo-diez-meses/",
+          "hora": "2026-12-12T19:44:23-03:00"
         },
         {
           "medio": "TN",
-          "titulo": "Chacabuco: un jubilado de 85 años murió tras ser atacado por tres pitbulls dentro de su propia casa",
-          "link": "https://tn.com.ar/policiales/2026/12/12/chacabuco-un-jubilado-de-85-anos-murio-tras-ser-atacado-por-tres-pitbulls-dentro-de-su-propia-casa/",
-          "hora": "2026-12-12T15:18:48-03:00"
+          "titulo": "Sorpresa en la Copa Intercontinental: Palmeiras perdió la semifinal contra el Mamelodi Sundowns por penales",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/sorpresa-en-la-copa-intercontinental-palmeiras-perdio-la-semifinal-contra-el-mamelodi-sundowns-por-penales/",
+          "hora": "2026-12-12T18:32:39-03:00"
         },
         {
-          "medio": "Página/12",
-          "titulo": "Un jubilado de 85 años murió en su casa tras ser atacado por tres perros pitbull",
-          "link": "https://www.pagina12.com.ar/2026/12/12/un-jubilado-de-85-anos-murio-en-su-casa-tras-ser-atacado-por-tres-perros-pitbull/",
-          "hora": "2026-12-12T14:12:31-03:00"
+          "medio": "Infobae",
+          "titulo": "Histórico: Mamelodi Sundowns venció por penales a Palmeiras y enfrentará a PSG en la final de la Copa Intercontinental",
+          "link": "https://www.infobae.com/deportes/2026/12/12/historico-mamelodi-sundowns-vencio-por-penales-a-palmeiras-y-enfrentara-a-psg-en-la-final-de-la-copa-intercontinental/",
+          "hora": "2026-12-12T17:32:03-03:00"
         }
       ],
       "oficiales": [],
@@ -2016,12 +2006,51 @@
       "angulos": []
     },
     {
-      "id": "malvinas-aseguran-que-el-reino-unido-prepara-represalias-con-2",
-      "titulo": "Los artículos clave de la Ley Malvinas que siguen en duda y podrían volver a encender la interna libertaria",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-11T11:37:50-03:00",
-      "calor": 40,
+      "id": "murio-miguel-fontes-el-rey-de-los-enanos-actor-de-cine-y-tel",
+      "titulo": "Murió Miguel Fontes, \"el Rey de los Enanos\": actor de cine y televisión junto a grandes cómicos e ícono de Nave Jungla",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-12T16:02:49-03:00",
+      "calor": 41,
+      "medios": [
+        "Clarín",
+        "La Nación",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Murió Miguel Fontes, el icónico “Rey de los Enanos” y figura del espectáculo argentino",
+          "link": "https://tn.com.ar/show/famosos/2026/12/12/murio-miguel-fontes-el-iconico-rey-de-los-enanos-y-figura-del-espectaculo-argentino/",
+          "hora": "2026-12-12T18:06:24-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Murió Miguel Fontes: trabajó en cine, teatro y televisión, y fue una figura clave en un icónico local nocturno de los 90",
+          "link": "https://www.lanacion.com.ar/espectaculos/personajes/murio-miguel-fontes-trabajo-en-cine-teatro-y-television-y-fue-una-figura-clave-en-un-iconico-local-nid12122026/",
+          "hora": "2026-12-12T17:39:26-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Murió Miguel Fontes, \"el Rey de los Enanos\": actor de cine y televisión junto a grandes cómicos e ícono de Nave Jungla",
+          "link": "https://www.clarin.com/espectaculos/murio-miguel-fontes-rey-enanos-actor-cine-television-junto-grandes-comicos-icono-nave-jungla_0_xZDSHCVNzM.html",
+          "hora": "2026-12-12T16:02:49-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "resultados-de-las-semifinales-del-mundial-de-clubes-de-voley",
+      "titulo": "Resultados de las semifinales del Mundial de Clubes de vóley 2026 HOY: así quedaron los partidos",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-12T22:19:24-03:00",
+      "calor": 41,
       "medios": [
         "Infobae",
         "La Nación"
@@ -2031,28 +2060,34 @@
       "en_google": false,
       "notas": [
         {
-          "medio": "La Nación",
-          "titulo": "“Contorna”, la revista cultural que “corrige” la de los hermanos Ismael y David Viñas",
-          "link": "https://www.lanacion.com.ar/cultura/contorna-la-revista-cultural-que-corrige-la-de-los-hermanos-ismael-y-david-vinas-nid12122026/",
-          "hora": "2026-12-12T22:06:43-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El oficialismo convocó a una megasesión el miércoles para tratar la suspensión de la PASO e incluyó la ley Malvinas",
-          "link": "https://www.lanacion.com.ar/politica/el-oficialismo-convoco-a-una-megasesion-el-miercoles-para-tratar-la-suspension-de-la-paso-e-incluyo-nid11122026/",
-          "hora": "2026-12-12T04:06:40-03:00"
+          "medio": "Infobae",
+          "titulo": "Tabla de posiciones de la Liga Peruana de Vóley 2026-27 HOY: así van los equipos en la fecha 10 del torneo",
+          "link": "https://www.infobae.com/peru/deportes/2026/12/12/tabla-de-posiciones-liga-peruana-de-voley-2026-2027-hoy-partidos-fecha-10-san-martin-alianza-lima-regatas-lima-universitario/",
+          "hora": "2026-12-13T00:06:36-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Batalla cultural: un triunfo de la universidad pública y un pico de intolerancia libertaria",
-          "link": "https://www.infobae.com/opinion/2026/12/12/batalla-cultural-un-triunfo-de-la-universidad-publica-y-un-pico-de-intolerancia-libertaria/",
-          "hora": "2026-12-12T02:07:34-03:00"
+          "titulo": "Sorteo Especial 319: Resultados sábado 12 de diciembre del 2026 de la Lotería Nacional",
+          "link": "https://www.infobae.com/mexico/2026/12/12/sorteo-especial-319-resultados-sabado-12-de-diciembre-del-2026-de-la-loteria-nacional/",
+          "hora": "2026-12-12T23:53:11-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Los artículos clave de la Ley Malvinas que siguen en duda y podrían volver a encender la interna libertaria",
-          "link": "https://www.infobae.com/politica/2026/12/12/los-articulos-clave-de-la-ley-malvinas-que-siguen-en-duda-y-podrian-volver-a-encender-la-interna-libertaria/",
-          "hora": "2026-12-12T02:07:01-03:00"
+          "titulo": "Eczacibasi vs Vakifbank: día, hora y canal TV de la final del Mundial de Clubes de Vóley 2026",
+          "link": "https://www.infobae.com/peru/deportes/2026/12/13/eczacibasi-vs-vakifbank-dia-hora-y-canal-tv-de-la-final-del-mundial-de-clubes-de-voley-2026/",
+          "hora": "2026-12-12T23:22:50-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "River, campeón del Torneo Clausura 2026: resumen, goles y resultado de la final ante Rosario Central",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/river-campeon-del-torneo-clausura-2026-resumen-goles-y-resultado-de-la-final-ante-rosario-central-nid12122026/",
+          "hora": "2026-12-12T22:35:55-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Resultados de las semifinales del Mundial de Clubes de vóley 2026 HOY: así quedaron los partidos",
+          "link": "https://www.infobae.com/peru/deportes/2026/12/12/resultados-de-las-semifinales-del-mundial-de-clubes-de-voley-2026-hoy-asi-van-los-partidos/",
+          "hora": "2026-12-12T22:19:24-03:00"
         }
       ],
       "oficiales": [],
@@ -2060,82 +2095,38 @@
       "angulos": []
     },
     {
-      "id": "netflix-ordeno-una-serie-de-paolo-sorrentino-director-ganado",
-      "titulo": "Pionyang advierte que fijará como objetivos militares las bases de misiles de Japón",
-      "categoria": "espectaculos",
-      "prioritaria": false,
-      "desde": "2026-12-11T16:29:44-03:00",
-      "calor": 40,
-      "medios": [
-        "La Nación",
-        "Infobae"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Pionyang advierte que fijará como objetivos militares las bases de misiles de Japón",
-          "link": "https://www.infobae.com/america/agencias/2026/12/13/pionyang-advierte-que-fijara-como-objetivos-militares-las-bases-de-misiles-de-japon/",
-          "hora": "2026-12-12T23:30:20-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Corea del Norte amenaza con convertir en \"objetivos\" las bases japonesas con misiles de largo alcance",
-          "link": "https://www.infobae.com/america/agencias/2026/12/13/corea-del-norte-amenaza-con-convertir-en-objetivos-las-bases-japonesas-con-misiles-de-largo-alcance/",
-          "hora": "2026-12-12T22:00:44-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Alec Baldwin advierte que la IA no debería quitarles los Óscar a los actores humanos: “Debe tener una categoría separada”",
-          "link": "https://www.infobae.com/entretenimiento/2026/12/12/alec-baldwin-advierte-que-la-ia-no-deberia-quitarles-los-oscar-a-los-actores-humanos-debe-tener-una-categoria-separada/",
-          "hora": "2026-12-12T11:20:33-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Federico Heller, el director argentino que puede ser nominado a los premios Oscar por el corto animado Addicted to It",
-          "link": "https://www.lanacion.com.ar/espectaculos/personajes/federico-heller-el-director-argentino-que-puede-ser-nominado-a-los-premios-oscar-por-el-corto-nid12122026/",
-          "hora": "2026-12-12T00:03:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "carles-puigdemont-volvio-a-cataluna-nueve-anos-despues-de-su",
-      "titulo": "Carles Puigdemont volvió a Cataluña nueve años después de su huida y prometió relanzar su pelea por la independencia",
-      "categoria": "economia",
+      "id": "ley-de-competitividad-financiera-que-dicen-los-especialistas",
+      "titulo": "Nuevo mensaje del diputado español Enrique Santiago tras haber sido deportado de la Argentina",
+      "categoria": "politica",
       "prioritaria": true,
-      "desde": "2026-12-12T00:01:00-03:00",
+      "desde": "2026-12-11T10:41:49-03:00",
       "calor": 40,
       "medios": [
-        "Infobae",
         "La Nación",
-        "Página/12"
+        "Ámbito",
+        "TN"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
+          "medio": "TN",
+          "titulo": "Arruabarrena fue a ver al Villarreal y el club español le dedicó un mensaje: “Siempre será tu casa”",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/arruabarrena-fue-a-ver-al-villarreal-y-el-club-espanol-le-dedico-un-mensaje-siempre-sera-tu-casa/",
+          "hora": "2026-12-12T17:16:15-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "\"Javier Milei no quedará impune\": el mensaje de Enrique Santiago luego de ser deportado de la Argentina",
+          "link": "https://www.ambito.com/mundo/javier-milei-no-quedara-impune-el-mensaje-enrique-santiago-luego-ser-deportado-la-argentina-n6355144",
+          "hora": "2026-12-12T11:44:00-03:00"
+        },
+        {
           "medio": "La Nación",
-          "titulo": "Carles Puigdemont volvió a Cataluña nueve años después de su huida y prometió relanzar su pelea por la independencia",
-          "link": "https://www.lanacion.com.ar/el-mundo/carles-puigdemont-volvio-a-cataluna-nueve-anos-despues-de-su-huida-y-prometio-relanzar-su-pelea-por-nid12122026/",
-          "hora": "2026-12-12T17:20:31-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Más de 1.000 días: Bausili y Caputo entraron al selecto club de las duplas más estables BCRA-Ministerio de Economía",
-          "link": "https://www.infobae.com/economia/2026/12/12/mas-de-1000-dias-bausili-y-caputo-entraron-al-selecto-club-de-las-duplas-mas-estables-bcra-ministerio-de-economia/",
-          "hora": "2026-12-12T17:13:06-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "La reforma del BCRA: independencia para endeudar",
-          "link": "https://www.pagina12.com.ar/2026/12/11/la-reforma-del-bcra-independencia-para-endeudar/",
-          "hora": "2026-12-12T00:01:00-03:00"
+          "titulo": "Nuevo mensaje del diputado español Enrique Santiago tras haber sido deportado de la Argentina",
+          "link": "https://www.lanacion.com.ar/el-mundo/nuevo-mensaje-del-diputado-espanol-enrique-santiago-tras-haber-sido-deportado-de-la-argentina-nid12122026/",
+          "hora": "2026-12-12T10:49:59-03:00"
         }
       ],
       "oficiales": [],
@@ -2175,50 +2166,6 @@
           "titulo": "El vacío legal detrás de la difusión de fotos íntimas en grupos de Telegram en San Juan: “No hay un artículo que lo sancione”",
           "link": "https://www.infobae.com/sociedad/policiales/2026/12/12/el-vacio-legal-detras-de-la-difusion-de-fotos-intimas-en-grupos-de-telegram-en-san-juan-no-hay-un-articulo-que-lo-sancione/",
           "hora": "2026-12-12T00:30:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "canada-y-la-india-cerraron-un-acuerdo-que-reducira-los-aranc",
-      "titulo": "Canadá y la India cerraron un acuerdo que reducirá los aranceles a más del 95% de su comercio",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-12T05:15:00-03:00",
-      "calor": 40,
-      "medios": [
-        "La Nación",
-        "Infobae"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Carney anuncia un acuerdo de libre comercio con India que eliminará o reducirá el 95% de los aranceles",
-          "link": "https://www.infobae.com/america/agencias/2026/12/13/carney-anuncia-un-acuerdo-de-libre-comercio-con-india-que-eliminara-o-reducira-el-95-de-los-aranceles/",
-          "hora": "2026-12-12T23:15:34-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Canadá y la India cerraron un acuerdo que reducirá los aranceles a más del 95% de su comercio",
-          "link": "https://www.infobae.com/america/mundo/2026/12/13/canada-y-la-india-cerraron-un-acuerdo-que-reducira-los-aranceles-a-mas-del-95-de-su-comercio/",
-          "hora": "2026-12-12T21:41:55-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Qué es el kho kho: el milenario deporte de la India que se parece al juego de la mancha",
-          "link": "https://www.lanacion.com.ar/salud/que-es-el-kho-kho-el-milenario-deporte-de-la-india-que-se-parece-al-juego-de-la-mancha-nid12122026/",
-          "hora": "2026-12-12T18:59:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Opinión. Retenciones: un candado legal en la Organización Mundial del Comercio",
-          "link": "https://www.lanacion.com.ar/economia/campo/opinion-retenciones-un-candado-legal-en-la-organizacion-mundial-del-comercio-nid12122026/",
-          "hora": "2026-12-12T05:15:00-03:00"
         }
       ],
       "oficiales": [],
@@ -2270,16 +2217,98 @@
       "angulos": []
     },
     {
+      "id": "barcelona-le-gano-a-malaga-6-a-0-por-la-fecha-16-de-la-liga",
+      "titulo": "Barcelona le ganó a Málaga 6 a 0 por la fecha 16 de La Liga de España",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-12T14:26:28-03:00",
+      "calor": 40,
+      "medios": [
+        "TN",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Atlético Madrid vs Valencia en vivo por la fecha 16 de La Liga de España: hora, dónde ver y formaciones",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/13/atletico-madrid-vs-valencia-en-vivo-por-la-fecha-16-de-la-liga-de-espana-hora-donde-ver-y-formaciones/",
+          "hora": "2026-12-13T00:00:49-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Betis empató con Racing 1 a 1 por la fecha 16 de La Liga de España",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/betis-vs-racing-en-vivo-por-la-fecha-16-de-la-liga-de-espana-hora-donde-ver-y-formaciones/",
+          "hora": "2026-12-12T19:26:42-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Barcelona vapuleó al local Málaga y se despega en la cima de la Liga de España",
+          "link": "https://www.pagina12.com.ar/2026/12/12/barcelona-vapuleo-al-local-malaga-y-se-despega-en-la-cima-de-la-liga-de-espana/",
+          "hora": "2026-12-12T19:01:14-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Barcelona le ganó a Málaga 6 a 0 por la fecha 16 de La Liga de España",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/malaga-vs-barcelona-en-vivo-por-la-fecha-16-de-la-liga-de-espana-hora-donde-ver-y-formaciones/",
+          "hora": "2026-12-12T17:27:27-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "malvinas-aseguran-que-el-reino-unido-prepara-represalias-con-2",
+      "titulo": "“Contorna”, la revista cultural que “corrige” la de los hermanos Ismael y David Viñas",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-11T11:37:50-03:00",
+      "calor": 39,
+      "medios": [
+        "Infobae",
+        "La Nación"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Karina Jelinek recordó el día en el que David Beckham intentó conquistarla: “No lo podía creer”",
+          "link": "https://www.infobae.com/teleshow/2026/12/13/karina-jelinek-recordo-el-dia-en-el-que-david-beckham-intento-conquistarla-no-lo-podia-creer/",
+          "hora": "2026-12-13T00:01:41-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "“Contorna”, la revista cultural que “corrige” la de los hermanos Ismael y David Viñas",
+          "link": "https://www.lanacion.com.ar/cultura/contorna-la-revista-cultural-que-corrige-la-de-los-hermanos-ismael-y-david-vinas-nid12122026/",
+          "hora": "2026-12-12T22:06:43-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Batalla cultural: un triunfo de la universidad pública y un pico de intolerancia libertaria",
+          "link": "https://www.infobae.com/opinion/2026/12/12/batalla-cultural-un-triunfo-de-la-universidad-publica-y-un-pico-de-intolerancia-libertaria/",
+          "hora": "2026-12-12T02:07:34-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "el-campo-une-a-africa-y-la-region-en-que-consiste-esa-nueva",
-      "titulo": "El campo une a Africa y la región: ¿en qué consiste esa nueva oportunidad para los agronegocios?",
+      "titulo": "Recompra de deuda: en qué consiste y cómo ven los especialistas esta posible medida del Gobierno",
       "categoria": "economia",
       "prioritaria": true,
       "desde": "2026-12-12T00:00:00-03:00",
       "calor": 39,
       "medios": [
+        "Infobae",
         "Clarín",
-        "La Nación",
-        "Ámbito"
+        "La Nación"
       ],
       "en_x": false,
       "posicion_x": null,
@@ -2298,49 +2327,10 @@
           "hora": "2026-12-12T12:15:14-03:00"
         },
         {
-          "medio": "Ámbito",
-          "titulo": "Crece la disputa global por los recursos energéticos: ¿qué oportunidades de inversión abre para la Argentina?",
-          "link": "https://www.ambito.com/economia/crece-la-disputa-global-los-recursos-energeticos-que-oportunidades-inversion-abre-la-argentina-n6354892",
-          "hora": "2026-12-12T00:00:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "esta-muy-barata-segun-bloomberg-los-inversores-buscan-gangas",
-      "titulo": "\"Está muy barata\": según Bloomberg, los inversores buscan \"gangas\" en el castigado mercado argentino",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-12T00:00:00-03:00",
-      "calor": 39,
-      "medios": [
-        "Clarín",
-        "Infobae",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
           "medio": "Infobae",
-          "titulo": "\"Está muy barata\": según Bloomberg, los inversores buscan \"gangas\" en el castigado mercado argentino",
-          "link": "https://www.infobae.com/economia/2026/12/12/esta-muy-barata-segun-bloomberg-los-inversores-buscan-gangas-en-el-castigado-mercado-argentino/",
-          "hora": "2026-12-12T14:53:13-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Un libro recupera las fotos inéditas con las que Annemarie Heinrich eternizó el ballet argentino",
-          "link": "https://www.clarin.com/espectaculos/libro-recupera-fotos-ineditas-annemarie-heinrich-eternizo-ballet-argentino_0_LJQlHWEKUT.html",
-          "hora": "2026-12-12T06:01:59-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Para inversores: cuánto cuesta abrir una franquicia de sushi y en cuánto tiempo se recupera la inversión",
-          "link": "https://www.ambito.com/negocios/para-inversores-cuanto-cuesta-abrir-una-franquicia-sushi-y-cuanto-tiempo-se-recupera-la-inversion-n6354548",
-          "hora": "2026-12-12T00:00:00-03:00"
+          "titulo": "Recompra de bonos: por qué el anuncio a medias del Gobierno puede ser un arma de doble filo, según los analistas",
+          "link": "https://www.infobae.com/economia/2026/12/12/recompra-de-bonos-por-que-el-anuncio-a-medias-del-gobierno-puede-ser-un-arma-de-doble-filo-segun-los-analistas/",
+          "hora": "2026-12-12T02:18:35-03:00"
         }
       ],
       "oficiales": [],
@@ -2424,8 +2414,46 @@
       "angulos": []
     },
     {
+      "id": "murio-carlos-pantera-rodriguez-bicampeon-de-america-con-boca",
+      "titulo": "Murió Carlos “Pantera” Rodríguez, bicampeón de América con Boca Juniors y recordado por sus originales buzos de arquero",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-12T09:11:52-03:00",
+      "calor": 39,
+      "medios": [
+        "Infobae",
+        "La Nación"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Martín Rodríguez: “Hoy el discurso de Kicillof es el más aburrido de la política argentina; es un discurso al que no le entró ninguna bala”",
+          "link": "https://www.lanacion.com.ar/conversaciones-de-domingo/martin-rodriguez-hoy-el-discurso-de-kicillof-es-el-mas-aburrido-de-la-politica-argentina-es-un-nid13122026/",
+          "hora": "2026-12-13T00:00:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Murió Al Leong, recordado villano de ‘Duro de Matar’ y ‘Arma mortal’",
+          "link": "https://www.infobae.com/entretenimiento/2026/12/12/murio-al-leong-recordado-villano-de-duro-de-matar-y-arma-mortal/",
+          "hora": "2026-12-12T15:03:55-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Murió Carlos “Pantera” Rodríguez, bicampeón de América con Boca Juniors y recordado por sus originales buzos de arquero",
+          "link": "https://www.infobae.com/deportes/2026/12/12/murio-carlos-pantera-rodriguez-bicampeon-de-america-con-boca-juniors-y-recordado-por-sus-originales-buzos-de-arquero/",
+          "hora": "2026-12-12T09:11:52-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "candidatas-del-miss-peru-2027-lista-oficial-y-quienes-son-la",
-      "titulo": "Candidatas del ‘Miss Perú 2027’: lista oficial y quiénes son las favoritas para ganar la corona",
+      "titulo": "Candidatas al ‘Miss Perú 2027’: lista oficial y quiénes son las favoritas para ganar la corona",
       "categoria": "espectaculos",
       "prioritaria": false,
       "desde": "2026-12-12T12:00:04-03:00",
@@ -2440,9 +2468,9 @@
       "notas": [
         {
           "medio": "Infobae",
-          "titulo": "Candidatas del ‘Miss Perú 2027’: lista oficial y quiénes son las favoritas para ganar la corona",
+          "titulo": "Candidatas al ‘Miss Perú 2027’: lista oficial y quiénes son las favoritas para ganar la corona",
           "link": "https://www.infobae.com/peru/2026/12/13/candidatas-del-miss-peru-2027-lista-oficial-y-quienes-son-las-favoritas-para-ganar-la-corona/",
-          "hora": "2026-12-12T23:26:10-03:00"
+          "hora": "2026-12-12T23:59:27-03:00"
         },
         {
           "medio": "Infobae",
@@ -2462,81 +2490,37 @@
       "angulos": []
     },
     {
-      "id": "barcelona-le-gano-a-malaga-6-a-0-por-la-fecha-16-de-la-liga",
-      "titulo": "Barcelona le ganó a Málaga 6 a 0 por la fecha 16 de La Liga de España",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-12T14:26:28-03:00",
-      "calor": 39,
-      "medios": [
-        "TN",
-        "Página/12"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Betis empató con Racing 1 a 1 por la fecha 16 de La Liga de España",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/betis-vs-racing-en-vivo-por-la-fecha-16-de-la-liga-de-espana-hora-donde-ver-y-formaciones/",
-          "hora": "2026-12-12T19:26:42-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Barcelona vapuleó al local Málaga y se despega en la cima de la Liga de España",
-          "link": "https://www.pagina12.com.ar/2026/12/12/barcelona-vapuleo-al-local-malaga-y-se-despega-en-la-cima-de-la-liga-de-espana/",
-          "hora": "2026-12-12T19:01:14-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Barcelona le ganó a Málaga 6 a 0 por la fecha 16 de La Liga de España",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/malaga-vs-barcelona-en-vivo-por-la-fecha-16-de-la-liga-de-espana-hora-donde-ver-y-formaciones/",
-          "hora": "2026-12-12T17:27:27-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Villarreal le ganó a Rayo Vallecano 2 a 0 por la fecha 16 de La Liga de España",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/12/villarreal-vs-rayo-vallecano-en-vivo-por-la-fecha-16-de-la-liga-de-espana-hora-donde-ver-y-formaciones/",
-          "hora": "2026-12-12T14:26:28-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "el-error-que-muchos-cometen-con-las-luces-del-arbol-de-navid",
-      "titulo": "El error que muchos cometen con las luces del árbol de Navidad y que puede poner en riesgo la casa",
-      "categoria": "social",
+      "id": "taxistas-buscan-ampliar-a-cinco-anos-sus-permisos-para-renov",
+      "titulo": "Taxistas buscan ampliar a cinco años sus permisos para renovar vehículos sin perder la formalidad del servicio",
+      "categoria": "economia",
       "prioritaria": true,
-      "desde": "2026-12-12T15:29:13-03:00",
+      "desde": "2026-12-12T14:05:10-03:00",
       "calor": 39,
       "medios": [
-        "La Nación",
-        "TN"
+        "Infobae",
+        "La Nación"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "TN",
-          "titulo": "Para qué sirve poner 2 ramas de canela en el centro de la mesa de Navidad 2026, según el Feng Shui",
-          "link": "https://tn.com.ar/sociedad/2026/12/12/para-que-sirve-poner-2-ramas-de-canela-en-el-centro-de-la-mesa-de-navidad-2026-segun-el-feng-shui/",
-          "hora": "2026-12-12T21:23:10-03:00"
+          "medio": "Infobae",
+          "titulo": "Taxistas buscan ampliar a cinco años sus permisos para renovar vehículos sin perder la formalidad del servicio",
+          "link": "https://www.infobae.com/peru/2026/12/13/taxistas-buscan-ampliar-a-cinco-anos-sus-permisos-para-renovar-vehiculos-sin-perder-la-formalidad-del-servicio/",
+          "hora": "2026-12-12T23:57:57-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "El error que muchos cometen con las luces del árbol de Navidad y que puede poner en riesgo la casa",
-          "link": "https://www.lanacion.com.ar/propiedades/casas-y-departamentos/el-error-que-muchos-cometen-con-las-luces-del-arbol-de-navidad-y-que-puede-poner-en-riesgo-la-casa-nid12122026/",
-          "hora": "2026-12-12T17:52:00-03:00"
+          "titulo": "En otro choque con el Gobierno, la Iglesia alertó sobre la privatización del servicio de agua potable",
+          "link": "https://www.lanacion.com.ar/politica/en-otro-choque-con-el-gobierno-la-iglesia-alerto-sobre-la-privatizacion-del-servicio-de-agua-potable-nid12122026/",
+          "hora": "2026-12-12T17:03:50-03:00"
         },
         {
-          "medio": "TN",
-          "titulo": "Ni peceto ni lomo: el corte económico que queda tierno y sirve para preparar vitel toné en Navidad",
-          "link": "https://tn.com.ar/cocina/recetas/2026/12/12/ni-peceto-ni-lomo-el-corte-economico-que-queda-tierno-y-sirve-para-preparar-vitel-tone-en-navidad/",
-          "hora": "2026-12-12T15:29:13-03:00"
+          "medio": "Infobae",
+          "titulo": "Con 10 versiones turbo-diesel y el confort que pedían los usuarios, se lanzó la nueva generación del vehículo más vendido en la Argentina",
+          "link": "https://www.infobae.com/economia/2026/12/12/con-10-versiones-turbo-diesel-y-el-confort-que-pedian-los-usuarios-se-lanzo-la-nueva-generacion-de-la-pickup-mas-vendida-en-argentina/",
+          "hora": "2026-12-12T14:05:10-03:00"
         }
       ],
       "oficiales": [],
@@ -2575,6 +2559,44 @@
           "titulo": "Alejandro Lerner sufrió un accidente mientras jugaba al pádel y se viralizaron imágenes en silla de ruedas: qué le pasó",
           "link": "https://tn.com.ar/show/famosos/2026/12/12/alejandro-lerner-sufrio-un-accidente-mientras-jugaba-al-padel-y-se-viralizaron-imagenes-en-silla-de-ruedas-que-le-paso/",
           "hora": "2026-12-12T16:05:24-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "asi-festejaron-los-famosos-la-consagracion-de-river-plate-de",
+      "titulo": "Así festejaron los famosos la consagración de River Plate: de Wanda Nara y Evangelina Anderson a Isabel Macedo",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-12T17:38:12-03:00",
+      "calor": 39,
+      "medios": [
+        "Infobae",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Así festejaron los famosos la consagración de River Plate: de Wanda Nara y Evangelina Anderson a Isabel Macedo",
+          "link": "https://www.infobae.com/teleshow/2026/12/13/asi-festejaron-los-famosos-la-consagracion-de-river-plate-de-wanda-nara-y-evangelina-anderson-a-isabel-macedo/",
+          "hora": "2026-12-12T23:35:05-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Qué podría pasar con Mauro Icardi tras la denuncia penal de Wanda Nara",
+          "link": "https://tn.com.ar/show/famosos/2026/12/12/que-podria-pasar-con-mauro-icardi-tras-la-denuncia-penal-de-wanda-nara/",
+          "hora": "2026-12-12T21:44:08-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Wanda Nara denunció penalmente a Mauro Icardi por incumplir con la cuota alimentaria y apuntó contra la China Suárez",
+          "link": "https://tn.com.ar/show/famosos/2026/12/12/wanda-nara-denuncio-penalmente-a-mauro-icardi-por-incumplir-con-la-cuota-alimentaria-y-apunto-contra-la-china-suarez/",
+          "hora": "2026-12-12T17:38:12-03:00"
         }
       ],
       "oficiales": [],
@@ -2796,11 +2818,6 @@
       "link": "https://www.google.com/search?q=mark%20zuckerberg"
     },
     {
-      "nombre": "santiago espindola",
-      "trafico": "1000+",
-      "link": "https://www.google.com/search?q=santiago%20espindola"
-    },
-    {
       "nombre": "poceada chaqueña",
       "trafico": "500+",
       "link": "https://www.google.com/search?q=poceada%20chaque%C3%B1a"
@@ -2809,11 +2826,6 @@
       "nombre": "gallardo",
       "trafico": "100+",
       "link": "https://www.google.com/search?q=gallardo"
-    },
-    {
-      "nombre": "anibal moreno",
-      "trafico": "2000+",
-      "link": "https://www.google.com/search?q=anibal%20moreno"
     }
   ],
   "estado_fuentes": [
@@ -2830,7 +2842,7 @@
     {
       "fuente": "La Nación",
       "ok": true,
-      "items": 375
+      "items": 385
     },
     {
       "fuente": "Página/12",
@@ -2840,7 +2852,7 @@
     {
       "fuente": "Ámbito",
       "ok": true,
-      "items": 231
+      "items": 195
     },
     {
       "fuente": "TN",
@@ -2855,7 +2867,7 @@
     {
       "fuente": "Google Trends AR",
       "ok": true,
-      "items": 6
+      "items": 4
     },
     {
       "fuente": "INDEC (calendario)",
