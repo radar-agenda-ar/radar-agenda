@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T23:07:40-03:00",
+  "actualizado": "2026-12-17T23:41:13-03:00",
   "proxima_actualizacion": "2026-12-18T08:00:00-03:00",
   "ia_disponible": false,
   "agenda_hoy": [
@@ -29,7 +29,7 @@
       "categoria": "politica",
       "prioritaria": true,
       "desde": "2026-12-16T17:39:00-03:00",
-      "calor": 80,
+      "calor": 79,
       "medios": [
         "La Nación",
         "Clarín",
@@ -38,9 +38,15 @@
         "TN"
       ],
       "en_x": true,
-      "posicion_x": 8,
+      "posicion_x": 11,
       "en_google": false,
       "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "El Gobierno aprobó el presupuesto en el Senado y Patricia Bullrich capitalizó el acuerdo con las universidades",
+          "link": "https://www.lanacion.com.ar/politica/megasesion-en-el-senado-el-gobierno-busca-aprobar-el-presupuesto-2027-el-super-rigi-y-la-ley-de-nid17122026/",
+          "hora": "2026-12-17T23:18:42-03:00"
+        },
         {
           "medio": "La Nación",
           "titulo": "Cristina Kirchner ya no tiene la tobillera, tras el fallo de Casación que ordenó quitársela y eliminó las restricciones a las visitas",
@@ -157,7 +163,7 @@
         "TN"
       ],
       "en_x": true,
-      "posicion_x": 3,
+      "posicion_x": 1,
       "en_google": false,
       "notas": [
         {
@@ -220,72 +226,6 @@
       "angulos": []
     },
     {
-      "id": "el-senado-trata-manana-cambios-al-presupuesto-y-al-super-rig-2",
-      "titulo": "Tras el acuerdo con las universidades, el Senado aprobó el Presupuesto con cambios y volverá a Diputados",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-16T16:13:12-03:00",
-      "calor": 76,
-      "medios": [
-        "Clarín",
-        "Infobae",
-        "La Nación",
-        "Página/12",
-        "Ámbito",
-        "TN"
-      ],
-      "en_x": true,
-      "posicion_x": 9,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Presupuesto 2027: el Senado lo aprobó con cambios y ahora volverá a Diputados",
-          "link": "https://tn.com.ar/politica/2026/12/17/el-oficialismo-consiguio-quorum-en-el-senado-para-debatir-el-presupuesto-2027-y-el-super-rigi/",
-          "hora": "2026-12-17T22:45:39-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El Gobierno aprobó el presupuesto en el Senado y Patricia Bullrich capitalizó el acuerdo con las universidades",
-          "link": "https://www.lanacion.com.ar/politica/megasesion-en-el-senado-el-gobierno-busca-aprobar-el-presupuesto-2027-el-super-rigi-y-la-ley-de-nid17122026/",
-          "hora": "2026-12-17T22:44:09-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Presupuesto 2027: el Senado aprobó los cambios en los fondos universitarios y el proyecto vuelve a Diputados",
-          "link": "https://www.infobae.com/politica/2026/12/18/presupuesto-2027-el-senado-aprobo-los-cambios-en-los-fondos-universitarios-y-el-proyecto-vuelve-a-diputados/",
-          "hora": "2026-12-17T22:41:53-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "El Senado aprobó la versión final del Presupuesto 2027 y el Gobierno empieza a cerrar el conflicto con las universidades",
-          "link": "https://www.ambito.com/politica/el-senado-busca-sellar-el-presupuesto-2027-una-sesion-que-incluye-el-acuerdo-eeuu-y-el-super-rigi-n6356752",
-          "hora": "2026-12-17T21:40:00-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Dólar, inflación, salarios y actividad: las claves del proyecto de Presupuesto 2027 que aprobó el Senado",
-          "link": "https://www.infobae.com/economia/2026/12/18/dolar-inflacion-salarios-y-actividad-las-claves-del-proyecto-de-presupuesto-2027-que-aprobo-el-senado/",
-          "hora": "2026-12-17T21:35:42-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Tras el acuerdo con las universidades, el Senado aprobó el Presupuesto con cambios y volverá a Diputados",
-          "link": "https://www.clarin.com/politica/acuerdo-universidades-senado-aprobo-presupuesto-cambios-volvera-diputados_0_kHFYgTbzUd.html",
-          "hora": "2026-12-17T21:27:30-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "El Senado aprobó el Presupuesto 2027 con cambios en los fondos universitarios",
-          "link": "https://www.pagina12.com.ar/2026/12/17/el-senado-debate-el-presupuesto-2027-con-los-fondos-para-las-universidades/",
-          "hora": "2026-12-17T11:36:06-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "juan-grabois-se-lanzo-como-candidato-a-gobernador-bonaerense",
       "titulo": "Juan Grabois se lanzó como candidato a gobernador bonaerense y llamó a que la “inhumanidad” sea “un mal recuerdo”",
       "categoria": "politica",
@@ -300,7 +240,7 @@
         "TN"
       ],
       "en_x": true,
-      "posicion_x": 6,
+      "posicion_x": 5,
       "en_google": false,
       "notas": [
         {
@@ -345,6 +285,140 @@
       "angulos": []
     },
     {
+      "id": "el-senado-trata-manana-cambios-al-presupuesto-y-al-super-rig-2",
+      "titulo": "Presupuesto 2027: el Senado aprobó los cambios en los fondos universitarios y el proyecto vuelve a Diputados",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-16T16:13:12-03:00",
+      "calor": 69,
+      "medios": [
+        "Infobae",
+        "Página/12",
+        "Ámbito",
+        "TN"
+      ],
+      "en_x": true,
+      "posicion_x": 7,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Presupuesto 2027: el Senado lo aprobó con cambios y ahora volverá a Diputados",
+          "link": "https://tn.com.ar/politica/2026/12/17/el-oficialismo-consiguio-quorum-en-el-senado-para-debatir-el-presupuesto-2027-y-el-super-rigi/",
+          "hora": "2026-12-17T23:35:48-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "El Senado aprobó con cambios el Presupuesto 2027 y Diputados lo tratará el 22 de diciembre",
+          "link": "https://tn.com.ar/politica/2026/12/17/el-senado-aprobo-con-cambios-el-presupuesto-2027-y-diputados-lo-tratara-el-22-de-diciembre/",
+          "hora": "2026-12-17T23:14:51-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Presupuesto 2027: el Senado aprobó los cambios en los fondos universitarios y el proyecto vuelve a Diputados",
+          "link": "https://www.infobae.com/politica/2026/12/18/presupuesto-2027-el-senado-aprobo-los-cambios-en-los-fondos-universitarios-y-el-proyecto-vuelve-a-diputados/",
+          "hora": "2026-12-17T22:41:53-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "El Senado aprobó la versión final del Presupuesto 2027 y el Gobierno empieza a cerrar el conflicto con las universidades",
+          "link": "https://www.ambito.com/politica/el-senado-busca-sellar-el-presupuesto-2027-una-sesion-que-incluye-el-acuerdo-eeuu-y-el-super-rigi-n6356752",
+          "hora": "2026-12-17T21:40:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Dólar, inflación, salarios y actividad: las claves del proyecto de Presupuesto 2027 que aprobó el Senado",
+          "link": "https://www.infobae.com/economia/2026/12/18/dolar-inflacion-salarios-y-actividad-las-claves-del-proyecto-de-presupuesto-2027-que-aprobo-el-senado/",
+          "hora": "2026-12-17T21:35:42-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "El Senado aprobó el Presupuesto 2027 con cambios en los fondos universitarios",
+          "link": "https://www.pagina12.com.ar/2026/12/17/el-senado-debate-el-presupuesto-2027-con-los-fondos-para-las-universidades/",
+          "hora": "2026-12-17T11:36:06-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "expectativa-por-el-apoyo-de-eeuu-en-medio-del-salto-del-ries-3",
+      "titulo": "El riesgo país volvió a bajar y las acciones argentinas rebotaron hasta casi 7% en Wall Street",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-14T10:57:00-03:00",
+      "calor": 65,
+      "medios": [
+        "Clarín",
+        "La Nación",
+        "Infobae",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "Ámbito",
+          "titulo": "Cedears: las acciones de Micron Technology saltaron hasta 7,2% en Wall Street tras una inversión de u$s25.000 millones",
+          "link": "https://www.ambito.com/finanzas/cedears-las-acciones-micron-technology-saltaron-72-wall-street-una-inversion-us25000-millones-n6357033",
+          "hora": "2026-12-17T22:18:25-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Los bonos extendieron su rally, el riesgo país perforó los 820 puntos y el Merval tocó máximos en 6 semanas",
+          "link": "https://www.ambito.com/finanzas/los-bonos-dolares-pierden-impulso-respaldo-eeuu-pero-el-riesgo-pais-sigue-debajo-los-900-puntos-n6356905",
+          "hora": "2026-12-17T19:04:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El riesgo país cayó 7% y quedó cerca de los 800 puntos, mientras las acciones argentinas se dispararon hasta 8% en Wall Street",
+          "link": "https://www.infobae.com/economia/2026/12/17/el-riesgo-pais-cayo-7-y-quedo-cerca-de-los-800-puntos-mientras-las-acciones-argentinas-se-dispararon-hasta-8-en-wall-street/",
+          "hora": "2026-12-17T18:58:28-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Wall Street subió con fuerza y le dio impulso positivo a las acciones argentinas",
+          "link": "https://www.infobae.com/economia/2026/12/17/wall-street-sube-con-fuerza-y-le-da-impulso-positivo-a-las-acciones-argentinas/",
+          "hora": "2026-12-17T18:15:08-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Los bonos argentinos subieron por tercer día seguido y el riesgo país cayó a su nivel más bajo en seis semanas",
+          "link": "https://www.infobae.com/economia/2026/12/17/los-bonos-argentinos-suben-por-tercer-dia-seguido-y-el-riesgo-pais-cae-a-su-nivel-mas-bajo-en-un-mes/",
+          "hora": "2026-12-17T18:07:13-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Nvidia se disparó 11% en Wall Street ante una posible compra de chips por parte de Anthropic",
+          "link": "https://www.infobae.com/economia/2026/12/17/nvidia-se-disparo-11-en-wall-street-ante-una-posible-compra-de-chips-por-parte-de-anthropic/",
+          "hora": "2026-12-17T17:27:20-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Wall Street se disparó hasta 4,1% ante un renovado optimismo en torno a la inteligencia artificial",
+          "link": "https://www.ambito.com/finanzas/los-futuros-wall-street-anticipan-otra-jornada-subas-impulsadas-los-semiconductores-n6356819",
+          "hora": "2026-12-17T17:12:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El riesgo país volvió a bajar y las acciones argentinas rebotaron hasta casi 7% en Wall Street",
+          "link": "https://www.lanacion.com.ar/economia/el-riesgo-pais-sigue-bajando-y-las-acciones-argentinas-rebotan-hasta-casi-6-en-wall-street-tras-la-nid17122026/",
+          "hora": "2026-12-17T15:29:30-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Un combo de buenas noticias para el Gobierno de Milei hizo que el riesgo país baje más de 150 puntos en dos días",
+          "link": "https://www.clarin.com/economia/bonos-alza-riesgo-pais-baja-escalon-retrocede-860-puntos_0_o1bduNCbEK.html",
+          "hora": "2026-12-17T14:21:14-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "diputados-aprobo-la-reforma-politica-y-no-habra-paso-en-2027-2-2-3",
       "titulo": "Caputo aclaró que el swap con Estados Unidos es solo para el tipo de cambio y no se usará para recomprar deuda",
       "categoria": "economia",
@@ -364,9 +438,21 @@
       "notas": [
         {
           "medio": "Infobae",
+          "titulo": "Honduras y Estados Unidos refuerzan cooperación militar en reunión de alto nivel en la base aérea Soto Cano",
+          "link": "https://www.infobae.com/honduras/2026/12/18/honduras-y-estados-unidos-refuerzan-cooperacion-militar-en-reunion-de-alto-nivel-en-la-base-aerea-soto-cano/",
+          "hora": "2026-12-17T23:36:17-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Luis Carlos Reyes cuestionó la política industrial de Colombia tras acuerdo con Estados Unidos: “Viene fallando a lo largo de múltiples administraciones”",
+          "link": "https://www.infobae.com/colombia/2026/12/18/luis-carlos-reyes-cuestiono-la-politica-industrial-de-colombia-tras-el-acuerdo-con-estados-unidos-viene-fallando-a-lo-largo-de-multiples-administraciones/",
+          "hora": "2026-12-17T23:19:41-03:00"
+        },
+        {
+          "medio": "Infobae",
           "titulo": "Nueva medida tomada entre el Gobierno De la Espriella y Estados Unidos haría que las esmeraldas colombianas bajen de precio en el país norteamericano",
           "link": "https://www.infobae.com/colombia/2026/12/18/nueva-medida-tomada-entre-el-gobierno-de-la-espriella-y-estados-unidos-haria-que-las-esmeraldas-colombianas-bajen-de-precio-en-el-pais-norteamericano/",
-          "hora": "2026-12-17T23:03:50-03:00"
+          "hora": "2026-12-17T23:15:29-03:00"
         },
         {
           "medio": "Infobae",
@@ -379,18 +465,6 @@
           "titulo": "Calendario lunar 2026: cómo se verá la luna en diciembre desde Estados Unidos",
           "link": "https://www.infobae.com/estados-unidos/2026/12/18/calendario-lunar-2026-como-se-vera-la-luna-en-diciembre-desde-estados-unidos/",
           "hora": "2026-12-17T22:16:07-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Eisenkot recibió al jefe del Comando Central de Estados Unidos antes de su reunión con Donald Trump",
-          "link": "https://www.infobae.com/america/mundo/2026/12/17/eisenkot-recibio-al-jefe-del-comando-central-de-estados-unidos-antes-de-su-reunion-con-donald-trump/",
-          "hora": "2026-12-17T21:41:06-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Autorizaciones de seguridad en venta: la trama que permitía acceder a información secreta y ultrasecreta de Estados Unidos",
-          "link": "https://www.infobae.com/estados-unidos/2026/12/18/autorizaciones-de-seguridad-en-venta-la-trama-de-usd-1-millon-que-permitia-acceder-a-informacion-secreta-y-ultrasecreta-de-estados-unidos/",
-          "hora": "2026-12-17T21:37:48-03:00"
         },
         {
           "medio": "La Nación",
@@ -439,6 +513,208 @@
           "titulo": "El apoyo explícito de Estados Unidos y el cumplimiento de una meta clave impulsaron la fuerte baja del riesgo país",
           "link": "https://www.infobae.com/economia/2026/12/17/el-apoyo-explicito-de-estados-unidos-y-el-cumplimiento-de-una-meta-clave-impulsaron-la-fuerte-baja-del-riesgo-pais/",
           "hora": "2026-12-17T02:43:05-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "los-salarios-registrados-aumentaron-2-1-en-octubre-y-perdier-2-3",
+      "titulo": "\"Estamos aniquilando la inflación\": Javier Milei celebró el 0% de precios mayoristas y volvió a embestir contra Lula",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-16T16:27:45-03:00",
+      "calor": 62,
+      "medios": [
+        "La Nación",
+        "Clarín",
+        "Infobae",
+        "Ámbito",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Milei aludió a Lula en un foro en Miami: “Eso es lo que tenemos que terminar de sacar del continente”",
+          "link": "https://www.lanacion.com.ar/politica/javier-milei-en-un-foro-empresarial-en-miami-estamos-aniquilando-la-inflacion-nid17122026/",
+          "hora": "2026-12-17T22:13:46-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Milei dijo que está “aniquilando la inflación” y apuntó fuerte contra Lula: “Es lo que tenemos que sacar del continente”",
+          "link": "https://www.infobae.com/politica/2026/12/17/milei-dijo-que-esta-aniquilando-la-inflacion-y-apunto-fuerte-contra-lula-es-lo-que-tenemos-que-sacar-del-continente/",
+          "hora": "2026-12-17T20:57:24-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "\"Estamos aniquilando la inflación\": Javier Milei celebró el 0% de precios mayoristas y volvió a embestir contra Lula",
+          "link": "https://www.clarin.com/politica/aniquilando-inflacion-javier-milei-celebro-0-precios-mayoristas-volvio-embestir-lula_0_2Z6QfYVhB0.html",
+          "hora": "2026-12-17T20:19:21-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Milei celebró la baja en la inflación mayorista y sugirió que podría dar otro recital: “Debería llamar a la banda presidencial”",
+          "link": "https://www.lanacion.com.ar/politica/el-gobierno-celebro-la-baja-en-la-inflacion-mayorista-deberia-llamar-a-la-banda-presidencial-nid17122026/",
+          "hora": "2026-12-17T19:18:53-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "En el cierre de su gira en Miami, Javier Milei festejó el dato de inflación mayorista: “Dio negativo, la estamos aniquilando”",
+          "link": "https://tn.com.ar/politica/2026/12/17/milei-cierra-su-gira-en-eeuu-ante-un-foro-de-empresarios-en-miami-argentina-esta-demostrando-que-occidente-se-puede-recuperar/",
+          "hora": "2026-12-17T18:38:47-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Javier Milei celebró la baja de la inflación y lanzó una indirecta contra Lula da Silva en Miami",
+          "link": "https://www.ambito.com/politica/javier-milei-expone-empresarios-e-inversores-el-america-business-forum-miami-n6357159",
+          "hora": "2026-12-17T18:26:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "La inflación mayorista desaceleró fuerte y cerró noviembre en 0 por ciento",
+          "link": "https://www.infobae.com/economia/2026/12/17/la-inflacion-mayorista-en-noviembre-fue-0-y-acumulo-277-en-los-ultimos-doce-meses/",
+          "hora": "2026-12-17T17:34:43-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "La canasta de crianza subió hasta 1,9% en noviembre, por encima de la inflación",
+          "link": "https://www.ambito.com/economia/la-canasta-crianza-subio-19-noviembre-encima-la-inflacion-n6357111",
+          "hora": "2026-12-17T17:20:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Trump aparece por teléfono en el foro en el que Milei será orador hoy en Miami",
+          "link": "https://www.lanacion.com.ar/politica/trump-aparece-por-telefono-en-el-foro-en-el-que-milei-sera-orador-hoy-en-miami-nid17122026/",
+          "hora": "2026-12-17T17:16:34-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "La inflación mayorista fue del 0% en noviembre y acumula un alza del 24,7% en lo que va del año",
+          "link": "https://tn.com.ar/economia/2026/12/17/la-inflacion-mayorista-fue-del-0-en-noviembre-y-acumulan-un-alza-del-247-en-lo-que-va-del-ano/",
+          "hora": "2026-12-17T16:45:09-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "La inflación mayorista volvió a bajar en noviembre y cerró el mes en 0%",
+          "link": "https://www.lanacion.com.ar/economia/la-inflacion-mayorista-volvio-a-desacelerar-en-noviembre-y-cerro-el-mes-en-cero-nid17122026/",
+          "hora": "2026-12-17T16:14:28-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "La inflación mayorista, el índice que mira Milei, dio 0% en noviembre",
+          "link": "https://www.clarin.com/economia/inflacion-mayorista-indice-mira-milei-dio-0-noviembre_0_U539UMyaUI.html",
+          "hora": "2026-12-17T16:13:49-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "La inflación se desaceleró en todo el país: qué provincias quedaron por encima del IPC nacional",
+          "link": "https://www.ambito.com/economia/la-inflacion-se-desacelero-todo-el-pais-que-provincias-quedaron-encima-del-ipc-nacional-n6356998",
+          "hora": "2026-12-17T13:44:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Javier Milei será orador en un foro en Miami en el que dos horas antes se presentará Trump",
+          "link": "https://www.lanacion.com.ar/politica/javier-milei-sera-orador-en-un-foro-en-miami-en-el-que-dos-horas-antes-se-presentara-trump-nid17122026/",
+          "hora": "2026-12-17T11:43:10-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "wanda-nara-dio-un-importante-anuncio-tras-el-embarazo-de-la",
+      "titulo": "Yanina Latorre contó cuánto saben los hijos de Mauro Icardi y la China Suárez del embarazo",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-16T18:09:55-03:00",
+      "calor": 62,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Clarín",
+        "Ámbito",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Clarín",
+          "titulo": "La China Suárez mostró el emotivo gesto de su hija Rufina tras anunciar el embarazo con Mauro Icardi: \"Mi compañera incondicional\"",
+          "link": "https://www.clarin.com/fama/china-suarez-mostro-emotivo-gesto-hija-rufina-anunciar-embarazo-mauro-icardi-companera-incondicional_0_209WQJuCOv.html",
+          "hora": "2026-12-17T22:31:32-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "La China Suárez y Mauro Icardi podrían irse de la Argentina tras anunciar que esperan a su primer hijo juntos",
+          "link": "https://tn.com.ar/show/famosos/2026/12/17/el-cambio-de-vida-que-harian-la-china-suarez-y-mauro-icardi-a-la-espera-de-su-primer-hijo-juntos/",
+          "hora": "2026-12-17T21:26:51-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "La tentadora oferta que rechazó Mauro Icardi tras enterarse de que la China Suárez está embarazada",
+          "link": "https://www.infobae.com/deportes/2026/12/17/la-tentadora-oferta-que-rechazo-mauro-icardi-tras-enterarse-de-que-la-china-suarez-esta-embarazada/",
+          "hora": "2026-12-17T20:04:07-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Wanda Nara habló sobre el embarazo de China Suárez y Mauro Icardi: “Sorprendida como ustedes”",
+          "link": "https://www.lanacion.com.ar/espectaculos/wanda-nara-hablo-sobre-el-embarazo-de-china-suarez-y-mauro-icardi-sorprendida-como-ustedes-nid17122026/",
+          "hora": "2026-12-17T19:35:37-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Yanina Latorre contó cuál es la preocupación de Benjamín Vicuña tras el embarazo de la China Suárez: “Cambiaron”",
+          "link": "https://www.lanacion.com.ar/espectaculos/yanina-latorre-revelo-cual-seria-la-preocupacion-de-benjamin-vicuna-tras-el-embarazo-de-la-china-nid17122026/",
+          "hora": "2026-12-17T19:35:13-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Ángel de Brito se rio de un detalle en el anuncio de embarazo de La China Suárez y Mauro Icardi",
+          "link": "https://www.lanacion.com.ar/espectaculos/angel-de-brito-se-rio-de-un-detalle-en-el-anuncio-de-embarazo-de-la-china-suarez-y-mauro-icardi-nid16122026/",
+          "hora": "2026-12-17T19:34:33-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Yanina Latorre contó cuánto saben los hijos de Mauro Icardi y la China Suárez del embarazo",
+          "link": "https://www.lanacion.com.ar/espectaculos/yanina-latorre-conto-cuanto-saben-los-hijos-de-mauro-icardi-y-la-china-suarez-del-embarazo-nid16122026/",
+          "hora": "2026-12-17T19:34:16-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Quién es quién: cómo quedó el árbol genealógico de la familia ensamblada de la China Suárez y Mauro Icardi",
+          "link": "https://tn.com.ar/show/famosos/2026/12/16/quien-es-quien-como-quedo-el-arbol-genealogico-de-la-familia-ensamblada-de-la-china-suarez-y-mauro-icardi/",
+          "hora": "2026-12-17T19:23:05-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Benjamín Vicuña rompió el silencio y habló del embarazo de la China Suárez con Mauro Icardi",
+          "link": "https://www.lanacion.com.ar/espectaculos/benjamin-vicuna-rompio-el-silencio-y-hablo-del-embarazo-de-la-china-suarez-con-mauro-icardi-nid17122026/",
+          "hora": "2026-12-17T18:22:29-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Filtraron el sexo del bebé de la China Suárez y Mauro Icardi: “Está fascinado”",
+          "link": "https://www.lanacion.com.ar/espectaculos/filtraron-el-sexo-del-bebe-de-la-china-suarez-y-mauro-icardi-esta-fascinado-nid17122026/",
+          "hora": "2026-12-17T13:22:47-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El sorpresivo anuncio de Wanda Nara luego de que se diera a conocer el embarazo de la China Suárez y Mauro Icardi",
+          "link": "https://www.lanacion.com.ar/espectaculos/personajes/el-sorpresivo-anuncio-de-wanda-nara-luego-de-que-se-diera-a-conocer-el-embarazo-de-la-china-suarez-y-nid17122026/",
+          "hora": "2026-12-17T11:03:53-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "El detalle que llamó la atención en el anuncio del embarazo de la China Suárez y Mauro Icardi",
+          "link": "https://www.ambito.com/espectaculos/el-detalle-que-llamo-la-atencion-el-anuncio-del-embarazo-la-china-suarez-y-mauro-icardi-n6356845",
+          "hora": "2026-12-17T09:36:00-03:00"
         }
       ],
       "oficiales": [],
@@ -531,7 +807,7 @@
         },
         {
           "medio": "Clarín",
-          "titulo": "Iban de Misiones a Brasil: un camión se cruzó de carril, chocó de frente a un micro y murieron dos personas",
+          "titulo": "Iban de Misiones a Brasil: un camión se cruzó de carril, chocó de frente a un micro y murieron tres personas",
           "link": "https://www.clarin.com/sociedad/micro-turistas-argentinos-viajaba-misiones-camboriu-choco-camion-brasil-muerto-20-heridos_0_XDlcnuOU2O.html",
           "hora": "2026-12-17T08:11:38-03:00"
         }
@@ -613,17 +889,17 @@
       "angulos": []
     },
     {
-      "id": "wanda-nara-dio-un-importante-anuncio-tras-el-embarazo-de-la",
-      "titulo": "Yanina Latorre contó cuánto saben los hijos de Mauro Icardi y la China Suárez del embarazo",
-      "categoria": "espectaculos",
+      "id": "se-sortearon-las-fases-previas-de-la-copa-libertadores-y-sud-2",
+      "titulo": "Sorteo de la Copa Libertadores 2027: cuándo es y todo lo que se sabe",
+      "categoria": "deportes",
       "prioritaria": false,
-      "desde": "2026-12-16T18:09:55-03:00",
-      "calor": 59,
+      "desde": "2026-12-16T21:49:23-03:00",
+      "calor": 57,
       "medios": [
-        "La Nación",
         "Infobae",
-        "Ámbito",
-        "TN"
+        "La Nación",
+        "Página/12",
+        "Ámbito"
       ],
       "en_x": false,
       "posicion_x": null,
@@ -631,75 +907,69 @@
       "notas": [
         {
           "medio": "Infobae",
-          "titulo": "Nora Colosimo apuntó contra Mauro Icardi por el embarazo de la China Suárez: “Para él es un trofeo”",
-          "link": "https://www.infobae.com/teleshow/2026/12/18/nora-colosimo-apunto-contra-mauro-icardi-por-el-embarazo-de-la-china-suarez-para-el-es-un-trofeo/",
-          "hora": "2026-12-17T21:51:46-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "La China Suárez y Mauro Icardi podrían irse de la Argentina tras anunciar que esperan a su primer hijo juntos",
-          "link": "https://tn.com.ar/show/famosos/2026/12/17/el-cambio-de-vida-que-harian-la-china-suarez-y-mauro-icardi-a-la-espera-de-su-primer-hijo-juntos/",
-          "hora": "2026-12-17T21:26:51-03:00"
+          "titulo": "La Conmebol le tiene millonarios premios a los clubes colombianos que jueguen la Copa Libertadores y la Copa Sudamericana 2027",
+          "link": "https://www.infobae.com/colombia/deportes/2026/12/17/la-conmebol-le-tiene-millonarios-premios-a-los-clubes-colombianos-que-jueguen-la-copa-libertadores-y-la-copa-sudamericana-2027/",
+          "hora": "2026-12-17T22:59:55-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "La tentadora oferta que rechazó Mauro Icardi tras enterarse de que la China Suárez está embarazada",
-          "link": "https://www.infobae.com/deportes/2026/12/17/la-tentadora-oferta-que-rechazo-mauro-icardi-tras-enterarse-de-que-la-china-suarez-esta-embarazada/",
-          "hora": "2026-12-17T20:04:07-03:00"
+          "titulo": "Cómo les fue a Atlético Nacional y América de Cali en las fases clasificatorias de la Copa Libertadores: balance negativo para el verde",
+          "link": "https://www.infobae.com/colombia/deportes/2026/12/18/como-le-fue-a-atletico-nacional-y-america-de-cali-en-las-fases-clasificatorias-de-la-copa-libertadores-balance-negativo-para-el-verde/",
+          "hora": "2026-12-17T22:54:54-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "Wanda Nara habló sobre el embarazo de China Suárez y Mauro Icardi: “Sorprendida como ustedes”",
-          "link": "https://www.lanacion.com.ar/espectaculos/wanda-nara-hablo-sobre-el-embarazo-de-china-suarez-y-mauro-icardi-sorprendida-como-ustedes-nid17122026/",
-          "hora": "2026-12-17T19:35:37-03:00"
+          "titulo": "Boca y River, al bombo 1 del sorteo de la Copa Libertadores como cabezas de serie",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/boca-y-river-al-bombo-1-del-sorteo-de-la-copa-libertadores-como-cabezas-de-serie-nid17122026/",
+          "hora": "2026-12-17T20:01:36-03:00"
         },
         {
-          "medio": "La Nación",
-          "titulo": "Yanina Latorre contó cuál es la preocupación de Benjamín Vicuña tras el embarazo de la China Suárez: “Cambiaron”",
-          "link": "https://www.lanacion.com.ar/espectaculos/yanina-latorre-revelo-cual-seria-la-preocupacion-de-benjamin-vicuna-tras-el-embarazo-de-la-china-nid17122026/",
-          "hora": "2026-12-17T19:35:13-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Ángel de Brito se rio de un detalle en el anuncio de embarazo de La China Suárez y Mauro Icardi",
-          "link": "https://www.lanacion.com.ar/espectaculos/angel-de-brito-se-rio-de-un-detalle-en-el-anuncio-de-embarazo-de-la-china-suarez-y-mauro-icardi-nid16122026/",
-          "hora": "2026-12-17T19:34:33-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Yanina Latorre contó cuánto saben los hijos de Mauro Icardi y la China Suárez del embarazo",
-          "link": "https://www.lanacion.com.ar/espectaculos/yanina-latorre-conto-cuanto-saben-los-hijos-de-mauro-icardi-y-la-china-suarez-del-embarazo-nid16122026/",
-          "hora": "2026-12-17T19:34:16-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Quién es quién: cómo quedó el árbol genealógico de la familia ensamblada de la China Suárez y Mauro Icardi",
-          "link": "https://tn.com.ar/show/famosos/2026/12/16/quien-es-quien-como-quedo-el-arbol-genealogico-de-la-familia-ensamblada-de-la-china-suarez-y-mauro-icardi/",
-          "hora": "2026-12-17T19:23:05-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Benjamín Vicuña rompió el silencio y habló del embarazo de la China Suárez con Mauro Icardi",
-          "link": "https://www.lanacion.com.ar/espectaculos/benjamin-vicuna-rompio-el-silencio-y-hablo-del-embarazo-de-la-china-suarez-con-mauro-icardi-nid17122026/",
-          "hora": "2026-12-17T18:22:29-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Filtraron el sexo del bebé de la China Suárez y Mauro Icardi: “Está fascinado”",
-          "link": "https://www.lanacion.com.ar/espectaculos/filtraron-el-sexo-del-bebe-de-la-china-suarez-y-mauro-icardi-esta-fascinado-nid17122026/",
-          "hora": "2026-12-17T13:22:47-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El sorpresivo anuncio de Wanda Nara luego de que se diera a conocer el embarazo de la China Suárez y Mauro Icardi",
-          "link": "https://www.lanacion.com.ar/espectaculos/personajes/el-sorpresivo-anuncio-de-wanda-nara-luego-de-que-se-diera-a-conocer-el-embarazo-de-la-china-suarez-y-nid17122026/",
-          "hora": "2026-12-17T11:03:53-03:00"
+          "medio": "Página/12",
+          "titulo": "Se sorteó la Libertadores y los mendocinos van a la altura de La Paz",
+          "link": "https://www.pagina12.com.ar/2026/12/17/se-sorteo-la-libertadores-y-los-mendocinos-van-a-la-altura-de-la-paz/",
+          "hora": "2026-12-17T17:39:20-03:00"
         },
         {
           "medio": "Ámbito",
-          "titulo": "El detalle que llamó la atención en el anuncio del embarazo de la China Suárez y Mauro Icardi",
-          "link": "https://www.ambito.com/espectaculos/el-detalle-que-llamo-la-atencion-el-anuncio-del-embarazo-la-china-suarez-y-mauro-icardi-n6356845",
-          "hora": "2026-12-17T09:36:00-03:00"
+          "titulo": "Se sorteó la fase previa de la Copa Libertadores: el equipo argentino que ya conoce a su rival",
+          "link": "https://www.ambito.com/deportes/se-sorteo-la-fase-previa-la-copa-libertadores-el-equipo-argentino-que-ya-conoce-su-rival-n6357058",
+          "hora": "2026-12-17T16:56:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Sorteo de la Copa Libertadores 2027: cuándo es y todo lo que se sabe",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/sorteo-de-la-copa-libertadores-2027-cuando-es-y-todo-lo-que-se-sabe-nid17122026/",
+          "hora": "2026-12-17T16:07:36-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Copa Libertadores: todos los cambios del reglamento para la edición 2027",
+          "link": "https://www.ambito.com/deportes/copa-libertadores-todos-los-cambios-del-reglamento-la-edicion-2027-n6357075",
+          "hora": "2026-12-17T15:56:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Sorteo de la Copa Libertadores 2027: así quedaron definidos los cruces del Repechaje",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/sorteo-de-la-copa-libertadores-2027-asi-quedaron-definidos-los-cruces-del-repechaje-nid17122026/",
+          "hora": "2026-12-17T15:07:47-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Cómo son los cruces de las primeras rondas de la Copa Libertadores de 2027",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/como-son-los-cruces-de-las-primeras-rondas-de-la-copa-libertadores-de-2027-nid17122026/",
+          "hora": "2026-12-17T14:47:43-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Se sortearon las fases previas de la Copa Libertadores y Sudamericana: Independiente Rivadavia enfrentará a The Strongest",
+          "link": "https://www.infobae.com/deportes/2026/12/17/se-sortearon-las-fases-previas-de-la-copa-libertadores-y-sudamericana-independiente-rivadavia-enfrentara-a-the-strongest/",
+          "hora": "2026-12-17T13:34:40-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Empieza la Copa Libertadores 2027 con el sorteo de la primera fase",
+          "link": "https://www.pagina12.com.ar/2026/12/16/empieza-la-copa-libertadores-2027-con-el-sorteo-de-la-primera-fase/",
+          "hora": "2026-12-17T00:01:00-03:00"
         }
       ],
       "oficiales": [],
@@ -712,7 +982,7 @@
       "categoria": "politica",
       "prioritaria": true,
       "desde": "2026-12-17T01:01:18-03:00",
-      "calor": 58,
+      "calor": 57,
       "medios": [
         "La Nación",
         "Infobae",
@@ -784,95 +1054,12 @@
       "angulos": []
     },
     {
-      "id": "cristina-kirchner-pidio-que-le-saquen-la-tobillera-y-flexibi",
-      "titulo": "Cristina Kirchner pidió que le saquen la tobillera y flexibilicen las visitas, pero el fiscal se opuso",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-17T16:04:00-03:00",
-      "calor": 58,
-      "medios": [
-        "Ámbito",
-        "Página/12"
-      ],
-      "en_x": true,
-      "posicion_x": 1,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Página/12",
-          "titulo": "Cristina, sin tobillera y con visitas libres",
-          "link": "https://www.pagina12.com.ar/2026/12/17/cristina-sin-tobillera-y-con-visitas-libres/",
-          "hora": "2026-12-17T23:16:00-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Cristina Kirchner pidió que le saquen la tobillera y flexibilicen las visitas, pero el fiscal se opuso",
-          "link": "https://www.ambito.com/politica/cristina-kirchner-pidio-que-le-saquen-la-tobillera-y-flexibilicen-las-visitas-pero-el-fiscal-se-opuso-n6357068",
-          "hora": "2026-12-17T16:04:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "libra-el-fiscal-de-casacion-presento-un-recurso-para-llegar",
-      "titulo": "$LIBRA: el fiscal de Casación presentó un recurso para llegar a la Corte",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-16T14:58:37-03:00",
-      "calor": 56,
-      "medios": [
-        "La Nación",
-        "Ámbito",
-        "Página/12"
-      ],
-      "en_x": true,
-      "posicion_x": 37,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Página/12",
-          "titulo": "La causa $LIBRA, rumbo a la Corte Suprema",
-          "link": "https://www.pagina12.com.ar/2026/12/18/libra-un-fiscal-de-casacion-recurrio-a-la-corte-y-desnudo-las-trampas-de-la-causa/",
-          "hora": "2026-12-17T23:12:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Quiénes son los jueces que le quitaron la tobillera a Cristina Kirchner, y habían sido cuestionados por la Corte Suprema",
-          "link": "https://www.lanacion.com.ar/politica/quienes-son-los-jueces-que-le-quitaron-la-tobillera-a-cristina-kirchner-y-habian-sido-cuestionados-nid17122026/",
-          "hora": "2026-12-17T21:16:54-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Intentaron robar el auto oficial del presidente de la Corte Suprema, Horacio Rosatti, en la puerta del Palacio de Justicia",
-          "link": "https://www.lanacion.com.ar/seguridad/investigan-otro-ataque-al-presidente-de-la-corte-suprema-horacio-rosatti-en-la-puerta-del-palacio-de-nid17122026/",
-          "hora": "2026-12-17T16:03:45-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Causa $LIBRA: el fiscal de Casación presento un recurso para llevar a la Corte Suprema el caso en el que sobreseyeron a Javier Milei",
-          "link": "https://www.ambito.com/politica/causa-libra-el-fiscal-casacion-presento-un-recurso-llevar-la-corte-suprema-el-caso-el-que-sobreseyeron-javier-milei-n6357002",
-          "hora": "2026-12-17T13:34:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "$LIBRA: el fiscal de Casación presentó un recurso para llegar a la Corte",
-          "link": "https://www.lanacion.com.ar/politica/libra-el-fiscal-de-casacion-presento-un-recurso-para-llegar-a-la-corte-nid17122026/",
-          "hora": "2026-12-17T12:03:06-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "la-formula-1-compartio-un-compilado-de-las-maniobras-mas-ext",
       "titulo": "La Fórmula 1 compartió un compilado de las maniobras más extremas de Franco Colapinto en el año y le puso un nuevo apodo",
       "categoria": "deportes",
       "prioritaria": false,
       "desde": "2026-12-17T08:47:02-03:00",
-      "calor": 56,
+      "calor": 57,
       "medios": [
         "Infobae",
         "La Nación",
@@ -884,6 +1071,12 @@
       "posicion_x": null,
       "en_google": false,
       "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Franco Colapinto volvió a Argentina y practicó otro deporte: el regalo que lo sorprendió",
+          "link": "https://www.infobae.com/deportes/2026/12/18/franco-colapinto-volvio-a-argentina-y-practico-otro-deporte-el-regalo-que-lo-sorprendio/",
+          "hora": "2026-12-17T23:07:29-03:00"
+        },
         {
           "medio": "La Nación",
           "titulo": "Franco Colapinto, el “maestro de la salvada”: el video de Fórmula 1 que lo aplaude por cuatro maniobras",
@@ -925,6 +1118,38 @@
           "titulo": "La Fórmula 1 compartió un compilado de las maniobras más extremas de Franco Colapinto en el año y le puso un nuevo apodo",
           "link": "https://www.infobae.com/deportes/2026/12/17/la-formula-1-compartio-un-compilado-de-las-maniobras-mas-extremas-de-franco-colapinto-en-el-ano-y-le-puso-un-nuevo-apodo/",
           "hora": "2026-12-17T08:47:02-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "cristina-kirchner-pidio-que-le-saquen-la-tobillera-y-flexibi",
+      "titulo": "Cristina Kirchner pidió que le saquen la tobillera y flexibilicen las visitas, pero el fiscal se opuso",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-17T16:04:00-03:00",
+      "calor": 57,
+      "medios": [
+        "Ámbito",
+        "Página/12"
+      ],
+      "en_x": true,
+      "posicion_x": 2,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Página/12",
+          "titulo": "Cristina, sin tobillera y con visitas libres",
+          "link": "https://www.pagina12.com.ar/2026/12/17/cristina-sin-tobillera-y-con-visitas-libres/",
+          "hora": "2026-12-17T23:16:00-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Cristina Kirchner pidió que le saquen la tobillera y flexibilicen las visitas, pero el fiscal se opuso",
+          "link": "https://www.ambito.com/politica/cristina-kirchner-pidio-que-le-saquen-la-tobillera-y-flexibilicen-las-visitas-pero-el-fiscal-se-opuso-n6357068",
+          "hora": "2026-12-17T16:04:00-03:00"
         }
       ],
       "oficiales": [],
@@ -977,75 +1202,89 @@
       "angulos": []
     },
     {
-      "id": "expectativa-por-el-apoyo-de-eeuu-en-medio-del-salto-del-ries-3",
-      "titulo": "El riesgo país volvió a bajar y las acciones argentinas rebotaron hasta casi 7% en Wall Street",
-      "categoria": "economia",
+      "id": "libra-el-fiscal-de-casacion-presento-un-recurso-para-llegar",
+      "titulo": "$LIBRA: el fiscal de Casación presentó un recurso para llegar a la Corte",
+      "categoria": "politica",
       "prioritaria": true,
-      "desde": "2026-12-14T10:57:00-03:00",
+      "desde": "2026-12-16T14:58:37-03:00",
       "calor": 55,
       "medios": [
-        "Clarín",
         "La Nación",
-        "Infobae",
-        "Ámbito"
+        "Ámbito",
+        "Página/12"
       ],
-      "en_x": false,
-      "posicion_x": null,
+      "en_x": true,
+      "posicion_x": 40,
       "en_google": false,
       "notas": [
         {
-          "medio": "Ámbito",
-          "titulo": "Cedears: las acciones de Micron Technology saltaron hasta 7,2% en Wall Street tras una inversión de u$s25.000 millones",
-          "link": "https://www.ambito.com/finanzas/cedears-las-acciones-micron-technology-saltaron-72-wall-street-una-inversion-us25000-millones-n6357033",
-          "hora": "2026-12-17T22:18:25-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "El riesgo país cayó por debajo de los 820 puntos y los ADRs treparon hasta 6,7% en Nueva York",
-          "link": "https://www.ambito.com/finanzas/los-bonos-dolares-pierden-impulso-respaldo-eeuu-pero-el-riesgo-pais-sigue-debajo-los-900-puntos-n6356905",
-          "hora": "2026-12-17T19:04:00-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El riesgo país cayó 7% y quedó cerca de los 800 puntos, mientras las acciones argentinas se dispararon hasta 8% en Wall Street",
-          "link": "https://www.infobae.com/economia/2026/12/17/el-riesgo-pais-cayo-7-y-quedo-cerca-de-los-800-puntos-mientras-las-acciones-argentinas-se-dispararon-hasta-8-en-wall-street/",
-          "hora": "2026-12-17T18:58:28-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Wall Street subió con fuerza y le dio impulso positivo a las acciones argentinas",
-          "link": "https://www.infobae.com/economia/2026/12/17/wall-street-sube-con-fuerza-y-le-da-impulso-positivo-a-las-acciones-argentinas/",
-          "hora": "2026-12-17T18:15:08-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Los bonos argentinos subieron por tercer día seguido y el riesgo país cayó a su nivel más bajo en seis semanas",
-          "link": "https://www.infobae.com/economia/2026/12/17/los-bonos-argentinos-suben-por-tercer-dia-seguido-y-el-riesgo-pais-cae-a-su-nivel-mas-bajo-en-un-mes/",
-          "hora": "2026-12-17T18:07:13-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Nvidia se disparó 11% en Wall Street ante una posible compra de chips por parte de Anthropic",
-          "link": "https://www.infobae.com/economia/2026/12/17/nvidia-se-disparo-11-en-wall-street-ante-una-posible-compra-de-chips-por-parte-de-anthropic/",
-          "hora": "2026-12-17T17:27:20-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Wall Street avanzó nuevamente impulsada por un renovado optimismo en torno a la inteligencia artificial",
-          "link": "https://www.ambito.com/finanzas/los-futuros-wall-street-anticipan-otra-jornada-subas-impulsadas-los-semiconductores-n6356819",
-          "hora": "2026-12-17T17:12:00-03:00"
+          "medio": "Página/12",
+          "titulo": "La causa $LIBRA, rumbo a la Corte Suprema",
+          "link": "https://www.pagina12.com.ar/2026/12/18/libra-un-fiscal-de-casacion-recurrio-a-la-corte-y-desnudo-las-trampas-de-la-causa/",
+          "hora": "2026-12-17T23:12:00-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "El riesgo país volvió a bajar y las acciones argentinas rebotaron hasta casi 7% en Wall Street",
-          "link": "https://www.lanacion.com.ar/economia/el-riesgo-pais-sigue-bajando-y-las-acciones-argentinas-rebotan-hasta-casi-6-en-wall-street-tras-la-nid17122026/",
-          "hora": "2026-12-17T15:29:30-03:00"
+          "titulo": "Quiénes son los jueces que le quitaron la tobillera a Cristina Kirchner, y habían sido cuestionados por la Corte Suprema",
+          "link": "https://www.lanacion.com.ar/politica/quienes-son-los-jueces-que-le-quitaron-la-tobillera-a-cristina-kirchner-y-habian-sido-cuestionados-nid17122026/",
+          "hora": "2026-12-17T21:16:54-03:00"
         },
         {
-          "medio": "Clarín",
-          "titulo": "Un combo de buenas noticias para el Gobierno de Milei hizo que el riesgo país baje más de 150 puntos en dos días",
-          "link": "https://www.clarin.com/economia/bonos-alza-riesgo-pais-baja-escalon-retrocede-860-puntos_0_o1bduNCbEK.html",
-          "hora": "2026-12-17T14:21:14-03:00"
+          "medio": "La Nación",
+          "titulo": "Intentaron robar el auto oficial del presidente de la Corte Suprema, Horacio Rosatti, en la puerta del Palacio de Justicia",
+          "link": "https://www.lanacion.com.ar/seguridad/investigan-otro-ataque-al-presidente-de-la-corte-suprema-horacio-rosatti-en-la-puerta-del-palacio-de-nid17122026/",
+          "hora": "2026-12-17T16:03:45-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Causa $LIBRA: el fiscal de Casación presento un recurso para llevar a la Corte Suprema el caso en el que sobreseyeron a Javier Milei",
+          "link": "https://www.ambito.com/politica/causa-libra-el-fiscal-casacion-presento-un-recurso-llevar-la-corte-suprema-el-caso-el-que-sobreseyeron-javier-milei-n6357002",
+          "hora": "2026-12-17T13:34:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "$LIBRA: el fiscal de Casación presentó un recurso para llegar a la Corte",
+          "link": "https://www.lanacion.com.ar/politica/libra-el-fiscal-de-casacion-presento-un-recurso-para-llegar-a-la-corte-nid17122026/",
+          "hora": "2026-12-17T12:03:06-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "por-que-mantener-al-dia-los-controles-ginecologicos-cobra-im",
+      "titulo": "Por qué mantener al día los controles ginecológicos cobra importancia a partir de los 40, según un especialista",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-17T08:37:00-03:00",
+      "calor": 55,
+      "medios": [
+        "La Nación",
+        "Ámbito",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Por qué mantener al día los controles ginecológicos cobra importancia a partir de los 40, según un especialista",
+          "link": "https://www.lanacion.com.ar/sociedad/por-que-mantener-al-dia-los-controles-ginecologicos-cobra-importancia-a-partir-de-los-40-segun-un-nid17122026/",
+          "hora": "2026-12-17T21:00:00-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Boca busca retener a un jugador clave para Rodolfo Arruabarrena que queda libre en dos semanas: cómo avanza la negociación",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/17/boca-busca-retener-a-un-jugador-clave-para-rodolfo-arruabarrena-que-queda-libre-en-dos-semanas-como-avanza-la-negociacion/",
+          "hora": "2026-12-17T20:54:44-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Arruabarrena cruzó a Di Carlo por la importancia de los títulos: \"Cada uno tira agua para su molino\"",
+          "link": "https://www.ambito.com/deportes/arruabarrena-cruzo-di-carlo-la-importancia-los-titulos-cada-uno-tira-agua-su-molino-n6356806",
+          "hora": "2026-12-17T08:37:00-03:00"
         }
       ],
       "oficiales": [],
@@ -1118,104 +1357,6 @@
       "angulos": []
     },
     {
-      "id": "se-sortearon-las-fases-previas-de-la-copa-libertadores-y-sud",
-      "titulo": "La Conmebol confirmó las fechas y horarios de los partidos de la Recopa Sudamericana entre Boca y Palmeiras",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-16T21:49:23-03:00",
-      "calor": 54,
-      "medios": [
-        "Infobae",
-        "La Nación",
-        "TN",
-        "Ámbito",
-        "Página/12"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "La Conmebol le tiene millonarios premios a los clubes colombianos que jueguen la Copa Libertadores y la Copa Sudamericana 2027",
-          "link": "https://www.infobae.com/colombia/deportes/2026/12/17/la-conmebol-le-tiene-millonarios-premios-a-los-clubes-colombianos-que-jueguen-la-copa-libertadores-y-la-copa-sudamericana-2027/",
-          "hora": "2026-12-17T22:59:55-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Días y horarios confirmados para la Recopa Sudamericana entre Boca y Palmeiras",
-          "link": "https://www.pagina12.com.ar/2026/12/17/dias-y-horarios-confirmados-para-la-recopa-sudamericana-entre-boca-y-palmeiras/",
-          "hora": "2026-12-17T20:28:36-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Atención Boca: confirmaron fecha y horario para la Recopa Sudamericana ante Palmeiras",
-          "link": "https://www.ambito.com/deportes/atencion-boca-confirmaron-fecha-y-horario-la-recopa-sudamericana-palmeiras-n6357140",
-          "hora": "2026-12-17T19:12:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "La Conmebol definió las fechas de los partidos entre Boca y Palmeiras por la Recopa Sudamericana",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/la-conmebol-definio-las-fechas-de-los-partidos-entre-boca-y-palmeiras-por-la-recopa-sudamericana-nid17122026/",
-          "hora": "2026-12-17T18:45:38-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "La Conmebol confirmó las fechas y horarios de los partidos de la Recopa Sudamericana entre Boca y Palmeiras",
-          "link": "https://www.infobae.com/deportes/2026/12/17/la-conmebol-confirmo-las-fechas-y-horarios-de-los-partidos-de-la-recopa-sudamericana-entre-boca-y-palmeiras/",
-          "hora": "2026-12-17T18:10:55-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "La Conmebol confirmó el cronograma de la Recopa Sudamericana que jugarán Boca y Palmeiras en febrero",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/17/la-conmebol-confirmo-el-cronograma-de-la-recopa-sudamericana-que-jugaran-boca-y-palmeiras-en-febrero/",
-          "hora": "2026-12-17T17:21:51-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "por-que-mantener-al-dia-los-controles-ginecologicos-cobra-im",
-      "titulo": "Por qué mantener al día los controles ginecológicos cobra importancia a partir de los 40, según un especialista",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-17T08:37:00-03:00",
-      "calor": 54,
-      "medios": [
-        "La Nación",
-        "Ámbito",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": true,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Por qué mantener al día los controles ginecológicos cobra importancia a partir de los 40, según un especialista",
-          "link": "https://www.lanacion.com.ar/sociedad/por-que-mantener-al-dia-los-controles-ginecologicos-cobra-importancia-a-partir-de-los-40-segun-un-nid17122026/",
-          "hora": "2026-12-17T21:00:00-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Boca busca retener a un jugador clave para Rodolfo Arruabarrena que queda libre en dos semanas: cómo avanza la negociación",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/17/boca-busca-retener-a-un-jugador-clave-para-rodolfo-arruabarrena-que-queda-libre-en-dos-semanas-como-avanza-la-negociacion/",
-          "hora": "2026-12-17T20:54:44-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Arruabarrena cruzó a Di Carlo por la importancia de los títulos: \"Cada uno tira agua para su molino\"",
-          "link": "https://www.ambito.com/deportes/arruabarrena-cruzo-di-carlo-la-importancia-los-titulos-cada-uno-tira-agua-su-molino-n6356806",
-          "hora": "2026-12-17T08:37:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "caso-propofol-hernan-boveri-y-delfina-lanusse-obtuvieron-la",
       "titulo": "Caso Propofol: Hernán Boveri y Delfina Lanusse obtuvieron la probation y no irán a juicio",
       "categoria": "social",
@@ -1268,59 +1409,6 @@
           "titulo": "Caso Propofol: Hernán Boveri y Delfina Lanusse obtuvieron la probation y no irán a juicio",
           "link": "https://www.infobae.com/sociedad/policiales/2026/12/17/caso-propofol-hernan-boveri-y-delfina-lanusse-obtuvieron-la-probation-y-no-iran-a-juicio/",
           "hora": "2026-12-17T14:36:33-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "un-apagon-masivo-dejo-sin-luz-a-cinco-provincias-del-norte-a",
-      "titulo": "Masivo apagón en el Noroeste: cinco provincias se quedaron sin luz por una falla en alta tensión",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-17T14:43:10-03:00",
-      "calor": 53,
-      "medios": [
-        "La Nación",
-        "Clarín",
-        "Infobae",
-        "Página/12",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Un apagón masivo dejó sin luz a cinco provincias del norte argentino: falló una estación transformadora en Tucumán",
-          "link": "https://www.infobae.com/sociedad/2026/12/17/un-apagon-masivo-dejo-sin-luz-a-cuatro-provincias-del-norte-argentino-fallo-una-estacion-transformadora-en-tucuman/",
-          "hora": "2026-12-17T20:18:09-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Un apagón masivo dejó sin luz a cinco provincias por una falla en la red de alta tensión",
-          "link": "https://tn.com.ar/sociedad/2026/12/17/un-apagon-masivo-dejo-sin-luz-a-cinco-provincias-por-una-falla-en-la-red-de-alta-tension/",
-          "hora": "2026-12-17T19:14:39-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Masivo apagón en el NOA: cinco provincias sin luz",
-          "link": "https://www.pagina12.com.ar/2026/12/17/masivo-apagon-en-el-noa-cinco-provincias-sin-luz/",
-          "hora": "2026-12-17T18:44:39-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Masivo apagón en el Noroeste: cinco provincias se quedaron sin luz por una falla en alta tensión",
-          "link": "https://www.clarin.com/sociedad/masivo-apagon-noroeste-provincias-quedaron-luz-falla-alta-tension_0_6kxfuYDSnv.html",
-          "hora": "2026-12-17T18:35:44-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Un apagón masivo afectó a seis provincias del noroeste en un día de temperaturas agobiantes",
-          "link": "https://www.lanacion.com.ar/sociedad/un-apagon-masivo-afecto-a-seis-provincias-del-noroeste-en-un-dia-de-temperaturas-agobiantes-nid17122026/",
-          "hora": "2026-12-17T18:33:13-03:00"
         }
       ],
       "oficiales": [],
@@ -1445,18 +1533,124 @@
       "angulos": []
     },
     {
+      "id": "se-sortearon-las-fases-previas-de-la-copa-libertadores-y-sud",
+      "titulo": "La Conmebol confirmó las fechas y horarios de los partidos de la Recopa Sudamericana entre Boca y Palmeiras",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-16T21:49:23-03:00",
+      "calor": 52,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "TN",
+        "Ámbito",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Página/12",
+          "titulo": "Días y horarios confirmados para la Recopa Sudamericana entre Boca y Palmeiras",
+          "link": "https://www.pagina12.com.ar/2026/12/17/dias-y-horarios-confirmados-para-la-recopa-sudamericana-entre-boca-y-palmeiras/",
+          "hora": "2026-12-17T20:28:36-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Atención Boca: confirmaron fecha y horario para la Recopa Sudamericana ante Palmeiras",
+          "link": "https://www.ambito.com/deportes/atencion-boca-confirmaron-fecha-y-horario-la-recopa-sudamericana-palmeiras-n6357140",
+          "hora": "2026-12-17T19:12:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "La Conmebol definió las fechas de los partidos entre Boca y Palmeiras por la Recopa Sudamericana",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/la-conmebol-definio-las-fechas-de-los-partidos-entre-boca-y-palmeiras-por-la-recopa-sudamericana-nid17122026/",
+          "hora": "2026-12-17T18:45:38-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "La Conmebol confirmó las fechas y horarios de los partidos de la Recopa Sudamericana entre Boca y Palmeiras",
+          "link": "https://www.infobae.com/deportes/2026/12/17/la-conmebol-confirmo-las-fechas-y-horarios-de-los-partidos-de-la-recopa-sudamericana-entre-boca-y-palmeiras/",
+          "hora": "2026-12-17T18:10:55-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "La Conmebol confirmó el cronograma de la Recopa Sudamericana que jugarán Boca y Palmeiras en febrero",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/17/la-conmebol-confirmo-el-cronograma-de-la-recopa-sudamericana-que-jugaran-boca-y-palmeiras-en-febrero/",
+          "hora": "2026-12-17T17:21:51-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "un-apagon-masivo-dejo-sin-luz-a-cinco-provincias-del-norte-a",
+      "titulo": "Masivo apagón en el Noroeste: cinco provincias se quedaron sin luz por una falla en alta tensión",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-17T14:43:10-03:00",
+      "calor": 52,
+      "medios": [
+        "La Nación",
+        "Clarín",
+        "Infobae",
+        "Página/12",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Un apagón masivo dejó sin luz a cinco provincias del norte argentino: falló una estación transformadora en Tucumán",
+          "link": "https://www.infobae.com/sociedad/2026/12/17/un-apagon-masivo-dejo-sin-luz-a-cuatro-provincias-del-norte-argentino-fallo-una-estacion-transformadora-en-tucuman/",
+          "hora": "2026-12-17T20:18:09-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Un apagón masivo dejó sin luz a cinco provincias por una falla en la red de alta tensión",
+          "link": "https://tn.com.ar/sociedad/2026/12/17/un-apagon-masivo-dejo-sin-luz-a-cinco-provincias-por-una-falla-en-la-red-de-alta-tension/",
+          "hora": "2026-12-17T19:14:39-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Masivo apagón en el NOA: cinco provincias sin luz",
+          "link": "https://www.pagina12.com.ar/2026/12/17/masivo-apagon-en-el-noa-cinco-provincias-sin-luz/",
+          "hora": "2026-12-17T18:44:39-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Masivo apagón en el Noroeste: cinco provincias se quedaron sin luz por una falla en alta tensión",
+          "link": "https://www.clarin.com/sociedad/masivo-apagon-noroeste-provincias-quedaron-luz-falla-alta-tension_0_6kxfuYDSnv.html",
+          "hora": "2026-12-17T18:35:44-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Un apagón masivo afectó a seis provincias del noroeste en un día de temperaturas agobiantes",
+          "link": "https://www.lanacion.com.ar/sociedad/un-apagon-masivo-afecto-a-seis-provincias-del-noroeste-en-un-dia-de-temperaturas-agobiantes-nid17122026/",
+          "hora": "2026-12-17T18:33:13-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "explosion-en-una-planta-quimica-de-comodoro-rivadavia-la-jus",
       "titulo": "Incendio en una planta de químicos de Chubut: la Justicia ordenó a la empresa remediar el daño ambiental",
       "categoria": "social",
       "prioritaria": true,
       "desde": "2026-12-16T09:48:00-03:00",
-      "calor": 52,
+      "calor": 51,
       "medios": [
         "Infobae",
         "TN"
       ],
       "en_x": true,
-      "posicion_x": 26,
+      "posicion_x": 29,
       "en_google": false,
       "notas": [
         {
@@ -1483,80 +1677,16 @@
       "angulos": []
     },
     {
-      "id": "el-senado-trata-manana-cambios-al-presupuesto-y-al-super-rig-2-2",
-      "titulo": "Afirman que algunos dirigentes cubanos pidieron ayuda a EE.UU. para salir de la isla, en medio de la presión de Trump",
-      "categoria": "politica",
+      "id": "mendoza-prohibe-el-delivery-de-medicamentos-por-aplicaciones",
+      "titulo": "La Provincia comenzará a distribuir su propia mifepristona, el medicamento para abortar que dejó de enviar el Gobierno",
+      "categoria": "economia",
       "prioritaria": true,
-      "desde": "2026-12-16T16:13:12-03:00",
-      "calor": 52,
+      "desde": "2026-12-17T11:27:00-03:00",
+      "calor": 51,
       "medios": [
         "La Nación",
+        "Clarín",
         "Infobae",
-        "Página/12",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Brasil celebra que la OMC examine los aranceles adicionales impuestos por EE.UU.",
-          "link": "https://www.infobae.com/america/agencias/2026/12/18/brasil-celebra-que-la-omc-examine-los-aranceles-adicionales-impuestos-por-eeuu/",
-          "hora": "2026-12-17T21:46:05-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Exportaciones por US$5000 millones: piden eliminar las retenciones que quedan en la carne y aguardan un gesto de EE.UU. por un cupo",
-          "link": "https://www.lanacion.com.ar/economia/campo/exportaciones-por-us5000-millones-piden-eliminar-las-retenciones-que-quedan-en-la-carne-y-aguardan-nid17122026/",
-          "hora": "2026-12-17T20:53:08-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Cambios en Cuba: Washington aseguró que algunos funcionarios del gobierno pidieron ayuda para salir de la isla",
-          "link": "https://tn.com.ar/internacional/2026/12/17/cambios-en-cuba-washington-aseguro-que-algunos-funcionarios-del-gobierno-pidieron-ayuda-para-salir-de-la-isla/",
-          "hora": "2026-12-17T20:37:49-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Afirman que algunos dirigentes cubanos pidieron ayuda a EE.UU. para salir de la isla, en medio de la presión de Trump",
-          "link": "https://www.lanacion.com.ar/el-mundo/afirman-que-algunos-dirigentes-cubanos-pidieron-ayuda-a-eeuu-para-salir-de-la-isla-en-medio-de-la-nid17122026/",
-          "hora": "2026-12-17T19:25:45-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Buenas noticias para los migrantes colombianos: confirman que eliminarán aranceles a ciertos productos que entren a EE.UU.",
-          "link": "https://www.lanacion.com.ar/estados-unidos/washington/buenas-noticias-para-los-migrantes-colombianos-confirman-que-eliminaran-aranceles-a-ciertos-nid17122026/",
-          "hora": "2026-12-17T18:57:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El debate del acuerdo comercial entre la Argentina y EE.UU. en el Senado se postergó hasta febrero",
-          "link": "https://www.lanacion.com.ar/politica/el-debate-del-acuerdo-comercial-entre-la-argentina-y-eeuu-en-el-senado-se-postergo-hasta-febrero-nid17122026/",
-          "hora": "2026-12-17T10:55:24-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Hasta los aliados de LLA dudan del acuerdo de libre comercio con EE.UU.",
-          "link": "https://www.pagina12.com.ar/2026/12/17/hasta-los-aliados-de-lla-dudan-del-acuerdo-de-libre-comercio-con-eeuu/",
-          "hora": "2026-12-17T00:01:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "se-sortearon-las-fases-previas-de-la-copa-libertadores-y-sud-2",
-      "titulo": "Sorteo de la Copa Libertadores 2027: cuándo es y todo lo que se sabe",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-16T21:49:23-03:00",
-      "calor": 52,
-      "medios": [
-        "Infobae",
-        "La Nación",
-        "Página/12",
         "Ámbito"
       ],
       "en_x": false,
@@ -1564,208 +1694,40 @@
       "en_google": false,
       "notas": [
         {
-          "medio": "La Nación",
-          "titulo": "Boca y River, al bombo 1 del sorteo de la Copa Libertadores como cabezas de serie",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/boca-y-river-al-bombo-1-del-sorteo-de-la-copa-libertadores-como-cabezas-de-serie-nid17122026/",
-          "hora": "2026-12-17T20:01:36-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Se sorteó la Libertadores y los mendocinos van a la altura de La Paz",
-          "link": "https://www.pagina12.com.ar/2026/12/17/se-sorteo-la-libertadores-y-los-mendocinos-van-a-la-altura-de-la-paz/",
-          "hora": "2026-12-17T17:39:20-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Se sorteó la fase previa de la Copa Libertadores: el equipo argentino que ya conoce a su rival",
-          "link": "https://www.ambito.com/deportes/se-sorteo-la-fase-previa-la-copa-libertadores-el-equipo-argentino-que-ya-conoce-su-rival-n6357058",
-          "hora": "2026-12-17T16:56:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Sorteo de la Copa Libertadores 2027: cuándo es y todo lo que se sabe",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/sorteo-de-la-copa-libertadores-2027-cuando-es-y-todo-lo-que-se-sabe-nid17122026/",
-          "hora": "2026-12-17T16:07:36-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Sorteo de la Copa Libertadores 2027: así quedaron definidos los cruces del Repechaje",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/sorteo-de-la-copa-libertadores-2027-asi-quedaron-definidos-los-cruces-del-repechaje-nid17122026/",
-          "hora": "2026-12-17T15:07:47-03:00"
+          "medio": "Infobae",
+          "titulo": "Renzo Reggiardo anuncia que el tren Lima-Chosica comenzará a movilizarse la próxima semana: marcha blanca será sin pasajeros",
+          "link": "https://www.infobae.com/peru/2026/12/18/renzo-reggiardo-anuncia-que-el-tren-lima-chosica-comenzara-a-movilizarse-la-proxima-semana-marcha-blanca-sera-sin-pasajeros/",
+          "hora": "2026-12-17T23:30:09-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Se sortearon las fases previas de la Copa Libertadores y Sudamericana: Independiente Rivadavia enfrentará a The Strongest",
-          "link": "https://www.infobae.com/deportes/2026/12/17/se-sortearon-las-fases-previas-de-la-copa-libertadores-y-sudamericana-independiente-rivadavia-enfrentara-a-the-strongest/",
-          "hora": "2026-12-17T13:34:40-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Empieza la Copa Libertadores 2027 con el sorteo de la primera fase",
-          "link": "https://www.pagina12.com.ar/2026/12/16/empieza-la-copa-libertadores-2027-con-el-sorteo-de-la-primera-fase/",
-          "hora": "2026-12-17T00:01:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "los-salarios-registrados-aumentaron-2-1-en-octubre-y-perdier-2-3",
-      "titulo": "\"Estamos aniquilando la inflación\": Javier Milei celebró el 0% de precios mayoristas y volvió a embestir contra Lula",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-16T16:27:45-03:00",
-      "calor": 51,
-      "medios": [
-        "La Nación",
-        "Clarín",
-        "Ámbito",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Clarín",
-          "titulo": "\"Estamos aniquilando la inflación\": Javier Milei celebró el 0% de precios mayoristas y volvió a embestir contra Lula",
-          "link": "https://www.clarin.com/politica/aniquilando-inflacion-javier-milei-celebro-0-precios-mayoristas-volvio-embestir-lula_0_2Z6QfYVhB0.html",
-          "hora": "2026-12-17T20:19:21-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Milei celebró la baja en la inflación mayorista y sugirió que podría dar otro recital: “Debería llamar a la banda presidencial”",
-          "link": "https://www.lanacion.com.ar/politica/el-gobierno-celebro-la-baja-en-la-inflacion-mayorista-deberia-llamar-a-la-banda-presidencial-nid17122026/",
-          "hora": "2026-12-17T19:18:53-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "En el cierre de su gira en Miami, Javier Milei festejó el dato de inflación mayorista: “Dio negativo, la estamos aniquilando”",
-          "link": "https://tn.com.ar/politica/2026/12/17/milei-cierra-su-gira-en-eeuu-ante-un-foro-de-empresarios-en-miami-argentina-esta-demostrando-que-occidente-se-puede-recuperar/",
-          "hora": "2026-12-17T18:38:47-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Javier Milei celebró la baja de la inflación y lanzó una indirecta contra Lula da Silva en Miami",
-          "link": "https://www.ambito.com/politica/javier-milei-expone-empresarios-e-inversores-el-america-business-forum-miami-n6357159",
-          "hora": "2026-12-17T18:26:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Trump aparece por teléfono en el foro en el que Milei será orador hoy en Miami",
-          "link": "https://www.lanacion.com.ar/politica/trump-aparece-por-telefono-en-el-foro-en-el-que-milei-sera-orador-hoy-en-miami-nid17122026/",
-          "hora": "2026-12-17T17:16:34-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Javier Milei será orador en un foro en Miami en el que dos horas antes se presentará Trump",
-          "link": "https://www.lanacion.com.ar/politica/javier-milei-sera-orador-en-un-foro-en-miami-en-el-que-dos-horas-antes-se-presentara-trump-nid17122026/",
-          "hora": "2026-12-17T11:43:10-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "el-atrapante-thriller-espanol-que-lidera-el-ranking-de-netfl",
-      "titulo": "Netflix transmitirá los mundiales de la FIFA 2030 y 2034 en español",
-      "categoria": "espectaculos",
-      "prioritaria": false,
-      "desde": "2026-12-17T00:01:00-03:00",
-      "calor": 50,
-      "medios": [
-        "Clarín",
-        "La Nación",
-        "Infobae",
-        "Página/12"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Netflix transmitirá los mundiales de la FIFA 2030 y 2034 en español",
-          "link": "https://www.infobae.com/tecno/2026/12/18/netflix-transmitira-los-mundiales-de-la-fifa-2030-y-2034-en-espanol/",
-          "hora": "2026-12-17T22:31:46-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "La FIFA nombra al exfiscal colombiano Francisco Barbosa como consejero de Infantino",
-          "link": "https://www.infobae.com/espana/agencias/2026/12/18/la-fifa-nombra-al-exfiscal-colombiano-francisco-barbosa-como-consejero-de-infantino/",
-          "hora": "2026-12-17T22:15:24-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El atrapante thriller español que lidera el ranking de Netflix en la Argentina y donde nada es lo que parece",
-          "link": "https://www.lanacion.com.ar/espectaculos/el-atrapante-thriller-espanol-que-lidera-el-ranking-de-netflix-en-la-argentina-y-donde-nada-es-lo-nid17122026/",
-          "hora": "2026-12-17T19:35:53-03:00"
+          "titulo": "Renzo Manyari, presidente del COP, confía que el Team Perú realizará una participación histórica en Lima 2027",
+          "link": "https://www.infobae.com/peru/deportes/2026/12/18/renzo-manyari-presidente-del-cop-confia-que-el-team-peru-realizara-una-participacion-historica-en-lima-2027/",
+          "hora": "2026-12-17T22:35:38-03:00"
         },
         {
           "medio": "Clarín",
-          "titulo": "Bélgica no olvida el caso Balogun del Mundial 2026 y analiza acciones legales contra la FIFA",
-          "link": "https://www.clarin.com/deportes/belgica-olvida-caso-balogun-mundial-2026-analiza-acciones-legales-fifa_0_1nlB8WKhKY.html",
-          "hora": "2026-12-17T15:07:40-03:00"
+          "titulo": "Mendoza prohíbe el delivery de medicamentos por aplicaciones comerciales y limita a las grandes cadenas de farmacias",
+          "link": "https://www.clarin.com/sociedad/mendoza-prohibe-delivery-medicamentos-aplicaciones-comerciales-limita-grandes-cadenas-farmacias_0_lL3WdImzZ5.html",
+          "hora": "2026-12-17T18:24:23-03:00"
         },
         {
-          "medio": "Página/12",
-          "titulo": "“En nombre de otro”, en Netflix: un thriller que da vueltas y vueltas",
-          "link": "https://www.pagina12.com.ar/2026/12/17/en-nombre-de-otro-en-netflix-un-thriller-que-da-vueltas-y-vueltas/",
-          "hora": "2026-12-17T00:01:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "hay-mas-inundaciones-que-antes-si-el-cambio-climatico-y-la-e",
-      "titulo": "¿Hay más inundaciones que antes? Sí: el cambio climático y la expansión de las ciudades intensifican el fenómeno",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-17T08:00:52-03:00",
-      "calor": 50,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "Ámbito",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Posponen el lanzamiento del satélite europeo que busca mejorar pronósticos climáticos",
-          "link": "https://www.infobae.com/america/agencias/2026/12/18/posponen-el-lanzamiento-del-satelite-europeo-que-busca-mejorar-pronosticos-climaticos/",
-          "hora": "2026-12-17T22:15:41-03:00"
+          "medio": "La Nación",
+          "titulo": "La Provincia comenzará a distribuir su propia mifepristona, el medicamento para abortar que dejó de enviar el Gobierno",
+          "link": "https://www.lanacion.com.ar/sociedad/la-provincia-comenzara-a-distribuir-su-propia-mifepristona-el-medicamento-para-abortar-que-dejo-de-nid17122026/",
+          "hora": "2026-12-17T16:51:16-03:00"
         },
         {
-          "medio": "TN",
-          "titulo": "Inundaciones en Formosa: los vecinos usan canoas y carros para rescatar sus pertenencias",
-          "link": "https://tn.com.ar/sociedad/2026/12/17/inundaciones-en-formosa-los-vecinos-usan-canoas-y-carros-para-rescatar-sus-pertenencias/",
-          "hora": "2026-12-17T14:39:15-03:00"
+          "medio": "La Nación",
+          "titulo": "El Niño: el verano comenzará con fuertes tormentas, de más de 100 milímetros, y temperaturas de hasta 40°C",
+          "link": "https://www.lanacion.com.ar/economia/campo/el-nino-el-verano-comenzara-con-fuertes-tormentas-de-mas-de-100-milimetros-y-temperaturas-de-hasta-nid16122026/",
+          "hora": "2026-12-17T15:58:49-03:00"
         },
         {
           "medio": "Ámbito",
-          "titulo": "Por el fenómeno El Niño Formosa activó protocolos de emergencia y asistencia a los damnificados",
-          "link": "https://www.ambito.com/politica/por-el-fenomeno-el-nino-formosa-activo-protocolos-emergencia-y-asistencia-los-damnificados-n6357036",
-          "hora": "2026-12-17T14:33:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "¿Hay más inundaciones que antes? Sí: el cambio climático y la expansión de las ciudades intensifican el fenómeno",
-          "link": "https://www.lanacion.com.ar/sociedad/hay-mas-inundaciones-que-antes-si-y-el-cambio-climatico-y-la-expansion-de-las-ciudades-intensifican-nid17122026/",
-          "hora": "2026-12-17T09:30:55-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Llega el eclipse del año con anillo de fuego: este es el fenómeno que se podrá ver desde el sur de la Argentina",
-          "link": "https://www.lanacion.com.ar/sociedad/llega-el-eclipse-del-ano-con-anillo-de-fuego-este-es-el-fenomeno-que-se-podra-ver-desde-el-sur-de-la-nid13122026/",
-          "hora": "2026-12-17T08:00:52-03:00"
+          "titulo": "Los precios de los medicamentos duplicaron a la inflación en noviembre y los de venta libre saltaron 3,3%",
+          "link": "https://www.ambito.com/economia/los-precios-los-medicamentos-duplicaron-la-inflacion-noviembre-y-los-venta-libre-saltaron-33-n6356928",
+          "hora": "2026-12-17T11:27:00-03:00"
         }
       ],
       "oficiales": [],
@@ -1820,13 +1782,59 @@
     },
     {
       "id": "el-senado-trata-manana-cambios-al-presupuesto-y-al-super-rig-2-2-2",
-      "titulo": "El Congreso de EE.UU. anuló el veto de Donald Trump al proyecto de ley para divulgar más archivos de Jeffrey Epstein",
+      "titulo": "El Gobierno celebra el cierre del año legislativo y se ilusiona con renovar las expectativas para 2027",
       "categoria": "politica",
       "prioritaria": true,
       "desde": "2026-12-16T16:13:12-03:00",
-      "calor": 48,
+      "calor": 49,
       "medios": [
+        "Infobae",
         "La Nación",
+        "Clarín",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Melissa Bain, veterinaria: “No podés solucionar la agresividad de un perro solamente con entrenamiento”",
+          "link": "https://tn.com.ar/mascotas/2026/12/17/melissa-bain-veterinaria-no-podes-solucionar-la-agresividad-de-un-perro-solamente-con-entrenamiento/",
+          "hora": "2026-12-17T23:32:44-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Racing volvió a los entrenamientos con una cara que ilusiona pero sin DT: ¿por qué aún no firmó su contrato Guillermo Barros Schelotto?",
+          "link": "https://www.clarin.com/deportes/racing-volvio-entrenamientos-cara-ilusiona-dt-firmo-contrato-guillermo-barros-schelotto_0_pCkRGDEyTt.html",
+          "hora": "2026-12-17T14:15:34-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Bullrich celebró los triunfos legislativos del Gobierno en el Congreso: ¡Son ley!",
+          "link": "https://www.lanacion.com.ar/politica/javier-milei-en-la-cumbre-del-g20-en-vivo-el-mandatario-sostuvo-que-la-argentina-no-necesita-tomar-nid16122026/",
+          "hora": "2026-12-17T03:33:23-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El Gobierno celebra el cierre del año legislativo y se ilusiona con renovar las expectativas para 2027",
+          "link": "https://www.infobae.com/politica/2026/12/17/el-gobierno-celebra-el-cierre-del-ano-legislativo-y-se-ilusiona-con-renovar-las-expectativas-para-2027/",
+          "hora": "2026-12-17T02:15:32-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-senado-trata-manana-cambios-al-presupuesto-y-al-super-rig-2-2-2-2",
+      "titulo": "El Congreso de EE.UU. anuló el veto de Donald Trump al proyecto de ley para divulgar más archivos de Jeffrey Epstein",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-16T16:13:12-03:00",
+      "calor": 49,
+      "medios": [
+        "Clarín",
         "TN",
         "Página/12",
         "Ámbito"
@@ -1835,6 +1843,12 @@
       "posicion_x": null,
       "en_google": false,
       "notas": [
+        {
+          "medio": "Clarín",
+          "titulo": "La ley sobre archivos de Epstein entra en vigor en EEUU luego que Congreso anuló veto de Trump",
+          "link": "https://www.clarin.com/estados-unidos/la-ley-sobre-archivos-de-epstein-entra-en-vigor-en-eeuu-luego-que-congreso-anulo-veto-de-trump_0_LhxSO1pSCg.html",
+          "hora": "2026-12-17T22:50:06-03:00"
+        },
         {
           "medio": "Ámbito",
           "titulo": "El congreso de EEUU anuló el veto de Donald Trump a la nueva ley sobre los archivos de Jeffrey Epstein",
@@ -1852,12 +1866,63 @@
           "titulo": "El Congreso de EE.UU. anuló el veto de Donald Trump al proyecto de ley para divulgar más archivos de Jeffrey Epstein",
           "link": "https://tn.com.ar/internacional/2026/12/17/donald-trump-veto-el-proyecto-para-divulgar-mas-archivos-de-jeffrey-epstein-es-manifiestamente-inconstitucional/",
           "hora": "2026-12-17T17:53:13-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-senado-trata-manana-cambios-al-presupuesto-y-al-super-rig-2-2",
+      "titulo": "Afirman que algunos dirigentes cubanos pidieron ayuda a EE.UU. para salir de la isla, en medio de la presión de Trump",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-16T16:13:12-03:00",
+      "calor": 47,
+      "medios": [
+        "La Nación",
+        "Página/12",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Exportaciones por US$5000 millones: piden eliminar las retenciones que quedan en la carne y aguardan un gesto de EE.UU. por un cupo",
+          "link": "https://www.lanacion.com.ar/economia/campo/exportaciones-por-us5000-millones-piden-eliminar-las-retenciones-que-quedan-en-la-carne-y-aguardan-nid17122026/",
+          "hora": "2026-12-17T20:53:08-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Cambios en Cuba: Washington aseguró que algunos funcionarios del gobierno pidieron ayuda para salir de la isla",
+          "link": "https://tn.com.ar/internacional/2026/12/17/cambios-en-cuba-washington-aseguro-que-algunos-funcionarios-del-gobierno-pidieron-ayuda-para-salir-de-la-isla/",
+          "hora": "2026-12-17T20:37:49-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "Bullrich celebró los triunfos legislativos del Gobierno en el Congreso: ¡Son ley!",
-          "link": "https://www.lanacion.com.ar/politica/javier-milei-en-la-cumbre-del-g20-en-vivo-el-mandatario-sostuvo-que-la-argentina-no-necesita-tomar-nid16122026/",
-          "hora": "2026-12-17T03:33:23-03:00"
+          "titulo": "Afirman que algunos dirigentes cubanos pidieron ayuda a EE.UU. para salir de la isla, en medio de la presión de Trump",
+          "link": "https://www.lanacion.com.ar/el-mundo/afirman-que-algunos-dirigentes-cubanos-pidieron-ayuda-a-eeuu-para-salir-de-la-isla-en-medio-de-la-nid17122026/",
+          "hora": "2026-12-17T19:25:45-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Buenas noticias para los migrantes colombianos: confirman que eliminarán aranceles a ciertos productos que entren a EE.UU.",
+          "link": "https://www.lanacion.com.ar/estados-unidos/washington/buenas-noticias-para-los-migrantes-colombianos-confirman-que-eliminaran-aranceles-a-ciertos-nid17122026/",
+          "hora": "2026-12-17T18:57:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El debate del acuerdo comercial entre la Argentina y EE.UU. en el Senado se postergó hasta febrero",
+          "link": "https://www.lanacion.com.ar/politica/el-debate-del-acuerdo-comercial-entre-la-argentina-y-eeuu-en-el-senado-se-postergo-hasta-febrero-nid17122026/",
+          "hora": "2026-12-17T10:55:24-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Hasta los aliados de LLA dudan del acuerdo de libre comercio con EE.UU.",
+          "link": "https://www.pagina12.com.ar/2026/12/17/hasta-los-aliados-de-lla-dudan-del-acuerdo-de-libre-comercio-con-eeuu/",
+          "hora": "2026-12-17T00:01:00-03:00"
         }
       ],
       "oficiales": [],
@@ -1870,13 +1935,13 @@
       "categoria": "politica",
       "prioritaria": true,
       "desde": "2026-12-17T07:14:33-03:00",
-      "calor": 48,
+      "calor": 47,
       "medios": [
         "Infobae",
         "La Nación"
       ],
       "en_x": true,
-      "posicion_x": 27,
+      "posicion_x": 30,
       "en_google": false,
       "notas": [
         {
@@ -1896,212 +1961,6 @@
           "titulo": "Milei encara el 2027 con más oxígeno y ahora todos los ojos de la Casa Rosada están en las definiciones de Kicillof",
           "link": "https://www.infobae.com/politica/2026/12/17/milei-encara-el-2027-con-mas-oxigeno-todos-los-ojos-de-la-casa-rosada-estan-en-las-definiciones-de-kicillof/",
           "hora": "2026-12-17T07:14:33-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "en-avengers-doomsday-marvel-se-entrega-a-sus-fans-y-sacrific",
-      "titulo": "Avengers: Doomsday: lo mejor y lo peor de la nueva película de Marvel (sin spoilers)",
-      "categoria": "espectaculos",
-      "prioritaria": false,
-      "desde": "2026-12-15T09:54:59-03:00",
-      "calor": 47,
-      "medios": [
-        "Infobae",
-        "La Nación",
-        "Página/12"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "‘Avengers: Doomsday’ rompe el récord histórico de preestreno en los cines de Colombia: estos son los números",
-          "link": "https://www.infobae.com/colombia/2026/12/18/avengers-doomsday-rompe-el-record-historico-de-preestreno-en-los-cines-de-colombia-estos-son-los-numeros/",
-          "hora": "2026-12-17T22:12:13-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Palomera de Avengers Doomsday provoca pelea a golpes en cine de México: “¡Mejor que la película!”",
-          "link": "https://www.infobae.com/mexico/2026/12/18/palomera-de-avengers-doomsday-provoca-pelea-a-golpes-en-cine-de-mexico-mejor-que-la-pelicula/",
-          "hora": "2026-12-17T21:49:47-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Avengers: Doomsday: lo mejor y lo peor de la nueva película de Marvel (sin spoilers)",
-          "link": "https://www.lanacion.com.ar/espectaculos/cine/avengers-doomsday-lo-mejor-y-lo-peor-de-la-nueva-pelicula-de-marvel-sin-spoilers-nid17122026/",
-          "hora": "2026-12-17T16:04:47-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "“Es un dios”, Florence Pugh se rindió ante Chris Hemsworth en el rodaje de Avengers: Doomsday",
-          "link": "https://www.infobae.com/entretenimiento/2026/12/17/es-un-dios-florence-pugh-se-rindio-ante-chris-hemsworth-en-el-rodaje-de-avengers-doomsday/",
-          "hora": "2026-12-17T06:00:01-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "La secuela de ‘Vengadores: Doomsday’ ya tiene su fecha fijada en cines mientras los estudios se pelean por pantallas IMAX con películas sin terminar",
-          "link": "https://www.infobae.com/espana/cultura/2026/12/17/la-secuela-de-vengadores-doomsday-ya-tiene-su-fecha-fijada-en-cines-mientras-los-estudios-se-pelean-por-pantallas-imax-con-peliculas-sin-terminar/",
-          "hora": "2026-12-17T05:04:34-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "“Avengers: Doomsday”: reunión de consorcio en el universo Marvel",
-          "link": "https://www.pagina12.com.ar/2026/12/16/avengers-doomsday-reunion-de-consorcio-en-el-universo-marvel/",
-          "hora": "2026-12-17T00:01:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "san-juan-elimino-elimino-la-ley-de-lemas-y-aprobo-la-boleta",
-      "titulo": "San Juan eliminó eliminó la Ley de Lemas y aprobó la Boleta Única de Papel para las elecciones de 2027",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-16T21:26:07-03:00",
-      "calor": 47,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "Clarín",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Ámbito",
-          "titulo": "ARA San Juan: Casación realizó una audiencia de seis horas para revisar la condena y las absoluciones",
-          "link": "https://www.ambito.com/politica/ara-san-juan-casacion-realizo-una-audiencia-seis-horas-revisar-la-condena-y-las-absoluciones-n6357144",
-          "hora": "2026-12-17T18:15:00-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "San Juan eliminó eliminó la Ley de Lemas y aprobó la Boleta Única de Papel para las elecciones de 2027",
-          "link": "https://www.clarin.com/politica/san-juan-elimino-elimino-ley-lemas-aprobo-boleta-unica-papel-elecciones-2027_0_FYKcgJk5az.html",
-          "hora": "2026-12-17T17:46:03-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "La Legislatura de San Juan eliminó la Ley de Lemas e implementará la Boleta Única para las elecciones de 2027",
-          "link": "https://www.infobae.com/politica/2026/12/17/la-legislatura-de-san-juan-elimino-la-ley-de-lemas-e-implementara-la-boleta-unica-para-las-elecciones-de-2027/",
-          "hora": "2026-12-17T17:16:41-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "San Juan: el gobierno de Orrego logró eliminar la ley de lemas y aprobar la boleta única de papel",
-          "link": "https://www.lanacion.com.ar/politica/san-juan-el-gobierno-de-orrego-logro-eliminar-la-ley-de-lemas-y-aprobar-la-boleta-unica-de-papel-nid17122026/",
-          "hora": "2026-12-17T17:05:18-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "luis-enrique-igualo-una-marca-historica-de-carlos-bianchi-tr",
-      "titulo": "Luis Enrique igualó una marca histórica de Carlos Bianchi tras conquistar la Copa Intercontinental con el PSG",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-17T00:01:00-03:00",
-      "calor": 47,
-      "medios": [
-        "Infobae",
-        "La Nación",
-        "Página/12",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Mora Bianchi contó cómo se prepara para despedirse de “Margarita”: “Es muy fuerte tener que dejarla”",
-          "link": "https://tn.com.ar/show/famosos/2026/12/17/mora-bianchi-conto-como-se-prepara-para-despedirse-de-margarita-es-muy-fuerte-tener-que-dejarla/",
-          "hora": "2026-12-17T18:30:40-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Cuándo será el show de Margarita que se reprogramó por mal tiempo",
-          "link": "https://www.lanacion.com.ar/espectaculos/musica/cuando-sera-el-show-de-margarita-que-se-reprogramo-por-mal-tiempo-nid17122026/",
-          "hora": "2026-12-17T17:55:25-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Luis Enrique igualó una marca histórica de Carlos Bianchi tras conquistar la Copa Intercontinental con el PSG",
-          "link": "https://www.infobae.com/deportes/2026/12/17/luis-enrique-igualo-una-marca-historica-de-carlos-bianchi-tras-conquistar-la-copa-intercontinental-con-el-psg/",
-          "hora": "2026-12-17T00:23:22-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "PSG bicampeón de la Copa Intercontinental",
-          "link": "https://www.pagina12.com.ar/2026/12/16/psg-bicampeon-de-la-copa-intercontinental/",
-          "hora": "2026-12-17T00:01:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "alberto-fernandez-asegura-que-la-argentina-puede-frenar-el-p",
-      "titulo": "Alberto Fernández asegura que la Argentina puede frenar el paso del buque chileno que irá a Malvinas",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-17T06:00:01-03:00",
-      "calor": 47,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Óscar Fernández llega a Nuevo León para dirigir a Tigres Femenil tras su peor torneo",
-          "link": "https://www.infobae.com/mexico/deportes/2026/12/18/oscar-fernandez-llega-a-nuevo-leon-para-dirigir-a-tigres-femenil-tras-su-peor-torneo/",
-          "hora": "2026-12-17T21:46:46-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Leonardo DiCaprio compró una isla de 21.000 hectáreas en Chile por US$7,5 millones en 2025: un año después, es una reserva natural",
-          "link": "https://tn.com.ar/sociedad/2026/12/17/leonardo-dicaprio-compro-una-isla-de-21000-hectareas-en-chile-por-us75-millones-en-2025-un-ano-despues-es-una-reserva-natural/",
-          "hora": "2026-12-17T18:17:44-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Alberto Fernández asegura que la Argentina puede frenar el paso del buque chileno que irá a Malvinas",
-          "link": "https://www.lanacion.com.ar/politica/alberto-fernandez-asegura-que-la-argentina-puede-frenar-el-paso-del-buque-chileno-que-ira-a-malvinas-nid17122026/",
-          "hora": "2026-12-17T13:18:53-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Leonardo DiCaprio narrará el documental sobre la vida y legado del cacique Raoni",
-          "link": "https://www.infobae.com/entretenimiento/2026/12/17/leonardo-dicaprio-narrara-el-documental-sobre-la-vida-y-legado-del-cacique-raoni/",
-          "hora": "2026-12-17T12:16:26-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Alberto Fernández advirtió que la Argentina puede impedir el paso del buque Danstar hacia Malvinas y llamó a Chile a negociar",
-          "link": "https://www.infobae.com/politica/2026/12/17/alberto-fernandez-advirtio-que-la-argentina-puede-impedir-el-paso-del-buque-danstar-hacia-malvinas-y-llamo-a-chile-a-negociar/",
-          "hora": "2026-12-17T10:02:30-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Emmanuel Horvilleur: de cómo es trabajar con André, su hijo mayor, a la sorpresiva colaboración con León Gieco",
-          "link": "https://www.lanacion.com.ar/espectaculos/musica/emmanuel-horvilleur-de-como-es-trabajar-con-andre-su-hijo-mayor-a-la-sorpresiva-colaboracion-con-nid17122026/",
-          "hora": "2026-12-17T06:00:01-03:00"
         }
       ],
       "oficiales": [],
@@ -2166,64 +2025,7 @@
       "angulos": []
     },
     {
-      "id": "gesto-de-distension-el-gobierno-recibira-a-la-cupula-de-la-c",
-      "titulo": "Paro de la CGT: el lunes habrá colectivos, pero los vuelos, administración pública y recolección de basura estarán afectados",
-      "categoria": "trabajo",
-      "prioritaria": true,
-      "desde": "2026-12-15T13:57:25-03:00",
-      "calor": 46,
-      "medios": [
-        "Infobae",
-        "La Nación",
-        "Página/12"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Paro de la CGT: qué servicios afectará y cómo funcionará el transporte",
-          "link": "https://www.lanacion.com.ar/sociedad/paro-de-la-cgt-que-servicios-afectara-y-como-funcionara-el-transporte-nid17122026/",
-          "hora": "2026-12-17T19:02:38-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "La CGT se reunirá con Pettovello y ratificó el paro de este lunes",
-          "link": "https://www.pagina12.com.ar/2026/12/17/la-cgt-se-reunira-con-pettovello-y-ratifico-el-paro-de-este-lunes/",
-          "hora": "2026-12-17T18:58:09-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Los argumentos de la CGT para el paro del lunes: “La salud, el salario y el trabajo no pueden esperar”",
-          "link": "https://www.infobae.com/politica/2026/12/17/los-argumentos-de-la-cgt-para-el-paro-del-lunes-la-salud-el-salario-y-el-trabajo-no-pueden-esperar/",
-          "hora": "2026-12-17T15:05:22-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Cuándo paga el aguinaldo la provincia de Córdoba para trabajadores de la administración pública",
-          "link": "https://www.lanacion.com.ar/economia/cuando-paga-el-aguinaldo-la-provincia-de-cordoba-para-trabajadores-de-la-administracion-publica-nid14122026/",
-          "hora": "2026-12-17T08:01:42-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Cuándo paga el aguinaldo la provincia de Santa Fe para trabajadores de la administración pública",
-          "link": "https://www.lanacion.com.ar/economia/cuando-paga-el-aguinaldo-la-provincia-de-santa-fe-para-trabajadores-de-la-administracion-publica-nid14122026/",
-          "hora": "2026-12-17T08:01:42-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Paro de la CGT: el lunes habrá colectivos, pero los vuelos, administración pública y recolección de basura estarán afectados",
-          "link": "https://www.infobae.com/politica/2026/12/17/paro-de-la-cgt-el-lunes-habra-colectivos-pero-los-vuelos-administracion-publica-y-recoleccion-de-basura-estaran-afectados/",
-          "hora": "2026-12-17T03:16:31-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "protesta-en-el-subte-los-metrodelegados-liberaron-molinetes",
+      "id": "protesta-en-el-subte-los-metrodelegados-liberaron-molinetes-2",
       "titulo": "Plazo fijo: cuál es la tasa de interés banco por banco este jueves 17 de diciembre",
       "categoria": "economia",
       "prioritaria": true,
@@ -2274,12 +2076,250 @@
       "angulos": []
     },
     {
+      "id": "san-juan-elimino-elimino-la-ley-de-lemas-y-aprobo-la-boleta",
+      "titulo": "San Juan eliminó eliminó la Ley de Lemas y aprobó la Boleta Única de Papel para las elecciones de 2027",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-16T21:26:07-03:00",
+      "calor": 46,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Clarín",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Ámbito",
+          "titulo": "ARA San Juan: Casación realizó una audiencia de seis horas para revisar la condena y las absoluciones",
+          "link": "https://www.ambito.com/politica/ara-san-juan-casacion-realizo-una-audiencia-seis-horas-revisar-la-condena-y-las-absoluciones-n6357144",
+          "hora": "2026-12-17T18:15:00-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "San Juan eliminó eliminó la Ley de Lemas y aprobó la Boleta Única de Papel para las elecciones de 2027",
+          "link": "https://www.clarin.com/politica/san-juan-elimino-elimino-ley-lemas-aprobo-boleta-unica-papel-elecciones-2027_0_FYKcgJk5az.html",
+          "hora": "2026-12-17T17:46:03-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "La Legislatura de San Juan eliminó la Ley de Lemas e implementará la Boleta Única para las elecciones de 2027",
+          "link": "https://www.infobae.com/politica/2026/12/17/la-legislatura-de-san-juan-elimino-la-ley-de-lemas-e-implementara-la-boleta-unica-para-las-elecciones-de-2027/",
+          "hora": "2026-12-17T17:16:41-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "San Juan: el gobierno de Orrego logró eliminar la ley de lemas y aprobar la boleta única de papel",
+          "link": "https://www.lanacion.com.ar/politica/san-juan-el-gobierno-de-orrego-logro-eliminar-la-ley-de-lemas-y-aprobar-la-boleta-unica-de-papel-nid17122026/",
+          "hora": "2026-12-17T17:05:18-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "rige-una-alerta-amarilla-por-fuertes-tormentas-en-el-amba-y",
+      "titulo": "Rige una alerta amarilla por fuertes tormentas en el AMBA y otras ocho provincias",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-17T07:21:56-03:00",
+      "calor": 46,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Alerta por tormentas en el AMBA: cómo sigue el tiempo, según el Servicio Meteorológico Nacional",
+          "link": "https://tn.com.ar/sociedad/2026/12/17/a-que-hora-se-esperan-tormentas-fuertes-en-buenos-aires-hoy-jueves-17-de-diciembre-segun-el-servicio-meteorologico-nacional/",
+          "hora": "2026-12-17T23:31:01-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Alerta naranja por tormentas para este jueves 17 de diciembre en la ciudad de Santa Fe",
+          "link": "https://tn.com.ar/clima/alertas/2026/12/17/alerta-naranja-por-tormentas-para-este-jueves-17-de-diciembre-en-la-ciudad-de-santa-fe/",
+          "hora": "2026-12-17T19:30:47-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Rige una alerta amarilla por fuertes tormentas en el AMBA y otras ocho provincias",
+          "link": "https://www.infobae.com/sociedad/2026/12/17/rige-una-alerta-amarilla-por-fuertes-tormentas-en-el-amba-y-otras-ocho-provincias/",
+          "hora": "2026-12-17T15:26:18-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Hay alerta naranja y amarilla por tormentas y nevadas para este jueves 17 de diciembre: las provincias afectadas",
+          "link": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-lluvias-y-nevadas-para-este-jueves-17-de-diciembre-las-nid17122026/",
+          "hora": "2026-12-17T07:53:34-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Temperaturas superiores a los 30°C y tormentas hacia la noche: el tiempo para el AMBA y el resto del país",
+          "link": "https://www.infobae.com/sociedad/2026/12/17/temperaturas-superiores-a-los-30c-y-tormentas-hacia-la-noche-el-tiempo-para-el-amba-y-el-resto-del-pais/",
+          "hora": "2026-12-17T07:21:56-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "sofia-bonelli-novia-de-claudio-paul-caniggia-celebro-un-impo",
+      "titulo": "Sofía Bonelli, novia de Claudio Paul Caniggia, celebró un importante logro académico junto al exjugador",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-17T17:42:52-03:00",
+      "calor": 46,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Keiko Fujimori revela por qué Maritza Canales renunció al Midis y expresa su respaldo: “Hoy lo más importante es su recuperación”",
+          "link": "https://www.infobae.com/peru/2026/12/18/keiko-fujimori-revela-por-que-maritza-canales-renuncio-al-midis-y-expresa-su-respaldo-hoy-lo-mas-importante-es-su-recuperacion/",
+          "hora": "2026-12-17T23:04:30-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Estos son los puntos que se discutirán en la asamblea de la Dimayor: derechos de televisión, el más importante",
+          "link": "https://www.infobae.com/colombia/deportes/2026/12/18/estos-son-los-puntos-que-se-discutiran-en-la-asamblea-de-la-dimayor-derechos-de-television-el-mas-importante/",
+          "hora": "2026-12-17T22:31:06-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "La Asamblea Legislativa aprueba un presupuesto de USD 12.421 millones para el gasto público de 2027 en El Salvador",
+          "link": "https://www.infobae.com/el-salvador/2026/12/18/la-asamblea-legislativa-aprueba-un-presupuesto-de-usd-12421-millones-para-el-gasto-publico-de-2027-en-el-salvador/",
+          "hora": "2026-12-17T22:23:35-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Sofía Bonelli, novia de Claudio Paul Caniggia, celebró un importante logro académico junto al exjugador",
+          "link": "https://www.lanacion.com.ar/espectaculos/sofia-bonelli-novia-de-claudio-paul-caniggia-se-recibio-en-un-programa-de-gestion-deportiva-y-lo-nid16122026/",
+          "hora": "2026-12-17T19:34:55-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Un exjugador de Boca se arrepintió de su salida y reconoció: “Escuché mucho a mi representante”",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/17/un-exjugador-de-boca-se-arrepintio-de-su-salida-y-reconocio-escuche-mucho-a-mi-representante/",
+          "hora": "2026-12-17T17:42:52-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "en-avengers-doomsday-marvel-se-entrega-a-sus-fans-y-sacrific-2",
+      "titulo": "Avengers: Doomsday: lo mejor y lo peor de la nueva película de Marvel (sin spoilers)",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-15T09:54:59-03:00",
+      "calor": 45,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "‘Avengers: Doomsday’ rompe el récord histórico de preestreno en los cines de Colombia: estos son los números",
+          "link": "https://www.infobae.com/colombia/2026/12/18/avengers-doomsday-rompe-el-record-historico-de-preestreno-en-los-cines-de-colombia-estos-son-los-numeros/",
+          "hora": "2026-12-17T22:12:13-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Avengers: Doomsday: lo mejor y lo peor de la nueva película de Marvel (sin spoilers)",
+          "link": "https://www.lanacion.com.ar/espectaculos/cine/avengers-doomsday-lo-mejor-y-lo-peor-de-la-nueva-pelicula-de-marvel-sin-spoilers-nid17122026/",
+          "hora": "2026-12-17T16:04:47-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "“Es un dios”, Florence Pugh se rindió ante Chris Hemsworth en el rodaje de Avengers: Doomsday",
+          "link": "https://www.infobae.com/entretenimiento/2026/12/17/es-un-dios-florence-pugh-se-rindio-ante-chris-hemsworth-en-el-rodaje-de-avengers-doomsday/",
+          "hora": "2026-12-17T06:00:01-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "“Avengers: Doomsday”: reunión de consorcio en el universo Marvel",
+          "link": "https://www.pagina12.com.ar/2026/12/16/avengers-doomsday-reunion-de-consorcio-en-el-universo-marvel/",
+          "hora": "2026-12-17T00:01:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-senado-trata-manana-cambios-al-presupuesto-y-al-super-rig",
+      "titulo": "Tras la aprobación del Presupuesto 2027, el Senado debatirá el Súper RIGI y la ley de Hojarasca",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-16T16:13:12-03:00",
+      "calor": 45,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Tras la aprobación del Presupuesto 2027, el Senado debatirá el Súper RIGI y la ley de Hojarasca",
+          "link": "https://www.infobae.com/politica/2026/12/17/senado-en-vivo-ultimas-noticias-del-debate-por-el-presupuesto-2027-ley-hojarasca-y-super-rigi/",
+          "hora": "2026-12-17T23:38:15-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei",
+          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-los-festejos-del-oficialismo-luego-de-sus-victorias-legislativas-nid17122026/",
+          "hora": "2026-12-17T23:26:22-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Senado: tras el aplazamiento del acuerdo con los EEUU, el Gobierno va por el Súper RIGI",
+          "link": "https://www.ambito.com/politica/senado-el-aplazamiento-del-acuerdo-los-eeuu-el-gobierno-va-el-super-rigi-n6357190",
+          "hora": "2026-12-17T21:43:01-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El Senado sesiona para modificar el Presupuesto 2027 y el Súper RIGI, que regresarán a Diputados",
+          "link": "https://www.infobae.com/politica/2026/12/17/el-senado-sesiona-para-modificar-el-presupuesto-2027-y-el-super-rigi-que-regresaran-a-diputados/",
+          "hora": "2026-12-17T02:15:50-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "clark-gable-vuelve-a-la-pantalla-recreado-con-inteligencia-a",
       "titulo": "Clark Gable vuelve a la pantalla recreado con inteligencia artificial",
       "categoria": "espectaculos",
       "prioritaria": false,
       "desde": "2026-12-16T18:18:41-03:00",
-      "calor": 46,
+      "calor": 45,
       "medios": [
         "Infobae",
         "La Nación",
@@ -2325,15 +2365,15 @@
       "angulos": []
     },
     {
-      "id": "el-senado-trata-manana-cambios-al-presupuesto-y-al-super-rig",
-      "titulo": "Tras la aprobación del Presupuesto 2027, el Senado debatirá el Súper RIGI y la ley de Hojarasca",
-      "categoria": "politica",
+      "id": "la-reaccion-de-luis-caputo-luego-de-que-el-indec-oficializar",
+      "titulo": "La reacción de Luis Caputo luego de que el Indec oficializara la recesión técnica de la economía: “Vinimos a gobernar bien”",
+      "categoria": "economia",
       "prioritaria": true,
-      "desde": "2026-12-16T16:13:12-03:00",
+      "desde": "2026-12-17T00:01:00-03:00",
       "calor": 45,
       "medios": [
-        "Infobae",
         "La Nación",
+        "Página/12",
         "Ámbito"
       ],
       "en_x": false,
@@ -2341,89 +2381,56 @@
       "en_google": false,
       "notas": [
         {
-          "medio": "Infobae",
-          "titulo": "Tras la aprobación del Presupuesto 2027, el Senado debatirá el Súper RIGI y la ley de Hojarasca",
-          "link": "https://www.infobae.com/politica/2026/12/17/senado-en-vivo-ultimas-noticias-del-debate-por-el-presupuesto-2027-ley-hojarasca-y-super-rigi/",
-          "hora": "2026-12-17T23:04:59-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei",
-          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-los-festejos-del-oficialismo-luego-de-sus-victorias-legislativas-nid17122026/",
-          "hora": "2026-12-17T22:53:29-03:00"
+          "medio": "Página/12",
+          "titulo": "La recesión industrial se profundizó en noviembre",
+          "link": "https://www.pagina12.com.ar/2026/12/17/la-recesion-industrial-se-profundizo-en-noviembre/",
+          "hora": "2026-12-17T19:48:13-03:00"
         },
         {
           "medio": "Ámbito",
-          "titulo": "Senado: tras el aplazamiento del acuerdo con los EEUU, el Gobierno va por el Súper RIGI",
-          "link": "https://www.ambito.com/politica/senado-el-aplazamiento-del-acuerdo-los-eeuu-el-gobierno-va-el-super-rigi-n6357190",
-          "hora": "2026-12-17T21:43:01-03:00"
+          "titulo": "Luis Caputo informó que en noviembre hubo un superávit fiscal primario de $2 billones",
+          "link": "https://www.ambito.com/economia/luis-caputo-informo-que-noviembre-hubo-un-superavit-fiscal-primario-2-billones-n6357012",
+          "hora": "2026-12-17T13:48:00-03:00"
         },
         {
-          "medio": "Infobae",
-          "titulo": "El Senado sesiona para modificar el Presupuesto 2027 y el Súper RIGI, que regresarán a Diputados",
-          "link": "https://www.infobae.com/politica/2026/12/17/el-senado-sesiona-para-modificar-el-presupuesto-2027-y-el-super-rigi-que-regresaran-a-diputados/",
-          "hora": "2026-12-17T02:15:50-03:00"
+          "medio": "Ámbito",
+          "titulo": "Una automotriz profundiza su apuesta industrial en la Argentina y prepara otra novedad para 2027",
+          "link": "https://www.ambito.com/autos/una-automotriz-profundiza-su-apuesta-industrial-la-argentina-y-prepara-otra-novedad-2027-n6356872",
+          "hora": "2026-12-17T10:17:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "La reacción de Luis Caputo luego de que el Indec oficializara la recesión técnica de la economía: “Vinimos a gobernar bien”",
+          "link": "https://www.lanacion.com.ar/economia/la-reaccion-de-luis-caputo-luego-de-que-el-indec-oficializara-la-recesion-tecnica-del-primer-nid16122026/",
+          "hora": "2026-12-17T09:22:19-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "La economía entró en recesión técnica, según Indec",
+          "link": "https://www.pagina12.com.ar/2026/12/16/la-economia-volvio-a-entrar-en-recesion-tecnica/",
+          "hora": "2026-12-17T00:01:00-03:00"
         }
       ],
-      "oficiales": [],
+      "oficiales": [
+        {
+          "fuente": "CEPA",
+          "titulo": "Escuelas técnicas: el ajuste por provincia",
+          "link": "https://centrocepa.com.ar/documentos/informes/912-escuelas-tecnicas-el-ajuste-por-provincia"
+        }
+      ],
       "resumen": null,
       "angulos": []
     },
     {
-      "id": "ficha-limpia-los-dirigentes-y-exfuncionarios-que-no-podran-s",
-      "titulo": "Ficha Limpia: los dirigentes y exfuncionarios que no podrán ser candidatos en 2027 tras la sanción de la reforma electoral",
-      "categoria": "politica",
+      "id": "corrupcion-en-el-pami-de-santa-cruz-la-reconstruccion-y-los",
+      "titulo": "Corrupción en el PAMI de Santa Cruz: la reconstrucción y los últimos movimientos del joven que murió al caer de un 6° piso",
+      "categoria": "jubilaciones",
       "prioritaria": true,
-      "desde": "2026-12-17T03:22:28-03:00",
+      "desde": "2026-12-17T17:32:33-03:00",
       "calor": 45,
       "medios": [
-        "La Nación",
+        "Clarín",
         "Infobae",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Ámbito",
-          "titulo": "Reforma electoral: la especulación política por encima de la gobernanza electoral virtuosa",
-          "link": "https://www.ambito.com/opiniones/reforma-electoral-la-especulacion-politica-encima-la-gobernanza-electoral-virtuosa-n6357210",
-          "hora": "2026-12-17T21:12:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Ficha Limpia: los dirigentes y exfuncionarios que no podrán ser candidatos en 2027 tras la sanción de la reforma electoral",
-          "link": "https://www.lanacion.com.ar/politica/ficha-limpia-los-dirigentes-y-exfuncionarios-que-no-podran-ser-candidatos-en-2027-tras-la-sancion-de-nid17122026/",
-          "hora": "2026-12-17T14:01:06-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El Gobierno obtuvo su reforma electoral y cree que el nuevo escenario favorecerá la reelección de Milei",
-          "link": "https://www.infobae.com/politica/2026/12/17/el-gobierno-obtuvo-su-reforma-electoral-y-cree-que-el-nuevo-escenario-favorecera-a-la-reeleccion-de-milei/",
-          "hora": "2026-12-17T07:19:23-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Diputados aprobó la reforma que suspende las PASO y establece la Ficha Limpia para los candidatos rumbo a 2027",
-          "link": "https://www.lanacion.com.ar/politica/diputados-el-gobierno-aprobo-en-general-la-reforma-que-suspende-las-paso-y-redefine-las-reglas-nid16122026/",
-          "hora": "2026-12-17T03:22:28-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "rige-una-alerta-amarilla-por-fuertes-tormentas-en-el-amba-y",
-      "titulo": "Rige una alerta amarilla por fuertes tormentas en el AMBA y otras ocho provincias",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-17T07:21:56-03:00",
-      "calor": 45,
-      "medios": [
-        "Infobae",
-        "La Nación",
         "TN"
       ],
       "en_x": false,
@@ -2431,34 +2438,73 @@
       "en_google": false,
       "notas": [
         {
-          "medio": "TN",
-          "titulo": "Alerta naranja por tormentas para este jueves 17 de diciembre en la ciudad de Santa Fe",
-          "link": "https://tn.com.ar/clima/alertas/2026/12/17/alerta-naranja-por-tormentas-para-este-jueves-17-de-diciembre-en-la-ciudad-de-santa-fe/",
-          "hora": "2026-12-17T19:30:47-03:00"
+          "medio": "Infobae",
+          "titulo": "Papá de Willer Ditta regresó a Colombia para ser sepultado: el defensa de Cruz Azul agradeció muestras de cariño",
+          "link": "https://www.infobae.com/mexico/deportes/2026/12/18/papa-de-willer-ditta-regreso-a-colombia-para-ser-sepultado-el-defensa-de-cruz-azul-agradecio-muestras-de-carino/",
+          "hora": "2026-12-17T23:35:52-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "El primer socio de Jairo Guzmán en LLA de Santa Cruz habla de la muerte de Maximiliano Krueger: \"Fue inducido a tomar esa decisión\"",
+          "link": "https://www.clarin.com/politica/primer-socio-jairo-guzman-lla-santa-cruz-habla-muerte-maximiliano-krueger-inducido-tomar-decision_0_zA4yDMC6vl.html",
+          "hora": "2026-12-17T18:38:05-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Corrupción en el PAMI de Santa Cruz: la reconstrucción y los últimos movimientos del joven que murió al caer de un 6° piso",
+          "link": "https://www.clarin.com/politica/corrupcion-pami-santa-cruz-reconstruccion-ultimos-movimientos-joven-murio-caer-6-piso_0_oOyhiBWGis.html",
+          "hora": "2026-12-17T17:41:55-03:00"
         },
         {
           "medio": "TN",
-          "titulo": "Alerta por tormentas en el AMBA: cómo sigue el tiempo, según el Servicio Meteorológico Nacional",
-          "link": "https://tn.com.ar/sociedad/2026/12/17/a-que-hora-se-esperan-tormentas-fuertes-en-buenos-aires-hoy-jueves-17-de-diciembre-segun-el-servicio-meteorologico-nacional/",
-          "hora": "2026-12-17T18:46:21-03:00"
-        },
+          "titulo": "Murió el femicida de Rosalía Jara, la joven que estuvo desaparecida más de un año en Santa Fe",
+          "link": "https://tn.com.ar/policiales/2026/12/17/murio-el-femicida-de-rosalia-jara-la-joven-que-estuvo-desaparecida-mas-de-un-ano-en-santa-fe/",
+          "hora": "2026-12-17T17:32:33-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-verdadero-lujo-el-arte-de-saber-hacer",
+      "titulo": "El verdadero lujo: el arte de saber hacer",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-17T17:39:14-03:00",
+      "calor": 45,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
         {
           "medio": "Infobae",
-          "titulo": "Rige una alerta amarilla por fuertes tormentas en el AMBA y otras ocho provincias",
-          "link": "https://www.infobae.com/sociedad/2026/12/17/rige-una-alerta-amarilla-por-fuertes-tormentas-en-el-amba-y-otras-ocho-provincias/",
-          "hora": "2026-12-17T15:26:18-03:00"
+          "titulo": "Cómo saber si un celular depende de la red 2G de Telcel y qué hacer si no es compatible",
+          "link": "https://www.infobae.com/tecno/2026/12/18/como-saber-si-un-celular-depende-de-la-red-2g-de-telcel-y-que-hacer-si-no-es-compatible/",
+          "hora": "2026-12-17T23:06:56-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Manuel Magro, mecánico: “Muchos vuelven de la costa preocupados por no lavar el auto, pero el verdadero problema no es estético”",
+          "link": "https://tn.com.ar/autos/novedades/2026/12/17/manuel-magro-mecanico-muchos-vuelven-de-la-costa-preocupados-por-no-lavar-el-auto-pero-el-verdadero-problema-no-es-estetico/",
+          "hora": "2026-12-17T21:24:12-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "Hay alerta naranja y amarilla por tormentas y nevadas para este jueves 17 de diciembre: las provincias afectadas",
-          "link": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-lluvias-y-nevadas-para-este-jueves-17-de-diciembre-las-nid17122026/",
-          "hora": "2026-12-17T07:53:34-03:00"
+          "titulo": "El verdadero lujo: el arte de saber hacer",
+          "link": "https://www.lanacion.com.ar/salud/el-verdadero-lujo-el-arte-de-saber-hacer-nid17122026/",
+          "hora": "2026-12-17T20:35:00-03:00"
         },
         {
-          "medio": "Infobae",
-          "titulo": "Temperaturas superiores a los 30°C y tormentas hacia la noche: el tiempo para el AMBA y el resto del país",
-          "link": "https://www.infobae.com/sociedad/2026/12/17/temperaturas-superiores-a-los-30c-y-tormentas-hacia-la-noche-el-tiempo-para-el-amba-y-el-resto-del-pais/",
-          "hora": "2026-12-17T07:21:56-03:00"
+          "medio": "La Nación",
+          "titulo": "Del botox estético a la medicina: para qué se usa la toxina botulínica y en qué casos se indica",
+          "link": "https://www.lanacion.com.ar/sociedad/del-botox-estetico-a-la-medicina-para-que-se-usa-la-toxina-botulinica-y-en-que-casos-se-indica-nid17122026/",
+          "hora": "2026-12-17T17:39:14-03:00"
         }
       ],
       "oficiales": [],
@@ -2573,6 +2619,51 @@
       "angulos": []
     },
     {
+      "id": "ficha-limpia-los-dirigentes-y-exfuncionarios-que-no-podran-s",
+      "titulo": "Ficha Limpia: los dirigentes y exfuncionarios que no podrán ser candidatos en 2027 tras la sanción de la reforma electoral",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-17T03:22:28-03:00",
+      "calor": 44,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Ámbito",
+          "titulo": "Reforma electoral: la especulación política por encima de la gobernanza electoral virtuosa",
+          "link": "https://www.ambito.com/opiniones/reforma-electoral-la-especulacion-politica-encima-la-gobernanza-electoral-virtuosa-n6357210",
+          "hora": "2026-12-17T21:12:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Ficha Limpia: los dirigentes y exfuncionarios que no podrán ser candidatos en 2027 tras la sanción de la reforma electoral",
+          "link": "https://www.lanacion.com.ar/politica/ficha-limpia-los-dirigentes-y-exfuncionarios-que-no-podran-ser-candidatos-en-2027-tras-la-sancion-de-nid17122026/",
+          "hora": "2026-12-17T14:01:06-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El Gobierno obtuvo su reforma electoral y cree que el nuevo escenario favorecerá la reelección de Milei",
+          "link": "https://www.infobae.com/politica/2026/12/17/el-gobierno-obtuvo-su-reforma-electoral-y-cree-que-el-nuevo-escenario-favorecera-a-la-reeleccion-de-milei/",
+          "hora": "2026-12-17T07:19:23-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Diputados aprobó la reforma que suspende las PASO y establece la Ficha Limpia para los candidatos rumbo a 2027",
+          "link": "https://www.lanacion.com.ar/politica/diputados-el-gobierno-aprobo-en-general-la-reforma-que-suspende-las-paso-y-redefine-las-reglas-nid16122026/",
+          "hora": "2026-12-17T03:22:28-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "vive-en-la-patagonia-esta-en-peligro-de-extincion-y-no-es-un",
       "titulo": "Vive en la Patagonia, está en peligro de extinción y no es una especie muy conocida: buscan protegerla con una ley",
       "categoria": "economia",
@@ -2663,6 +2754,51 @@
       "angulos": []
     },
     {
+      "id": "gesto-de-distension-el-gobierno-recibira-a-la-cupula-de-la-c",
+      "titulo": "Los argumentos de la CGT para el paro del lunes: “La salud, el salario y el trabajo no pueden esperar”",
+      "categoria": "trabajo",
+      "prioritaria": true,
+      "desde": "2026-12-15T13:57:25-03:00",
+      "calor": 43,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Paro de la CGT: qué servicios afectará y cómo funcionará el transporte",
+          "link": "https://www.lanacion.com.ar/sociedad/paro-de-la-cgt-que-servicios-afectara-y-como-funcionara-el-transporte-nid17122026/",
+          "hora": "2026-12-17T19:02:38-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "La CGT se reunirá con Pettovello y ratificó el paro de este lunes",
+          "link": "https://www.pagina12.com.ar/2026/12/17/la-cgt-se-reunira-con-pettovello-y-ratifico-el-paro-de-este-lunes/",
+          "hora": "2026-12-17T18:58:09-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Los argumentos de la CGT para el paro del lunes: “La salud, el salario y el trabajo no pueden esperar”",
+          "link": "https://www.infobae.com/politica/2026/12/17/los-argumentos-de-la-cgt-para-el-paro-del-lunes-la-salud-el-salario-y-el-trabajo-no-pueden-esperar/",
+          "hora": "2026-12-17T15:05:22-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Paro de la CGT: el lunes habrá colectivos, pero los vuelos, administración pública y recolección de basura estarán afectados",
+          "link": "https://www.infobae.com/politica/2026/12/17/paro-de-la-cgt-el-lunes-habra-colectivos-pero-los-vuelos-administracion-publica-y-recoleccion-de-basura-estaran-afectados/",
+          "hora": "2026-12-17T03:16:31-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "hbo-lanzo-un-inesperado-pedido-a-los-fans-de-harry-potter-an",
       "titulo": "El día que Max Verstappen dejó de ser un duro para soltar las emociones y despedir a su amigo Gianpiero Lambiase",
       "categoria": "deportes",
@@ -2741,45 +2877,6 @@
       "angulos": []
     },
     {
-      "id": "la-reaccion-de-luis-caputo-luego-de-que-el-indec-oficializar",
-      "titulo": "Por qué Samsung dejará de fabricar hornos en México: la surcoreana prepara otra apuesta",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-17T00:01:00-03:00",
-      "calor": 43,
-      "medios": [
-        "Infobae",
-        "Ámbito",
-        "Página/12"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Por qué Samsung dejará de fabricar hornos en México: la surcoreana prepara otra apuesta",
-          "link": "https://www.infobae.com/mexico/2026/12/18/por-que-samsung-dejara-de-fabricar-hornos-en-mexico-la-surcoreana-prepara-otra-apuesta/",
-          "hora": "2026-12-17T21:37:57-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "La recesión industrial se profundizó en noviembre",
-          "link": "https://www.pagina12.com.ar/2026/12/17/la-recesion-industrial-se-profundizo-en-noviembre/",
-          "hora": "2026-12-17T19:48:13-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Una automotriz profundiza su apuesta industrial en la Argentina y prepara otra novedad para 2027",
-          "link": "https://www.ambito.com/autos/una-automotriz-profundiza-su-apuesta-industrial-la-argentina-y-prepara-otra-novedad-2027-n6356872",
-          "hora": "2026-12-17T10:17:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "conrado-estol-recomienda-mantenerse-en-movimiento-en-la-veje",
       "titulo": "Conrado Estol recomienda mantenerse en movimiento en la vejez: qué beneficios tiene y cómo empezar",
       "categoria": "politica",
@@ -2819,26 +2916,71 @@
       "angulos": []
     },
     {
-      "id": "expertos-en-limpieza-advierten-el-lavarropas-tambien-necesit",
-      "titulo": "Expertos en limpieza advierten: “El lavarropas también necesita limpiarse por dentro para evitar malos olores”",
-      "categoria": "economia",
+      "id": "el-atrapante-thriller-espanol-que-lidera-el-ranking-de-netfl-2",
+      "titulo": "El atrapante thriller español que lidera el ranking de Netflix en la Argentina y donde nada es lo que parece",
+      "categoria": "politica",
       "prioritaria": true,
       "desde": "2026-12-17T00:01:00-03:00",
       "calor": 43,
       "medios": [
         "La Nación",
         "Página/12",
-        "TN"
+        "Ámbito"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "TN",
-          "titulo": "Expertos en limpieza advierten: “El lavarropas también necesita limpiarse por dentro para evitar malos olores”",
-          "link": "https://tn.com.ar/sociedad/2026/12/17/expertos-en-limpieza-advierten-el-lavarropas-tambien-necesita-limpiarse-por-dentro-para-evitar-malos-olores/",
-          "hora": "2026-12-17T20:09:06-03:00"
+          "medio": "La Nación",
+          "titulo": "El atrapante thriller español que lidera el ranking de Netflix en la Argentina y donde nada es lo que parece",
+          "link": "https://www.lanacion.com.ar/espectaculos/el-atrapante-thriller-espanol-que-lidera-el-ranking-de-netflix-en-la-argentina-y-donde-nada-es-lo-nid17122026/",
+          "hora": "2026-12-17T19:35:53-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Milei vs. Lula: qué puntos se destacan de cada uno en el ranking de presidentes latinoamericanos",
+          "link": "https://www.ambito.com/politica/milei-vs-lula-que-puntos-se-destacan-cada-uno-el-ranking-presidentes-latinoamericanos-n6357046",
+          "hora": "2026-12-17T15:17:00-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Ranking de presidentes latinoamericanos: en qué posición quedó Javier Milei y quién lidera la lista",
+          "link": "https://www.ambito.com/politica/ranking-presidentes-latinoamericanos-que-posicion-quedo-javier-milei-y-quien-lidera-la-lista-n6356871",
+          "hora": "2026-12-17T10:04:00-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "“En nombre de otro”, en Netflix: un thriller que da vueltas y vueltas",
+          "link": "https://www.pagina12.com.ar/2026/12/17/en-nombre-de-otro-en-netflix-un-thriller-que-da-vueltas-y-vueltas/",
+          "hora": "2026-12-17T00:01:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "expertos-en-limpieza-advierten-el-lavarropas-tambien-necesit",
+      "titulo": "Historia secreta del acuerdo con Bessent, una frase de Caputo y los temblores en el Mercosur",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-17T00:01:00-03:00",
+      "calor": 43,
+      "medios": [
+        "La Nación",
+        "Clarín",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Clarín",
+          "titulo": "Historia secreta del acuerdo con Bessent, una frase de Caputo y los temblores en el Mercosur",
+          "link": "https://www.clarin.com/opinion/historia-secreta-acuerdo-bessent-frase-caputo-temblores-mercosur_0_l6oaACFNFa.html",
+          "hora": "2026-12-17T22:39:17-03:00"
         },
         {
           "medio": "La Nación",
@@ -2851,6 +2993,84 @@
           "titulo": "La UIA se asusta de Milei y ahora pide proteger el Mercosur",
           "link": "https://www.pagina12.com.ar/2026/12/16/la-uia-se-asusto-de-milei-y-ahora-pide-proteger-el-mercosur/",
           "hora": "2026-12-17T00:01:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "hay-mas-inundaciones-que-antes-si-el-cambio-climatico-y-la-e-2",
+      "titulo": "INE analiza extender los protocolos de seguridad para precandidatos tras asesinato de aspirante de Somos",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-17T08:00:52-03:00",
+      "calor": 43,
+      "medios": [
+        "Infobae",
+        "Ámbito",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "INE analiza extender los protocolos de seguridad para precandidatos tras asesinato de aspirante de Somos",
+          "link": "https://www.infobae.com/mexico/2026/12/18/ine-analiza-extender-los-protocolos-de-seguridad-para-precandidatos-tras-asesinato-de-aspirante-de-somos/",
+          "hora": "2026-12-17T22:41:01-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Inundaciones en Formosa: los vecinos usan canoas y carros para rescatar sus pertenencias",
+          "link": "https://tn.com.ar/sociedad/2026/12/17/inundaciones-en-formosa-los-vecinos-usan-canoas-y-carros-para-rescatar-sus-pertenencias/",
+          "hora": "2026-12-17T14:39:15-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Por el fenómeno El Niño Formosa activó protocolos de emergencia y asistencia a los damnificados",
+          "link": "https://www.ambito.com/politica/por-el-fenomeno-el-nino-formosa-activo-protocolos-emergencia-y-asistencia-los-damnificados-n6357036",
+          "hora": "2026-12-17T14:33:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "macaulay-culkin-agradecio-al-director-de-mi-pobre-angelito-y",
+      "titulo": "Macaulay Culkin agradeció al director de Mi pobre angelito: \"Yo tenía 9 años y él me trató como a un igual\"",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-17T08:02:35-03:00",
+      "calor": 43,
+      "medios": [
+        "La Nación",
+        "Clarín",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Clarín",
+          "titulo": "Macaulay Culkin agradeció al director de Mi pobre angelito: \"Yo tenía 9 años y él me trató como a un igual\"",
+          "link": "https://www.clarin.com/estados-unidos/macaulay-culkin-agradecio-director-pobre-angelito-9-anos-trato-igual_0_8Xic2bqEmD.html",
+          "hora": "2026-12-17T22:57:32-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "La UNINOR agradeció la aprobación de la ley de Biocombustibles",
+          "link": "https://www.ambito.com/economia/la-uninor-agradecio-la-aprobacion-la-ley-biocombustibles-n6357077",
+          "hora": "2026-12-17T16:59:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Dónde ver Mi pobre angelito online para esta Navidad 2026",
+          "link": "https://www.lanacion.com.ar/espectaculos/donde-ver-mi-pobre-angelito-online-para-esta-navidad-2026-nid07122026/",
+          "hora": "2026-12-17T08:02:35-03:00"
         }
       ],
       "oficiales": [],
@@ -2987,51 +3207,6 @@
       "angulos": []
     },
     {
-      "id": "mendoza-prohibe-el-delivery-de-medicamentos-por-aplicaciones",
-      "titulo": "Mendoza prohíbe el delivery de medicamentos por aplicaciones comerciales y limita a las grandes cadenas de farmacias",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-17T11:27:00-03:00",
-      "calor": 43,
-      "medios": [
-        "La Nación",
-        "Clarín",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Clarín",
-          "titulo": "Mendoza prohíbe el delivery de medicamentos por aplicaciones comerciales y limita a las grandes cadenas de farmacias",
-          "link": "https://www.clarin.com/sociedad/mendoza-prohibe-delivery-medicamentos-aplicaciones-comerciales-limita-grandes-cadenas-farmacias_0_lL3WdImzZ5.html",
-          "hora": "2026-12-17T18:24:23-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "La Provincia comenzará a distribuir su propia mifepristona, el medicamento para abortar que dejó de enviar el Gobierno",
-          "link": "https://www.lanacion.com.ar/sociedad/la-provincia-comenzara-a-distribuir-su-propia-mifepristona-el-medicamento-para-abortar-que-dejo-de-nid17122026/",
-          "hora": "2026-12-17T16:51:16-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El Niño: el verano comenzará con fuertes tormentas, de más de 100 milímetros, y temperaturas de hasta 40°C",
-          "link": "https://www.lanacion.com.ar/economia/campo/el-nino-el-verano-comenzara-con-fuertes-tormentas-de-mas-de-100-milimetros-y-temperaturas-de-hasta-nid16122026/",
-          "hora": "2026-12-17T15:58:49-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Los precios de los medicamentos duplicaron a la inflación en noviembre y los de venta libre saltaron 3,3%",
-          "link": "https://www.ambito.com/economia/los-precios-los-medicamentos-duplicaron-la-inflacion-noviembre-y-los-venta-libre-saltaron-33-n6356928",
-          "hora": "2026-12-17T11:27:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "fuerte-autocritica-de-nicolas-valentini-por-su-salida-de-boc",
       "titulo": "Fuerte autocrítica de Nicolás Valentini por su salida de Boca: \"Siento que no me fui bien y me gustaría volver\"",
       "categoria": "espectaculos",
@@ -3064,45 +3239,6 @@
           "titulo": "El conmovedor mensaje de Nicolás Vázquez a su hermano fallecido: “No necesito verte para sentirte”",
           "link": "https://www.lanacion.com.ar/espectaculos/personajes/el-conmovedor-mensaje-de-nicolas-vazquez-a-su-hermano-fallecido-no-necesito-verte-para-sentirte-nid17122026/",
           "hora": "2026-12-17T11:40:12-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "la-fia-homologo-por-primera-vez-un-vehiculo-car-cross-disena",
-      "titulo": "La FIA homologó por primera vez un vehículo car cross diseñado en el país: “Hito histórico”",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-17T13:15:35-03:00",
-      "calor": 43,
-      "medios": [
-        "Clarín",
-        "La Nación",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "La FIA homologó un coche de competición fabricado en la Argentina: el proyecto que busca acercar más jóvenes al automovilismo",
-          "link": "https://tn.com.ar/deportes/automovilismo/2026/12/17/la-fia-homologo-un-coche-de-competicion-fabricado-en-la-argentina-el-proyecto-que-busca-acercar-mas-jovenes-al-automovilismo/",
-          "hora": "2026-12-17T21:08:02-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "La FIA homologó por primera vez un vehículo car cross diseñado en el país: “Hito histórico”",
-          "link": "https://www.lanacion.com.ar/deportes/la-fia-homologo-por-primera-vez-un-vehiculo-car-cross-disenado-en-el-pais-hito-historico-nid17122026/",
-          "hora": "2026-12-17T20:40:56-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "El auto de Cross Car diseñado y fabricado en Argentina que recibió un reconocimiento de la FIA",
-          "link": "https://www.clarin.com/deportes/auto-cross-car-disenado-fabricado-argentina-recibio-reconocimiento-fia_0_63T9NYfyDg.html",
-          "hora": "2026-12-17T13:15:35-03:00"
         }
       ],
       "oficiales": [],
@@ -3155,93 +3291,15 @@
       "angulos": []
     },
     {
-      "id": "el-avance-de-la-opinion-por-sobre-la-informacion-en-el-perio",
-      "titulo": "El avance de la opinión por sobre la información en el periodismo, eje de un debate en el Instituto Cervantes de Madrid",
+      "id": "tiene-8-anos-fue-diagnosticado-con-leucemia-y-un-tratamiento",
+      "titulo": "Tiene 8 años, fue diagnosticado con leucemia y un tratamiento en España podría ser su última oportunidad",
       "categoria": "social",
       "prioritaria": true,
-      "desde": "2026-12-17T17:10:31-03:00",
-      "calor": 43,
-      "medios": [
-        "Clarín",
-        "Infobae",
-        "Página/12"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Qué se necesita para acceder a un leasing habitacional del FNA: requisitos, documentos y condiciones para financiar hasta el 90% de una vivienda",
-          "link": "https://www.infobae.com/colombia/2026/12/18/que-se-necesita-para-acceder-a-un-leasing-habitacional-del-fna-requisitos-documentos-y-condiciones-para-financiar-hasta-el-90-de-una-vivienda/",
-          "hora": "2026-12-17T22:11:00-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "El achique del Instituto de Vivienda de la Ciudad",
-          "link": "https://www.pagina12.com.ar/2026/12/17/el-achique-del-instituto-de-vivienda-de-la-ciudad/",
-          "hora": "2026-12-17T19:21:51-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "El avance de la opinión por sobre la información en el periodismo, eje de un debate en el Instituto Cervantes de Madrid",
-          "link": "https://www.clarin.com/sociedad/avance-opinion-informacion-periodismo-eje-debate-instituto-cervantes-madrid_0_Na49vsgktf.html",
-          "hora": "2026-12-17T17:10:31-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "corporacion-america-compro-el-100-del-aeropuerto-de-brasilia",
-      "titulo": "Corporación América compró el 100% del aeropuerto de Brasilia y sumó otros 10 aeropuertos en Brasil",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-17T19:30:00-03:00",
+      "desde": "2026-12-17T15:32:09-03:00",
       "calor": 43,
       "medios": [
         "La Nación",
-        "Clarín",
-        "Infobae"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Corporación América Airports se quedó con 100% accionario del aeropuerto de Brasilia: pagó USD 59 millones",
-          "link": "https://www.infobae.com/economia/2026/12/17/corporacion-america-airports-se-quedo-con-el-control-total-del-aeropuerto-de-brasilia-por-usd-59-millones/",
-          "hora": "2026-12-17T19:58:45-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Corporación América amplía su negocio en Brasil con el control del aeropuerto de Brasilia y diez nuevas terminales",
-          "link": "https://www.clarin.com/economia/corporacion-america-amplia-negocio-brasil-control-aeropuerto-brasilia-nuevas-terminales_0_kIt03BE8GJ.html",
-          "hora": "2026-12-17T19:43:14-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Corporación América compró el 100% del aeropuerto de Brasilia y sumó otros 10 aeropuertos en Brasil",
-          "link": "https://www.lanacion.com.ar/autos/corporacion-america-compro-el-100-del-aeropuerto-de-brasilia-y-sumo-otros-10-aeropuertos-en-brasil-nid17122026/",
-          "hora": "2026-12-17T19:30:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "milei-dijo-que-esta-aniquilando-la-inflacion-y-apunto-fuerte",
-      "titulo": "Milei dijo que está “aniquilando la inflación” y apuntó fuerte contra Lula: “Es lo que tenemos que sacar del continente”",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-17T19:40:59-03:00",
-      "calor": 43,
-      "medios": [
         "Infobae",
-        "La Nación",
         "TN"
       ],
       "en_x": false,
@@ -3249,22 +3307,22 @@
       "en_google": false,
       "notas": [
         {
-          "medio": "La Nación",
-          "titulo": "Milei aludió a Lula en un foro en Miami: “Eso es lo que tenemos que terminar de sacar del continente”",
-          "link": "https://www.lanacion.com.ar/politica/javier-milei-en-un-foro-empresarial-en-miami-estamos-aniquilando-la-inflacion-nid17122026/",
-          "hora": "2026-12-17T22:13:46-03:00"
-        },
-        {
           "medio": "Infobae",
-          "titulo": "Milei dijo que está “aniquilando la inflación” y apuntó fuerte contra Lula: “Es lo que tenemos que sacar del continente”",
-          "link": "https://www.infobae.com/politica/2026/12/17/milei-dijo-que-esta-aniquilando-la-inflacion-y-apunto-fuerte-contra-lula-es-lo-que-tenemos-que-sacar-del-continente/",
-          "hora": "2026-12-17T20:57:24-03:00"
+          "titulo": "Recién egresados tienen pocas oportunidades: apenas el 5,3% de convocatorias para universitarios acepta personal sin experiencia",
+          "link": "https://www.infobae.com/peru/2026/12/18/recien-egresados-tienen-pocas-oportunidades-apenas-el-53-de-convocatorias-para-universitarios-acepta-personal-sin-experiencia/",
+          "hora": "2026-12-17T23:36:04-03:00"
         },
         {
           "medio": "TN",
-          "titulo": "Milei aclaró que miraba a Lula cuando criticó a los políticos en el G20: “Hay que sacar ese populismo del continente”",
-          "link": "https://tn.com.ar/internacional/2026/12/17/milei-aclaro-que-miraba-a-lula-cuando-critico-a-los-politicos-en-el-g20-hay-que-sacar-ese-populismo-del-continente/",
-          "hora": "2026-12-17T19:40:59-03:00"
+          "titulo": "Pagaron el viaje de egresados de sus hijos, denunciaron una estafa y la solidaridad de una ciudad les cumplió el sueño",
+          "link": "https://tn.com.ar/sociedad/2026/12/17/pagaron-el-viaje-de-egresados-de-sus-hijos-denunciaron-una-estafa-y-la-solidaridad-de-una-ciudad-les-cumplio-el-sueno/",
+          "hora": "2026-12-17T21:13:50-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Tiene 8 años, fue diagnosticado con leucemia y un tratamiento en España podría ser su última oportunidad",
+          "link": "https://www.lanacion.com.ar/sociedad/tiene-8-anos-fue-diagnosticado-con-leucemia-y-un-tratamiento-en-espana-podria-ser-su-ultima-nid17122026/",
+          "hora": "2026-12-17T15:32:09-03:00"
         }
       ],
       "oficiales": [],
@@ -3272,38 +3330,24 @@
       "angulos": []
     },
     {
-      "id": "uno-por-uno-que-senadores-votaron-a-favor-y-cuales-en-contra",
-      "titulo": "Uno por uno, qué senadores votaron a favor y cuáles en contra del Presupuesto 2027",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-17T21:38:33-03:00",
+      "id": "stanford-hallo-que-el-galaxy-watch-detecta-la-apnea-del-suen",
+      "titulo": "Stanford halló que el Galaxy Watch detecta la apnea del sueño con un 94% de acierto",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-17T22:46:56-03:00",
       "calor": 43,
       "medios": [
-        "Clarín",
-        "TN",
-        "Página/12"
+        "Infobae"
       ],
-      "en_x": false,
-      "posicion_x": null,
+      "en_x": true,
+      "posicion_x": 26,
       "en_google": false,
       "notas": [
         {
-          "medio": "Página/12",
-          "titulo": "Presupuesto 2027: uno por uno, así votaron los senadores a favor y en contra",
-          "link": "https://www.pagina12.com.ar/2026/12/18/presupuesto-2027-uno-por-uno-asi-votaron-los-senadores-a-favor-y-en-contra/",
-          "hora": "2026-12-17T22:22:17-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Uno por uno: cómo votaron los senadores el Presupuesto 2027",
-          "link": "https://tn.com.ar/politica/2026/12/17/uno-por-uno-como-votaron-los-senadores-el-presupuesto-2027/",
-          "hora": "2026-12-17T22:04:25-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Uno por uno, qué senadores votaron a favor y cuáles en contra del Presupuesto 2027",
-          "link": "https://www.clarin.com/politica/senadores-votaron-favor-presupuesto-2027_0_uCxrD5K0VW.html",
-          "hora": "2026-12-17T21:38:33-03:00"
+          "medio": "Infobae",
+          "titulo": "Stanford halló que el Galaxy Watch detecta la apnea del sueño con un 94% de acierto",
+          "link": "https://www.infobae.com/tecno/2026/12/18/stanford-hallo-que-el-galaxy-watch-detecta-la-apnea-del-sueno-con-un-94-de-acierto/",
+          "hora": "2026-12-17T22:46:56-03:00"
         }
       ],
       "oficiales": [],
@@ -3314,18 +3358,18 @@
   "tendencias_x": [
     {
       "posicion": 1,
+      "nombre": "Rosemblat",
+      "link": "https://x.com/search?q=Rosemblat"
+    },
+    {
+      "posicion": 2,
       "nombre": "Cristina",
       "link": "https://x.com/search?q=Cristina"
     },
     {
-      "posicion": 2,
-      "nombre": "#QuieroLaPrimeraVuelta",
-      "link": "https://x.com/search?q=%23QuieroLaPrimeraVuelta"
-    },
-    {
       "posicion": 3,
-      "nombre": "Rosemblat",
-      "link": "https://x.com/search?q=Rosemblat"
+      "nombre": "Michelo",
+      "link": "https://x.com/search?q=Michelo"
     },
     {
       "posicion": 4,
@@ -3334,58 +3378,58 @@
     },
     {
       "posicion": 5,
-      "nombre": "Michelo",
-      "link": "https://x.com/search?q=Michelo"
-    },
-    {
-      "posicion": 6,
       "nombre": "Grabois",
       "link": "https://x.com/search?q=Grabois"
     },
     {
+      "posicion": 6,
+      "nombre": "#QuieroLaPrimeraVuelta",
+      "link": "https://x.com/search?q=%23QuieroLaPrimeraVuelta"
+    },
+    {
       "posicion": 7,
-      "nombre": "#ArgentinaParaLosMagnates",
-      "link": "https://x.com/search?q=%23ArgentinaParaLosMagnates"
-    },
-    {
-      "posicion": 8,
-      "nombre": "Jueces",
-      "link": "https://x.com/search?q=Jueces"
-    },
-    {
-      "posicion": 9,
       "nombre": "Senado",
       "link": "https://x.com/search?q=Senado"
     },
     {
-      "posicion": 10,
+      "posicion": 8,
+      "nombre": "#ArgentinaParaLosMagnates",
+      "link": "https://x.com/search?q=%23ArgentinaParaLosMagnates"
+    },
+    {
+      "posicion": 9,
       "nombre": "#rosariotwt",
       "link": "https://x.com/search?q=%23rosariotwt"
     },
     {
-      "posicion": 11,
-      "nombre": "Monza",
-      "link": "https://x.com/search?q=Monza"
-    },
-    {
-      "posicion": 12,
+      "posicion": 10,
       "nombre": "Age of Ultron",
       "link": "https://x.com/search?q=Age%20of%20Ultron"
     },
     {
+      "posicion": 11,
+      "nombre": "Jueces",
+      "link": "https://x.com/search?q=Jueces"
+    },
+    {
+      "posicion": 12,
+      "nombre": "Levi",
+      "link": "https://x.com/search?q=Levi"
+    },
+    {
       "posicion": 13,
-      "nombre": "Bauleti",
-      "link": "https://x.com/search?q=Bauleti"
+      "nombre": "Fefe",
+      "link": "https://x.com/search?q=Fefe"
     },
     {
       "posicion": 14,
-      "nombre": "Presupuesto 2027",
-      "link": "https://x.com/search?q=Presupuesto%202027"
+      "nombre": "Monza",
+      "link": "https://x.com/search?q=Monza"
     },
     {
       "posicion": 15,
-      "nombre": "Borinsky",
-      "link": "https://x.com/search?q=Borinsky"
+      "nombre": "Coccaro",
+      "link": "https://x.com/search?q=Coccaro"
     },
     {
       "posicion": 16,
@@ -3394,128 +3438,128 @@
     },
     {
       "posicion": 17,
+      "nombre": "Presupuesto 2027",
+      "link": "https://x.com/search?q=Presupuesto%202027"
+    },
+    {
+      "posicion": 18,
+      "nombre": "Bauleti",
+      "link": "https://x.com/search?q=Bauleti"
+    },
+    {
+      "posicion": 19,
       "nombre": "#santafetwt",
       "link": "https://x.com/search?q=%23santafetwt"
     },
     {
-      "posicion": 18,
+      "posicion": 20,
+      "nombre": "Borinsky",
+      "link": "https://x.com/search?q=Borinsky"
+    },
+    {
+      "posicion": 21,
       "nombre": "America Business Forum",
       "link": "https://x.com/search?q=America%20Business%20Forum"
     },
     {
-      "posicion": 19,
-      "nombre": "Casación",
-      "link": "https://x.com/search?q=Casaci%C3%B3n"
-    },
-    {
-      "posicion": 20,
-      "nombre": "Levi",
-      "link": "https://x.com/search?q=Levi"
-    },
-    {
-      "posicion": 21,
-      "nombre": "Pedrito",
-      "link": "https://x.com/search?q=Pedrito"
-    },
-    {
       "posicion": 22,
-      "nombre": "San José",
-      "link": "https://x.com/search?q=San%20Jos%C3%A9"
-    },
-    {
-      "posicion": 23,
       "nombre": "Gelatina",
       "link": "https://x.com/search?q=Gelatina"
     },
     {
-      "posicion": 24,
-      "nombre": "Coccaro",
-      "link": "https://x.com/search?q=Coccaro"
-    },
-    {
-      "posicion": 25,
+      "posicion": 23,
       "nombre": "Gustavo Quinteros",
       "link": "https://x.com/search?q=Gustavo%20Quinteros"
     },
     {
-      "posicion": 26,
-      "nombre": "La Justicia",
-      "link": "https://x.com/search?q=La%20Justicia"
-    },
-    {
-      "posicion": 27,
-      "nombre": "Adorni",
-      "link": "https://x.com/search?q=Adorni"
-    },
-    {
-      "posicion": 28,
-      "nombre": "Mahiques",
-      "link": "https://x.com/search?q=Mahiques"
-    },
-    {
-      "posicion": 29,
-      "nombre": "#EsMiSueño",
-      "link": "https://x.com/search?q=%23EsMiSue%C3%B1o"
-    },
-    {
-      "posicion": 30,
-      "nombre": "Rebord",
-      "link": "https://x.com/search?q=Rebord"
-    },
-    {
-      "posicion": 31,
+      "posicion": 24,
       "nombre": "Majul",
       "link": "https://x.com/search?q=Majul"
     },
     {
-      "posicion": 32,
-      "nombre": "Feinmann",
-      "link": "https://x.com/search?q=Feinmann"
+      "posicion": 25,
+      "nombre": "Pedrito",
+      "link": "https://x.com/search?q=Pedrito"
     },
     {
-      "posicion": 33,
-      "nombre": "Wanchope",
-      "link": "https://x.com/search?q=Wanchope"
+      "posicion": 26,
+      "nombre": "#EsMiSueño",
+      "link": "https://x.com/search?q=%23EsMiSue%C3%B1o"
     },
     {
-      "posicion": 34,
+      "posicion": 27,
+      "nombre": "San José",
+      "link": "https://x.com/search?q=San%20Jos%C3%A9"
+    },
+    {
+      "posicion": 28,
+      "nombre": "Casación",
+      "link": "https://x.com/search?q=Casaci%C3%B3n"
+    },
+    {
+      "posicion": 29,
+      "nombre": "La Justicia",
+      "link": "https://x.com/search?q=La%20Justicia"
+    },
+    {
+      "posicion": 30,
+      "nombre": "Adorni",
+      "link": "https://x.com/search?q=Adorni"
+    },
+    {
+      "posicion": 31,
       "nombre": "Myriam",
       "link": "https://x.com/search?q=Myriam"
     },
     {
-      "posicion": 35,
-      "nombre": "EDET",
-      "link": "https://x.com/search?q=EDET"
+      "posicion": 32,
+      "nombre": "Mahiques",
+      "link": "https://x.com/search?q=Mahiques"
     },
     {
-      "posicion": 36,
-      "nombre": "Casa Rosada",
-      "link": "https://x.com/search?q=Casa%20Rosada"
-    },
-    {
-      "posicion": 37,
-      "nombre": "Corte",
-      "link": "https://x.com/search?q=Corte"
-    },
-    {
-      "posicion": 38,
-      "nombre": "Novaresio",
-      "link": "https://x.com/search?q=Novaresio"
-    },
-    {
-      "posicion": 39,
+      "posicion": 33,
       "nombre": "Infinity War",
       "link": "https://x.com/search?q=Infinity%20War"
     },
     {
+      "posicion": 34,
+      "nombre": "Rebord",
+      "link": "https://x.com/search?q=Rebord"
+    },
+    {
+      "posicion": 35,
+      "nombre": "Wanchope",
+      "link": "https://x.com/search?q=Wanchope"
+    },
+    {
+      "posicion": 36,
+      "nombre": "Feinmann",
+      "link": "https://x.com/search?q=Feinmann"
+    },
+    {
+      "posicion": 37,
+      "nombre": "Espert",
+      "link": "https://x.com/search?q=Espert"
+    },
+    {
+      "posicion": 38,
+      "nombre": "Casa Rosada",
+      "link": "https://x.com/search?q=Casa%20Rosada"
+    },
+    {
+      "posicion": 39,
+      "nombre": "Bregman",
+      "link": "https://x.com/search?q=Bregman"
+    },
+    {
       "posicion": 40,
-      "nombre": "Corruptos",
-      "link": "https://x.com/search?q=Corruptos"
+      "nombre": "Corte",
+      "link": "https://x.com/search?q=Corte"
     },
     {
       "posicion": 41,
-      "nombre": "Viale",
-      "link": "https://x.com/search?q=Viale"
+      "nombre": "Steve Rogers",
+      "link": "https://x.com/search?q=Steve%20Rogers"
     },
     {
       "posicion": 42,
@@ -3524,33 +3568,33 @@
     },
     {
       "posicion": 43,
-      "nombre": "Bregman",
-      "link": "https://x.com/search?q=Bregman"
+      "nombre": "Novaresio",
+      "link": "https://x.com/search?q=Novaresio"
     },
     {
       "posicion": 44,
-      "nombre": "Malena",
-      "link": "https://x.com/search?q=Malena"
+      "nombre": "Viale",
+      "link": "https://x.com/search?q=Viale"
     },
     {
       "posicion": 45,
+      "nombre": "Migueles",
+      "link": "https://x.com/search?q=Migueles"
+    },
+    {
+      "posicion": 46,
       "nombre": "Bertoni",
       "link": "https://x.com/search?q=Bertoni"
     },
     {
-      "posicion": 46,
-      "nombre": "Espert",
-      "link": "https://x.com/search?q=Espert"
-    },
-    {
       "posicion": 47,
-      "nombre": "Berizzo",
-      "link": "https://x.com/search?q=Berizzo"
+      "nombre": "Malena",
+      "link": "https://x.com/search?q=Malena"
     },
     {
       "posicion": 48,
-      "nombre": "Migueles",
-      "link": "https://x.com/search?q=Migueles"
+      "nombre": "Berizzo",
+      "link": "https://x.com/search?q=Berizzo"
     },
     {
       "posicion": 49,
@@ -3559,11 +3603,21 @@
     },
     {
       "posicion": 50,
-      "nombre": "Poder Judicial",
-      "link": "https://x.com/search?q=Poder%20Judicial"
+      "nombre": "#saltatwt",
+      "link": "https://x.com/search?q=%23saltatwt"
     }
   ],
   "google_trends": [
+    {
+      "nombre": "marta fort",
+      "trafico": "200+",
+      "link": "https://www.google.com/search?q=marta%20fort"
+    },
+    {
+      "nombre": "ámbito financiero",
+      "trafico": "100+",
+      "link": "https://www.google.com/search?q=%C3%A1mbito%20financiero"
+    },
     {
       "nombre": "carmen barbieri",
       "trafico": "200+",
@@ -3571,7 +3625,7 @@
     },
     {
       "nombre": "rocio robles",
-      "trafico": "500+",
+      "trafico": "200+",
       "link": "https://www.google.com/search?q=rocio%20robles"
     },
     {
@@ -3581,18 +3635,13 @@
     },
     {
       "nombre": "rodrigo battaglia",
-      "trafico": "200+",
+      "trafico": "500+",
       "link": "https://www.google.com/search?q=rodrigo%20battaglia"
     },
     {
       "nombre": "cuando es la despedida de tevez",
       "trafico": "200+",
       "link": "https://www.google.com/search?q=cuando%20es%20la%20despedida%20de%20tevez"
-    },
-    {
-      "nombre": "unión tranviarios automotor",
-      "trafico": "200+",
-      "link": "https://www.google.com/search?q=uni%C3%B3n%20tranviarios%20automotor"
     }
   ],
   "estado_fuentes": [
@@ -3634,7 +3683,7 @@
     {
       "fuente": "Google Trends AR",
       "ok": true,
-      "items": 6
+      "items": 7
     },
     {
       "fuente": "INDEC (calendario)",
