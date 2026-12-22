@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T00:50:38-03:00",
+  "actualizado": "2026-12-22T01:09:01-03:00",
   "proxima_actualizacion": "2026-12-22T08:00:00-03:00",
   "ia_disponible": false,
   "agenda_hoy": [
@@ -23,58 +23,6 @@
     }
   ],
   "temas": [
-    {
-      "id": "en-el-primer-ano-de-tapia-al-frente-de-ceamse-el-gasto-en-su-2",
-      "titulo": "Mirtha Legrand, en su regreso a la televisión: \"Este es mi último programa\"",
-      "categoria": "espectaculos",
-      "prioritaria": false,
-      "desde": "2026-12-19T22:46:21-03:00",
-      "calor": 82,
-      "medios": [
-        "La Nación",
-        "Clarín",
-        "Infobae",
-        "TN"
-      ],
-      "en_x": true,
-      "posicion_x": 1,
-      "en_google": true,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Con 100 invitados y rodeada de su familia, Mirtha Legrand se despidió de la televisión: “Fue mi último programa. Es mi vida”",
-          "link": "https://tn.com.ar/show/television/2026/12/21/con-100-invitados-y-rodeada-de-su-familia-mirtha-legrand-se-despide-de-su-programa/",
-          "hora": "2026-12-22T00:44:26-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, todos los invitados y el minuto a minuto",
-          "link": "https://www.lanacion.com.ar/espectaculos/mirtha-legrand-se-despide-de-la-tv-en-vivo-el-programa-especial-del-adios-a-la-television-todos-los-nid21122026/",
-          "hora": "2026-12-22T00:15:22-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Así Mirtha Legrand regresó a la TV: “Señores, este es mi último programa”",
-          "link": "https://www.infobae.com/teleshow/2026/12/22/mirtha-legrand-regreso-a-la-tv-senores-este-es-mi-ultimo-programa/",
-          "hora": "2026-12-21T23:28:20-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Mirtha Legrand, en su regreso a la televisión: \"Este es mi último programa\"",
-          "link": "https://www.clarin.com/fama/mirtha-legrand-regreso-television-ultimo-programa_0_HTskoP7s4X.html",
-          "hora": "2026-12-21T22:50:42-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "La lista de invitados al programa despedida de Mirtha Legrand: uno por uno, todos los presentes en la última mesaza en la TV",
-          "link": "https://www.lanacion.com.ar/espectaculos/personajes/la-lista-de-invitados-al-programa-despedida-de-mirtha-legrand-uno-por-uno-todos-los-presentes-en-la-nid21122026/",
-          "hora": "2026-12-21T11:24:13-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
     {
       "id": "paro-de-la-cgt-que-servicios-se-veran-afectados-y-que-gremio-2",
       "titulo": "Milei confirmó que Diego Santilli será candidato a gobernador de la provincia de Buenos Aires",
@@ -290,16 +238,61 @@
       "angulos": []
     },
     {
+      "id": "en-el-primer-ano-de-tapia-al-frente-de-ceamse-el-gasto-en-su-2",
+      "titulo": "Mirtha Legrand, en su regreso a la televisión: \"Este es mi último programa\"",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-19T22:46:21-03:00",
+      "calor": 65,
+      "medios": [
+        "La Nación",
+        "Clarín",
+        "TN"
+      ],
+      "en_x": true,
+      "posicion_x": 1,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Con 100 invitados y rodeada de su familia, Mirtha Legrand se despidió de la televisión: “Fue mi último programa. Es mi vida”",
+          "link": "https://tn.com.ar/show/television/2026/12/21/con-100-invitados-y-rodeada-de-su-familia-mirtha-legrand-se-despide-de-su-programa/",
+          "hora": "2026-12-22T00:44:26-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la televisión, todos los invitados y el minuto a minuto",
+          "link": "https://www.lanacion.com.ar/espectaculos/mirtha-legrand-se-despide-de-la-tv-en-vivo-el-programa-especial-del-adios-a-la-television-todos-los-nid21122026/",
+          "hora": "2026-12-22T00:15:22-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Mirtha Legrand, en su regreso a la televisión: \"Este es mi último programa\"",
+          "link": "https://www.clarin.com/fama/mirtha-legrand-regreso-television-ultimo-programa_0_HTskoP7s4X.html",
+          "hora": "2026-12-21T22:50:42-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "La lista de invitados al programa despedida de Mirtha Legrand: uno por uno, todos los presentes en la última mesaza en la TV",
+          "link": "https://www.lanacion.com.ar/espectaculos/personajes/la-lista-de-invitados-al-programa-despedida-de-mirtha-legrand-uno-por-uno-todos-los-presentes-en-la-nid21122026/",
+          "hora": "2026-12-21T11:24:13-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "leandro-paredes-olimpia-de-oro-uno-por-uno-los-ganadores-de",
       "titulo": "Leandro Paredes, Olimpia de Oro: uno por uno, los ganadores de todos los años",
       "categoria": "deportes",
       "prioritaria": false,
       "desde": "2026-12-21T03:44:24-03:00",
-      "calor": 69,
+      "calor": 64,
       "medios": [
         "Infobae",
-        "La Nación",
-        "Clarín"
+        "Clarín",
+        "La Nación"
       ],
       "en_x": true,
       "posicion_x": 13,
@@ -310,18 +303,6 @@
           "titulo": "Leandro Paredes logró el Olimpia de Oro: los premios para Messi, Colapinto, Faustino Oro y todos los ganadores",
           "link": "https://www.infobae.com/deportes/2026/12/22/leandro-paredes-logro-el-olimpia-de-oro-los-premios-para-messi-colapinto-faustino-oro-y-todos-los-ganadores/",
           "hora": "2026-12-22T00:22:16-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Momentos emotivos en los Premios Olimpia: de los homenajes a Carlos Bilardo y Juan Manuel Fangio a las lágrimas de Riquelme",
-          "link": "https://www.infobae.com/deportes/2026/12/22/momentos-emotivos-en-los-premios-olimpia-de-los-homenajes-a-carlos-bilardo-y-juan-manuel-fangio-a-las-lagrimas-de-riquelme/",
-          "hora": "2026-12-22T00:20:12-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "La emoción de Scaloni y su cuerpo técnico por el reconocimiento en los Premios Olimpia: “Queremos lo mejor para la Selección”",
-          "link": "https://www.infobae.com/deportes/2026/12/22/la-emocion-de-scaloni-y-su-cuerpo-tecnico-por-el-reconocimiento-en-los-premios-olimpia-queremos-lo-mejor-para-la-seleccion/",
-          "hora": "2026-12-22T00:16:11-03:00"
         },
         {
           "medio": "La Nación",
@@ -336,12 +317,6 @@
           "hora": "2026-12-21T23:25:59-03:00"
         },
         {
-          "medio": "La Nación",
-          "titulo": "Todos los ganadores de los premios Olimpia, terna por terna",
-          "link": "https://www.lanacion.com.ar/deportes/todos-los-ganadores-de-los-premios-olimpia-terna-por-terna-nid21122026/",
-          "hora": "2026-12-21T23:23:11-03:00"
-        },
-        {
           "medio": "Clarín",
           "titulo": "Premios Olimpia: Leandro Paredes fue galardonado con la estatuilla de oro al deportista del año",
           "link": "https://www.clarin.com/deportes/premios-olimpia-leandro-paredes-elegido-deportista-ano-quedo-estatuilla-oro_0_pUaVbaLHSA.html",
@@ -352,12 +327,6 @@
           "titulo": "La reacción de Leandro Paredes cuando le preguntaron si puede convencer a Neymar para que sea refuerzo de Boca Juniors",
           "link": "https://www.infobae.com/deportes/2026/12/21/la-reaccion-de-leandro-paredes-cuando-le-preguntaron-si-puede-convencer-a-neymar-para-que-sea-refuerzo-de-boca-juniors/",
           "hora": "2026-12-21T18:28:58-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "En qué canal pasan los premios Olimpia 2026",
-          "link": "https://www.lanacion.com.ar/deportes/en-que-canal-pasan-los-premios-olimpia-2026-nid21122026/",
-          "hora": "2026-12-21T12:48:16-03:00"
         },
         {
           "medio": "Infobae",
@@ -442,90 +411,34 @@
       "angulos": []
     },
     {
-      "id": "el-dhs-sobre-los-nuevos-operativos-del-ice-en-el-norte-de-vi",
-      "titulo": "El DHS, sobre los nuevos operativos del ICE en el norte de Virginia: “Hacemos cumplir las leyes del país en todo EE.UU.”",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-21T16:32:25-03:00",
-      "calor": 56,
+      "id": "mirtha-legrand-y-una-ultima-mesaza-llena-de-recuerdos-un-chi",
+      "titulo": "Mirtha Legrand y una última mesaza llena de recuerdos, un chiste familiar que “salió mal” y una invitada de lujo",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-21T18:26:50-03:00",
+      "calor": 57,
       "medios": [
-        "Clarín",
         "La Nación",
-        "Infobae",
-        "TN"
+        "Página/12"
       ],
-      "en_x": false,
-      "posicion_x": null,
+      "en_x": true,
+      "posicion_x": 2,
       "en_google": false,
       "notas": [
         {
-          "medio": "Infobae",
-          "titulo": "Eisenkot viaja a EE.UU. para tratar con Trump el fortalecimiento de la seguridad de Israel",
-          "link": "https://www.infobae.com/america/agencias/2026/12/22/eisenkot-viaja-a-eeuu-para-tratar-con-trump-el-fortalecimiento-de-la-seguridad-de-israel/",
-          "hora": "2026-12-22T00:00:17-03:00"
-        },
-        {
           "medio": "La Nación",
-          "titulo": "El DHS, sobre los nuevos operativos del ICE en el norte de Virginia: “Hacemos cumplir las leyes del país en todo EE.UU.”",
-          "link": "https://www.lanacion.com.ar/estados-unidos/virginia/el-dhs-sobre-los-nuevos-operativos-del-ice-en-el-norte-de-virginia-hacemos-cumplir-las-leyes-del-nid21122026/",
-          "hora": "2026-12-21T23:45:00-03:00"
+          "titulo": "Mirtha Legrand y una última mesaza llena de recuerdos, un chiste familiar que “salió mal” y una invitada de lujo",
+          "link": "https://www.lanacion.com.ar/espectaculos/television/mirtha-legrand-y-una-ultima-mesaza-llena-de-recuerdos-un-chiste-familiar-que-salio-mal-y-una-nid22122026/",
+          "hora": "2026-12-22T00:57:08-03:00"
         },
         {
-          "medio": "La Nación",
-          "titulo": "Alerta invernal por la tormenta con ola de frío polar que se acerca a EE.UU. en plena semana de Navidad 2026",
-          "link": "https://www.lanacion.com.ar/estados-unidos/alerta-invernal-por-la-tormenta-con-ola-de-frio-polar-que-se-acerca-a-eeuu-en-plena-semana-de-nid21122026/",
-          "hora": "2026-12-21T23:41:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Jefe del DHS: “Si Texas dejara de cooperar con el ICE y se convirtiera en un estado santuario, sería uno de los peores incumplimientos”",
-          "link": "https://www.lanacion.com.ar/estados-unidos/texas/jefe-del-ice-si-texas-dejara-de-cooperar-y-se-convirtiera-en-un-estado-santuario-seria-uno-de-los-nid20122026/",
-          "hora": "2026-12-21T21:08:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El “zar de la frontera” reaparece y advierte que las deportaciones del ICE continuarán por años en EE.UU.",
-          "link": "https://www.lanacion.com.ar/estados-unidos/washington/el-zar-de-la-frontera-reaparece-y-advierte-que-las-deportaciones-del-ice-continuaran-por-anos-en-nid20122026/",
-          "hora": "2026-12-21T20:30:00-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Trump planea enviar más tropas de EE.UU. a Guantánamo mientras escala la tensión con Cuba",
-          "link": "https://tn.com.ar/internacional/2026/12/21/trump-planea-enviar-mas-tropas-de-eeuu-a-guantanamo-mientras-escala-la-tension-con-cuba/",
-          "hora": "2026-12-21T19:55:05-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Marco Rubio, sobre un posible cambio en Cuba desde EE.UU.: “No va a ocurrir de la noche a la mañana. Va a tomar tiempo”",
-          "link": "https://www.lanacion.com.ar/estados-unidos/washington/marco-rubio-sobre-un-posible-cambio-en-cuba-por-parte-de-eeuu-no-va-a-ocurrir-de-la-noche-a-la-nid20122026/",
-          "hora": "2026-12-21T19:13:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Noticias del Uscis hoy: un informe revela el estancamiento en el procesamiento de los pedidos de asilo en EE.UU.",
-          "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/noticias-del-uscis-hoy-un-informe-revela-el-estancamiento-en-el-procesamiento-de-los-pedidos-de-nid20122026/",
-          "hora": "2026-12-21T18:21:07-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "EE.UU. realiza una prueba inédita contra el Covid prolongado con un remedio que hoy se usa para otra cosa",
-          "link": "https://www.clarin.com/sociedad/eeuu-anuncia-prueba-inedita-covid-prolongado-remedio-hoy-usa-cosa_0_PebNKfr9Tb.html",
-          "hora": "2026-12-21T17:11:53-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "El gobierno de Trump celebra la caída de la inmigración en EE.UU. y se enfoca en un plan que va más allá de los cruces ilegales",
-          "link": "https://tn.com.ar/internacional/2026/12/21/el-gobierno-de-trump-celebra-la-caida-de-la-inmigracion-en-eeuu-y-se-enfoca-en-un-plan-que-va-mas-alla-de-los-cruces-ilegales/",
-          "hora": "2026-12-21T16:32:25-03:00"
+          "medio": "Página/12",
+          "titulo": "Un recuerdo personal de Oscar Alende, a 30 años de su muerte",
+          "link": "https://www.pagina12.com.ar/2026/12/21/un-recuerdo-personal-de-oscar-alende-a-30-anos-de-su-muerte/",
+          "hora": "2026-12-21T18:26:50-03:00"
         }
       ],
-      "oficiales": [
-        {
-          "fuente": "CEPA",
-          "titulo": "Consideraciones sobre el Acuerdo de Comercio e Inversión Recíprocos entre Argentina y EE.UU.: del marco de noviembre de 2025 al texto enviado al Congreso",
-          "link": "https://centrocepa.com.ar/documentos/informes/916-consideraciones-sobre-el-acuerdo-de-comercio-e-inversion-reciprocos-entre-argentina-y-ee-uu-del-marco-de-noviembre-de-2025-al-texto-enviado-al-congreso"
-        }
-      ],
+      "oficiales": [],
       "resumen": null,
       "angulos": []
     },
@@ -680,6 +593,88 @@
       "angulos": []
     },
     {
+      "id": "el-dhs-sobre-los-nuevos-operativos-del-ice-en-el-norte-de-vi-2",
+      "titulo": "El “zar de la frontera” reaparece y advierte que las deportaciones del ICE continuarán por años en EE.UU.",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-21T16:32:25-03:00",
+      "calor": 55,
+      "medios": [
+        "Clarín",
+        "La Nación",
+        "Infobae",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Eisenkot viaja a EE.UU. para tratar con Trump el fortalecimiento de la seguridad de Israel",
+          "link": "https://www.infobae.com/america/agencias/2026/12/22/eisenkot-viaja-a-eeuu-para-tratar-con-trump-el-fortalecimiento-de-la-seguridad-de-israel/",
+          "hora": "2026-12-22T00:00:17-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El DHS, sobre los nuevos operativos del ICE en el norte de Virginia: “Hacemos cumplir las leyes del país en todo EE.UU.”",
+          "link": "https://www.lanacion.com.ar/estados-unidos/virginia/el-dhs-sobre-los-nuevos-operativos-del-ice-en-el-norte-de-virginia-hacemos-cumplir-las-leyes-del-nid21122026/",
+          "hora": "2026-12-21T23:45:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Alerta invernal por la tormenta con ola de frío polar que se acerca a EE.UU. en plena semana de Navidad 2026",
+          "link": "https://www.lanacion.com.ar/estados-unidos/alerta-invernal-por-la-tormenta-con-ola-de-frio-polar-que-se-acerca-a-eeuu-en-plena-semana-de-nid21122026/",
+          "hora": "2026-12-21T23:41:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El “zar de la frontera” reaparece y advierte que las deportaciones del ICE continuarán por años en EE.UU.",
+          "link": "https://www.lanacion.com.ar/estados-unidos/washington/el-zar-de-la-frontera-reaparece-y-advierte-que-las-deportaciones-del-ice-continuaran-por-anos-en-nid20122026/",
+          "hora": "2026-12-21T20:30:00-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Trump planea enviar más tropas de EE.UU. a Guantánamo mientras escala la tensión con Cuba",
+          "link": "https://tn.com.ar/internacional/2026/12/21/trump-planea-enviar-mas-tropas-de-eeuu-a-guantanamo-mientras-escala-la-tension-con-cuba/",
+          "hora": "2026-12-21T19:55:05-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Marco Rubio, sobre un posible cambio en Cuba desde EE.UU.: “No va a ocurrir de la noche a la mañana. Va a tomar tiempo”",
+          "link": "https://www.lanacion.com.ar/estados-unidos/washington/marco-rubio-sobre-un-posible-cambio-en-cuba-por-parte-de-eeuu-no-va-a-ocurrir-de-la-noche-a-la-nid20122026/",
+          "hora": "2026-12-21T19:13:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Noticias del Uscis hoy: un informe revela el estancamiento en el procesamiento de los pedidos de asilo en EE.UU.",
+          "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/noticias-del-uscis-hoy-un-informe-revela-el-estancamiento-en-el-procesamiento-de-los-pedidos-de-nid20122026/",
+          "hora": "2026-12-21T18:21:07-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "EE.UU. realiza una prueba inédita contra el \"long Covid\" con un medicamento que hoy se usa para tratar adicciones",
+          "link": "https://www.clarin.com/sociedad/eeuu-anuncia-prueba-inedita-covid-prolongado-remedio-hoy-usa-cosa_0_PebNKfr9Tb.html",
+          "hora": "2026-12-21T17:11:53-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "El gobierno de Trump celebra la caída de la inmigración en EE.UU. y se enfoca en un plan que va más allá de los cruces ilegales",
+          "link": "https://tn.com.ar/internacional/2026/12/21/el-gobierno-de-trump-celebra-la-caida-de-la-inmigracion-en-eeuu-y-se-enfoca-en-un-plan-que-va-mas-alla-de-los-cruces-ilegales/",
+          "hora": "2026-12-21T16:32:25-03:00"
+        }
+      ],
+      "oficiales": [
+        {
+          "fuente": "CEPA",
+          "titulo": "Consideraciones sobre el Acuerdo de Comercio e Inversión Recíprocos entre Argentina y EE.UU.: del marco de noviembre de 2025 al texto enviado al Congreso",
+          "link": "https://centrocepa.com.ar/documentos/informes/916-consideraciones-sobre-el-acuerdo-de-comercio-e-inversion-reciprocos-entre-argentina-y-ee-uu-del-marco-de-noviembre-de-2025-al-texto-enviado-al-congreso"
+        }
+      ],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "murio-frankie-valli-el-cantante-que-popularizo-can-t-take-my",
       "titulo": "Murió Frankie Valli, el cantante que popularizó \"Can't Take My Eyes Off You\"",
       "categoria": "espectaculos",
@@ -732,6 +727,65 @@
           "titulo": "Murió Frankie Valli, cantante de The Four Seasons y dueño de una extensa carrera musical como solista",
           "link": "https://www.ambito.com/espectaculos/murio-frankie-valli-cantante-the-four-seasons-y-dueno-una-extensa-carrera-musical-como-solista-n6358053",
           "hora": "2026-12-21T09:47:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "libra-la-fiscalia-cuestiono-por-arbitrario-un-fallo-de-casac-2",
+      "titulo": "$LIBRA: la fiscalía cuestionó por arbitrario un fallo de Casación y pidió que la Corte intervenga a favor de los damnificados",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-21T10:56:00-03:00",
+      "calor": 54,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Ámbito",
+        "TN",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "La Corte Suprema de Brasil autorizó investigar al presidente de la Cámara de Diputados por el escándalo del Banco Master",
+          "link": "https://www.infobae.com/america/america-latina/2026/12/22/la-corte-suprema-de-brasil-autorizo-investigar-al-presidente-de-la-camara-de-diputados-por-el-escandalo-del-banco-master/",
+          "hora": "2026-12-22T01:00:51-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "El arduo camino de $LIBRA hacia la Corte Suprema",
+          "link": "https://www.pagina12.com.ar/2026/12/21/el-arduo-camino-de-libra-hacia-la-corte-suprema/",
+          "hora": "2026-12-22T00:01:00-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Revés para el “Rey de La Salada”: Casación anuló el fallo que había dejado sin efecto su procesamiento",
+          "link": "https://tn.com.ar/policiales/2026/12/21/reves-para-el-rey-de-la-salada-casacion-anulo-el-fallo-que-habia-dejado-sin-efecto-su-procesamiento/",
+          "hora": "2026-12-21T18:39:07-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "La causa $LIBRA suma otro planteo ante la Corte por la exclusión de tres inversores",
+          "link": "https://www.ambito.com/politica/la-causa-libra-suma-otro-planteo-la-corte-la-exclusion-tres-inversores-n6358242",
+          "hora": "2026-12-21T17:38:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "$LIBRA: la fiscalía cuestionó por arbitrario un fallo de Casación y pidió que la Corte intervenga a favor de los damnificados",
+          "link": "https://www.lanacion.com.ar/politica/libra-la-fiscalia-cuestiono-por-arbitrario-un-fallo-de-casacion-y-pidio-que-la-corte-intervenga-a-nid21122026/",
+          "hora": "2026-12-21T13:39:00-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "La Justicia identificó a la mujer que hizo las amenazas contra dos jueces de Casación",
+          "link": "https://www.ambito.com/politica/la-justicia-identifico-la-mujer-que-hizo-las-amenazas-contra-dos-jueces-casacion-n6358114",
+          "hora": "2026-12-21T10:56:00-03:00"
         }
       ],
       "oficiales": [],
@@ -876,7 +930,7 @@
           "medio": "La Nación",
           "titulo": "Javier Milei y sus medidas, en vivo: “Nunca negamos que hay un sector que no la está pasando bien”, dijo el Presidente",
           "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-nunca-negamos-que-hay-un-sector-que-no-la-esta-pasando-bien-dijo-nid22122026/",
-          "hora": "2026-12-22T00:43:02-03:00"
+          "hora": "2026-12-22T01:00:00-03:00"
         },
         {
           "medio": "Infobae",
@@ -1151,15 +1205,16 @@
       "angulos": []
     },
     {
-      "id": "carlos-tevez-se-despide-en-la-bombonera-horario-invitados-sh-2",
-      "titulo": "Una leyenda del fútbol inglés mostró su devoción por Maradona en el partido despedida de Tevez: “Mi héroe de la infancia”",
-      "categoria": "deportes",
+      "id": "el-gobierno-frances-aprobo-el-presupuesto-de-2027-con-un-fue",
+      "titulo": "El gobierno francés aprobó el presupuesto de 2027 con un fuerte ajuste fiscal de 58.000 millones de euros",
+      "categoria": "otros",
       "prioritaria": false,
-      "desde": "2026-12-20T00:01:01-03:00",
-      "calor": 48,
+      "desde": "2026-12-21T16:55:00-03:00",
+      "calor": 49,
       "medios": [
+        "La Nación",
         "Infobae",
-        "Clarín",
+        "Ámbito",
         "TN"
       ],
       "en_x": false,
@@ -1167,49 +1222,37 @@
       "en_google": false,
       "notas": [
         {
-          "medio": "Clarín",
-          "titulo": "Daniel Angelici volvió a la Bombonera después de tres años: qué dijo de los títulos del Boca de Riquelme",
-          "link": "https://www.clarin.com/deportes/daniel-angelici-volvio-bombonera-despues-anos-dijo-titulos-boca-riquelme_0_sy54OGRIf2.html",
-          "hora": "2026-12-21T21:48:13-03:00"
+          "medio": "Infobae",
+          "titulo": "El PP acusa al Gobierno de Sánchez de dejar “vendido” a Feijóo en el Consejo Europeo que decidirá un presupuesto de 2 billones de euros: “Es un ajuste de cuentas”",
+          "link": "https://www.infobae.com/espana/2026/12/22/el-pp-acusa-al-gobierno-de-sanchez-de-dejar-vendido-a-feijoo-en-el-consejo-europeo-que-decidira-un-presupuesto-de-2-billones-de-euros-es-un-ajuste-de-cuentas/",
+          "hora": "2026-12-22T01:00:00-03:00"
         },
         {
-          "medio": "Infobae",
-          "titulo": "El video inédito de Boca con la intimidad del reencuentro entre Riquelme y las leyendas del fútbol mundial en la despedida de Tevez",
-          "link": "https://www.infobae.com/deportes/2026/12/22/el-video-inedito-de-boca-con-la-intimidad-del-reencuentro-entre-riquelme-y-las-leyendas-del-futbol-mundial-en-la-despedida-de-tevez/",
-          "hora": "2026-12-21T21:45:08-03:00"
+          "medio": "La Nación",
+          "titulo": "La Constitución Nacional exige una reforma del Consejo de la Magistratura",
+          "link": "https://www.lanacion.com.ar/opinion/la-constitucion-nacional-exige-una-reforma-al-consejo-de-la-magistratura-nid22122026/",
+          "hora": "2026-12-22T00:05:00-03:00"
         },
         {
           "medio": "TN",
-          "titulo": "El mensaje de Dalma Maradona a Carlos Tevez después de los homenajes a Diego: “Los une una historia de amor desde siempre”",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/21/el-mensaje-de-dalma-maradona-a-carlos-tevez-despues-de-los-homenajes-a-diego-los-une-una-historia-de-amor-desde-siempre/",
-          "hora": "2026-12-21T20:09:07-03:00"
+          "titulo": "El Consejo de Seguridad de la ONU recomendó nombrar a una secretaria interina mientras sigue sin definirse la sucesión de Guterres",
+          "link": "https://tn.com.ar/internacional/2026/12/21/el-consejo-de-seguridad-de-la-onu-recomendo-nombrar-a-una-secretaria-interina-mientras-sigue-sin-definirse-la-sucesion-de-guterres/",
+          "hora": "2026-12-21T18:31:50-03:00"
         },
         {
-          "medio": "TN",
-          "titulo": "Dos leyendas del fútbol italiano visitaron la casa en la que creció Diego Maradona en Villa Fiorito: “Una experiencia emocionante”",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/21/dos-leyendas-del-futbol-italiano-visitaron-la-casa-en-la-que-nacio-diego-maradona-en-villa-fiorito-una-experiencia-emocionante/",
-          "hora": "2026-12-21T19:31:28-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Fue una leyenda del fútbol, jugó tres Mundiales y quedó sorprendido al conocer La Bombonera: “Nunca experimenté algo así”",
-          "link": "https://www.infobae.com/deportes/2026/12/21/fue-una-leyenda-del-futbol-jugo-tres-mundiales-y-quedo-sorprendido-al-conocer-la-bombonera-nunca-experimente-algo-asi/",
-          "hora": "2026-12-21T14:42:07-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Carlos Tevez tuvo un momento de gran emoción durante su despedida: proyectaron videos de Diego Maradona y de su papá hechos con IA",
-          "link": "https://tn.com.ar/deportes/2026/12/21/carlos-tevez-tuvo-un-momento-de-gran-emocion-durante-su-despedida-proyectaron-videos-de-diego-maradona-y-de-su-papa-hechos-con-ia/",
-          "hora": "2026-12-21T14:32:03-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Una leyenda del fútbol inglés mostró su devoción por Maradona en el partido despedida de Tevez: “Mi héroe de la infancia”",
-          "link": "https://www.infobae.com/deportes/2026/12/21/una-leyenda-del-futbol-ingles-mostro-su-devocion-por-maradona-en-el-partido-despedida-de-tevez-mi-heroe-de-la-infancia/",
-          "hora": "2026-12-21T10:10:43-03:00"
+          "medio": "Ámbito",
+          "titulo": "El gobierno francés aprobó el presupuesto de 2027 con un fuerte ajuste fiscal de 58.000 millones de euros",
+          "link": "https://www.ambito.com/economia/el-gobierno-frances-aprobo-el-presupuesto-2027-un-fuerte-ajuste-fiscal-58000-millones-euros-n6358285",
+          "hora": "2026-12-21T16:55:00-03:00"
         }
       ],
-      "oficiales": [],
+      "oficiales": [
+        {
+          "fuente": "CEPA",
+          "titulo": "Escuelas técnicas: el ajuste por provincia",
+          "link": "https://centrocepa.com.ar/documentos/informes/912-escuelas-tecnicas-el-ajuste-por-provincia"
+        }
+      ],
       "resumen": null,
       "angulos": []
     },
@@ -1446,69 +1489,6 @@
       "angulos": []
     },
     {
-      "id": "congreso-de-eeuu-aprueba-nuevos-controles-a-la-exportacion-d",
-      "titulo": "Congreso de EEUU aprueba nuevos controles a la exportación de chips tras el caso Nvidia",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-21T08:15:00-03:00",
-      "calor": 47,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "La UE insta a EEUU a dialogar antes de que entre en vigor la Ley MATCH de control de exportaciones de hardware",
-          "link": "https://www.infobae.com/america/agencias/2026/12/22/la-ue-insta-a-eeuu-a-dialogar-antes-de-que-entre-en-vigor-la-ley-match-de-control-de-exportaciones-de-hardware/",
-          "hora": "2026-12-22T00:15:34-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Congreso de EEUU aprueba nuevos controles a la exportación de chips tras el caso Nvidia",
-          "link": "https://www.infobae.com/america/agencias/2026/12/22/congreso-de-eeuu-aprueba-nuevos-controles-a-la-exportacion-de-chips-tras-el-caso-nvidia/",
-          "hora": "2026-12-21T23:15:16-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "La campaña de lobby de Nvidia para flexibilizar los controles de exportaciones de microchips a China",
-          "link": "https://www.lanacion.com.ar/el-mundo/la-campana-de-lobby-de-nvidia-para-flexibilizar-los-controles-de-exportaciones-de-microchips-a-china-nid21122026/",
-          "hora": "2026-12-21T20:13:10-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El Congreso de Estados Unidos aprobó nuevas restricciones a la exportación de chips a China",
-          "link": "https://www.lanacion.com.ar/estados-unidos/el-congreso-de-estados-unidos-aprobo-nuevas-restricciones-a-la-exportacion-de-chips-a-china-nid21122026/",
-          "hora": "2026-12-21T18:49:56-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Carlos Bianco acusó a Milei de “comprar” en el Congreso la suspensión de las PASO",
-          "link": "https://www.lanacion.com.ar/politica/carlos-bianco-acuso-a-milei-de-comprar-en-el-congreso-la-suspension-de-las-paso-nid21122026/",
-          "hora": "2026-12-21T12:12:23-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "El Senado de EEUU aprueba una ley de control de exportaciones de chips ante los temores por el caso Nvidia",
-          "link": "https://www.ambito.com/economia/el-senado-eeuu-aprueba-una-ley-control-exportaciones-chips-los-temores-el-caso-nvidia-n6358022",
-          "hora": "2026-12-21T08:15:00-03:00"
-        }
-      ],
-      "oficiales": [
-        {
-          "fuente": "CEPA",
-          "titulo": "Consideraciones sobre el Acuerdo de Comercio e Inversión Recíprocos entre Argentina y EE.UU.: del marco de noviembre de 2025 al texto enviado al Congreso",
-          "link": "https://centrocepa.com.ar/documentos/informes/916-consideraciones-sobre-el-acuerdo-de-comercio-e-inversion-reciprocos-entre-argentina-y-ee-uu-del-marco-de-noviembre-de-2025-al-texto-enviado-al-congreso"
-        }
-      ],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "la-pia-insiste-con-un-nuevo-recurso-de-queja-para-reclamar-l",
       "titulo": "La PIA insiste con un nuevo recurso de queja para reclamar la reapertura de la causa $LIBRA",
       "categoria": "politica",
@@ -1555,6 +1535,63 @@
       "angulos": []
     },
     {
+      "id": "carlos-tevez-se-despide-en-la-bombonera-horario-invitados-sh-2",
+      "titulo": "Una leyenda del fútbol inglés mostró su devoción por Maradona en el partido despedida de Tevez: “Mi héroe de la infancia”",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-20T00:01:01-03:00",
+      "calor": 46,
+      "medios": [
+        "Infobae",
+        "Clarín",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Clarín",
+          "titulo": "Daniel Angelici volvió a la Bombonera después de tres años: qué dijo de los títulos del Boca de Riquelme",
+          "link": "https://www.clarin.com/deportes/daniel-angelici-volvio-bombonera-despues-anos-dijo-titulos-boca-riquelme_0_sy54OGRIf2.html",
+          "hora": "2026-12-21T21:48:13-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El video inédito de Boca con la intimidad del reencuentro entre Riquelme y las leyendas del fútbol mundial en la despedida de Tevez",
+          "link": "https://www.infobae.com/deportes/2026/12/22/el-video-inedito-de-boca-con-la-intimidad-del-reencuentro-entre-riquelme-y-las-leyendas-del-futbol-mundial-en-la-despedida-de-tevez/",
+          "hora": "2026-12-21T21:45:08-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "El mensaje de Dalma Maradona a Carlos Tevez después de los homenajes a Diego: “Los une una historia de amor desde siempre”",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/21/el-mensaje-de-dalma-maradona-a-carlos-tevez-despues-de-los-homenajes-a-diego-los-une-una-historia-de-amor-desde-siempre/",
+          "hora": "2026-12-21T20:09:07-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Dos leyendas del fútbol italiano visitaron la casa en la que creció Diego Maradona en Villa Fiorito: “Una experiencia emocionante”",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/21/dos-leyendas-del-futbol-italiano-visitaron-la-casa-en-la-que-nacio-diego-maradona-en-villa-fiorito-una-experiencia-emocionante/",
+          "hora": "2026-12-21T19:31:28-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Fue una leyenda del fútbol, jugó tres Mundiales y quedó sorprendido al conocer La Bombonera: “Nunca experimenté algo así”",
+          "link": "https://www.infobae.com/deportes/2026/12/21/fue-una-leyenda-del-futbol-jugo-tres-mundiales-y-quedo-sorprendido-al-conocer-la-bombonera-nunca-experimente-algo-asi/",
+          "hora": "2026-12-21T14:42:07-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Una leyenda del fútbol inglés mostró su devoción por Maradona en el partido despedida de Tevez: “Mi héroe de la infancia”",
+          "link": "https://www.infobae.com/deportes/2026/12/21/una-leyenda-del-futbol-ingles-mostro-su-devocion-por-maradona-en-el-partido-despedida-de-tevez-mi-heroe-de-la-infancia/",
+          "hora": "2026-12-21T10:10:43-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "en-adios-apache-la-bombonera-exploto-en-la-bienvenida-a-mart",
       "titulo": "El enigmático mensaje de Martín Migueles a Wanda Nara que alimentó rumores de casamiento",
       "categoria": "espectaculos",
@@ -1574,7 +1611,7 @@
           "medio": "Infobae",
           "titulo": "El balance del regreso de Luis Miguel: nueve años de espera, 17 millones de reproducciones y 45 fechas confirmadas",
           "link": "https://www.infobae.com/mexico/2026/12/22/el-balance-del-regreso-de-luis-miguel-nueve-anos-de-espera-17-millones-de-reproducciones-y-46-fechas-confirmadas/",
-          "hora": "2026-12-22T00:09:15-03:00"
+          "hora": "2026-12-22T00:49:17-03:00"
         },
         {
           "medio": "La Nación",
@@ -1599,38 +1636,6 @@
           "titulo": "La emocionante ovación de más de 3 minutos que recibió Martín Palermo en la Bombonera durante la despedida de Tevez: “El cariño es incondicional”",
           "link": "https://www.infobae.com/deportes/2026/12/21/la-emocionante-ovacion-de-mas-de-3-minutos-que-recibio-martin-palermo-en-la-bombonera-durante-la-despedida-de-tevez-el-carino-es-incondicional/",
           "hora": "2026-12-21T09:24:55-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "cordoba-una-alerta-de-google-derivo-en-la-detencion-de-un-po",
-      "titulo": "Córdoba: una alerta de Google derivó en la detención de un policía acusado de tener material de abuso sexual infantil",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-21T10:56:57-03:00",
-      "calor": 46,
-      "medios": [
-        "La Nación",
-        "Infobae"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": true,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Córdoba: una alerta de Google derivó en la detención de un policía acusado de tener material de abuso sexual infantil",
-          "link": "https://www.infobae.com/sociedad/policiales/2026/12/21/cordoba-una-alerta-de-google-derivo-en-la-detencion-de-un-policia-acusado-de-tener-material-de-abuso-sexual-infantil/",
-          "hora": "2026-12-21T19:45:40-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Dos ingenieros de Google renunciaron preocupados por un “Chernobyl de la IA”",
-          "link": "https://www.lanacion.com.ar/tecnologia/dos-ingenieros-de-google-renunciaron-preocupados-por-un-chernobyl-de-la-ia-nid21122026/",
-          "hora": "2026-12-21T10:56:57-03:00"
         }
       ],
       "oficiales": [],
@@ -1748,7 +1753,7 @@
           "medio": "Infobae",
           "titulo": "El encuentro cumbre de divas entre Susana Giménez y Mirtha Legrand: “Vos sos mi vida, mi corazón y mi estándar”",
           "link": "https://www.infobae.com/teleshow/2026/12/22/el-encuentro-cumbre-de-divas-entre-susana-gimenez-y-mirtha-legrand-vos-sos-mi-vida-mi-corazon-y-mi-estandar/",
-          "hora": "2026-12-22T00:39:22-03:00"
+          "hora": "2026-12-22T00:47:20-03:00"
         },
         {
           "medio": "La Nación",
@@ -1831,6 +1836,52 @@
       "angulos": []
     },
     {
+      "id": "la-mirada-de-river-mas-alla-de-los-dos-titulos-volvio-a-sent",
+      "titulo": "Los picantes posteos de Juan Carlos Olave contras los hinchas de Talleres y River",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-20T17:40:42-03:00",
+      "calor": 45,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Ámbito",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Di Carlo habló del mercado de pases de River y les llevó tranquilidad a los hinchas: “No se va a ir ningún jugador relevante”",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/21/di-carlo-hablo-del-mercado-de-pases-de-river-y-les-llevo-tranquilidad-a-los-hinchas-no-se-va-a-ir-ningun-jugador-relevante/",
+          "hora": "2026-12-21T17:51:47-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Stefano Di Carlo habló sobre el mercado de River tras los dos títulos: qué dijo de Icardi y Tagliafico, y su postura para las ventas",
+          "link": "https://www.infobae.com/deportes/2026/12/21/stefano-di-carlo-hablo-sobre-el-mercado-de-river-tras-los-dos-titulos-que-dijo-de-icardi-y-tagliafico-y-su-postura-para-las-ventas/",
+          "hora": "2026-12-21T15:54:06-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "River empieza a darle forma al 2027: la reunión clave entre Ponzio y Di Carlo y el amistoso con Messi",
+          "link": "https://www.ambito.com/deportes/river-empieza-darle-forma-al-2027-la-reunion-clave-ponzio-y-di-carlo-y-el-amistoso-messi-n6358104",
+          "hora": "2026-12-21T10:51:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Los picantes posteos de Juan Carlos Olave contras los hinchas de Talleres y River",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/belgrano/los-picantes-posteos-de-juan-carlos-olave-contras-los-hinchas-de-talleres-y-river-nid21122026/",
+          "hora": "2026-12-21T10:26:04-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "real-hoy-a-cuanto-cotiza-la-moneda-brasilera-oficial-y-el-pr",
       "titulo": "Real hoy: a cuánto cotiza la moneda brasilera oficial y el precio del blue este lunes 21 de diciembre",
       "categoria": "economia",
@@ -1869,6 +1920,51 @@
           "titulo": "Dólar blue, dólar hoy: a cuánto cotizan el lunes 21 de diciembre de 2026",
           "link": "https://www.pagina12.com.ar/2026/12/21/dolar-blue-dolar-hoy-a-cuanto-cotizan-el-lunes-21-de-diciembre-de-2026/",
           "hora": "2026-12-21T09:36:59-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "cual-es-la-hora-exacta-del-estreno-del-primer-capitulo-de-ha",
+      "titulo": "Cuál es la hora exacta del estreno del primer capítulo de Harry Potter en México",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-21T11:33:00-03:00",
+      "calor": 45,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Cuál es la hora exacta del estreno del primer capítulo de Harry Potter en México",
+          "link": "https://www.infobae.com/mexico/2026/12/22/cual-es-la-hora-exacta-del-estreno-del-primer-capitulo-de-harry-potter-en-mexico/",
+          "hora": "2026-12-22T01:00:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Bombos de la Copa Libertadores 2027",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/bombos-de-la-copa-libertadores-2027-nid21122026/",
+          "hora": "2026-12-21T15:12:03-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "HBO Max transmitirá la Copa Conmebol Libertadores desde 2027",
+          "link": "https://www.ambito.com/deportes/hbo-max-transmitira-la-copa-conmebol-libertadores-2027-n6358230",
+          "hora": "2026-12-21T14:25:02-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "\"Harry Potter y la piedra filosofal\": qué dicen las primeras reacciones sobre la nueva serie de HBO",
+          "link": "https://www.ambito.com/espectaculos/harry-potter-y-la-piedra-filosofal-que-dicen-las-primeras-reacciones-la-nueva-serie-hbo-n6358138",
+          "hora": "2026-12-21T11:33:00-03:00"
         }
       ],
       "oficiales": [],
@@ -1921,56 +2017,44 @@
       "angulos": []
     },
     {
-      "id": "avengers-doomsday-logra-el-mayor-debut-en-la-historia-de-la",
-      "titulo": "Tom Cruise se sumó a Dunesday y fue al cine a ver “Dune: Part Three” y “Avengers: Doomsday”",
-      "categoria": "espectaculos",
-      "prioritaria": false,
-      "desde": "2026-12-19T19:11:46-03:00",
-      "calor": 44,
+      "id": "un-premio-que-cunde-segun-el-codigo-postal-el-gordo-permite",
+      "titulo": "Un premio que cunde según el código postal: el Gordo permite pagar 42 años de alquiler en Palencia y solo 11 en Madrid",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-21T14:01:56-03:00",
+      "calor": 45,
       "medios": [
-        "Infobae",
+        "Clarín",
         "La Nación",
-        "Ámbito"
+        "Infobae"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
+          "medio": "Infobae",
+          "titulo": "Un premio que cunde según el código postal: el Gordo permite pagar 42 años de alquiler en Palencia y solo 11 en Madrid",
+          "link": "https://www.infobae.com/espana/2026/12/22/un-premio-que-cunde-segun-el-codigo-postal-el-gordo-permite-pagar-42-anos-de-alquiler-en-palencia-y-solo-11-en-madrid/",
+          "hora": "2026-12-22T01:00:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Previsión meteorológica del estado del tiempo en Madrid para este martes 22 de diciembre",
+          "link": "https://www.infobae.com/espana/2026/12/22/prevision-meteorologica-del-estado-del-tiempo-en-madrid-para-este-martes-22-de-diciembre/",
+          "hora": "2026-12-22T00:18:14-03:00"
+        },
+        {
           "medio": "La Nación",
-          "titulo": "Avengers: Doomsday explotó los cines con más de un millón de entradas vendidas a cinco días de su estreno",
-          "link": "https://www.lanacion.com.ar/espectaculos/cine/avengers-doomsday-domino-la-taquilla-argentina-con-mas-de-un-millon-de-entradas-vendidas-a-cinco-nid21122026/",
-          "hora": "2026-12-21T17:25:44-03:00"
+          "titulo": "La billetera digital de YPF ahora permite pagar con QR en comercios de todo el país",
+          "link": "https://www.lanacion.com.ar/economia/negocios/la-billetera-digital-de-ypf-ahora-permite-pagar-con-qr-en-comercios-de-todo-el-pais-nid21122026/",
+          "hora": "2026-12-21T16:55:26-03:00"
         },
         {
-          "medio": "Infobae",
-          "titulo": "Tom Cruise se sumó a Dunesday y fue al cine a ver “Dune: Part Three” y “Avengers: Doomsday”",
-          "link": "https://www.infobae.com/entretenimiento/2026/12/21/tom-cruise-se-sumo-a-dunesday-y-fue-al-cine-a-ver-dune-part-three-y-avengers-doomsday/",
-          "hora": "2026-12-21T15:53:25-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Las contradicciones entre los hermanos Russo que sus actores tuvieron que manejar durante el rodaje de 'Avengers: Doomsday'",
-          "link": "https://www.infobae.com/entretenimiento/2026/12/21/las-contradicciones-entre-los-hermanos-russo-que-sus-actores-tuvieron-que-manejar-durante-el-rodaje-de-avengers-doomsday/",
-          "hora": "2026-12-21T12:21:46-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "A pesar de las críticas, \"Avengers: Doomsday\" marcó un récord de taquilla en su debut en cines",
-          "link": "https://www.ambito.com/espectaculos/a-pesar-las-criticas-avengers-doomsday-marco-un-record-taquilla-su-debut-cines-n6358110",
-          "hora": "2026-12-21T11:04:00-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Denis Villeneuve aseguró que no usó IA en “Dune: Part Three” y explicó por qué",
-          "link": "https://www.infobae.com/entretenimiento/2026/12/21/denis-villeneuve-aseguro-que-no-uso-ia-en-dune-part-three-y-explico-por-que/",
-          "hora": "2026-12-21T09:06:48-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Así honró Marvel la memoria de Patrick Stewart en 'Avengers: Doomsday'",
-          "link": "https://www.infobae.com/entretenimiento/2026/12/21/asi-honro-marvel-la-memoria-de-patrick-stewart-en-avengers-doomsday/",
-          "hora": "2026-12-21T09:02:11-03:00"
+          "medio": "Clarín",
+          "titulo": "Polémica en España: a un jugador del Atlético de Madrid lo silbaron en Celta de Vigo y acusó a \"personas de izquierda\"",
+          "link": "https://www.clarin.com/deportes/polemica-espana-jugador-atletico-madrid-silbaron-celta-vigo-acuso-personas-izquierda_0_2MOpykKK8C.html",
+          "hora": "2026-12-21T14:01:56-03:00"
         }
       ],
       "oficiales": [],
@@ -2036,38 +2120,93 @@
       "angulos": []
     },
     {
-      "id": "la-formula-1-destaco-una-espectacular-maniobra-de-franco-col-2",
-      "titulo": "Las perlitas del partido de despedida de Carlos Tevez: del golpe de Sorin al error en el anuncio de Franco Colapinto",
-      "categoria": "deportes",
+      "id": "que-dijo-la-jueza-al-ordenar-la-liberacion-de-la-mexicana-so",
+      "titulo": "Qué dijo la jueza al ordenar la liberación de la mexicana Sofía Larrondo Hernández tras su detención por parte de ICE",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-21T19:36:06-03:00",
+      "calor": 44,
+      "medios": [
+        "Infobae"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Acción Nacional condena la agresión armada contra Gerardo Arredondo Hernández en Salamanca, Guanajuato",
+          "link": "https://www.infobae.com/mexico/2026/12/22/accion-nacional-condena-la-agresion-armada-contra-gerardo-arredondo-hernandez-en-salamanca-guanajuato/",
+          "hora": "2026-12-22T00:46:05-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Qué dijo la jueza al ordenar la liberación de la mexicana Sofía Larrondo Hernández tras su detención por parte de ICE",
+          "link": "https://www.infobae.com/mexico/2026/12/22/jueza-ordena-liberar-a-mexicana-detenida-por-ice-en-seattle-y-cuestiona-actuacion-de-autoridades-migratorias/",
+          "hora": "2026-12-22T00:26:12-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Tras la arremetida de Gerardo Morales, el gobernador Sadir pidió la renuncia de sus funcionarios para depurar el Gobierno",
+          "link": "https://www.infobae.com/politica/2026/12/21/tras-la-arremetida-de-gerardo-morales-el-gobernador-sadir-echo-a-todos-sus-funcionarios-para-depurar-el-gobierno/",
+          "hora": "2026-12-21T19:36:06-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "avengers-doomsday-logra-el-mayor-debut-en-la-historia-de-la",
+      "titulo": "Tom Cruise se sumó a Dunesday y fue al cine a ver “Dune: Part Three” y “Avengers: Doomsday”",
+      "categoria": "espectaculos",
       "prioritaria": false,
-      "desde": "2026-12-20T00:01:01-03:00",
+      "desde": "2026-12-19T19:11:46-03:00",
       "calor": 43,
       "medios": [
+        "Infobae",
         "La Nación",
-        "Ámbito",
-        "TN"
+        "Ámbito"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "TN",
-          "titulo": "Franco Colapinto salió a andar en bicicleta durante sus vacaciones y sorprendió a los vecinos de San Andrés de Giles",
-          "link": "https://tn.com.ar/deportes/formula-1/2026/12/21/franco-colapinto-salio-a-andar-en-bicicleta-durante-sus-vacaciones-y-sorprendio-a-los-vecinos-de-san-andres-de-giles/",
-          "hora": "2026-12-21T21:29:50-03:00"
+          "medio": "La Nación",
+          "titulo": "Avengers: Doomsday explotó los cines con más de un millón de entradas vendidas a cinco días de su estreno",
+          "link": "https://www.lanacion.com.ar/espectaculos/cine/avengers-doomsday-domino-la-taquilla-argentina-con-mas-de-un-millon-de-entradas-vendidas-a-cinco-nid21122026/",
+          "hora": "2026-12-21T17:25:44-03:00"
         },
         {
-          "medio": "La Nación",
-          "titulo": "Las perlitas del partido de despedida de Carlos Tevez: del golpe de Sorin al error en el anuncio de Franco Colapinto",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/las-perlitas-del-partido-de-despedida-de-carlos-tevez-del-golpe-de-sorin-al-error-en-el-anuncio-de-nid20122026/",
-          "hora": "2026-12-21T15:04:01-03:00"
+          "medio": "Infobae",
+          "titulo": "Tom Cruise se sumó a Dunesday y fue al cine a ver “Dune: Part Three” y “Avengers: Doomsday”",
+          "link": "https://www.infobae.com/entretenimiento/2026/12/21/tom-cruise-se-sumo-a-dunesday-y-fue-al-cine-a-ver-dune-part-three-y-avengers-doomsday/",
+          "hora": "2026-12-21T15:53:25-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Las contradicciones entre los hermanos Russo que sus actores tuvieron que manejar durante el rodaje de 'Avengers: Doomsday'",
+          "link": "https://www.infobae.com/entretenimiento/2026/12/21/las-contradicciones-entre-los-hermanos-russo-que-sus-actores-tuvieron-que-manejar-durante-el-rodaje-de-avengers-doomsday/",
+          "hora": "2026-12-21T12:21:46-03:00"
         },
         {
           "medio": "Ámbito",
-          "titulo": "La despedida de Tevez dejó perlitas, emoción y goles: del golpe de Sorin al error con Colapinto y la chicana fallida a Giggs",
-          "link": "https://www.ambito.com/deportes/la-despedida-tevez-dejo-perlitas-emocion-y-goles-del-golpe-sorin-al-error-colapinto-y-la-chicana-fallida-giggs-n6358017",
-          "hora": "2026-12-21T08:15:00-03:00"
+          "titulo": "A pesar de las críticas, \"Avengers: Doomsday\" marcó un récord de taquilla en su debut en cines",
+          "link": "https://www.ambito.com/espectaculos/a-pesar-las-criticas-avengers-doomsday-marco-un-record-taquilla-su-debut-cines-n6358110",
+          "hora": "2026-12-21T11:04:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Denis Villeneuve aseguró que no usó IA en “Dune: Part Three” y explicó por qué",
+          "link": "https://www.infobae.com/entretenimiento/2026/12/21/denis-villeneuve-aseguro-que-no-uso-ia-en-dune-part-three-y-explico-por-que/",
+          "hora": "2026-12-21T09:06:48-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Así honró Marvel la memoria de Patrick Stewart en 'Avengers: Doomsday'",
+          "link": "https://www.infobae.com/entretenimiento/2026/12/21/asi-honro-marvel-la-memoria-de-patrick-stewart-en-avengers-doomsday/",
+          "hora": "2026-12-21T09:02:11-03:00"
         }
       ],
       "oficiales": [],
@@ -2231,6 +2370,45 @@
       "angulos": []
     },
     {
+      "id": "congreso-de-eeuu-aprueba-nuevos-controles-a-la-exportacion-d",
+      "titulo": "La campaña de lobby de Nvidia para flexibilizar los controles de exportaciones de microchips a China",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-21T08:15:00-03:00",
+      "calor": 43,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "La UE insta a EEUU a dialogar antes de que entre en vigor la Ley MATCH de control de exportaciones de hardware",
+          "link": "https://www.infobae.com/america/agencias/2026/12/22/la-ue-insta-a-eeuu-a-dialogar-antes-de-que-entre-en-vigor-la-ley-match-de-control-de-exportaciones-de-hardware/",
+          "hora": "2026-12-22T00:15:34-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "La campaña de lobby de Nvidia para flexibilizar los controles de exportaciones de microchips a China",
+          "link": "https://www.lanacion.com.ar/el-mundo/la-campana-de-lobby-de-nvidia-para-flexibilizar-los-controles-de-exportaciones-de-microchips-a-china-nid21122026/",
+          "hora": "2026-12-21T20:13:10-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "El Senado de EEUU aprueba una ley de control de exportaciones de chips ante los temores por el caso Nvidia",
+          "link": "https://www.ambito.com/economia/el-senado-eeuu-aprueba-una-ley-control-exportaciones-chips-los-temores-el-caso-nvidia-n6358022",
+          "hora": "2026-12-21T08:15:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "tiramisu-navideno-la-version-del-clasico-postre-italiano-ide",
       "titulo": "\"Cascanueces\" en el Teatro Colón: la historia y los secretos detrás del clásico navideño",
       "categoria": "espectaculos",
@@ -2270,53 +2448,14 @@
       "angulos": []
     },
     {
-      "id": "argentinos-en-europa-facundo-isa-sobresale-en-pau-el-sorpren",
-      "titulo": "Argentinos en Europa: Facundo Isa sobresale en Pau, el sorprendente líder del Top 14 de Francia",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-21T10:00:56-03:00",
-      "calor": 43,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Choque interno en el petrismo; Carlos Carrillo le contestó a Daniel Rojas Medellín tras su defensa del liderazgo de Gustavo Petro: “Sin zalamerías”",
-          "link": "https://www.infobae.com/colombia/2026/12/22/choque-interno-en-el-petrismo-carlos-carrillo-le-contesto-a-daniel-rojas-medellin-tras-su-defensa-del-liderazgo-de-gustavo-petro-sin-zalamerias/",
-          "hora": "2026-12-21T23:36:18-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "La reacción de Sabrina Rojas luego de que la vincularan con Facundo Pieres: “Dejen a la gente conocerse en paz”",
-          "link": "https://tn.com.ar/show/famosos/2026/12/21/la-reaccion-de-sabrina-rojas-luego-de-que-la-vincularan-con-facundo-pieres-dejen-a-la-gente-conocerse-en-paz/",
-          "hora": "2026-12-21T15:49:50-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Argentinos en Europa: Facundo Isa sobresale en Pau, el sorprendente líder del Top 14 de Francia",
-          "link": "https://www.lanacion.com.ar/deportes/rugby/argentinos-en-europa-facundo-isa-sobresale-en-pau-el-sorprendente-lider-del-top-14-de-francia-nid21122026/",
-          "hora": "2026-12-21T11:41:50-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "libra-la-fiscalia-cuestiono-por-arbitrario-un-fallo-de-casac-2",
-      "titulo": "$LIBRA: la fiscalía cuestionó por arbitrario un fallo de Casación y pidió que la Corte intervenga a favor de los damnificados",
-      "categoria": "politica",
+      "id": "un-grupo-de-arqueologos-encontro-en-italia-un-pozo-negro-que",
+      "titulo": "Un grupo de arqueólogos encontró en Italia un pozo negro que les permitirá reconstruir la vida en la antigua Roma",
+      "categoria": "social",
       "prioritaria": true,
-      "desde": "2026-12-21T10:56:00-03:00",
+      "desde": "2026-12-21T11:09:00-03:00",
       "calor": 43,
       "medios": [
-        "La Nación",
+        "Infobae",
         "Ámbito",
         "Página/12"
       ],
@@ -2325,22 +2464,22 @@
       "en_google": false,
       "notas": [
         {
+          "medio": "Infobae",
+          "titulo": "Tortellini in brodo o sopa de tortellini, un clásico de la Navidad en Italia",
+          "link": "https://www.infobae.com/espana/2026/12/22/tortellini-in-brodo-o-sopa-de-tortellini-un-clasico-de-la-navidad-en-italia/",
+          "hora": "2026-12-22T01:00:00-03:00"
+        },
+        {
           "medio": "Página/12",
-          "titulo": "El arduo camino de $LIBRA hacia la Corte Suprema",
-          "link": "https://www.pagina12.com.ar/2026/12/21/el-arduo-camino-de-libra-hacia-la-corte-suprema/",
+          "titulo": "Arqueólogos egipcios descubren sarcófagos relacionados con un hijo de Ramsés II",
+          "link": "https://www.pagina12.com.ar/2026/12/21/arqueologos-egipcios-descubren-sarcofagos-relacionados-con-un-hijo-de-ramses-ii/",
           "hora": "2026-12-22T00:01:00-03:00"
         },
         {
           "medio": "Ámbito",
-          "titulo": "La causa $LIBRA suma otro planteo ante la Corte por la exclusión de tres inversores",
-          "link": "https://www.ambito.com/politica/la-causa-libra-suma-otro-planteo-la-corte-la-exclusion-tres-inversores-n6358242",
-          "hora": "2026-12-21T17:38:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "$LIBRA: la fiscalía cuestionó por arbitrario un fallo de Casación y pidió que la Corte intervenga a favor de los damnificados",
-          "link": "https://www.lanacion.com.ar/politica/libra-la-fiscalia-cuestiono-por-arbitrario-un-fallo-de-casacion-y-pidio-que-la-corte-intervenga-a-nid21122026/",
-          "hora": "2026-12-21T13:39:00-03:00"
+          "titulo": "Un grupo de arqueólogos encontró en Italia un pozo negro que les permitirá reconstruir la vida en la antigua Roma",
+          "link": "https://www.ambito.com/mundo/un-grupo-arqueologos-encontro-italia-un-pozo-negro-que-les-permitira-reconstruir-la-vida-la-antigua-roma-n6357481",
+          "hora": "2026-12-21T11:09:00-03:00"
         }
       ],
       "oficiales": [],
@@ -2432,6 +2571,45 @@
       "angulos": []
     },
     {
+      "id": "elena-roger-y-abel-pintos-cantaron-honrar-la-vida-y-emociona",
+      "titulo": "Elena Roger y Abel Pintos cantaron “Honrar la vida” y emocionaron a Mirtha Legrand: “Desde el fondo de mi corazón les digo gracias”",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-21T20:53:33-03:00",
+      "calor": 43,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "El homenaje musical de Abel Pintos y Elena Roger que emocionó a Mirtha Legrand y la presencia de grandes figuras que la ovacionaron",
+          "link": "https://www.infobae.com/teleshow/2026/12/22/el-homenaje-musical-de-abel-pintos-y-elena-roger-que-emociono-a-mirtha-legrand-y-la-presencia-de-grandes-figuras-que-la-ovacionaron/",
+          "hora": "2026-12-22T01:03:36-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Elena Roger y Abel Pintos cantaron “Honrar la vida” y emocionaron a Mirtha Legrand: “Desde el fondo de mi corazón les digo gracias”",
+          "link": "https://www.lanacion.com.ar/espectaculos/elena-roger-y-abel-pintos-cantaron-honrar-la-vida-y-emocionaron-a-mirtha-legrand-desde-el-fondo-de-nid22122026/",
+          "hora": "2026-12-22T00:03:18-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Tini Stoessel, Rodrigo De Paul, María Becerra, Nicki Nicole y más: quiénes cantaron junto a La T y la M en la boda del año",
+          "link": "https://tn.com.ar/show/famosos/2026/12/21/tini-stoessel-rodrigo-de-paul-maria-becerra-nicki-nicole-y-mas-quienes-cantaron-junto-a-la-t-y-la-m-en-la-boda-del-ano/",
+          "hora": "2026-12-21T20:53:33-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "independiente-anuncio-a-gustavo-alvarez-como-su-nuevo-direct-2",
       "titulo": "Después de los 50: por qué la carrera profesional todavía puede tener mucho camino por delante",
       "categoria": "deportes",
@@ -2464,6 +2642,84 @@
           "titulo": "El mapa del fútbol argentino 2027: los equipos que tendrá cada provincia en Primera",
           "link": "https://www.pagina12.com.ar/2026/12/21/el-mapa-del-futbol-argentino-2027-los-equipos-que-tendra-cada-provincia-en-primera/",
           "hora": "2026-12-21T15:15:13-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "la-formula-1-destaco-una-espectacular-maniobra-de-franco-col-2",
+      "titulo": "Las perlitas del partido de despedida de Carlos Tevez: del golpe de Sorin al error en el anuncio de Franco Colapinto",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-20T00:01:01-03:00",
+      "calor": 42,
+      "medios": [
+        "La Nación",
+        "Ámbito",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Franco Colapinto salió a andar en bicicleta durante sus vacaciones y sorprendió a los vecinos de San Andrés de Giles",
+          "link": "https://tn.com.ar/deportes/formula-1/2026/12/21/franco-colapinto-salio-a-andar-en-bicicleta-durante-sus-vacaciones-y-sorprendio-a-los-vecinos-de-san-andres-de-giles/",
+          "hora": "2026-12-21T21:29:50-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Las perlitas del partido de despedida de Carlos Tevez: del golpe de Sorin al error en el anuncio de Franco Colapinto",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/las-perlitas-del-partido-de-despedida-de-carlos-tevez-del-golpe-de-sorin-al-error-en-el-anuncio-de-nid20122026/",
+          "hora": "2026-12-21T15:04:01-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "La despedida de Tevez dejó perlitas, emoción y goles: del golpe de Sorin al error con Colapinto y la chicana fallida a Giggs",
+          "link": "https://www.ambito.com/deportes/la-despedida-tevez-dejo-perlitas-emocion-y-goles-del-golpe-sorin-al-error-colapinto-y-la-chicana-fallida-giggs-n6358017",
+          "hora": "2026-12-21T08:15:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-nino-una-inusual-tormenta-con-fuertes-lluvias-y-granizo-g",
+      "titulo": "El Niño: una inusual tormenta con fuertes lluvias y granizo golpeó a la principal zona agrícola del país",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-21T03:08:00-03:00",
+      "calor": 42,
+      "medios": [
+        "Infobae",
+        "Clarín",
+        "La Nación"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "El Niño: una inusual tormenta con fuertes lluvias y granizo golpeó a la principal zona agrícola del país",
+          "link": "https://www.lanacion.com.ar/economia/campo/freno-en-la-campana-una-inusual-tormenta-con-fuertes-lluvias-y-granizo-golpea-a-la-principal-zona-nid21122026/",
+          "hora": "2026-12-21T20:50:17-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Súper Niño en la Argentina, EN VIVO: el AMBA sigue con lluvias, alerta amarilla por tormentas y casi 50 mil usuarios sin luz",
+          "link": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-tormentas-llegaron-amba-alerta-amarilla-noche_0_EaMfQlAXpc.html",
+          "hora": "2026-12-21T08:18:03-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Luz, gas, agua y transporte: una familia del AMBA gasta casi $310.000 por mes y el costo más que duplicó la inflación del año",
+          "link": "https://www.infobae.com/economia/2026/12/21/luz-gas-agua-y-transporte-una-familia-del-amba-gasta-casi-310000-por-mes-y-el-costo-mas-que-duplico-la-inflacion-del-ano/",
+          "hora": "2026-12-21T03:08:00-03:00"
         }
       ],
       "oficiales": [],
@@ -2658,84 +2914,6 @@
       "angulos": []
     },
     {
-      "id": "libra-la-fiscalia-cuestiono-por-arbitrario-un-fallo-de-casac",
-      "titulo": "Volverán a investigar a los responsables de la feria de La Salada por lavado de dinero",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-21T10:56:00-03:00",
-      "calor": 41,
-      "medios": [
-        "La Nación",
-        "Ámbito",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Revés para el “Rey de La Salada”: Casación anuló el fallo que había dejado sin efecto su procesamiento",
-          "link": "https://tn.com.ar/policiales/2026/12/21/reves-para-el-rey-de-la-salada-casacion-anulo-el-fallo-que-habia-dejado-sin-efecto-su-procesamiento/",
-          "hora": "2026-12-21T18:39:07-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Volverán a investigar a los responsables de la feria de La Salada por lavado de dinero",
-          "link": "https://www.lanacion.com.ar/politica/volveran-a-investigar-a-los-responsables-de-la-feria-de-la-salada-por-lavado-de-dinero-nid21122026/",
-          "hora": "2026-12-21T17:27:02-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "La Justicia identificó a la mujer que hizo las amenazas contra dos jueces de Casación",
-          "link": "https://www.ambito.com/politica/la-justicia-identifico-la-mujer-que-hizo-las-amenazas-contra-dos-jueces-casacion-n6358114",
-          "hora": "2026-12-21T10:56:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "musica-electronica-entre-las-montanas-como-sera-la-nueva-edi",
-      "titulo": "Música electrónica entre las montañas: cómo será la nueva edición del festival Walüng en la Patagonia",
-      "categoria": "espectaculos",
-      "prioritaria": false,
-      "desde": "2026-12-21T12:57:00-03:00",
-      "calor": 41,
-      "medios": [
-        "Clarín",
-        "Ámbito",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Clarín",
-          "titulo": "Música electrónica entre las montañas: cómo será la nueva edición del festival Walüng en la Patagonia",
-          "link": "https://www.clarin.com/espectaculos/musica-electronica-montanas-nueva-edicion-festival-walung-patagonia_0_pii3ZrmIOQ.html",
-          "hora": "2026-12-21T18:35:29-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "La reina Máxima llegó a la Argentina para acompañar a su mamá durante la recuperación y pasar las fiestas en la Patagonia",
-          "link": "https://tn.com.ar/show/novedades/2026/12/21/la-reina-maxima-llego-a-la-argentina-para-acompanar-a-su-mama-tras-la-operacion-y-pasara-las-fiestas-en-la-patagonia/",
-          "hora": "2026-12-21T17:32:33-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Llega la tercera edición del ciclo de teatro, humor y música judía al Paseo La Plaza",
-          "link": "https://www.ambito.com/espectaculos/llega-la-tercera-edicion-del-ciclo-teatro-humor-y-musica-judia-al-paseo-la-plaza-n6358178",
-          "hora": "2026-12-21T12:57:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "el-gobierno-consiguio-los-dictamenes-y-manana-buscara-conver",
       "titulo": "El Gobierno consiguió los dictámenes y mañana buscará convertir en ley el presupuesto 2027 y el Súper RIGI",
       "categoria": "politica",
@@ -2807,198 +2985,6 @@
           "titulo": "El juez Barroetaveña no intervendrá para decidir sobre el procesamiento de Chiqui Tapia procesado por evasión y retención de aportes",
           "link": "https://www.lanacion.com.ar/politica/el-juez-barroetavena-no-intervendra-para-decidir-sobre-el-procesamiento-de-chiqui-tapia-por-evasion-nid21122026/",
           "hora": "2026-12-21T15:51:11-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "la-mirada-de-river-mas-alla-de-los-dos-titulos-volvio-a-sent",
-      "titulo": "Los picantes posteos de Juan Carlos Olave contras los hinchas de Talleres y River",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-20T17:40:42-03:00",
-      "calor": 40,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Di Carlo habló del mercado de pases de River y les llevó tranquilidad a los hinchas: “No se va a ir ningún jugador relevante”",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/21/di-carlo-hablo-del-mercado-de-pases-de-river-y-les-llevo-tranquilidad-a-los-hinchas-no-se-va-a-ir-ningun-jugador-relevante/",
-          "hora": "2026-12-21T17:51:47-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Stefano Di Carlo habló sobre el mercado de River tras los dos títulos: qué dijo de Icardi y Tagliafico, y su postura para las ventas",
-          "link": "https://www.infobae.com/deportes/2026/12/21/stefano-di-carlo-hablo-sobre-el-mercado-de-river-tras-los-dos-titulos-que-dijo-de-icardi-y-tagliafico-y-su-postura-para-las-ventas/",
-          "hora": "2026-12-21T15:54:06-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Los picantes posteos de Juan Carlos Olave contras los hinchas de Talleres y River",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/belgrano/los-picantes-posteos-de-juan-carlos-olave-contras-los-hinchas-de-talleres-y-river-nid21122026/",
-          "hora": "2026-12-21T10:26:04-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "de-la-herencia-de-su-padre-al-pizarron-de-villa-dominico-qui",
-      "titulo": "De la herencia de su padre al pizarrón de Villa Domínico: quién es Gustavo Álvarez, el elegido para refundar a Independiente",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-21T07:21:48-03:00",
-      "calor": 40,
-      "medios": [
-        "Clarín",
-        "TN",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Clarín",
-          "titulo": "De la herencia de su padre al pizarrón de Villa Domínico: quién es Gustavo Álvarez, el elegido para refundar a Independiente",
-          "link": "https://www.clarin.com/deportes/herencia-padre-pizarron-villa-dominico-gustavo-alvarez-elegido-refundar-independiente_0_Qqub2mLCSR.html",
-          "hora": "2026-12-21T18:06:59-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Luciano Nakis tomó su primera decisión en Independiente: Gustavo Álvarez es el nuevo entrenador",
-          "link": "https://www.ambito.com/deportes/luciano-nakis-tomo-su-primera-decision-independiente-gustavo-alvarez-es-el-nuevo-entrenador-n6358043",
-          "hora": "2026-12-21T09:33:00-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Gustavo Álvarez fue oficializado como DT de Independiente y comienza una nueva etapa en Avellaneda",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/21/gustavo-alvarez-fue-oficializado-como-dt-de-independiente-y-comienza-una-nueva-etapa-en-avellaneda/",
-          "hora": "2026-12-21T07:21:48-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "la-furia-de-zielinski-contra-dos-campeones-mundiales-en-el-t",
-      "titulo": "Viajó de Córdoba a Chaco para pasar las fiestas en familia y su expareja la asesinó a puñaladas",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-19T23:16:07-03:00",
-      "calor": 39,
-      "medios": [
-        "La Nación",
-        "Infobae"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Paulo Londra se casó con Martina Quetglas en Córdoba: las fotos y los detalles de una boda soñada",
-          "link": "https://www.lanacion.com.ar/espectaculos/paulo-londra-se-caso-con-martina-quetglas-en-cordoba-las-fotos-y-los-detalles-de-una-boda-sonada-nid20122026/",
-          "hora": "2026-12-21T22:16:58-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Viajó de Córdoba a Chaco para pasar las fiestas en familia y su expareja la asesinó a puñaladas",
-          "link": "https://www.infobae.com/sociedad/policiales/2026/12/20/viajo-de-cordoba-a-chaco-para-pasar-las-fiestas-en-familia-y-su-expareja-la-asesino-a-punaladas-delante-de-sus-hijos/",
-          "hora": "2026-12-21T15:51:01-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Se consagró con River en Córdoba y viajó directo al casamiento de Tini y Rodrigo De Paul: el campeón del mundo que no se perdió la boda del año",
-          "link": "https://www.lanacion.com.ar/deportes/se-consagro-con-river-en-cordoba-y-viajo-directo-al-casamiento-de-tini-y-rodrigo-de-paul-el-campeon-nid20122026/",
-          "hora": "2026-12-21T15:08:10-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "la-furia-de-zielinski-contra-dos-campeones-mundiales-en-el-t-2",
-      "titulo": "El ex campeón con River Plate que podría sumarse al cuerpo técnico de Leo Ponzio",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-19T23:16:07-03:00",
-      "calor": 39,
-      "medios": [
-        "Infobae",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "River Plate anunció una conferencia para este martes: los tres anuncios que se esperan",
-          "link": "https://www.infobae.com/deportes/2026/12/22/river-plate-anuncio-una-conferencia-para-este-martes-los-tres-anuncios-que-se-esperan/",
-          "hora": "2026-12-21T22:38:32-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "River empieza a darle forma al 2027: la reunión clave entre Ponzio y Di Carlo y el amistoso con Messi",
-          "link": "https://www.ambito.com/deportes/river-empieza-darle-forma-al-2027-la-reunion-clave-ponzio-y-di-carlo-y-el-amistoso-messi-n6358104",
-          "hora": "2026-12-21T10:51:00-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El ex campeón con River Plate que podría sumarse al cuerpo técnico de Leo Ponzio",
-          "link": "https://www.infobae.com/deportes/2026/12/21/el-ex-campeon-con-river-plate-que-podria-sumarse-al-cuerpo-tecnico-de-leo-ponzio/",
-          "hora": "2026-12-21T03:40:34-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "paro-de-la-cgt-que-servicios-se-veran-afectados-y-que-gremio-3-2",
-      "titulo": "¿Tienes celulares, cables, pantallas o electrodomésticos viejos? Llévalos al Mega Reciclatrón de CDMX en enero",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-20T01:42:00-03:00",
-      "calor": 39,
-      "medios": [
-        "Infobae",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "¿Tienes celulares, cables, pantallas o electrodomésticos viejos? Llévalos al Mega Reciclatrón de CDMX en enero",
-          "link": "https://www.infobae.com/mexico/2026/12/22/tienes-celulares-cables-pantallas-o-electrodomesticos-viejos-llevalos-al-mega-reciclatron-de-cdmx-en-enero/",
-          "hora": "2026-12-22T00:12:00-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Consumo a dos velocidades: las ventas de electrodomésticos caen hasta 17% en el AMBA, pero resisten en el interior",
-          "link": "https://www.ambito.com/economia/consumo-dos-velocidades-las-ventas-electrodomesticos-caen-17-el-amba-pero-resisten-el-interior-n6358040",
-          "hora": "2026-12-21T09:37:00-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El gremio ATE protesta en los accesos a cuatro aeropuertos del interior y marchará a Aeroparque",
-          "link": "https://www.infobae.com/politica/2026/12/21/el-gremio-ate-protesta-en-los-accesos-a-cuatro-aeropuertos-del-interior-y-marchara-a-aeroparque/",
-          "hora": "2026-12-21T07:48:04-03:00"
         }
       ],
       "oficiales": [],
@@ -3176,7 +3162,7 @@
   "google_trends": [
     {
       "nombre": "mauro icardi",
-      "trafico": "500+",
+      "trafico": "1000+",
       "link": "https://www.google.com/search?q=mauro%20icardi"
     },
     {
@@ -3198,11 +3184,6 @@
       "nombre": "consejo de seguridad de las naciones unidas",
       "trafico": "100+",
       "link": "https://www.google.com/search?q=consejo%20de%20seguridad%20de%20las%20naciones%20unidas"
-    },
-    {
-      "nombre": "canal 13",
-      "trafico": "500+",
-      "link": "https://www.google.com/search?q=canal%2013"
     }
   ],
   "estado_fuentes": [
@@ -3244,7 +3225,7 @@
     {
       "fuente": "Google Trends AR",
       "ok": true,
-      "items": 6
+      "items": 5
     },
     {
       "fuente": "INDEC (calendario)",
