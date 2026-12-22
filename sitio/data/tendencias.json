@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T20:46:59-03:00",
+  "actualizado": "2026-12-22T20:56:30-03:00",
   "proxima_actualizacion": "2026-12-23T08:00:00-03:00",
   "ia_disponible": false,
   "agenda_hoy": [
@@ -43,7 +43,7 @@
       "notas": [
         {
           "medio": "Página/12",
-          "titulo": "La Corte falló contra Gildo Insfrán y le impidió competir por un nuevo mandato en Formosa",
+          "titulo": "La Corte falló contra Insfrán y le impidió competir por un nuevo mandato en Formosa",
           "link": "https://www.pagina12.com.ar/2026/12/22/la-corte-fallo-contra-gildo-insfran-y-le-impidio-competir-por-un-nuevo-mandato-en-formosa/",
           "hora": "2026-12-22T20:39:38-03:00"
         },
@@ -131,22 +131,22 @@
       "en_google": false,
       "notas": [
         {
+          "medio": "Infobae",
+          "titulo": "Javier Milei fue al Congreso y saludó a los diputados de su bloque tras la aprobación del Presupuesto y el Súper RIGI",
+          "link": "https://www.infobae.com/politica/2026/12/22/diputados-en-vivo-el-oficialismo-logro-el-quorum-y-se-debate-para-aprobar-el-presupuesto-2027-y-el-super-rigi/",
+          "hora": "2026-12-22T20:55:04-03:00"
+        },
+        {
           "medio": "TN",
           "titulo": "Diputados aprobó el Presupuesto 2027, que incluye los cambios en los fondos para las universidades",
           "link": "https://tn.com.ar/politica/2026/12/22/el-oficialismo-consiguio-quorum-en-diputados-para-tratar-el-presupuesto-2027-y-el-super-rigi/",
-          "hora": "2026-12-22T20:27:26-03:00"
+          "hora": "2026-12-22T20:54:45-03:00"
         },
         {
           "medio": "La Nación",
           "titulo": "El Congreso sancionó la ley del Súper RIGI, que amplía los beneficios para las grandes inversiones",
           "link": "https://www.lanacion.com.ar/politica/el-congreso-sanciono-la-ley-del-super-rigi-que-amplia-los-beneficios-para-las-grandes-inversiones-nid22122026/",
           "hora": "2026-12-22T20:00:47-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Javier Milei fue al Congreso y saludó a los diputados de su bloque tras la aprobación del Presupuesto y el Súper RIGI",
-          "link": "https://www.infobae.com/politica/2026/12/22/diputados-en-vivo-el-oficialismo-logro-el-quorum-y-se-debate-para-aprobar-el-presupuesto-2027-y-el-super-rigi/",
-          "hora": "2026-12-22T19:17:52-03:00"
         },
         {
           "medio": "TN",
@@ -324,7 +324,7 @@
           "medio": "Página/12",
           "titulo": "Milei grabó una cadena nacional para hacer un balance sin anuncios",
           "link": "https://www.pagina12.com.ar/2026/12/22/milei-grabo-una-cadena-nacional-para-hacer-un-balance-sin-anuncios/",
-          "hora": "2026-12-22T20:39:24-03:00"
+          "hora": "2026-12-22T20:45:41-03:00"
         },
         {
           "medio": "Infobae",
@@ -515,123 +515,45 @@
       "angulos": []
     },
     {
-      "id": "hay-alerta-amarilla-por-tormentas-para-este-martes-22-de-dic-2-2",
-      "titulo": "Rige una alerta por tormentas y vientos fuertes en el AMBA y varias provincias: cuándo llegarían las lluvias",
-      "categoria": "social",
+      "id": "insolita-pulseada-por-la-atencion-en-bancos-el-24-de-diciemb",
+      "titulo": "Insólita pulseada por la atención en bancos el 24 de diciembre: el sindicato pidió al BCRA que se otorgue asueto",
+      "categoria": "economia",
       "prioritaria": true,
-      "desde": "2026-12-21T07:47:13-03:00",
-      "calor": 63,
-      "medios": [
-        "La Nación",
-        "Infobae"
-      ],
-      "en_x": true,
-      "posicion_x": 17,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Rige una alerta por tormentas y vientos fuertes en el AMBA y varias provincias: cuándo llegarían las lluvias",
-          "link": "https://www.infobae.com/sociedad/2026/12/22/rige-una-alerta-por-tormentas-y-vientos-fuertes-en-el-amba-y-varias-provincias-cuando-llegarian-las-lluvias/",
-          "hora": "2026-12-22T20:13:34-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El temporal con granizo ya dejó hasta 24.000 hectáreas afectadas en la principal zona agrícola",
-          "link": "https://www.lanacion.com.ar/economia/campo/relevamiento-el-temporal-con-granizo-ya-dejo-hasta-24000-hectareas-afectadas-en-la-principal-zona-nid22122026/",
-          "hora": "2026-12-22T19:49:09-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Alerta amarilla por tormentas en el AMBA para la noche del martes 22 de diciembre: los horarios por zona",
-          "link": "https://www.lanacion.com.ar/clima/buenos-aires/alerta-amarilla-por-tormentas-en-el-amba-para-la-noche-del-martes-22-de-diciembre-los-horarios-por-nid22122026/",
-          "hora": "2026-12-22T19:20:35-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El Niño: casi un millón de cabezas de ganado debieron ser evacuadas de islas y tierras bajas por la crecida del Paraná",
-          "link": "https://www.infobae.com/sociedad/2026/11/19/el-nino-casi-un-millon-de-cabezas-de-ganado-debieron-ser-evacuadas-de-islas-y-tierras-bajas-por-la-crecida-del-parana/",
-          "hora": "2026-12-22T13:56:43-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Alerta por la llegada de tormentas para este martes 22 de diciembre en la ciudad de Buenos Aires y en varias provincias",
-          "link": "https://www.lanacion.com.ar/sociedad/alerta-por-la-llegada-de-tormentas-para-este-martes-22-de-diciembre-en-la-ciudad-de-buenos-aires-y-nid22122026/",
-          "hora": "2026-12-22T13:40:39-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "La sensación térmica superó los 36° en el AMBA y rige una alerta amarilla por tormentas: el tiempo para el resto del país",
-          "link": "https://www.infobae.com/sociedad/2026/12/22/rige-una-alerta-amarilla-por-tormentas-en-el-amba-el-tiempo-para-el-resto-del-pais/",
-          "hora": "2026-12-22T12:52:10-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Alerta de lluvia y granizo: Paso de la Patria levanta un puente para evitar el aislamiento por la crecida del Paraná",
-          "link": "https://www.lanacion.com.ar/sociedad/alerta-de-lluvia-y-granizo-paso-de-la-patria-levanta-un-puente-para-evitar-el-aislamiento-por-la-nid22122026/",
-          "hora": "2026-12-22T10:13:26-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Hay alerta naranja y amarilla por tormentas fuertes y calor extremo para este martes 22 de diciembre: las provincias afectadas",
-          "link": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-fuertes-y-calor-extremo-para-este-martes-22-de-diciembre-nid21122026/",
-          "hora": "2026-12-22T08:07:56-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Los videos de la impactante tormenta con granizo que se registró en varias localidades de Buenos Aires: cómo estará el tiempo hoy",
-          "link": "https://www.infobae.com/sociedad/2026/12/21/registraron-una-impactante-tormenta-y-granizo-en-pba-siguen-las-alertas-en-el-amba-y-otras-nueve-provincias/",
-          "hora": "2026-12-22T05:14:04-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El Niño: una inusual tormenta con fuertes lluvias y granizo golpeó a la principal zona agrícola del país",
-          "link": "https://www.lanacion.com.ar/economia/campo/freno-en-la-campana-una-inusual-tormenta-con-fuertes-lluvias-y-granizo-golpea-a-la-principal-zona-nid21122026/",
-          "hora": "2026-12-21T20:50:17-03:00"
-        }
-      ],
-      "oficiales": [
-        {
-          "fuente": "CEPA",
-          "titulo": "Evolución de indicadores socioeconómicos en provincia de Buenos Aires: datos a noviembre 2026",
-          "link": "https://centrocepa.com.ar/documentos/informes/913-evolucion-de-indicadores-socioeconomicos-en-provincia-de-buenos-aires-datos-a-noviembre-2026"
-        }
-      ],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "diputados-sanciono-la-nueva-ley-de-cabotaje-que-libera-el-tr",
-      "titulo": "Diputados sancionó la nueva ley de cabotaje que libera el transporte de carga a barcos extranjeros",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-22T03:37:58-03:00",
-      "calor": 63,
+      "desde": "2026-12-22T13:58:52-03:00",
+      "calor": 59,
       "medios": [
         "Infobae",
-        "Ámbito"
+        "La Nación",
+        "Ámbito",
+        "TN"
       ],
-      "en_x": true,
-      "posicion_x": 20,
+      "en_x": false,
+      "posicion_x": null,
       "en_google": true,
       "notas": [
         {
+          "medio": "TN",
+          "titulo": "Tini Stoessel subió más fotos de su casamiento y un detalle del ramo llamó la atención",
+          "link": "https://tn.com.ar/show/famosos/2026/12/22/tini-stoessel-subio-mas-fotos-de-su-casamiento-y-un-detalle-del-ramo-llamo-la-atencion/",
+          "hora": "2026-12-22T20:44:54-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Para los jueces, “una atención oportuna y coordinada” podría haber evitado la muerte de Maradona, pero los acusados no se la dieron",
+          "link": "https://www.lanacion.com.ar/seguridad/para-los-jueces-una-atencion-oportuna-y-coordinada-podria-haber-evitado-la-muerte-de-maradona-pero-nid22122026/",
+          "hora": "2026-12-22T19:28:59-03:00"
+        },
+        {
           "medio": "Ámbito",
-          "titulo": "Diputados reformó el régimen de cabotaje y de la Marina Mercante: qué impacto puede tener en las provincias",
-          "link": "https://www.ambito.com/politica/diputados-reformo-el-regimen-cabotaje-y-la-marina-mercante-que-impacto-puede-tener-las-provincias-n6358823",
-          "hora": "2026-12-22T18:38:00-03:00"
+          "titulo": "El BCRA desaceleró la compra de dólares y las reservas bajaron por primera vez en 12 jornadas",
+          "link": "https://www.ambito.com/finanzas/el-bcra-desacelero-la-compra-dolares-y-las-reservas-bajaron-primera-vez-12-jornadas-n6358783",
+          "hora": "2026-12-22T17:33:00-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Diputados sancionó la nueva ley de cabotaje que libera el transporte de carga a barcos extranjeros",
-          "link": "https://www.infobae.com/politica/2026/12/22/diputados-sanciono-la-nueva-ley-de-cabotaje-que-libera-el-transporte-de-carga-a-barcos-extranjeros/",
-          "hora": "2026-12-22T18:08:30-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Los gremios marítimos marchan al Congreso en rechazo a la reforma de “cabotaje” que ya tiene media sanción",
-          "link": "https://www.infobae.com/politica/2026/12/22/los-gremios-maritimos-marchan-al-congreso-en-rechazo-a-la-reforma-de-cabotaje-que-ya-tiene-media-sancion/",
-          "hora": "2026-12-22T03:37:58-03:00"
+          "titulo": "Insólita pulseada por la atención en bancos el 24 de diciembre: el sindicato pidió al BCRA que se otorgue asueto",
+          "link": "https://www.infobae.com/economia/2026/12/22/insolita-pulseada-por-la-atencion-en-bancos-el-24-de-diciembre-el-sindicato-pidio-al-bcra-que-se-otorgue-asueto/",
+          "hora": "2026-12-22T13:58:52-03:00"
         }
       ],
       "oficiales": [],
@@ -641,15 +563,14 @@
     {
       "id": "paro-de-la-cgt-que-servicios-se-veran-afectados-y-que-gremio-2-2",
       "titulo": "Andrés Calamaro anunció un nuevo recital en Buenos Aires tras agotar diez Movistar Arena",
-      "categoria": "politica",
+      "categoria": "social",
       "prioritaria": true,
       "desde": "2026-12-20T01:42:00-03:00",
-      "calor": 62,
+      "calor": 57,
       "medios": [
         "La Nación",
         "Infobae",
         "Ámbito",
-        "Página/12",
         "TN"
       ],
       "en_x": false,
@@ -717,16 +638,10 @@
           "hora": "2026-12-22T00:04:50-03:00"
         },
         {
-          "medio": "Página/12",
-          "titulo": "Milei confirmó que Santilli será candidato en provincia de Buenos Aires",
-          "link": "https://www.pagina12.com.ar/2026/12/21/milei-confirmo-que-santilli-sera-candidato-en-provincia-de-buenos-aires/",
-          "hora": "2026-12-22T00:01:00-03:00"
-        },
-        {
           "medio": "Ámbito",
           "titulo": "\"Bolsa en Movimiento\": el proyecto de Marra para potenciar la Bolsa de Comercio de Buenos Aires",
           "link": "https://www.ambito.com/politica/bolsa-movimiento-el-proyecto-marra-potenciar-la-bolsa-comercio-buenos-aires-n6358404",
-          "hora": "2026-12-21T22:12:33-03:00"
+          "hora": "2026-12-21T22:11:00-03:00"
         }
       ],
       "oficiales": [
@@ -736,52 +651,6 @@
           "link": "https://centrocepa.com.ar/documentos/informes/913-evolucion-de-indicadores-socioeconomicos-en-provincia-de-buenos-aires-datos-a-noviembre-2026"
         }
       ],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "insolita-pulseada-por-la-atencion-en-bancos-el-24-de-diciemb",
-      "titulo": "Insólita pulseada por la atención en bancos el 24 de diciembre: el sindicato pidió al BCRA que se otorgue asueto",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-22T13:58:52-03:00",
-      "calor": 59,
-      "medios": [
-        "Infobae",
-        "La Nación",
-        "Ámbito",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": true,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Tini Stoessel subió más fotos de su casamiento y un detalle del ramo llamó la atención",
-          "link": "https://tn.com.ar/show/famosos/2026/12/22/tini-stoessel-subio-mas-fotos-de-su-casamiento-y-un-detalle-del-ramo-llamo-la-atencion/",
-          "hora": "2026-12-22T20:44:54-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Para los jueces, “una atención oportuna y coordinada” podría haber evitado la muerte de Maradona, pero los acusados no se la dieron",
-          "link": "https://www.lanacion.com.ar/seguridad/para-los-jueces-una-atencion-oportuna-y-coordinada-podria-haber-evitado-la-muerte-de-maradona-pero-nid22122026/",
-          "hora": "2026-12-22T19:28:59-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "El BCRA desaceleró la compra de dólares y las reservas bajaron por primera vez en 12 jornadas",
-          "link": "https://www.ambito.com/finanzas/el-bcra-desacelero-la-compra-dolares-y-las-reservas-bajaron-primera-vez-12-jornadas-n6358783",
-          "hora": "2026-12-22T17:33:00-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Insólita pulseada por la atención en bancos el 24 de diciembre: el sindicato pidió al BCRA que se otorgue asueto",
-          "link": "https://www.infobae.com/economia/2026/12/22/insolita-pulseada-por-la-atencion-en-bancos-el-24-de-diciembre-el-sindicato-pidio-al-bcra-que-se-otorgue-asueto/",
-          "hora": "2026-12-22T13:58:52-03:00"
-        }
-      ],
-      "oficiales": [],
       "resumen": null,
       "angulos": []
     },
@@ -857,50 +726,70 @@
       "angulos": []
     },
     {
-      "id": "el-gobierno-eximio-a-river-del-pago-de-derechos-de-importaci",
-      "titulo": "El Gobierno eximió a River del pago de derechos de importación para las obras de ampliación del Monumental",
+      "id": "superclasicos-2027-cuando-juegan-river-y-boca-tras-el-sorteo",
+      "titulo": "Se realizó el sorteo de los cruces de la Copa Argentina 2027: cuáles serán los rivales de Boca y River",
       "categoria": "deportes",
       "prioritaria": false,
-      "desde": "2026-12-22T08:46:00-03:00",
-      "calor": 57,
+      "desde": "2026-12-22T09:39:24-03:00",
+      "calor": 56,
       "medios": [
         "Infobae",
         "La Nación",
-        "Ámbito"
+        "Clarín",
+        "TN",
+        "Página/12"
       ],
-      "en_x": true,
-      "posicion_x": 22,
+      "en_x": false,
+      "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "Infobae",
-          "titulo": "Las entradas para River-Inter Miami serán hasta un 41% más baratas que las del último partido de la Selección en el Monumental",
-          "link": "https://www.infobae.com/deportes/2026/12/22/las-entradas-para-river-inter-miami-seran-hasta-un-41-mas-baratas-que-las-del-ultimo-partido-de-la-seleccion-en-el-monumental/",
-          "hora": "2026-12-22T13:40:24-03:00"
+          "medio": "Página/12",
+          "titulo": "Con fechas a consignar, se sorteó el fixture de la Copa Argentina",
+          "link": "https://www.pagina12.com.ar/2026/12/22/con-fechas-a-consignar-se-sorteo-el-fixture-de-la-copa-argentina/",
+          "hora": "2026-12-22T17:38:39-03:00"
         },
         {
-          "medio": "Infobae",
-          "titulo": "La decisión que tomó Boca Juniors sobre el anuncio de la ampliación de la Bombonera",
-          "link": "https://www.infobae.com/deportes/2026/12/21/la-decision-que-tomo-boca-juniors-sobre-el-anuncio-de-la-ampliacion-de-la-bombonera/",
-          "hora": "2026-12-22T10:50:16-03:00"
+          "medio": "Clarín",
+          "titulo": "El sorteo de la Copa Argentina 2027: los rivales de Boca y River, y por qué solo podrán enfrentarse en una hipotética final",
+          "link": "https://www.clarin.com/deportes/sorteo-copa-argentina-2027-rivales-boca-river-solo-podran-enfrentarse-hipotetica-final_0_CCUrchc3yn.html",
+          "hora": "2026-12-22T17:24:55-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "El Gobierno eximió a River del pago de derechos de importación para las obras de ampliación del Monumental",
-          "link": "https://www.lanacion.com.ar/politica/el-gobierno-eximio-a-river-del-pago-de-derechos-de-importacion-para-las-obras-de-ampliacion-del-nid22122026/",
-          "hora": "2026-12-22T09:52:03-03:00"
+          "titulo": "Copa Argentina 2027: todos los cruces de los 32avos de final y cómo quedó el cuadro del torneo",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/copa-argentina-2027-todos-los-cruces-de-los-32avos-de-final-y-como-quedo-el-cuadro-del-torneo-nid22122026/",
+          "hora": "2026-12-22T16:19:19-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "La primera decisión que tomó River Plate de cara al mercado de pases para la temporada 2027",
-          "link": "https://www.infobae.com/deportes/2026/12/22/la-primera-decision-que-tomo-river-plate-de-cara-al-mercado-de-pases-para-la-temporada-2027/",
-          "hora": "2026-12-22T09:21:35-03:00"
+          "titulo": "Se realizó el sorteo de los cruces de la Copa Argentina 2027: cuáles serán los rivales de Boca y River",
+          "link": "https://www.infobae.com/deportes/2026/12/22/se-realiza-el-sorteo-de-los-cruces-de-la-copa-argentina-2027/",
+          "hora": "2026-12-22T16:16:00-03:00"
         },
         {
-          "medio": "Ámbito",
-          "titulo": "El Gobierno eximió a River de pagar aranceles para importar los materiales de las obras de ampliación del Monumental para el Mundial 2030",
-          "link": "https://www.ambito.com/deportes/el-gobierno-eximio-river-pagar-aranceles-importar-los-materiales-las-obras-ampliacion-del-monumental-el-mundial-2030-n6358424",
-          "hora": "2026-12-22T08:46:00-03:00"
+          "medio": "La Nación",
+          "titulo": "Copa Argentina 2027: estos son los rivales confirmados de River y Boca",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/copa-argentina-2027-estos-son-los-rivales-confirmados-de-river-y-boca-nid22122026/",
+          "hora": "2026-12-22T15:41:04-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Copa Argentina 2027: así quedó el cuadro, con los cruces de 32vos de final confirmados tras el sorteo",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/copa-argentina-2027-asi-quedo-el-cuadro-con-los-cruces-de-32vos-de-final-confirmados-tras-el-sorteo-nid22122026/",
+          "hora": "2026-12-22T15:23:34-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Se sorteó la Copa Argentina 2027: Boca y River ya conocen a sus rivales en el debut",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/22/se-sorteo-la-copa-argentina-2027-boca-y-river-ya-conocen-a-sus-rivales-en-el-debut/",
+          "hora": "2026-12-22T15:15:05-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Se sorteó el fixture de los torneos de Primera División de 2027: el Superclásico entre Boca y River será en la fecha 10",
+          "link": "https://www.infobae.com/deportes/2026/12/22/se-sortea-el-fixture-de-los-torneos-de-primera-division-de-2027-todo-lo-que-hay-que-saber/",
+          "hora": "2026-12-22T15:04:40-03:00"
         }
       ],
       "oficiales": [],
@@ -913,7 +802,7 @@
       "categoria": "deportes",
       "prioritaria": false,
       "desde": "2026-12-21T03:44:24-03:00",
-      "calor": 56,
+      "calor": 55,
       "medios": [
         "La Nación",
         "Infobae",
@@ -991,70 +880,83 @@
       "angulos": []
     },
     {
-      "id": "superclasicos-2027-cuando-juegan-river-y-boca-tras-el-sorteo",
-      "titulo": "Se realizó el sorteo de los cruces de la Copa Argentina 2027: cuáles serán los rivales de Boca y River",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-22T09:39:24-03:00",
-      "calor": 56,
+      "id": "diputados-sanciono-la-nueva-ley-de-cabotaje-que-libera-el-tr",
+      "titulo": "Diputados sancionó la nueva ley de cabotaje que libera el transporte de carga a barcos extranjeros",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-22T03:37:58-03:00",
+      "calor": 55,
       "medios": [
         "Infobae",
         "La Nación",
-        "Clarín",
-        "TN",
-        "Página/12"
+        "Ámbito"
       ],
       "en_x": false,
       "posicion_x": null,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Cabotaje: en el agro celebraron la ley, pero piden cuidar la competencia leal de la bandera local y destrabar trabas burocráticas",
+          "link": "https://www.lanacion.com.ar/economia/campo/cabotaje-en-el-agro-celebraron-la-ley-pero-piden-cuidar-la-competencia-leal-de-la-bandera-local-y-nid22122026/",
+          "hora": "2026-12-22T20:52:20-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Autoridad de Competencia lusa multa a varios hospitales privados con 133 millones euros",
+          "link": "https://www.infobae.com/america/agencias/2026/12/22/autoridad-de-competencia-lusa-multa-a-varios-hospitales-privados-con-133-millones-euros/",
+          "hora": "2026-12-22T20:15:56-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Diputados sancionó la nueva ley de cabotaje que libera el transporte de carga a barcos extranjeros",
+          "link": "https://www.infobae.com/politica/2026/12/22/diputados-sanciono-la-nueva-ley-de-cabotaje-que-libera-el-transporte-de-carga-a-barcos-extranjeros/",
+          "hora": "2026-12-22T18:08:30-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Una automotriz baja sus precios hasta casi u$s14.000 y profundiza la competencia",
+          "link": "https://www.ambito.com/autos/una-automotriz-baja-sus-precios-casi-us14000-y-profundiza-la-competencia-n6358615",
+          "hora": "2026-12-22T12:33:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-gobierno-eximio-a-river-del-pago-de-derechos-de-importaci-2",
+      "titulo": "El Gobierno eximió a River del pago de derechos de importación para las obras de ampliación del Monumental",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-22T08:46:00-03:00",
+      "calor": 54,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Ámbito"
+      ],
+      "en_x": true,
+      "posicion_x": 22,
       "en_google": false,
       "notas": [
         {
-          "medio": "Página/12",
-          "titulo": "Con fechas a consignar, se sorteó el fixture de la Copa Argentina",
-          "link": "https://www.pagina12.com.ar/2026/12/22/con-fechas-a-consignar-se-sorteo-el-fixture-de-la-copa-argentina/",
-          "hora": "2026-12-22T17:38:39-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "El sorteo de la Copa Argentina 2027: los rivales de Boca y River, y por qué solo podrán enfrentarse en una hipotética final",
-          "link": "https://www.clarin.com/deportes/sorteo-copa-argentina-2027-rivales-boca-river-solo-podran-enfrentarse-hipotetica-final_0_CCUrchc3yn.html",
-          "hora": "2026-12-22T17:24:55-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Copa Argentina 2027: todos los cruces de los 32avos de final y cómo quedó el cuadro del torneo",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/copa-argentina-2027-todos-los-cruces-de-los-32avos-de-final-y-como-quedo-el-cuadro-del-torneo-nid22122026/",
-          "hora": "2026-12-22T16:19:19-03:00"
-        },
-        {
           "medio": "Infobae",
-          "titulo": "Se realizó el sorteo de los cruces de la Copa Argentina 2027: cuáles serán los rivales de Boca y River",
-          "link": "https://www.infobae.com/deportes/2026/12/22/se-realiza-el-sorteo-de-los-cruces-de-la-copa-argentina-2027/",
-          "hora": "2026-12-22T16:16:00-03:00"
+          "titulo": "Las entradas para River-Inter Miami serán hasta un 41% más baratas que las del último partido de la Selección en el Monumental",
+          "link": "https://www.infobae.com/deportes/2026/12/22/las-entradas-para-river-inter-miami-seran-hasta-un-41-mas-baratas-que-las-del-ultimo-partido-de-la-seleccion-en-el-monumental/",
+          "hora": "2026-12-22T13:40:24-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "Copa Argentina 2027: estos son los rivales confirmados de River y Boca",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/copa-argentina-2027-estos-son-los-rivales-confirmados-de-river-y-boca-nid22122026/",
-          "hora": "2026-12-22T15:41:04-03:00"
+          "titulo": "El Gobierno eximió a River del pago de derechos de importación para las obras de ampliación del Monumental",
+          "link": "https://www.lanacion.com.ar/politica/el-gobierno-eximio-a-river-del-pago-de-derechos-de-importacion-para-las-obras-de-ampliacion-del-nid22122026/",
+          "hora": "2026-12-22T09:52:03-03:00"
         },
         {
-          "medio": "La Nación",
-          "titulo": "Copa Argentina 2027: así quedó el cuadro, con los cruces de 32vos de final confirmados tras el sorteo",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/copa-argentina-2027-asi-quedo-el-cuadro-con-los-cruces-de-32vos-de-final-confirmados-tras-el-sorteo-nid22122026/",
-          "hora": "2026-12-22T15:23:34-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Se sorteó la Copa Argentina 2027: Boca y River ya conocen a sus rivales en el debut",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/22/se-sorteo-la-copa-argentina-2027-boca-y-river-ya-conocen-a-sus-rivales-en-el-debut/",
-          "hora": "2026-12-22T15:15:05-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Se sorteó el fixture de los torneos de Primera División de 2027: el Superclásico entre Boca y River será en la fecha 10",
-          "link": "https://www.infobae.com/deportes/2026/12/22/se-sortea-el-fixture-de-los-torneos-de-primera-division-de-2027-todo-lo-que-hay-que-saber/",
-          "hora": "2026-12-22T15:04:40-03:00"
+          "medio": "Ámbito",
+          "titulo": "El Gobierno eximió a River de pagar aranceles para importar los materiales de las obras de ampliación del Monumental para el Mundial 2030",
+          "link": "https://www.ambito.com/deportes/el-gobierno-eximio-river-pagar-aranceles-importar-los-materiales-las-obras-ampliacion-del-monumental-el-mundial-2030-n6358424",
+          "hora": "2026-12-22T08:46:00-03:00"
         }
       ],
       "oficiales": [],
@@ -1307,81 +1209,6 @@
       "angulos": []
     },
     {
-      "id": "la-formula-1-destaco-una-espectacular-maniobra-de-franco-col-2",
-      "titulo": "El sorprendente mensaje que Morena Beltrán le envió a Messi tras la despedida de Tevez: “A vos te hablo”",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-20T00:01:01-03:00",
-      "calor": 51,
-      "medios": [
-        "Infobae",
-        "La Nación",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Escapó de la guerra en Ucrania, vive en Lisboa y cruzó el Atlántico para fotografiar a Tevez y a Messi en la Bombonera",
-          "link": "https://www.lanacion.com.ar/deportes/escapo-de-la-guerra-en-ucrania-vive-en-lisboa-y-cruzo-el-atlantico-para-fotografiar-a-tevez-y-a-nid22122026/",
-          "hora": "2026-12-22T18:55:10-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Una leyenda del Manchester United vapuleó al capitán de los Diablos Rojos en medio de la despedida de Tevez: “Que se vaya, no es un líder”",
-          "link": "https://www.infobae.com/deportes/2026/12/22/una-leyenda-del-manchester-united-vapuleo-al-capitan-de-los-diablos-rojos-en-medio-de-la-despedida-de-tevez-que-se-vaya-no-es-un-lider/",
-          "hora": "2026-12-22T15:31:21-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Lionel Messi compartió fotos inéditas del casamiento de Tini y De Paul: un partido de truco, el brindis y un look más informal",
-          "link": "https://www.lanacion.com.ar/deportes/lionel-messi-compartio-fotos-ineditas-del-casamiento-de-tini-y-de-paul-un-partido-de-truco-el-nid22122026/",
-          "hora": "2026-12-22T15:18:35-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Lionel Messi compartió sus mejores fotos en el casamiento de Tini Stoessel y De Paul y la despedida de Tevez: “Gracias por tanto cariño”",
-          "link": "https://www.infobae.com/deportes/2026/12/22/lionel-messi-compartio-sus-mejores-fotos-en-el-casamiento-de-tini-stoessel-y-de-paul-y-la-despedida-de-tevez-gracias-por-tanto-carino/",
-          "hora": "2026-12-22T15:09:12-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Manchester United: crecen los rumores sobre el despido de Mauricio Pochettino tras un mes en el cargo",
-          "link": "https://www.ambito.com/deportes/manchester-united-crecen-los-rumores-el-despido-mauricio-pochettino-un-mes-el-cargo-n6358655",
-          "hora": "2026-12-22T14:02:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Roberto Martínez, el entrenador que reemplazará a Mauricio Pochettino en la selección de Estados Unidos",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/roberto-martinez-el-entrenador-que-reemplazara-a-mauricio-pochettino-en-la-seleccion-de-estados-nid22122026/",
-          "hora": "2026-12-22T13:31:30-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "En fotos: los famosos que dijeron presente en la despedida de Carlos Tévez",
-          "link": "https://www.lanacion.com.ar/espectaculos/personajes/en-fotos-los-famosos-que-dijeron-presente-en-la-despedida-de-carlos-tevez-nid22122026/",
-          "hora": "2026-12-22T12:51:35-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El video inédito de Boca con la intimidad del reencuentro entre Riquelme y las leyendas del fútbol mundial en la despedida de Tevez",
-          "link": "https://www.infobae.com/deportes/2026/12/22/el-video-inedito-de-boca-con-la-intimidad-del-reencuentro-entre-riquelme-y-las-leyendas-del-futbol-mundial-en-la-despedida-de-tevez/",
-          "hora": "2026-12-21T21:45:08-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El sorprendente mensaje que Morena Beltrán le envió a Messi tras la despedida de Tevez: “A vos te hablo”",
-          "link": "https://www.infobae.com/deportes/2026/12/21/el-sorprendente-mensaje-que-morena-beltran-le-envio-a-messi-tras-la-despedida-de-tevez-a-vos-te-hablo/",
-          "hora": "2026-12-21T20:56:05-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "javier-milei-reunira-hoy-a-todos-los-legisladores-en-olivos-2",
       "titulo": "La trastienda de la cena de Milei con los legisladores libertarios en la Quinta de Olivos: menú austero y una arenga final",
       "categoria": "politica",
@@ -1556,6 +1383,64 @@
       "angulos": []
     },
     {
+      "id": "supernino-en-el-litoral-los-rios-parana-y-paraguay-al-borde",
+      "titulo": "Superniño en el Litoral: los ríos Paraná y Paraguay al borde de superar un récord histórico y más ciudades con evacuados",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-22T01:20:07-03:00",
+      "calor": 51,
+      "medios": [
+        "Infobae",
+        "Clarín",
+        "La Nación",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "La crecida del río Paraguay superó el nivel de evacuación y complica a los vecinos de Clorinda que intentan salvar sus cosas",
+          "link": "https://tn.com.ar/sociedad/2026/12/22/la-crecida-del-rio-paraguay-supero-el-nivel-de-evacuacion-y-complica-a-los-vecinos-de-clorinda-que-intentan-salvar-sus-cosas/",
+          "hora": "2026-12-22T19:16:58-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El Niño: anticipan una fuerte crecida en el río Uruguay que pondrá en estado de alerta a varias ciudades",
+          "link": "https://www.infobae.com/sociedad/2026/12/16/el-nino-anticipan-una-fuerte-crecida-en-el-rio-uruguay-que-pondra-en-estado-de-alerta-a-varias-ciudades/",
+          "hora": "2026-12-22T14:23:27-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El Niño: casi un millón de cabezas de ganado debieron ser evacuadas de islas y tierras bajas por la crecida del Paraná",
+          "link": "https://www.infobae.com/sociedad/2026/11/19/el-nino-casi-un-millon-de-cabezas-de-ganado-debieron-ser-evacuadas-de-islas-y-tierras-bajas-por-la-crecida-del-parana/",
+          "hora": "2026-12-22T13:56:43-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Alerta de lluvia y granizo: Paso de la Patria levanta un puente para evitar el aislamiento por la crecida del Paraná",
+          "link": "https://www.lanacion.com.ar/sociedad/alerta-de-lluvia-y-granizo-paso-de-la-patria-levanta-un-puente-para-evitar-el-aislamiento-por-la-nid22122026/",
+          "hora": "2026-12-22T10:13:26-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Superniño en el Litoral: los ríos Paraná y Paraguay al borde de superar un récord histórico y más ciudades con evacuados",
+          "link": "https://www.clarin.com/sociedad/supernino-litoral-rios-parana-paraguay-borde-superar-record-historico-ciudades-evacuados_0_2GCrPAejxh.html",
+          "hora": "2026-12-22T06:00:42-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Se agrava la emergencia en el Litoral: el agua avanza en Chaco y el río Paraná podría superar los 8 metros antes de fin de año",
+          "link": "https://www.infobae.com/sociedad/2026/12/22/se-agrava-la-emergencia-en-el-litoral-el-agua-avanza-en-chaco-y-el-rio-parana-podria-superar-los-8-metros-antes-de-fin-de-ano/",
+          "hora": "2026-12-22T01:20:07-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "el-consumo-masivo-crecio-por-segundo-mes-consecutivo-en-novi",
       "titulo": "El consumo masivo creció por segundo mes consecutivo en noviembre, pero acumula una caída de 1,9% en 2026",
       "categoria": "economia",
@@ -1633,6 +1518,58 @@
           "titulo": "Copa Libertadores 2027: cuándo empieza y qué equipos argentinos la jugarán",
           "link": "https://www.lanacion.com.ar/deportes/futbol/copa-libertadores-2027-cuando-empieza-y-que-equipos-argentinos-la-jugaran-nid22122026/",
           "hora": "2026-12-22T15:58:55-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "la-formula-1-destaco-una-espectacular-maniobra-de-franco-col-2-3",
+      "titulo": "Lionel Messi compartió fotos inéditas del casamiento de Tini y De Paul: un partido de truco, el brindis y un look más informal",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-20T00:01:01-03:00",
+      "calor": 50,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Ámbito",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Rodrigo De Paul publicó nuevas fotos de su casamiento con Tini Stoessel: de la presencia de Lionel Messi al rol de sus hijos",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/22/rodrigo-de-paul-publico-nuevas-fotos-de-su-casamiento-con-tini-stoessel-de-la-presencia-de-lionel-messi-al-rol-de-sus-hijos/",
+          "hora": "2026-12-22T20:52:07-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Quiniela de hoy, en vivo: resultados de la Nacional y Provincial martes 22 de diciembre",
+          "link": "https://www.ambito.com/informacion-general/quiniela-hoy-vivo-resultados-la-nacional-y-provincial-martes-22-diciembre-n6358435",
+          "hora": "2026-12-22T19:02:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Lionel Messi compartió fotos inéditas del casamiento de Tini y De Paul: un partido de truco, el brindis y un look más informal",
+          "link": "https://www.lanacion.com.ar/deportes/lionel-messi-compartio-fotos-ineditas-del-casamiento-de-tini-y-de-paul-un-partido-de-truco-el-nid22122026/",
+          "hora": "2026-12-22T15:18:35-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Lionel Messi compartió sus mejores fotos en el casamiento de Tini Stoessel y De Paul y la despedida de Tevez: “Gracias por tanto cariño”",
+          "link": "https://www.infobae.com/deportes/2026/12/22/lionel-messi-compartio-sus-mejores-fotos-en-el-casamiento-de-tini-stoessel-y-de-paul-y-la-despedida-de-tevez-gracias-por-tanto-carino/",
+          "hora": "2026-12-22T15:09:12-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "“Son fruto del trabajo diario”: el gobierno porteño compartió los resultados de sus últimas evaluaciones de Lengua y Matemática",
+          "link": "https://www.lanacion.com.ar/sociedad/son-fruto-del-trabajo-diario-el-gobierno-porteno-compartio-los-resultados-de-sus-ultimas-nid21122026/",
+          "hora": "2026-12-22T13:26:38-03:00"
         }
       ],
       "oficiales": [],
@@ -1736,61 +1673,6 @@
       "angulos": []
     },
     {
-      "id": "alerta-roja-por-temperaturas-extremas-para-este-martes-22-de",
-      "titulo": "Alerta roja por temperaturas extremas para este martes 22 de diciembre en Humahuaca, Jujuy",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-22T19:00:28-03:00",
-      "calor": 50,
-      "medios": [
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": true,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Alerta naranja por temperaturas extremas para este martes 22 de diciembre en la ciudad de Salta",
-          "link": "https://tn.com.ar/clima/alertas/2026/12/22/alerta-naranja-por-temperaturas-extremas-para-este-martes-22-de-diciembre-en-la-ciudad-de-salta/",
-          "hora": "2026-12-22T19:01:18-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Alerta naranja por temperaturas extremas para este martes 22 de diciembre en la ciudad de San Salvador de Jujuy",
-          "link": "https://tn.com.ar/clima/alertas/2026/12/22/alerta-naranja-por-temperaturas-extremas-para-este-martes-22-de-diciembre-en-la-ciudad-de-san-salvador-de-jujuy/",
-          "hora": "2026-12-22T19:01:11-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Alerta roja por temperaturas extremas para este martes 22 de diciembre en Tilcara, Jujuy",
-          "link": "https://tn.com.ar/clima/alertas/2026/12/22/alerta-roja-por-temperaturas-extremas-para-este-martes-22-de-diciembre-en-tilcara-jujuy/",
-          "hora": "2026-12-22T19:01:03-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Alerta roja por temperaturas extremas para este martes 22 de diciembre en Purmamarca, Jujuy",
-          "link": "https://tn.com.ar/clima/alertas/2026/12/22/alerta-roja-por-temperaturas-extremas-para-este-martes-22-de-diciembre-en-purmamarca-jujuy/",
-          "hora": "2026-12-22T19:00:54-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Alerta roja por temperaturas extremas para este martes 22 de diciembre en Humahuaca, Jujuy",
-          "link": "https://tn.com.ar/clima/alertas/2026/12/22/alerta-roja-por-temperaturas-extremas-para-este-martes-22-de-diciembre-en-humahuaca-jujuy/",
-          "hora": "2026-12-22T19:00:42-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Alerta naranja por temperaturas extremas para este martes 22 de diciembre en la ciudad de San Miguel de Tucumán",
-          "link": "https://tn.com.ar/clima/alertas/2026/12/22/alerta-naranja-por-temperaturas-extremas-para-este-martes-22-de-diciembre-en-la-ciudad-de-san-miguel-de-tucuman/",
-          "hora": "2026-12-22T19:00:28-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "momo-benavides-antes-de-parense-de-manos-iv-y-su-ultima-pele-2",
       "titulo": "Polémica por el El Eternauta: el estudio detrás del videojuego renunció a un subsidio millonario",
       "categoria": "economia",
@@ -1830,52 +1712,6 @@
           "titulo": "Polémica en Párense de Manos: la Federación Argentina de Box se desligó del evento",
           "link": "https://www.pagina12.com.ar/2026/12/21/polemica-en-parense-de-manos-la-federacion-argentina-de-box-se-desligo-del-evento/",
           "hora": "2026-12-22T00:01:01-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "javier-milei-reunira-hoy-a-todos-los-legisladores-en-olivos-3",
-      "titulo": "Javier Milei habla en cadena nacional: \"Las tormentas pasaron y hoy estamos de pie\"",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-21T09:58:00-03:00",
-      "calor": 49,
-      "medios": [
-        "La Nación",
-        "Página/12",
-        "TN",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Cadena nacional de Javier Milei hoy, EN VIVO: habla el Presidente, en un día clave de sesión en el Congreso",
-          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-nunca-negamos-que-hay-un-sector-que-no-la-esta-pasando-bien-dijo-nid22122026/",
-          "hora": "2026-12-22T20:39:17-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Javier Milei habla en cadena nacional: \"Las tormentas pasaron y hoy estamos de pie\"",
-          "link": "https://www.ambito.com/politica/javier-milei-grabo-la-cadena-nacional-situacion-economica-y-shock-externo-los-ejes-del-mensaje-n6358854",
-          "hora": "2026-12-22T20:03:00-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Tras grabar la cadena nacional junto a sus ministros, Javier y Karina Milei fueron al Congreso para seguir la sesión de Diputados",
-          "link": "https://tn.com.ar/politica/2026/12/22/javier-milei-llego-a-la-casa-rosada-para-grabar-la-cadena-nacional-y-reunirse-con-su-gabinete/",
-          "hora": "2026-12-22T18:46:28-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Milei juntó a sus legisladores con miras a 2027 y habla por cadena nacional",
-          "link": "https://www.pagina12.com.ar/2026/12/22/milei-junto-a-sus-legisladores-con-miras-a-2027-y-habla-por-cadena-nacional/",
-          "hora": "2026-12-22T10:01:51-03:00"
         }
       ],
       "oficiales": [],
@@ -1981,6 +1817,52 @@
       "angulos": []
     },
     {
+      "id": "javier-milei-reunira-hoy-a-todos-los-legisladores-en-olivos-3",
+      "titulo": "Milei se reunió con los diputados y senadores de LLA: el pedido para buscar la reelección y el brindis de Karina",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-21T09:58:00-03:00",
+      "calor": 48,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Página/12",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Tras grabar la cadena nacional junto a sus ministros, Javier y Karina Milei fueron al Congreso para seguir la sesión de Diputados",
+          "link": "https://tn.com.ar/politica/2026/12/22/javier-milei-llego-a-la-casa-rosada-para-grabar-la-cadena-nacional-y-reunirse-con-su-gabinete/",
+          "hora": "2026-12-22T18:46:28-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Cierre de frentes: Ignacio Torres irá por la reelección en Chubut sin una alianza con LLA y el PJ logró mantener la unidad",
+          "link": "https://www.lanacion.com.ar/politica/cierre-de-frentes-ignacio-torres-ira-por-la-reeleccion-en-chubut-sin-una-alianza-con-lla-y-el-pj-nid22122026/",
+          "hora": "2026-12-22T13:30:13-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Milei juntó a sus legisladores con miras a 2027 y habla por cadena nacional",
+          "link": "https://www.pagina12.com.ar/2026/12/22/milei-junto-a-sus-legisladores-con-miras-a-2027-y-habla-por-cadena-nacional/",
+          "hora": "2026-12-22T10:01:51-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Milei se reunió con los diputados y senadores de LLA: el pedido para buscar la reelección y el brindis de Karina",
+          "link": "https://www.infobae.com/politica/2026/12/21/milei-se-reune-con-los-diputados-y-senadores-de-la-libertad-avanza-antes-de-la-ultima-sesion-del-ano/",
+          "hora": "2026-12-21T22:40:23-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "ernesto-tenembaum-deja-radio-con-vos-imaginaba-que-iba-a-ter",
       "titulo": "Ernesto Tenembaum deja Radio con vos: “Imaginaba que iba a terminar de esta manera”",
       "categoria": "espectaculos",
@@ -2051,31 +1933,6 @@
       "angulos": []
     },
     {
-      "id": "la-corte-suprema-avalo-la-suspension-de-las-elecciones-direc",
-      "titulo": "La Corte Suprema avaló la suspensión de las elecciones directas para el Parlasur",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-22T19:49:26-03:00",
-      "calor": 48,
-      "medios": [
-        "Infobae"
-      ],
-      "en_x": true,
-      "posicion_x": 11,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "La Corte Suprema avaló la suspensión de las elecciones directas para el Parlasur",
-          "link": "https://www.infobae.com/judiciales/2026/12/22/la-corte-suprema-avalo-la-suspension-de-las-elecciones-directas-para-el-parlasur/",
-          "hora": "2026-12-22T19:49:26-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "los-bancos-internacionales-preparan-creditos-multimillonario",
       "titulo": "La AGN responsabiliza a Luis Caputo y Federico Sturzenegger por la fuga de capitales por u$s86.000 millones",
       "categoria": "economia",
@@ -2122,56 +1979,113 @@
       "angulos": []
     },
     {
-      "id": "supernino-en-el-litoral-los-rios-parana-y-paraguay-al-borde",
-      "titulo": "Superniño en el Litoral: los ríos Paraná y Paraguay al borde de superar un récord histórico y más ciudades con evacuados",
+      "id": "hay-alerta-amarilla-por-tormentas-para-este-martes-22-de-dic",
+      "titulo": "Perú declarará en emergencia su sistema eléctrico para evitar que colapse por El Niño",
       "categoria": "social",
       "prioritaria": true,
-      "desde": "2026-12-22T01:20:07-03:00",
+      "desde": "2026-12-21T07:47:13-03:00",
       "calor": 47,
       "medios": [
-        "Infobae",
         "Clarín",
-        "TN"
+        "La Nación",
+        "Infobae"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "TN",
-          "titulo": "La crecida del río Paraguay superó el nivel de evacuación y complica a los vecinos de Clorinda que intentan salvar sus cosas",
-          "link": "https://tn.com.ar/sociedad/2026/12/22/la-crecida-del-rio-paraguay-supero-el-nivel-de-evacuacion-y-complica-a-los-vecinos-de-clorinda-que-intentan-salvar-sus-cosas/",
-          "hora": "2026-12-22T19:16:58-03:00"
+          "medio": "Infobae",
+          "titulo": "Perú declarará en emergencia su sistema eléctrico para evitar que colapse por El Niño",
+          "link": "https://www.infobae.com/america/agencias/2026/12/22/peru-declarara-en-emergencia-su-sistema-electrico-para-evitar-que-colapse-por-el-nino/",
+          "hora": "2026-12-22T20:45:22-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Paraguay empató 0-0 con Australia, terminó tercero en el Grupo D y deberá esperar para conocer a su rival de 16avos del Mundial",
-          "link": "https://www.infobae.com/deportes/2026/06/25/paraguay-australia-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber-clone-clone/",
-          "hora": "2026-12-22T16:54:04-03:00"
+          "titulo": "Anuncian cambios laborales por efectos del fenómeno El Niño: horario del sector público ahora es de 7:00 a.m. a 3:00 p.m.",
+          "link": "https://www.infobae.com/peru/2026/12/22/anuncian-cambios-laborales-por-efectos-del-fenomeno-el-nino-horario-del-sector-publico-ahora-es-de-700-am-a-300-pm/",
+          "hora": "2026-12-22T20:40:55-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Inglaterra empató 0-0 con Ghana y definirán su clasificación en la última fecha del Grupo L en el Mundial 2026",
-          "link": "https://www.infobae.com/deportes/2026/06/23/inglaterra-ghana-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-          "hora": "2026-12-22T16:27:10-03:00"
+          "titulo": "Gobierno declara en emergencia el sistema eléctrico por alta demanda de energía ante el Fenómeno El Niño y anuncia medidas",
+          "link": "https://www.infobae.com/peru/2026/12/22/gobierno-declara-en-emergencia-el-sistema-electrico-por-alta-demanda-de-energia-ante-el-fenomeno-el-nino-y-anuncia-medidas/",
+          "hora": "2026-12-22T20:33:59-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "El Niño: anticipan una fuerte crecida en el río Uruguay que pondrá en estado de alerta a varias ciudades",
-          "link": "https://www.infobae.com/sociedad/2026/12/16/el-nino-anticipan-una-fuerte-crecida-en-el-rio-uruguay-que-pondra-en-estado-de-alerta-a-varias-ciudades/",
-          "hora": "2026-12-22T14:23:27-03:00"
+          "titulo": "Cómo se cargarán los autos eléctricos e híbridos en los edificios con cocheras: qué dice una nueva ley porteña",
+          "link": "https://www.infobae.com/economia/2026/12/22/como-se-cargaran-los-autos-electricos-e-hibridos-en-los-edificios-con-cocheras-que-dice-una-nueva-ley-portena/",
+          "hora": "2026-12-22T09:56:36-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Súper Niño: la ONU estima hasta cuándo seguirá el fenómeno y el mes de su pico máximo",
+          "link": "https://www.lanacion.com.ar/el-mundo/super-nino-la-onu-estima-hasta-cuando-seguira-el-fenomeno-y-el-mes-de-su-pico-maximo-nid22122026/",
+          "hora": "2026-12-22T08:57:06-03:00"
         },
         {
           "medio": "Clarín",
-          "titulo": "Superniño en el Litoral: los ríos Paraná y Paraguay al borde de superar un récord histórico y más ciudades con evacuados",
-          "link": "https://www.clarin.com/sociedad/supernino-litoral-rios-parana-paraguay-borde-superar-record-historico-ciudades-evacuados_0_2GCrPAejxh.html",
-          "hora": "2026-12-22T06:00:42-03:00"
+          "titulo": "Alerta meteorológica hoy, EN VIVO: el Súper Niño, las tormentas y el pronóstico para Navidad",
+          "link": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-alertas-naranja-amarilla-tormentas-calor-extremo-centro-norte-argentina_0_4ye6ymXCVo.html",
+          "hora": "2026-12-22T08:42:17-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "lula-invito-a-villarruel-a-su-asuncion-pero-todavia-no-a-mil-2",
+      "titulo": "Donald Trump invitó a Javier Milei a una cena del Escudo de las Américas que se servirá en Mar-a-Lago",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-21T17:56:07-03:00",
+      "calor": 47,
+      "medios": [
+        "Infobae",
+        "Ámbito",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Página/12",
+          "titulo": "Trump invitó a Milei al “Escudo de las Américas” pero pegaría el faltazo",
+          "link": "https://www.pagina12.com.ar/2026/12/22/trump-invito-a-milei-al-escudo-de-las-americas-pero-pegaria-el-faltazo/",
+          "hora": "2026-12-22T20:49:00-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Se agrava la emergencia en el Litoral: el agua avanza en Chaco y el río Paraná podría superar los 8 metros antes de fin de año",
-          "link": "https://www.infobae.com/sociedad/2026/12/22/se-agrava-la-emergencia-en-el-litoral-el-agua-avanza-en-chaco-y-el-rio-parana-podria-superar-los-8-metros-antes-de-fin-de-ano/",
-          "hora": "2026-12-22T01:20:07-03:00"
+          "titulo": "Abelardo de la Espriella delegó en José Manuel Restrepo su participación en el Escudo de las Américas: “Tenemos un compromiso por la seguridad”",
+          "link": "https://www.infobae.com/colombia/2026/12/22/abelardo-de-la-espriella-delego-en-jose-manuel-restrepo-su-participacion-en-el-escudo-de-las-americas-tenemos-un-compromiso-por-la-seguridad/",
+          "hora": "2026-12-22T20:46:42-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Trump recibe a Eisenkot en su residencia de Mar-a-Lago para abrir una nueva etapa en la relación Estados Unidos-Israel",
+          "link": "https://www.infobae.com/america/mundo/2026/12/22/trump-recibe-a-eisenkot-en-su-residencia-de-mar-a-lago-para-abrir-una-nueva-etapa-en-la-relacion-estados-unidos-israel/",
+          "hora": "2026-12-22T19:57:02-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Trump prepara la mesa de fin de año para recibir a sus aliados: Milei fue invitado a una cumbre en Mar-a-Lago",
+          "link": "https://www.pagina12.com.ar/2026/12/22/trump-prepara-la-mesa-de-fin-de-ano-para-recibir-a-sus-aliados-milei-fue-invitado-a-una-cumbre-en-mar-a-lago/",
+          "hora": "2026-12-22T12:25:03-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Donald Trump invitó a Javier Milei a una cena en Mar-a-Lago",
+          "link": "https://www.ambito.com/politica/donald-trump-invito-javier-milei-una-cena-mar-a-lago-n6358559",
+          "hora": "2026-12-22T11:23:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Donald Trump invitó a Javier Milei a una cena del Escudo de las Américas que se servirá en Mar-a-Lago",
+          "link": "https://www.infobae.com/politica/2026/12/22/donald-trump-invito-a-javier-milei-a-una-cena-del-escudo-de-las-americas-que-se-servira-en-mar-a-lago/",
+          "hora": "2026-12-22T03:29:45-03:00"
         }
       ],
       "oficiales": [],
@@ -2425,51 +2339,6 @@
       "angulos": []
     },
     {
-      "id": "hay-alerta-amarilla-por-tormentas-para-este-martes-22-de-dic",
-      "titulo": "Súper Niño: la ONU estima hasta cuándo seguirá el fenómeno y el mes de su pico máximo",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-21T07:47:13-03:00",
-      "calor": 45,
-      "medios": [
-        "Clarín",
-        "La Nación",
-        "Infobae"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Anuncian cambios laborales por efectos del fenómeno El Niño: horario del sector público ahora es de 7:00 a.m. a 3:00 p.m.",
-          "link": "https://www.infobae.com/peru/2026/12/22/anuncian-cambios-laborales-por-efectos-del-fenomeno-el-nino-horario-del-sector-publico-ahora-es-de-700-am-a-300-pm/",
-          "hora": "2026-12-22T20:40:55-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Gobierno declara en emergencia el sistema eléctrico por alta demanda de energía ante el Fenómeno El Niño y anuncia medidas",
-          "link": "https://www.infobae.com/peru/2026/12/22/gobierno-declara-en-emergencia-el-sistema-electrico-por-alta-demanda-de-energia-ante-el-fenomeno-el-nino-y-anuncia-medidas/",
-          "hora": "2026-12-22T20:33:59-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Súper Niño: la ONU estima hasta cuándo seguirá el fenómeno y el mes de su pico máximo",
-          "link": "https://www.lanacion.com.ar/el-mundo/super-nino-la-onu-estima-hasta-cuando-seguira-el-fenomeno-y-el-mes-de-su-pico-maximo-nid22122026/",
-          "hora": "2026-12-22T08:57:06-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Alerta meteorológica hoy, EN VIVO: el Súper Niño, las tormentas y el pronóstico para Navidad",
-          "link": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-alertas-naranja-amarilla-tormentas-calor-extremo-centro-norte-argentina_0_4ye6ymXCVo.html",
-          "hora": "2026-12-22T08:42:17-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "hay-alerta-amarilla-por-tormentas-para-este-martes-22-de-dic-2",
       "titulo": "En medio de las altas temperaturas, cerca de 30 mil usuarios siguen sin luz en el AMBA: las principales zonas afectadas",
       "categoria": "social",
@@ -2560,96 +2429,6 @@
       "angulos": []
     },
     {
-      "id": "lula-invito-a-villarruel-a-su-asuncion-pero-todavia-no-a-mil-2",
-      "titulo": "Donald Trump invitó a Javier Milei a una cena del Escudo de las Américas que se servirá en Mar-a-Lago",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-21T17:56:07-03:00",
-      "calor": 45,
-      "medios": [
-        "Infobae",
-        "Ámbito",
-        "Página/12"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Trump recibe a Eisenkot en su residencia de Mar-a-Lago para abrir una nueva etapa en la relación Estados Unidos-Israel",
-          "link": "https://www.infobae.com/america/mundo/2026/12/22/trump-recibe-a-eisenkot-en-su-residencia-de-mar-a-lago-para-abrir-una-nueva-etapa-en-la-relacion-estados-unidos-israel/",
-          "hora": "2026-12-22T19:57:02-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Trump prepara la mesa de fin de año para recibir a sus aliados: Milei fue invitado a una cumbre en Mar-a-Lago",
-          "link": "https://www.pagina12.com.ar/2026/12/22/trump-prepara-la-mesa-de-fin-de-ano-para-recibir-a-sus-aliados-milei-fue-invitado-a-una-cumbre-en-mar-a-lago/",
-          "hora": "2026-12-22T12:25:03-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Donald Trump invitó a Javier Milei a una cena en Mar-a-Lago",
-          "link": "https://www.ambito.com/politica/donald-trump-invito-javier-milei-una-cena-mar-a-lago-n6358559",
-          "hora": "2026-12-22T11:23:00-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Donald Trump invitó a Javier Milei a una cena del Escudo de las Américas que se servirá en Mar-a-Lago",
-          "link": "https://www.infobae.com/politica/2026/12/22/donald-trump-invito-a-javier-milei-a-una-cena-del-escudo-de-las-americas-que-se-servira-en-mar-a-lago/",
-          "hora": "2026-12-22T03:29:45-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "el-documental-que-sigue-el-juicio-por-la-muerte-de-maradona",
-      "titulo": "El documental que sigue el juicio por la muerte de Maradona estrena su capítulo final con los alegatos de cierre",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-21T21:00:00-03:00",
-      "calor": 45,
-      "medios": [
-        "La Nación",
-        "Clarín",
-        "Infobae"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Trump y Eisenkot abren un nuevo capítulo en la relación entre ambos países: armas e irán, en la agenda",
-          "link": "https://www.lanacion.com.ar/estados-unidos/trump-recibio-a-eisenkot-en-un-encuentro-que-puede-marcar-el-rumbo-de-la-relacion-entre-los-dos-nid22122026/",
-          "hora": "2026-12-22T20:19:44-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El documental que sigue el juicio por la muerte de Maradona estrena su capítulo final con los alegatos de cierre",
-          "link": "https://www.infobae.com/entretenimiento/2026/12/22/el-documental-que-sigue-el-juicio-por-la-muerte-de-maradona-estrena-su-capitulo-final-con-los-alegatos-de-cierre/",
-          "hora": "2026-12-22T14:45:12-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Argentina vuelve al Mundial de básquetbol: el documental que reconstruye el ciclo de Pablo Prigioni en la Selección",
-          "link": "https://www.clarin.com/deportes/argentina-vuelve-mundial-basquetbol-documental-reconstruye-ciclo-pablo-prigioni-seleccion_0_GJgssQzyNr.html",
-          "hora": "2026-12-22T13:56:23-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Agenda de TV y streaming del martes: fútbol de Europa y toda la acción del basquetbol",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/la-agenda-de-la-tv-del-martes-futbol-de-europa-y-toda-la-accion-del-basquet-nid21122026/",
-          "hora": "2026-12-21T21:00:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "el-gobierno-ratifico-como-jefe-de-la-side-a-cristian-auguadr",
       "titulo": "El Gobierno ratificó como jefe de la SIDE a Cristian Auguadra tras las revelaciones sobre su vínculo con Lázaro Báez",
       "categoria": "politica",
@@ -2695,6 +2474,31 @@
       "angulos": []
     },
     {
+      "id": "diputados-sanciono-la-nueva-ley-de-cabotaje-que-libera-el-tr-2",
+      "titulo": "Diputados reformó el régimen de cabotaje y de la Marina Mercante: qué impacto puede tener en las provincias",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-22T03:37:58-03:00",
+      "calor": 45,
+      "medios": [
+        "Ámbito"
+      ],
+      "en_x": true,
+      "posicion_x": 20,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Ámbito",
+          "titulo": "Diputados reformó el régimen de cabotaje y de la Marina Mercante: qué impacto puede tener en las provincias",
+          "link": "https://www.ambito.com/politica/diputados-reformo-el-regimen-cabotaje-y-la-marina-mercante-que-impacto-puede-tener-las-provincias-n6358823",
+          "hora": "2026-12-22T18:38:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "hasta-ahora-pude-zafar-construyo-un-muro-de-500-metros-y-tem",
       "titulo": "“Hasta ahora pude zafar”: construyó un muro de 500 metros y teme perder la casa si cede por el avance del agua",
       "categoria": "social",
@@ -2733,6 +2537,51 @@
           "titulo": "Liberty Media busca en MotoGP el negocio que construyó con la Fórmula 1: patrocinios, televisión y más ingresos",
           "link": "https://www.ambito.com/deportes/liberty-media-busca-motogp-el-negocio-que-construyo-la-formula-1-patrocinios-television-y-mas-ingresos-n6358279",
           "hora": "2026-12-22T07:29:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "la-venta-de-inmuebles-crecio-23-en-caba-y-retrocedio-en-la-p",
+      "titulo": "La venta de inmuebles creció 23% en CABA y retrocedió en la Provincia: cuánto cuesta comprar un departamento en cada zona",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-22T11:54:46-03:00",
+      "calor": 45,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Clarín"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Universitario inició la venta de entradas para la Noche Crema 2027: precios, sectores disponibles y cómo comprar",
+          "link": "https://www.infobae.com/peru/deportes/2026/12/22/universitario-inicio-la-venta-de-entradas-para-la-noche-crema-2027-precios-sectores-disponibles-y-como-comprar/",
+          "hora": "2026-12-22T20:52:21-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Caso Nisman: Berni presentó un escrito para aclarar su situación, pero Ercolini terminó indagándolo",
+          "link": "https://www.clarin.com/politica/caso-nisman-berni-presento-escrito-aclarar-situacion-ercolini-termino-indagandolo_0_19bSAvvR16.html",
+          "hora": "2026-12-22T17:07:56-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Sergio Berni fue indagado hoy en la causa que investiga si se adulteraron pruebas en el departamento de Nisman luego de encontrado muerto",
+          "link": "https://www.lanacion.com.ar/politica/citan-a-indagatoria-para-hoy-a-sergio-berni-por-arruinar-la-escena-del-crimen-del-fiscal-nisman-nid22122026/",
+          "hora": "2026-12-22T13:59:31-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "La venta de inmuebles creció 23% en CABA y retrocedió en la Provincia: cuánto cuesta comprar un departamento en cada zona",
+          "link": "https://www.infobae.com/economia/2026/12/22/la-venta-de-inmuebles-crecio-23-en-caba-y-retrocedio-en-la-provincia-cuanto-cuesta-comprar-un-departamento-en-cada-zona/",
+          "hora": "2026-12-22T11:54:46-03:00"
         }
       ],
       "oficiales": [],
@@ -2965,6 +2814,57 @@
       "angulos": []
     },
     {
+      "id": "la-formula-1-destaco-una-espectacular-maniobra-de-franco-col-2",
+      "titulo": "Roberto Martínez, el entrenador que reemplazará a Mauricio Pochettino en la selección de Estados Unidos",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-20T00:01:01-03:00",
+      "calor": 44,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Una leyenda del Manchester United vapuleó al capitán de los Diablos Rojos en medio de la despedida de Tevez: “Que se vaya, no es un líder”",
+          "link": "https://www.infobae.com/deportes/2026/12/22/una-leyenda-del-manchester-united-vapuleo-al-capitan-de-los-diablos-rojos-en-medio-de-la-despedida-de-tevez-que-se-vaya-no-es-un-lider/",
+          "hora": "2026-12-22T15:31:21-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Manchester United: crecen los rumores sobre el despido de Mauricio Pochettino tras un mes en el cargo",
+          "link": "https://www.ambito.com/deportes/manchester-united-crecen-los-rumores-el-despido-mauricio-pochettino-un-mes-el-cargo-n6358655",
+          "hora": "2026-12-22T14:02:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Roberto Martínez, el entrenador que reemplazará a Mauricio Pochettino en la selección de Estados Unidos",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/roberto-martinez-el-entrenador-que-reemplazara-a-mauricio-pochettino-en-la-seleccion-de-estados-nid22122026/",
+          "hora": "2026-12-22T13:31:30-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "En fotos: los famosos que dijeron presente en la despedida de Carlos Tévez",
+          "link": "https://www.lanacion.com.ar/espectaculos/personajes/en-fotos-los-famosos-que-dijeron-presente-en-la-despedida-de-carlos-tevez-nid22122026/",
+          "hora": "2026-12-22T12:51:35-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El video inédito de Boca con la intimidad del reencuentro entre Riquelme y las leyendas del fútbol mundial en la despedida de Tevez",
+          "link": "https://www.infobae.com/deportes/2026/12/22/el-video-inedito-de-boca-con-la-intimidad-del-reencuentro-entre-riquelme-y-las-leyendas-del-futbol-mundial-en-la-despedida-de-tevez/",
+          "hora": "2026-12-21T21:45:08-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "tiene-toda-la-razon-britney-spears-defendio-a-justin-timberl",
       "titulo": "Por qué Britney Spears pide que “dejen en paz” a Justin Timberlake",
       "categoria": "espectaculos",
@@ -3049,6 +2949,107 @@
       "angulos": []
     },
     {
+      "id": "hay-alerta-amarilla-por-tormentas-para-este-martes-22-de-dic-2-2",
+      "titulo": "PAMI Santa Cruz: piden citar a una testigo bajo reserva de identidad",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-21T07:47:13-03:00",
+      "calor": 43,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "El temporal con granizo ya dejó hasta 24.000 hectáreas afectadas en la principal zona agrícola",
+          "link": "https://www.lanacion.com.ar/economia/campo/relevamiento-el-temporal-con-granizo-ya-dejo-hasta-24000-hectareas-afectadas-en-la-principal-zona-nid22122026/",
+          "hora": "2026-12-22T19:49:09-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Una estancia ganadera de Santa Cruz tenía 15.000 hectáreas en 2009: 17 años después, es una reserva que protege fósiles",
+          "link": "https://tn.com.ar/sociedad/2026/12/22/una-estancia-ganadera-de-santa-cruz-tenia-15000-hectareas-en-2009-17-anos-despues-es-una-reserva-que-protege-fosiles/",
+          "hora": "2026-12-22T18:33:18-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "PAMI Santa Cruz: piden citar a una testigo bajo reserva de identidad",
+          "link": "https://www.infobae.com/politica/2026/12/22/pami-santa-cruz-piden-citar-a-una-testigo-bajo-reserva-de-identidad/",
+          "hora": "2026-12-22T16:09:06-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "hay-alerta-amarilla-por-tormentas-para-este-martes-22-de-dic-2-2-2",
+      "titulo": "La sensación térmica superó los 36° en el AMBA y rige una alerta amarilla por tormentas: el tiempo para el resto del país",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-21T07:47:13-03:00",
+      "calor": 43,
+      "medios": [
+        "Infobae",
+        "La Nación"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Rige una alerta por tormentas y vientos fuertes en el AMBA y varias provincias: cuándo llegarían las lluvias",
+          "link": "https://www.infobae.com/sociedad/2026/12/22/rige-una-alerta-por-tormentas-y-vientos-fuertes-en-el-amba-y-varias-provincias-cuando-llegarian-las-lluvias/",
+          "hora": "2026-12-22T20:13:34-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Alerta amarilla por tormentas en el AMBA para la noche del martes 22 de diciembre: los horarios por zona",
+          "link": "https://www.lanacion.com.ar/clima/buenos-aires/alerta-amarilla-por-tormentas-en-el-amba-para-la-noche-del-martes-22-de-diciembre-los-horarios-por-nid22122026/",
+          "hora": "2026-12-22T19:20:35-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Alerta por la llegada de tormentas para este martes 22 de diciembre en la ciudad de Buenos Aires y en varias provincias",
+          "link": "https://www.lanacion.com.ar/sociedad/alerta-por-la-llegada-de-tormentas-para-este-martes-22-de-diciembre-en-la-ciudad-de-buenos-aires-y-nid22122026/",
+          "hora": "2026-12-22T13:40:39-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "La sensación térmica superó los 36° en el AMBA y rige una alerta amarilla por tormentas: el tiempo para el resto del país",
+          "link": "https://www.infobae.com/sociedad/2026/12/22/rige-una-alerta-amarilla-por-tormentas-en-el-amba-el-tiempo-para-el-resto-del-pais/",
+          "hora": "2026-12-22T12:52:10-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Hay alerta naranja y amarilla por tormentas fuertes y calor extremo para este martes 22 de diciembre: las provincias afectadas",
+          "link": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-fuertes-y-calor-extremo-para-este-martes-22-de-diciembre-nid21122026/",
+          "hora": "2026-12-22T08:07:56-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Los videos de la impactante tormenta con granizo que se registró en varias localidades de Buenos Aires: cómo estará el tiempo hoy",
+          "link": "https://www.infobae.com/sociedad/2026/12/21/registraron-una-impactante-tormenta-y-granizo-en-pba-siguen-las-alertas-en-el-amba-y-otras-nueve-provincias/",
+          "hora": "2026-12-22T05:14:04-03:00"
+        }
+      ],
+      "oficiales": [
+        {
+          "fuente": "CEPA",
+          "titulo": "Evolución de indicadores socioeconómicos en provincia de Buenos Aires: datos a noviembre 2026",
+          "link": "https://centrocepa.com.ar/documentos/informes/913-evolucion-de-indicadores-socioeconomicos-en-provincia-de-buenos-aires-datos-a-noviembre-2026"
+        }
+      ],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "el-hijo-mayor-de-maradona-celebra-las-condenas",
       "titulo": "“Tienen la pena que se merecen”: las reacciones de Dalma y Gianinna tras la condena a los médicos de Maradona",
       "categoria": "social",
@@ -3125,77 +3126,38 @@
       "angulos": []
     },
     {
-      "id": "la-sorprendente-interpretacion-del-vocalista-de-metallica-so",
-      "titulo": "La sorprendente interpretación del vocalista de Metallica sobre “Tiny Dancer” de Elton John: “Se trata de su pene”",
+      "id": "el-documental-que-sigue-el-juicio-por-la-muerte-de-maradona-2",
+      "titulo": "Trump y Eisenkot abren un nuevo capítulo en la relación entre ambos países: armas e irán, en la agenda",
       "categoria": "espectaculos",
       "prioritaria": false,
-      "desde": "2026-12-22T10:42:33-03:00",
+      "desde": "2026-12-21T21:00:00-03:00",
       "calor": 43,
       "medios": [
-        "La Nación",
         "Infobae",
-        "TN"
+        "La Nación",
+        "Ámbito"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "TN",
-          "titulo": "James Hetfield de Metallica sorprendió con su interpretación de un clásico de Elton John: “Es sobre su pene”",
-          "link": "https://tn.com.ar/musica/noticias/2026/12/22/james-hetfield-de-metallica-sorprendio-con-su-interpretacion-de-un-clasico-de-elton-john-es-sobre-su-pene/",
-          "hora": "2026-12-22T19:59:57-03:00"
+          "medio": "Ámbito",
+          "titulo": "Gadi Eisenkot llegó a EEUU para reunirse con Donald Trump con foco en la guerra con Irán",
+          "link": "https://www.ambito.com/mundo/gadi-eisenkot-se-reunira-donald-trump-primera-vez-foco-la-guerra-iran-n6358636",
+          "hora": "2026-12-22T20:43:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Trump y Eisenkot abren un nuevo capítulo en la relación entre ambos países: armas e irán, en la agenda",
+          "link": "https://www.lanacion.com.ar/estados-unidos/trump-recibio-a-eisenkot-en-un-encuentro-que-puede-marcar-el-rumbo-de-la-relacion-entre-los-dos-nid22122026/",
+          "hora": "2026-12-22T20:19:44-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "La sorprendente interpretación del vocalista de Metallica sobre “Tiny Dancer” de Elton John: “Se trata de su pene”",
-          "link": "https://www.infobae.com/entretenimiento/2026/12/22/la-sorprendente-interpretacion-del-vocalista-de-metallica-sobre-tiny-dancer-de-elton-john-se-trata-de-su-pene/",
-          "hora": "2026-12-22T19:51:45-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "La sorprendente caracterización de Paul Mescal para el rodaje de la nueva película de Los Beatles",
-          "link": "https://www.lanacion.com.ar/espectaculos/personajes/la-sorprendente-caracterizacion-de-paul-mescal-para-el-rodaje-de-la-nueva-pelicula-de-los-beatles-nid22122026/",
-          "hora": "2026-12-22T10:42:33-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "plazo-fijo-cual-es-la-tasa-de-interes-banco-por-banco-este-m",
-      "titulo": "Plazo fijo: cuál es la tasa de interés banco por banco este martes 22 de diciembre",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-22T11:38:03-03:00",
-      "calor": 43,
-      "medios": [
-        "La Nación",
-        "Ámbito",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Quiénes acceden a los préstamos personales de $20.000.000 y cuáles son las tasas de interés en diciembre",
-          "link": "https://tn.com.ar/economia/2026/12/22/quienes-acceden-a-los-prestamos-personales-de-20000000-y-cuales-son-las-tasas-de-interes-en-diciembre/",
-          "hora": "2026-12-22T19:17:29-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Plazo fijo: cuánto ganás hoy con $1.500.000 tras la suba de tasas",
-          "link": "https://www.ambito.com/economia/plazo-fijo-cuanto-ganas-hoy-1500000-la-suba-tasas-n6358709",
-          "hora": "2026-12-22T16:00:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Plazo fijo: cuál es la tasa de interés banco por banco este martes 22 de diciembre",
-          "link": "https://www.lanacion.com.ar/economia/plazo-fijo-cual-es-la-tasa-de-interes-banco-por-banco-este-martes-22-de-diciembre-nid22122026/",
-          "hora": "2026-12-22T11:38:03-03:00"
+          "titulo": "El documental que sigue el juicio por la muerte de Maradona estrena su capítulo final con los alegatos de cierre",
+          "link": "https://www.infobae.com/entretenimiento/2026/12/22/el-documental-que-sigue-el-juicio-por-la-muerte-de-maradona-estrena-su-capitulo-final-con-los-alegatos-de-cierre/",
+          "hora": "2026-12-22T14:45:12-03:00"
         }
       ],
       "oficiales": [],
@@ -3467,14 +3429,14 @@
       "link": "https://www.google.com/search?q=la%20ni%C3%B1a"
     },
     {
-      "nombre": "reforma",
-      "trafico": "100+",
-      "link": "https://www.google.com/search?q=reforma"
-    },
-    {
       "nombre": "asueto bancario 24 y 31 de diciembre 2026",
       "trafico": "100+",
       "link": "https://www.google.com/search?q=asueto%20bancario%2024%20y%2031%20de%20diciembre%202026"
+    },
+    {
+      "nombre": "reforma",
+      "trafico": "100+",
+      "link": "https://www.google.com/search?q=reforma"
     },
     {
       "nombre": "comercio",
@@ -3493,13 +3455,8 @@
     },
     {
       "nombre": "rauw alejandro",
-      "trafico": "200+",
+      "trafico": "500+",
       "link": "https://www.google.com/search?q=rauw%20alejandro"
-    },
-    {
-      "nombre": "clima tucuman",
-      "trafico": "2000+",
-      "link": "https://www.google.com/search?q=clima%20tucuman"
     }
   ],
   "estado_fuentes": [
@@ -3541,7 +3498,7 @@
     {
       "fuente": "Google Trends AR",
       "ok": true,
-      "items": 9
+      "items": 8
     },
     {
       "fuente": "INDEC (calendario)",
