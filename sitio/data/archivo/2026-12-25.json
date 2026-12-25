@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T14:38:52-03:00",
+  "actualizado": "2026-12-25T14:55:11-03:00",
   "proxima_actualizacion": "2026-12-25T16:00:00-03:00",
   "ia_disponible": false,
   "agenda_hoy": [],
@@ -93,7 +93,7 @@
       "categoria": "deportes",
       "prioritaria": false,
       "desde": "2026-12-21T03:44:24-03:00",
-      "calor": 66,
+      "calor": 65,
       "medios": [
         "Clarín",
         "Infobae",
@@ -178,6 +178,64 @@
           "titulo": "Por dónde está Papá Noel EN VIVO: horarios, cuándo llega y el camino en Nochebuena según Santa Tracker",
           "link": "https://www.lanacion.com.ar/sociedad/por-donde-esta-papa-noel-en-vivo-horarios-cuando-llega-y-el-camino-en-nochebuena-segun-santa-tracker-nid24122026/",
           "hora": "2026-12-24T15:31:21-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "hay-alerta-amarilla-por-tormentas-para-este-martes-22-de-dic-2-2-2-2-2",
+      "titulo": "Sigue el calor y se mantienen las alertas por tormentas: cómo estará el tiempo durante la Navidad",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-21T07:47:13-03:00",
+      "calor": 64,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Página/12",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Diluvia en Buenos Aires y hay alerta amarilla en varias provincias: cómo sigue el tiempo este 25 de diciembre",
+          "link": "https://tn.com.ar/sociedad/2026/12/25/alerta-amarilla-por-tormentas-en-buenos-aires-a-que-hora-llegarian-las-lluvias-el-25-de-diciembre/",
+          "hora": "2026-12-25T14:09:34-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Hay alerta amarilla por tormentas para este viernes 25 de diciembre en Salta: las zonas afectadas",
+          "link": "https://tn.com.ar/clima/alertas/2026/12/25/clima-en-salta-hoy-viernes-25-de-diciembre-lluvia-moderada-y-calor/",
+          "hora": "2026-12-25T13:33:05-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "La Ciudad de Buenos Aires y ocho provincias bajo alerta amarilla por tormentas fuertes",
+          "link": "https://www.pagina12.com.ar/2026/12/25/la-ciudad-de-buenos-aires-y-ocho-provincias-bajo-alerta-amarilla-por-tormentas-fuertes/",
+          "hora": "2026-12-25T08:27:13-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Sigue el calor y se mantienen las alertas por tormentas: cómo estará el tiempo durante la Navidad",
+          "link": "https://www.infobae.com/sociedad/2026/12/24/sigue-el-calor-y-se-mantienen-las-alertas-por-tormentas-como-estara-el-tiempo-durante-la-nochebuena-y-en-navidad/",
+          "hora": "2026-12-25T00:26:59-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Hay alerta roja y naranja por calor extremo y tormentas para este viernes 25 de diciembre: las provincias afectadas",
+          "link": "https://www.lanacion.com.ar/sociedad/hay-alerta-roja-y-naranja-por-calor-extremo-y-tormentas-para-este-viernes-25-de-diciembre-las-nid25122026/",
+          "hora": "2026-12-25T00:10:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Comenzaron los controles de alcoholemia por Navidad en la Ciudad de Buenos Aires: cómo será el operativo",
+          "link": "https://www.infobae.com/sociedad/2026/12/24/comenzaron-los-controles-de-alcoholemia-por-navidad-en-la-ciudad-de-buenos-aires-como-sera-el-operativo/",
+          "hora": "2026-12-24T19:04:51-03:00"
         }
       ],
       "oficiales": [],
@@ -276,63 +334,6 @@
       "angulos": []
     },
     {
-      "id": "hay-alerta-amarilla-por-tormentas-para-este-martes-22-de-dic-2-2-2-2-2",
-      "titulo": "Hay alerta amarilla por tormentas para este viernes 25 de diciembre en Tucumán: las zonas afectadas",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-21T07:47:13-03:00",
-      "calor": 61,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": true,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Hay alerta amarilla por tormentas para este viernes 25 de diciembre en Salta: las zonas afectadas",
-          "link": "https://tn.com.ar/clima/alertas/2026/12/25/clima-en-salta-hoy-viernes-25-de-diciembre-lluvia-moderada-y-calor/",
-          "hora": "2026-12-25T13:33:05-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Hay alerta amarilla por tormentas para este viernes 25 de diciembre en Jujuy: las zonas afectadas",
-          "link": "https://tn.com.ar/clima/alertas/2026/12/25/hay-alerta-naranja-por-tormentas-para-este-viernes-25-de-diciembre-en-jujuy-las-zonas-afectadas/",
-          "hora": "2026-12-25T13:32:53-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Hay alerta amarilla por tormentas para este viernes 25 de diciembre en Catamarca: las zonas afectadas",
-          "link": "https://tn.com.ar/clima/alertas/2026/12/25/hay-alerta-amarilla-por-tormentas-para-este-viernes-25-de-diciembre-en-catamarca-las-zonas-afectadas/",
-          "hora": "2026-12-25T13:32:45-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Hay alerta amarilla por tormentas para este viernes 25 de diciembre en Tucumán: las zonas afectadas",
-          "link": "https://tn.com.ar/clima/alertas/2026/12/25/hay-alerta-amarilla-por-tormentas-para-este-viernes-25-de-diciembre-en-tucuman-las-zonas-afectadas/",
-          "hora": "2026-12-25T02:02:11-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Sigue el calor y se mantienen las alertas por tormentas: cómo estará el tiempo durante la Navidad",
-          "link": "https://www.infobae.com/sociedad/2026/12/24/sigue-el-calor-y-se-mantienen-las-alertas-por-tormentas-como-estara-el-tiempo-durante-la-nochebuena-y-en-navidad/",
-          "hora": "2026-12-25T00:26:59-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Hay alerta roja y naranja por calor extremo y tormentas para este viernes 25 de diciembre: las provincias afectadas",
-          "link": "https://www.lanacion.com.ar/sociedad/hay-alerta-roja-y-naranja-por-calor-extremo-y-tormentas-para-este-viernes-25-de-diciembre-las-nid25122026/",
-          "hora": "2026-12-25T00:10:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "leandro-paredes-el-viaje-circular-de-aquel-adolescente-que-v",
       "titulo": "Leandro Paredes: el viaje circular de aquel adolescente que volvió a su casa para ser feliz",
       "categoria": "deportes",
@@ -390,6 +391,70 @@
           "titulo": "Video: Ramiro Funes Mori mostró su fanatismo por BTS y se hizo viral por un extraño baile",
           "link": "https://tn.com.ar/deportes/futbol/2026/12/25/video-ramiro-funes-mori-mostro-su-fanatismo-por-bts-y-se-hizo-viral-por-un-extrano-baile/",
           "hora": "2026-12-25T11:20:52-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "de-lionel-messi-a-nico-paz-los-diez-argentinos-que-the-guard",
+      "titulo": "De Lionel Messi a Nico Paz: los diez argentinos que The Guardian eligió entre los mejores futbolistas del mundo",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-24T11:43:05-03:00",
+      "calor": 52,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Clarín",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Las fotos del festejo de Navidad de Lionel Messi: el particular detalle que sorprendió a sus seguidores",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/25/las-fotos-del-festejo-de-navidad-de-lionel-messi-el-particular-detalle-que-sorprendio-a-sus-seguidores/",
+          "hora": "2026-12-25T14:46:47-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Las fotos del festejo navideño de Lionel Messi, Antonella Roccuzzo y sus tres hijos: el detalle en la decoración",
+          "link": "https://www.infobae.com/deportes/2026/12/25/las-fotos-del-festejo-navideno-de-lionel-messi-antonella-roccuzzo-y-sus-tres-hijos-el-detalle-en-la-decoracion/",
+          "hora": "2026-12-25T14:42:18-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Nico Paz y su novia Emma Ramírez pasaron Navidad en Finlandia: el álbum con las espectaculares fotos",
+          "link": "https://www.infobae.com/deportes/2026/12/25/nico-paz-y-su-novia-emma-ramirez-pasaron-navidad-en-finlandia-el-album-con-las-espectaculares-fotos/",
+          "hora": "2026-12-25T14:06:47-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Los 100 mejores futbolistas del mundo según The Guardian: Messi volvió al top 10 y hay otros nueve argentinos, de Nico Paz a Leandro Paredes",
+          "link": "https://www.clarin.com/deportes/100-mejores-futbolistas-mundo-the-guardian-messi-volvio-top-10-argentinos-nico-paz-leandro-paredes_0_ynQWJzw11M.html",
+          "hora": "2026-12-25T13:37:23-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Lionel Messi volvió al top 10 y otros nueve argentinos se metieron en un ranking de los mejores futbolistas del mundo",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/25/lionel-messi-volvio-al-top-10-y-otros-nueve-argentinos-se-metieron-en-un-ranking-de-los-mejores-futbolistas-del-mundo/",
+          "hora": "2026-12-25T12:40:41-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "De Lionel Messi a Nico Paz: los diez argentinos que The Guardian eligió entre los mejores futbolistas del mundo",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/de-lionel-messi-a-nico-paz-los-diez-argentinos-que-the-guardian-eligio-entre-los-mejores-futbolistas-nid24122026/",
+          "hora": "2026-12-24T18:22:31-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Polémica por el ranking de los 100 mejores futbolistas de 2026: qué puesto ocupa Messi y los diez argentinos del listado",
+          "link": "https://www.infobae.com/deportes/2026/12/24/polemica-por-el-ranking-de-los-100-mejores-futbolistas-de-2026-que-puesto-ocupa-messi-y-los-diez-argentinos-del-listado/",
+          "hora": "2026-12-24T15:06:13-03:00"
         }
       ],
       "oficiales": [],
@@ -510,64 +575,6 @@
       "angulos": []
     },
     {
-      "id": "de-lionel-messi-a-nico-paz-los-diez-argentinos-que-the-guard",
-      "titulo": "De Lionel Messi a Nico Paz: los diez argentinos que The Guardian eligió entre los mejores futbolistas del mundo",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-24T11:43:05-03:00",
-      "calor": 51,
-      "medios": [
-        "Infobae",
-        "La Nación",
-        "Clarín",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Las fotos del festejo navideño de Lionel Messi, Antonella Roccuzzo y sus tres hijos: el detalle en la decoración",
-          "link": "https://www.infobae.com/deportes/2026/12/25/las-fotos-del-festejo-navideno-de-lionel-messi-antonella-roccuzzo-y-sus-tres-hijos-el-detalle-en-la-decoracion/",
-          "hora": "2026-12-25T14:35:29-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Nico Paz y su novia Emma Ramírez pasaron Navidad en Finlandia: el álbum con las espectaculares fotos",
-          "link": "https://www.infobae.com/deportes/2026/12/25/nico-paz-y-su-novia-emma-ramirez-pasaron-navidad-en-finlandia-el-album-con-las-espectaculares-fotos/",
-          "hora": "2026-12-25T14:06:47-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Los 100 mejores futbolistas del mundo según The Guardian: Messi volvió al top 10 y hay otros nueve argentinos, de Nico Paz a Leandro Paredes",
-          "link": "https://www.clarin.com/deportes/100-mejores-futbolistas-mundo-the-guardian-messi-volvio-top-10-argentinos-nico-paz-leandro-paredes_0_ynQWJzw11M.html",
-          "hora": "2026-12-25T13:37:23-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Lionel Messi volvió al top 10 y otros nueve argentinos se metieron en un ranking de los mejores futbolistas del mundo",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/25/lionel-messi-volvio-al-top-10-y-otros-nueve-argentinos-se-metieron-en-un-ranking-de-los-mejores-futbolistas-del-mundo/",
-          "hora": "2026-12-25T12:40:41-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "De Lionel Messi a Nico Paz: los diez argentinos que The Guardian eligió entre los mejores futbolistas del mundo",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/de-lionel-messi-a-nico-paz-los-diez-argentinos-que-the-guardian-eligio-entre-los-mejores-futbolistas-nid24122026/",
-          "hora": "2026-12-24T18:22:31-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Polémica por el ranking de los 100 mejores futbolistas de 2026: qué puesto ocupa Messi y los diez argentinos del listado",
-          "link": "https://www.infobae.com/deportes/2026/12/24/polemica-por-el-ranking-de-los-100-mejores-futbolistas-de-2026-que-puesto-ocupa-messi-y-los-diez-argentinos-del-listado/",
-          "hora": "2026-12-24T15:06:13-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "tras-las-nuevas-declaraciones-de-milei-sobre-libra-la-oposic",
       "titulo": "Tras las nuevas declaraciones de Milei sobre $LIBRA, la oposición ampliará el pedido de juicio político",
       "categoria": "politica",
@@ -664,6 +671,38 @@
       "angulos": []
     },
     {
+      "id": "detuvieron-a-un-ex-deportista-olimpico-argentino-por-narcotr",
+      "titulo": "Detuvieron a un ex deportista olímpico argentino por narcotráfico: hallaron una avioneta con 480 kilos de cocaína",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-25T12:20:05-03:00",
+      "calor": 51,
+      "medios": [
+        "Infobae",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "Ámbito",
+          "titulo": "Detuvieron a un ex deportista olímpico argentino por narcotráfico: hallaron una avioneta con 480 kilos de cocaína",
+          "link": "https://www.ambito.com/informacion-general/detuvieron-un-ex-deportista-olimpico-argentino-narcotrafico-hallaron-una-avioneta-480-kilos-cocaina-n6359703",
+          "hora": "2026-12-25T14:03:14-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Detuvieron a un ex deportista olímpico argentino en una causa por narcotráfico: la policía interceptó una avioneta con 480 kilos de cocaína",
+          "link": "https://www.infobae.com/deportes/2026/12/25/detuvieron-a-un-ex-deportista-olimpico-argentino-en-una-causa-por-narcotrafico-la-policia-intercepto-una-avioneta-con-480-kilos-de-cocaina/",
+          "hora": "2026-12-25T12:20:05-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "las-acciones-argentinas-extendieron-el-rebote-y-las-reservas",
       "titulo": "Las acciones argentinas extendieron el rebote y las reservas brutas del BCRA cerraron en el nivel más alto desde 2019",
       "categoria": "economia",
@@ -716,63 +755,56 @@
       "angulos": []
     },
     {
-      "id": "detuvieron-a-un-ex-deportista-olimpico-argentino-por-narcotr",
-      "titulo": "Detuvieron a un ex deportista olímpico argentino por narcotráfico: hallaron una avioneta con 480 kilos de cocaína",
-      "categoria": "deportes",
+      "id": "se-elevan-a-73-los-muertos-por-el-gran-alud-en-el-sur-de-per",
+      "titulo": "Ya son 73 los muertos por el gran alud en el sur de Perú: hay además 71 heridos",
+      "categoria": "otros",
       "prioritaria": false,
-      "desde": "2026-12-25T12:20:05-03:00",
-      "calor": 48,
-      "medios": [
-        "Infobae",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": true,
-      "notas": [
-        {
-          "medio": "Ámbito",
-          "titulo": "Detuvieron a un ex deportista olímpico argentino por narcotráfico: hallaron una avioneta con 480 kilos de cocaína",
-          "link": "https://www.ambito.com/informacion-general/detuvieron-un-ex-deportista-olimpico-argentino-narcotrafico-hallaron-una-avioneta-480-kilos-cocaina-n6359703",
-          "hora": "2026-12-25T14:03:14-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Detuvieron a un ex deportista olímpico argentino en una causa por narcotráfico: la policía interceptó una avioneta con 480 kilos de cocaína",
-          "link": "https://www.infobae.com/deportes/2026/12/25/detuvieron-a-un-ex-deportista-olimpico-argentino-en-una-causa-por-narcotrafico-la-policia-intercepto-una-avioneta-con-480-kilos-de-cocaina/",
-          "hora": "2026-12-25T12:20:05-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "la-agenda-de-la-tv-del-viernes-la-maraton-extra-large-de-lav",
-      "titulo": "La agenda de la TV del viernes: la maratón “extra large” de Lavecchia y toda la acción de la NBA",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-24T14:41:00-03:00",
+      "desde": "2026-12-25T11:28:28-03:00",
       "calor": 47,
       "medios": [
         "La Nación",
-        "Ámbito"
+        "Clarín",
+        "Infobae"
       ],
-      "en_x": true,
-      "posicion_x": 48,
-      "en_google": true,
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
       "notas": [
         {
-          "medio": "La Nación",
-          "titulo": "La agenda de la TV del viernes: la maratón “extra large” de Lavecchia y toda la acción de la NBA",
-          "link": "https://www.lanacion.com.ar/deportes/basquetbol/la-agenda-de-la-tv-del-viernes-la-maraton-extra-large-de-lavecchia-y-toda-la-accion-de-la-nba-nid24122026/",
-          "hora": "2026-12-25T00:01:00-03:00"
+          "medio": "Infobae",
+          "titulo": "Uruguay: un muerto y dos heridos luego de una balacera en la rambla de Punta del Este",
+          "link": "https://www.infobae.com/sociedad/policiales/2026/12/25/uruguay-un-muerto-y-dos-heridos-luego-de-una-balacera-en-la-rambla-de-punta-del-este/",
+          "hora": "2026-12-25T14:44:26-03:00"
         },
         {
-          "medio": "Ámbito",
-          "titulo": "Una bailarina se desplomó durante una coreografía en un partido de la NBA: cómo fue el impactante momento que quedó registrado",
-          "link": "https://www.ambito.com/deportes/una-bailarina-se-desplomo-una-coreografia-un-partido-la-nba-como-fue-el-impactante-momento-que-quedo-registrado-n6359529",
-          "hora": "2026-12-24T14:41:00-03:00"
+          "medio": "Infobae",
+          "titulo": "Al menos un muerto y un herido en un tiroteo en una localidad a las afueras de París",
+          "link": "https://www.infobae.com/america/agencias/2026/12/25/al-menos-un-muerto-y-un-herido-en-un-tiroteo-en-una-localidad-a-las-afueras-de-paris/",
+          "hora": "2026-12-25T13:45:37-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Se elevan a 73 los muertos por el gran alud en el sur de Perú que deja 71 heridos",
+          "link": "https://www.infobae.com/america/agencias/2026/12/25/se-elevan-a-73-los-muertos-por-el-gran-alud-en-el-sur-de-peru-que-deja-71-heridos/",
+          "hora": "2026-12-25T13:16:45-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Al menos 19 muertos y 12 heridos en Nigeria por una estampida en un reparto de alimentos",
+          "link": "https://www.infobae.com/america/mundo/2026/12/25/al-menos-19-muertos-y-12-heridos-en-nigeria-por-una-estampida-en-un-reparto-de-alimentos/",
+          "hora": "2026-12-25T13:15:14-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Ya son 73 los muertos por el gran alud en el sur de Perú: hay además 71 heridos",
+          "link": "https://www.clarin.com/mundo/73-muertos-gran-alud-sur-peru-ademas-71-heridos_0_1VtcC7LxkZ.html",
+          "hora": "2026-12-25T13:08:05-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Horror en Punta del Este: una balacera en la rambla dejó un muerto y dos heridos en pleno inicio de temporada",
+          "link": "https://www.lanacion.com.ar/el-mundo/horror-en-punta-del-este-una-balacera-en-la-rambla-dejo-un-muerto-y-dos-heridos-en-pleno-inicio-de-nid25122026/",
+          "hora": "2026-12-25T11:28:28-03:00"
         }
       ],
       "oficiales": [],
@@ -927,51 +959,6 @@
       "angulos": []
     },
     {
-      "id": "pampita-celebro-navidad-con-sus-hijos-y-combino-su-look-con",
-      "titulo": "Pampita celebró Navidad con sus hijos y combinó su look con el de la menor, Anita",
-      "categoria": "espectaculos",
-      "prioritaria": false,
-      "desde": "2026-12-24T15:36:15-03:00",
-      "calor": 45,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Pampita celebró Navidad con sus hijos y combinó su look con el de la menor, Anita",
-          "link": "https://www.infobae.com/teleshow/2026/12/25/pampita-celebro-navidad-con-sus-hijos-y-combino-su-look-con-el-de-la-menor-anita/",
-          "hora": "2026-12-25T13:19:40-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Atlas hace oficial el fichaje de Denzell García rumbo al Clausura 2027",
-          "link": "https://www.infobae.com/mexico/deportes/2026/12/25/atlas-hace-oficial-el-fichaje-de-denzell-garcia-rumbo-al-clausura-2027/",
-          "hora": "2026-12-25T13:06:00-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "En rojo y a juego: los looks navideños de Pampita y su hija Anita García Moritán",
-          "link": "https://tn.com.ar/estilo/moda/2026/12/25/en-rojo-y-a-juego-los-looks-navidenos-de-pampita-y-su-hija-anita/",
-          "hora": "2026-12-25T11:12:26-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "“¿Eres un hombre rico?“. Pampita en Iguazú: vacaciones de lujo con sus hijos y un sorprendente mensaje",
-          "link": "https://www.lanacion.com.ar/espectaculos/personajes/eres-un-hombre-rico-pampita-en-iguazu-vacaciones-de-lujo-con-sus-hijos-y-un-sorprendente-mensaje-nid24122026/",
-          "hora": "2026-12-24T15:36:15-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "paro-sorpresivo-en-el-tren-sarmiento-decenas-de-pasajeros-se",
       "titulo": "Paro sorpresivo en el tren Sarmiento: decenas de pasajeros se quedaron sin servicio durante Navidad",
       "categoria": "trabajo",
@@ -1056,15 +1043,15 @@
       "angulos": []
     },
     {
-      "id": "andres-calamaro-anuncio-un-nuevo-recital-en-buenos-aires-tra",
-      "titulo": "Comenzaron los controles de alcoholemia por Navidad en la Ciudad de Buenos Aires: cómo será el operativo",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-23T08:41:40-03:00",
+      "id": "pampita-celebro-navidad-con-sus-hijos-y-combino-su-look-con",
+      "titulo": "Pampita celebró Navidad con sus hijos y combinó su look con el de la menor, Anita",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-24T15:36:15-03:00",
       "calor": 43,
       "medios": [
+        "La Nación",
         "Infobae",
-        "Página/12",
         "TN"
       ],
       "en_x": false,
@@ -1072,22 +1059,22 @@
       "en_google": false,
       "notas": [
         {
-          "medio": "TN",
-          "titulo": "Diluvia en Buenos Aires y hay alerta amarilla en varias provincias: cómo sigue el tiempo este 25 de diciembre",
-          "link": "https://tn.com.ar/sociedad/2026/12/25/alerta-amarilla-por-tormentas-en-buenos-aires-a-que-hora-llegarian-las-lluvias-el-25-de-diciembre/",
-          "hora": "2026-12-25T14:09:34-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "La Ciudad de Buenos Aires y ocho provincias bajo alerta amarilla por tormentas fuertes",
-          "link": "https://www.pagina12.com.ar/2026/12/25/la-ciudad-de-buenos-aires-y-ocho-provincias-bajo-alerta-amarilla-por-tormentas-fuertes/",
-          "hora": "2026-12-25T08:27:13-03:00"
-        },
-        {
           "medio": "Infobae",
-          "titulo": "Comenzaron los controles de alcoholemia por Navidad en la Ciudad de Buenos Aires: cómo será el operativo",
-          "link": "https://www.infobae.com/sociedad/2026/12/24/comenzaron-los-controles-de-alcoholemia-por-navidad-en-la-ciudad-de-buenos-aires-como-sera-el-operativo/",
-          "hora": "2026-12-24T19:04:51-03:00"
+          "titulo": "Pampita celebró Navidad con sus hijos y combinó su look con el de la menor, Anita",
+          "link": "https://www.infobae.com/teleshow/2026/12/25/pampita-celebro-navidad-con-sus-hijos-y-combino-su-look-con-el-de-la-menor-anita/",
+          "hora": "2026-12-25T13:19:40-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "En rojo y a juego: los looks navideños de Pampita y su hija Anita García Moritán",
+          "link": "https://tn.com.ar/estilo/moda/2026/12/25/en-rojo-y-a-juego-los-looks-navidenos-de-pampita-y-su-hija-anita/",
+          "hora": "2026-12-25T11:12:26-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "“¿Eres un hombre rico?“. Pampita en Iguazú: vacaciones de lujo con sus hijos y un sorprendente mensaje",
+          "link": "https://www.lanacion.com.ar/espectaculos/personajes/eres-un-hombre-rico-pampita-en-iguazu-vacaciones-de-lujo-con-sus-hijos-y-un-sorprendente-mensaje-nid24122026/",
+          "hora": "2026-12-24T15:36:15-03:00"
         }
       ],
       "oficiales": [],
@@ -1166,45 +1153,6 @@
           "titulo": "The Comeback dice adiós en HBO Max con su sátira más filosa sobre Hollywood y la Inteligencia Artificial",
           "link": "https://www.ambito.com/espectaculos/the-comeback-dice-adios-hbo-max-su-satira-mas-filosa-hollywood-y-la-inteligencia-artificial-n6358481",
           "hora": "2026-12-25T09:00:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "lo-persiguieron-por-una-avenida-de-avellaneda-para-robarle-l",
-      "titulo": "Lo persiguieron por una avenida de Avellaneda para robarle la moto y lo mataron",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-25T09:38:09-03:00",
-      "calor": 43,
-      "medios": [
-        "La Nación",
-        "Página/12",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Lo persiguieron por una avenida de Avellaneda para robarle la moto y lo mataron",
-          "link": "https://www.lanacion.com.ar/seguridad/lo-persiguieron-por-una-avenida-de-avellaneda-para-robarle-la-moto-y-lo-mataron-nid25122026/",
-          "hora": "2026-12-25T11:25:48-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Un hombre de 60 años fue asesinado a tiros tras resistirse al robo de su moto en Avellaneda",
-          "link": "https://tn.com.ar/policiales/2026/12/25/un-hombre-de-60-anos-fue-asesinado-a-tiros-al-resistirse-al-robo-de-su-moto-en-avellaneda/",
-          "hora": "2026-12-25T09:52:46-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Avellaneda: lo perseguían para robarle la moto, intentó escapar y murió baleado",
-          "link": "https://www.pagina12.com.ar/2026/12/25/avellaneda-lo-perseguian-para-robarle-la-moto-intento-escapar-y-murio-baleado/",
-          "hora": "2026-12-25T09:38:09-03:00"
         }
       ],
       "oficiales": [],
@@ -1346,6 +1294,45 @@
       "angulos": []
     },
     {
+      "id": "lo-persiguieron-por-una-avenida-de-avellaneda-para-robarle-l",
+      "titulo": "Lo persiguieron por una avenida de Avellaneda para robarle la moto y lo mataron",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-25T09:38:09-03:00",
+      "calor": 42,
+      "medios": [
+        "La Nación",
+        "Página/12",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Lo persiguieron por una avenida de Avellaneda para robarle la moto y lo mataron",
+          "link": "https://www.lanacion.com.ar/seguridad/lo-persiguieron-por-una-avenida-de-avellaneda-para-robarle-la-moto-y-lo-mataron-nid25122026/",
+          "hora": "2026-12-25T11:25:48-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Un hombre de 60 años fue asesinado a tiros tras resistirse al robo de su moto en Avellaneda",
+          "link": "https://tn.com.ar/policiales/2026/12/25/un-hombre-de-60-anos-fue-asesinado-a-tiros-al-resistirse-al-robo-de-su-moto-en-avellaneda/",
+          "hora": "2026-12-25T09:52:46-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Avellaneda: lo perseguían para robarle la moto, intentó escapar y murió baleado",
+          "link": "https://www.pagina12.com.ar/2026/12/25/avellaneda-lo-perseguian-para-robarle-la-moto-intento-escapar-y-murio-baleado/",
+          "hora": "2026-12-25T09:38:09-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "la-emotiva-eleccion-de-paul-mccartney-para-su-cena-de-navida",
       "titulo": "Más de 5 mil personas en situación de vulnerabilidad asistieron a la décima Navidad Solidaria frente al Congreso",
       "categoria": "politica",
@@ -1385,99 +1372,49 @@
       "angulos": []
     },
     {
-      "id": "villancicos-navidenos-en-mexico-cual-es-su-origen-y-como-lle",
-      "titulo": "Villancicos navideños en México: cuál es su origen y cómo llegaron a convertirse en una tradición",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-25T07:00:00-03:00",
-      "calor": 41,
-      "medios": [
-        "La Nación",
-        "Infobae"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 25 diciembre",
-          "link": "https://www.infobae.com/mexico/2026/12/25/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-25-diciembre/",
-          "hora": "2026-12-25T14:32:24-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El caso del escritor acusado de inspirar un asesinato con su novela, genera debate sobre la libertad de expresión en México",
-          "link": "https://www.infobae.com/cultura/2026/12/25/el-caso-del-escritor-acusado-de-inspirar-un-asesinato-con-su-novela-genera-debate-sobre-la-libertad-de-expresion-en-mexico/",
-          "hora": "2026-12-25T14:32:00-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Habla representante de empresa de seguridad señalada por la Procuraduría de ‘acaparar’ más de 26.000 millones en contratos con el Estado: \"No hay ninguna irregularidad\"",
-          "link": "https://www.infobae.com/colombia/2026/12/25/habla-representante-de-empresa-de-seguridad-senalada-por-la-procuraduria-de-acaparar-mas-de-26000-millones-en-contratos-con-el-estado-no-hay-ninguna-irregularidad/",
-          "hora": "2026-12-25T13:35:51-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Villancicos navideños en México: cuál es su origen y cómo llegaron a convertirse en una tradición",
-          "link": "https://www.infobae.com/mexico/2026/12/25/villancicos-navidenos-en-mexico-cual-es-su-origen-y-como-llegaron-a-convertirse-en-una-tradicion/",
-          "hora": "2026-12-25T13:24:24-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "“Ella camina libremente”: sin protocolos ni seguridad ostentosa, Villa La Angostura fraterniza con Máxima y la familia real",
-          "link": "https://www.lanacion.com.ar/sociedad/ella-camina-libremente-sin-protocolos-ni-seguridad-ostentosa-villa-la-angostura-convive-con-maxima-y-nid25122026/",
-          "hora": "2026-12-25T07:00:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "un-medico-fue-agredido-en-un-geriatrico-y-la-justicia-ordeno",
-      "titulo": "Un médico fue agredido en un geriátrico y la Justicia ordenó indemnizarlo con más de $18 millones",
+      "id": "alerta-en-rosario-por-el-reto-marron-el-desafio-viral-que-en",
+      "titulo": "Alerta en el río Paraná: cuál es la situación en Rosario, Santa Fe y Corrientes hoy, 25 de diciembre",
       "categoria": "social",
       "prioritaria": true,
-      "desde": "2026-12-25T13:01:45-03:00",
+      "desde": "2026-12-24T16:41:31-03:00",
       "calor": 41,
       "medios": [
         "Infobae",
-        "TN"
+        "La Nación"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "TN",
-          "titulo": "Descargó 37.000 litros de combustible en una estación de servicio equivocada y fue despedido: la Justicia ordenó indemnizarlo",
-          "link": "https://tn.com.ar/policiales/2026/12/25/descargo-37000-litros-de-combustible-en-una-estacion-de-servicio-equivocada-y-fue-despedido-la-justicia-ordeno-indemnizarlo/",
-          "hora": "2026-12-25T13:26:51-03:00"
+          "medio": "La Nación",
+          "titulo": "Alerta en el río Paraná: cuál es la situación en Rosario, Santa Fe y Corrientes hoy, 25 de diciembre",
+          "link": "https://www.lanacion.com.ar/sociedad/altura-de-los-rios-en-la-argentina-segun-prefectura-esta-es-la-situacion-y-los-niveles-de-alerta-hoy-nid25122026/",
+          "hora": "2026-12-25T14:22:01-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Conflicto por una terraza en Recoleta: la Justicia ordenó a una vecina retirar obras instaladas sin autorización",
-          "link": "https://www.infobae.com/judiciales/2026/12/25/conflicto-por-una-terraza-en-recoleta-la-justicia-ordeno-a-una-vecina-retirar-obras-instaladas-sin-autorizacion/",
-          "hora": "2026-12-25T13:09:28-03:00"
+          "titulo": "Tacna en emergencia por falta de agua: 28 distritos se verán afectados por déficit hídrico debido al Fenómeno El Niño",
+          "link": "https://www.infobae.com/peru/2026/12/25/tacna-en-emergencia-por-falta-de-agua-28-distritos-se-veran-afectados-por-deficit-hidrico-debido-al-fenomeno-el-nino/",
+          "hora": "2026-12-25T14:20:22-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Se le cortó la correa de distribución del auto y demandó a la fábrica y a la agencia: la Cámara revirtió el fallo y ordenó indemnizarlo",
-          "link": "https://www.infobae.com/judiciales/2026/12/25/se-le-corto-la-correa-de-distribucion-del-auto-y-demando-a-la-fabrica-y-a-la-agencia-la-camara-revirtio-el-fallo-y-ordeno-indemnizarlo/",
-          "hora": "2026-12-25T13:08:29-03:00"
+          "titulo": "Alerta por incremento del caudal del río Rímac a causa de las torrenciales lluvias por el Fenómeno El Niño: Chosica, Chaclacayo y otros distritos de Lima Este advierten peligro",
+          "link": "https://www.infobae.com/peru/2026/12/25/alerta-por-incremento-del-caudal-del-rio-rimac-a-causa-de-las-torrenciales-lluvias-por-el-fenomeno-el-nino-chosica-chaclacayo-y-otros-distritos-de-lima-este-advierten-peligro/",
+          "hora": "2026-12-25T13:41:33-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Un médico fue agredido en un geriátrico y la Justicia ordenó indemnizarlo con más de $18 millones",
-          "link": "https://www.infobae.com/judiciales/2026/12/25/un-medico-fue-agredido-en-un-geriatrico-y-la-justicia-ordeno-indemnizarlo-con-mas-de-18-millones/",
-          "hora": "2026-12-25T13:07:27-03:00"
+          "titulo": "Alerta en Rosario por el “reto marrón”: el desafío viral que encendió las alarmas en varios clubes de la ciudad",
+          "link": "https://www.infobae.com/sociedad/2026/12/24/alerta-en-rosario-por-el-reto-marron-el-desafio-viral-que-encendio-las-alarmas-varios-clubes-de-la-ciudad/",
+          "hora": "2026-12-25T12:13:15-03:00"
         },
         {
-          "medio": "TN",
-          "titulo": "Era repartidor de una panadería de Cipolletti, lo despidieron por tomar mate y la Justicia ordenó indemnizarlo con $207.632",
-          "link": "https://tn.com.ar/policiales/2026/12/25/era-repartidor-de-una-panaderia-de-cipolletti-lo-despidieron-por-tomar-mate-y-la-justicia-ordeno-indemnizarlo-con-207632/",
-          "hora": "2026-12-25T13:01:45-03:00"
+          "medio": "Infobae",
+          "titulo": "Secuestraron el auto y el celular del hijo del presidente de Rosario Central en una investigación por juego clandestino",
+          "link": "https://www.infobae.com/sociedad/policiales/2026/12/24/secuestraron-el-auto-y-el-celular-del-hijo-del-presidente-de-rosario-central-en-una-investigacion-por-juego-clandestino/",
+          "hora": "2026-12-24T16:41:31-03:00"
         }
       ],
       "oficiales": [],
@@ -1737,44 +1674,6 @@
       "angulos": []
     },
     {
-      "id": "alerta-en-rosario-por-el-reto-marron-el-desafio-viral-que-en",
-      "titulo": "Alerta en Rosario por el “reto marrón”: el desafío viral que encendió las alarmas en varios clubes de la ciudad",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-24T16:41:31-03:00",
-      "calor": 39,
-      "medios": [
-        "Infobae",
-        "La Nación"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Alerta en el río Paraná: cuál es la situación en Rosario, Santa Fe y Corrientes hoy, 25 de diciembre",
-          "link": "https://www.lanacion.com.ar/sociedad/altura-de-los-rios-en-la-argentina-segun-prefectura-esta-es-la-situacion-y-los-niveles-de-alerta-hoy-nid25122026/",
-          "hora": "2026-12-25T14:22:01-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Alerta en Rosario por el “reto marrón”: el desafío viral que encendió las alarmas en varios clubes de la ciudad",
-          "link": "https://www.infobae.com/sociedad/2026/12/24/alerta-en-rosario-por-el-reto-marron-el-desafio-viral-que-encendio-las-alarmas-varios-clubes-de-la-ciudad/",
-          "hora": "2026-12-25T12:13:15-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Secuestraron el auto y el celular del hijo del presidente de Rosario Central en una investigación por juego clandestino",
-          "link": "https://www.infobae.com/sociedad/policiales/2026/12/24/secuestraron-el-auto-y-el-celular-del-hijo-del-presidente-de-rosario-central-en-una-investigacion-por-juego-clandestino/",
-          "hora": "2026-12-24T16:41:31-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "la-esposa-de-bruce-willis-revelo-que-el-actor-ya-no-puede-de",
       "titulo": "La esposa de Bruce Willis reveló que el actor ya no puede decir su famosa frase de ‘Duro de matar’",
       "categoria": "espectaculos",
@@ -1806,6 +1705,44 @@
           "titulo": "La esposa de Bruce Willis reveló que el actor ya no puede decir su famosa frase de ‘Duro de matar’",
           "link": "https://www.infobae.com/entretenimiento/2026/12/24/la-esposa-de-bruce-willis-revelo-que-el-actor-ya-no-puede-decir-su-famosa-frase-de-duro-de-matar/",
           "hora": "2026-12-24T20:29:02-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "villancicos-navidenos-en-mexico-cual-es-su-origen-y-como-lle",
+      "titulo": "“Ella camina libremente”: sin protocolos ni seguridad ostentosa, Villa La Angostura fraterniza con Máxima y la familia real",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-25T07:00:00-03:00",
+      "calor": 39,
+      "medios": [
+        "La Nación",
+        "Infobae"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 25 diciembre",
+          "link": "https://www.infobae.com/mexico/2026/12/25/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-25-diciembre/",
+          "hora": "2026-12-25T14:32:24-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Habla representante de empresa de seguridad señalada por la Procuraduría de ‘acaparar’ más de 26.000 millones en contratos con el Estado: \"No hay ninguna irregularidad\"",
+          "link": "https://www.infobae.com/colombia/2026/12/25/habla-representante-de-empresa-de-seguridad-senalada-por-la-procuraduria-de-acaparar-mas-de-26000-millones-en-contratos-con-el-estado-no-hay-ninguna-irregularidad/",
+          "hora": "2026-12-25T13:35:51-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "“Ella camina libremente”: sin protocolos ni seguridad ostentosa, Villa La Angostura fraterniza con Máxima y la familia real",
+          "link": "https://www.lanacion.com.ar/sociedad/ella-camina-libremente-sin-protocolos-ni-seguridad-ostentosa-villa-la-angostura-convive-con-maxima-y-nid25122026/",
+          "hora": "2026-12-25T07:00:00-03:00"
         }
       ],
       "oficiales": [],
@@ -1889,6 +1826,44 @@
       "angulos": []
     },
     {
+      "id": "un-medico-fue-agredido-en-un-geriatrico-y-la-justicia-ordeno",
+      "titulo": "Tomar mate al volante: qué pasará con los conductores que sean detectados por drones en las rutas a la Costa",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-25T13:00:39-03:00",
+      "calor": 39,
+      "medios": [
+        "Clarín",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Descargó 37.000 litros de combustible en una estación de servicio equivocada y fue despedido: la Justicia ordenó indemnizarlo",
+          "link": "https://tn.com.ar/policiales/2026/12/25/descargo-37000-litros-de-combustible-en-una-estacion-de-servicio-equivocada-y-fue-despedido-la-justicia-ordeno-indemnizarlo/",
+          "hora": "2026-12-25T13:26:51-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Era repartidor de una panadería de Cipolletti, lo despidieron por tomar mate y la Justicia ordenó indemnizarlo con $207.632",
+          "link": "https://tn.com.ar/policiales/2026/12/25/era-repartidor-de-una-panaderia-de-cipolletti-lo-despidieron-por-tomar-mate-y-la-justicia-ordeno-indemnizarlo-con-207632/",
+          "hora": "2026-12-25T13:01:45-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Tomar mate al volante: qué pasará con los conductores que sean detectados por drones en las rutas a la Costa",
+          "link": "https://www.clarin.com/informacion-general/tomar-mate-volante-pasara-conductores-detectados-drones-rutas-costa_0_GHpk3RDv8R.html",
+          "hora": "2026-12-25T13:00:39-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "miguel-angel-revilla-de-83-anos-recordo-su-etapa-universitar",
       "titulo": "Miguel Ángel Revilla, de 83 años, recordó su etapa universitaria: “Matrículas de honor”",
       "categoria": "otros",
@@ -1920,44 +1895,6 @@
           "titulo": "\"Quisiera ver a mi esposa\": hallan al actor venezolano Miguel Ángel Robles en situación de calle y habló con su familia tras 5 años desaparecido",
           "link": "https://www.clarin.com/estados-unidos/quisiera-verle-cara-esposa-hallan-actor-venezolano-miguel-angel-robles-situacion-calle-hablo-familia-5-anos-desaparecido_0_froyXzrwHX.html",
           "hora": "2026-12-25T13:02:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "se-elevan-a-73-los-muertos-por-el-gran-alud-en-el-sur-de-per",
-      "titulo": "Se elevan a 73 los muertos por el gran alud en el sur de Perú que deja 71 heridos",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-25T13:08:05-03:00",
-      "calor": 39,
-      "medios": [
-        "Clarín",
-        "Infobae"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Mapa de las carreteras en Perú: Estas son las vías que se encuentran interrumpidas debido a deslizamientos o huaicos",
-          "link": "https://www.infobae.com/peru/2026/12/25/mapa-de-las-carreteras-en-peru-estas-son-las-vias-que-se-encuentran-interrumpidas-debido-a-deslizamientos-o-huaicos/",
-          "hora": "2026-12-25T13:24:59-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Se elevan a 73 los muertos por el gran alud en el sur de Perú que deja 71 heridos",
-          "link": "https://www.infobae.com/america/agencias/2026/12/25/se-elevan-a-73-los-muertos-por-el-gran-alud-en-el-sur-de-peru-que-deja-71-heridos/",
-          "hora": "2026-12-25T13:16:45-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Ya son 73 los muertos por el gran alud en el sur de Perú: hay además 71 heridos",
-          "link": "https://www.clarin.com/mundo/73-muertos-gran-alud-sur-peru-ademas-71-heridos_0_1VtcC7LxkZ.html",
-          "hora": "2026-12-25T13:08:05-03:00"
         }
       ],
       "oficiales": [],
@@ -2054,44 +1991,6 @@
           "titulo": "Devolución del 30% del dólar tarjeta: cómo deducirla del Impuesto a las Ganancias y pedirla a través de ARCA",
           "link": "https://www.ambito.com/economia/devolucion-del-30-del-dolar-tarjeta-como-deducirla-del-impuesto-las-ganancias-y-pedirla-traves-arca-n6359555",
           "hora": "2026-12-24T15:37:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "murio-georgina-melatini-atleta-paraolimpica-de-surf-adaptado",
-      "titulo": "Quién era Georgina Melatini, la atleta paraolímpica de surf adaptado que murió a los 27 años",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-24T10:06:05-03:00",
-      "calor": 38,
-      "medios": [
-        "La Nación",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Quién era Georgina Melatini, la atleta paraolímpica de surf adaptado que murió a los 27 años",
-          "link": "https://www.lanacion.com.ar/deportes/quien-era-georgina-melatini-la-atleta-paraolimpica-de-surf-adaptado-que-murio-a-los-27-anos-nid25122026/",
-          "hora": "2026-12-25T11:43:18-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Murió Georgina Melatini, atleta paraolímpica de surf adaptado: tenía 27 años",
-          "link": "https://www.lanacion.com.ar/deportes/murio-georgina-melatini-atleta-paraolimpica-de-surf-adaptado-tenia-27-anos-nid24122026/",
-          "hora": "2026-12-25T11:41:28-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Luto en el deporte argentino: murió Georgina Melatini, referente del surf adaptado",
-          "link": "https://www.ambito.com/deportes/luto-el-deporte-argentino-murio-georgina-melatini-referente-del-surf-adaptado-n6359541",
-          "hora": "2026-12-24T14:42:00-03:00"
         }
       ],
       "oficiales": [],
@@ -2207,6 +2106,38 @@
       "angulos": []
     },
     {
+      "id": "golpe-a-la-barra-de-independiente-detuvieron-a-su-jefe-por-r",
+      "titulo": "Golpe a la barra de Independiente: detuvieron a su jefe por robo y privación ilegítima de la libertad",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-24T21:08:29-03:00",
+      "calor": 38,
+      "medios": [
+        "Infobae",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Detuvieron al jefe de la barra brava de Independiente en una causa por robo y privación ilegítima de la libertad",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/25/detuvieron-al-jefe-de-la-barra-brava-de-independiente-en-una-causa-por-robo-y-privacion-ilegitima-de-la-libertad/",
+          "hora": "2026-12-25T14:37:39-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Golpe a la barra de Independiente: detuvieron a su jefe por robo y privación ilegítima de la libertad",
+          "link": "https://www.infobae.com/deportes/2026/12/25/golpe-a-la-barra-de-independiente-detuvieron-a-su-jefe-por-robo-y-privacion-ilegitima-de-la-libertad/",
+          "hora": "2026-12-24T21:08:29-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "zully-moreno-la-vida-de-la-diva-argentina-de-la-epoca-de-oro",
       "titulo": "Zully Moreno, la vida de la diva argentina de la época de oro del cine a la que llegaron a comparar con Greta Garbo",
       "categoria": "social",
@@ -2238,6 +2169,38 @@
           "titulo": "Violenta pelea entre un chofer de colectivo y un pasajero que quiso subir sin pagar en Moreno",
           "link": "https://www.lanacion.com.ar/sociedad/violenta-pelea-entre-un-chofer-de-colectivo-y-un-pasajero-que-quiso-subir-sin-pagar-en-moreno-nid24122026/",
           "hora": "2026-12-24T23:03:03-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "fuerzas-especiales-de-la-gn-y-ejercito-desmantelan-campament",
+      "titulo": "Fuerzas especiales de la GN y Ejército desmantelan campamento de Los Chapitos en Concordia: aseguran armas y vehículos",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-24T23:53:32-03:00",
+      "calor": 38,
+      "medios": [
+        "La Nación",
+        "Infobae"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Fuerzas especiales de la GN y Ejército desmantelan campamento de Los Chapitos en Concordia: aseguran armas y vehículos",
+          "link": "https://www.infobae.com/mexico/2026/12/25/fuerzas-especiales-de-la-gn-y-ejercito-desmantelan-campamento-de-los-chapitos-en-concordia-aseguran-armas-y-vehiculos/",
+          "hora": "2026-12-25T14:47:45-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "La PFA detuvo a un policía bonaerense que vendía armas ilegalmente e integraba una banda que robaba vehículos",
+          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-las-repercusiones-de-todo-el-arco-politico-sobre-la-entrevista-nid24122026/",
+          "hora": "2026-12-24T23:53:32-03:00"
         }
       ],
       "oficiales": [],
@@ -2277,31 +2240,6 @@
       "angulos": []
     },
     {
-      "id": "formosa-vive-una-navidad-bajo-el-agua-el-rio-llego-a-9-60-me",
-      "titulo": "Formosa vive una Navidad bajo el agua: el río llegó a 9,60 metros y más de 2 mil familias continúan lejos de sus hogares",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-25T07:58:25-03:00",
-      "calor": 38,
-      "medios": [
-        "Infobae"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": true,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Formosa vive una Navidad bajo el agua: el río llegó a 9,60 metros y más de 2 mil familias continúan lejos de sus hogares",
-          "link": "https://www.infobae.com/sociedad/2026/12/25/formosa-vive-una-navidad-bajo-el-agua-el-rio-llego-a-960-metros-y-mas-de-2-mil-familias-continuan-lejos-de-sus-hogares/",
-          "hora": "2026-12-25T07:58:25-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "en-el-dia-de-su-cumpleanos-numero-30-emiliano-buendia-renovo",
       "titulo": "En el día de su cumpleaños número 30, Emiliano Buendia renovó con Aston Villa hasta 2029",
       "categoria": "deportes",
@@ -2334,14 +2272,14 @@
       "angulos": []
     },
     {
-      "id": "horror-en-punta-del-este-una-balacera-en-la-rambla-dejo-un-m",
-      "titulo": "Horror en Punta del Este: una balacera en la rambla dejó un muerto y dos heridos en pleno inicio de temporada",
+      "id": "aumentan-a-27-los-muertos-por-las-inundaciones-en-paraguay",
+      "titulo": "Aumentan a 27 los muertos por las inundaciones en Paraguay",
       "categoria": "social",
       "prioritaria": true,
-      "desde": "2026-12-25T11:28:28-03:00",
+      "desde": "2026-12-25T12:08:22-03:00",
       "calor": 38,
       "medios": [
-        "La Nación",
+        "Clarín",
         "Infobae"
       ],
       "en_x": false,
@@ -2350,15 +2288,47 @@
       "notas": [
         {
           "medio": "Infobae",
-          "titulo": "Uruguay: un muerto y dos heridos luego de una balacera en la rambla de Punta del Este",
-          "link": "https://www.infobae.com/sociedad/policiales/2026/12/25/uruguay-un-muerto-y-dos-heridos-luego-de-una-balacera-en-la-rambla-de-punta-del-este/",
-          "hora": "2026-12-25T13:47:45-03:00"
+          "titulo": "Aumentan a 27 los muertos por las inundaciones en Paraguay",
+          "link": "https://www.infobae.com/america/agencias/2026/12/25/aumentan-a-27-los-muertos-por-las-inundaciones-en-paraguay/",
+          "hora": "2026-12-25T14:45:33-03:00"
         },
         {
-          "medio": "La Nación",
-          "titulo": "Horror en Punta del Este: una balacera en la rambla dejó un muerto y dos heridos en pleno inicio de temporada",
-          "link": "https://www.lanacion.com.ar/el-mundo/horror-en-punta-del-este-una-balacera-en-la-rambla-dejo-un-muerto-y-dos-heridos-en-pleno-inicio-de-nid25122026/",
-          "hora": "2026-12-25T11:28:28-03:00"
+          "medio": "Clarín",
+          "titulo": "Dramática crecida en el Litoral: el río Paraguay superó el récord histórico de 1983 y más de diez mil personas pasaron la Navidad evacuados",
+          "link": "https://www.clarin.com/sociedad/dramatica-crecida-litoral-rio-paraguay-supero-record-historico-1983-mil-personas-pasaron-navidad-evacuados_0_A3WGtxiEZn.html",
+          "hora": "2026-12-25T12:08:22-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "parricidio-en-la-plata-discutio-con-su-padre-en-nochebuena-l",
+      "titulo": "Parricidio en La Plata: discutió con su padre en Nochebuena, lo mató a puñaladas y quedó detenido",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-25T12:28:05-03:00",
+      "calor": 38,
+      "medios": [
+        "Infobae",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Horror en La Plata: detuvieron a un joven acusado de matar a puñaladas a su padre tras una discusión en Nochebuena",
+          "link": "https://tn.com.ar/policiales/2026/12/25/horror-en-la-plata-detuvieron-a-un-joven-acusado-de-matar-a-punaladas-a-su-padre-tras-una-discusion-en-nochebuena/",
+          "hora": "2026-12-25T14:46:34-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Parricidio en La Plata: discutió con su padre en Nochebuena, lo mató a puñaladas y quedó detenido",
+          "link": "https://www.infobae.com/sociedad/policiales/2026/12/25/parricidio-en-la-plata-discutio-con-su-padre-en-nochebuena-lo-mato-a-punaladas-y-quedo-detenido/",
+          "hora": "2026-12-25T12:28:05-03:00"
         }
       ],
       "oficiales": [],
@@ -2448,6 +2418,44 @@
           "titulo": "Quevedo anuncia que actuará en los carnavales de Santa Cruz de Tenerife y Las Palmas 2027",
           "link": "https://www.infobae.com/espana/agencias/2026/12/25/quevedo-anuncia-que-actuara-en-los-carnavales-de-santa-cruz-de-tenerife-y-las-palmas-2027/",
           "hora": "2026-12-25T14:31:01-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-duro-relato-de-leandro-bolmaro-tras-el-golpe-que-le-causo",
+      "titulo": "El duro relato de Leandro Bolmaro tras el golpe que le causó una conmoción cerebral: “Fue un momento aterrador”",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-24T15:31:00-03:00",
+      "calor": 37,
+      "medios": [
+        "Ámbito",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "El duro relato de Leandro Bolmaro tras el golpe que le causó una conmoción cerebral: “Fue un momento aterrador” - Video 1",
+          "link": "https://tn.com.ar/videos/deportes/basquetbol/2026/12/25/el-duro-relato-de-leandro-bolmaro-tras-el-golpe-que-le-causo-una-conmocion-cerebral-fue-un-momento-aterrador-video-1/",
+          "hora": "2026-12-25T10:08:14-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "El duro relato de Leandro Bolmaro tras el golpe que le causó una conmoción cerebral: “Fue un momento aterrador”",
+          "link": "https://tn.com.ar/deportes/basquetbol/2026/12/25/el-duro-relato-de-leandro-bolmaro-tras-el-golpe-que-le-causo-una-conmocion-cerebral-fue-un-momento-aterrador/",
+          "hora": "2026-12-25T10:08:11-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Leandro Bolmaro recibió el alta tras su impactante caída y llevó tranquilidad: \"Fue un momento aterrador, pero por suerte estoy bien\"",
+          "link": "https://www.ambito.com/deportes/leandro-bolmaro-recibio-el-alta-su-impactante-caida-y-llevo-tranquilidad-fue-un-momento-aterrador-pero-suerte-estoy-bien-n6359556",
+          "hora": "2026-12-24T15:31:00-03:00"
         }
       ],
       "oficiales": [],
@@ -2709,6 +2717,11 @@
   ],
   "google_trends": [
     {
+      "nombre": "terremoto",
+      "trafico": "200+",
+      "link": "https://www.google.com/search?q=terremoto"
+    },
+    {
       "nombre": "pronostico",
       "trafico": "2000+",
       "link": "https://www.google.com/search?q=pronostico"
@@ -2725,7 +2738,7 @@
     },
     {
       "nombre": "carlos espeleta",
-      "trafico": "200+",
+      "trafico": "2000+",
       "link": "https://www.google.com/search?q=carlos%20espeleta"
     },
     {
@@ -2747,11 +2760,6 @@
       "nombre": "clima bahia blanca",
       "trafico": "500+",
       "link": "https://www.google.com/search?q=clima%20bahia%20blanca"
-    },
-    {
-      "nombre": "clorinda",
-      "trafico": "200+",
-      "link": "https://www.google.com/search?q=clorinda"
     }
   ],
   "estado_fuentes": [
@@ -2768,7 +2776,7 @@
     {
       "fuente": "La Nación",
       "ok": true,
-      "items": 341
+      "items": 335
     },
     {
       "fuente": "Página/12",
