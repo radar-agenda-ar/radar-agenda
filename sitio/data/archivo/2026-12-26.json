@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T19:43:55-03:00",
+  "actualizado": "2026-12-26T19:59:24-03:00",
   "proxima_actualizacion": "2026-12-26T20:00:00-03:00",
   "ia_disponible": false,
   "agenda_hoy": [],
@@ -18,20 +18,20 @@
         "TN"
       ],
       "en_x": true,
-      "posicion_x": 12,
+      "posicion_x": 11,
       "en_google": true,
       "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Manchester City le ganó a Newcastle 2 a 1 por la fecha 17 de la Premier League",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/26/newcastle-vs-manchester-city-en-vivo-por-la-fecha-17-de-la-premier-league-hora-donde-ver-y-formaciones/",
+          "hora": "2026-12-26T19:48:26-03:00"
+        },
         {
           "medio": "Infobae",
           "titulo": "(Crónica) Manchester City, Brighton y Aston Villa aprovechan el Boxing Day",
           "link": "https://www.infobae.com/america/agencias/2026/12/26/cronica-manchester-city-brighton-y-aston-villa-aprovechan-el-boxing-day/",
           "hora": "2026-12-26T19:30:44-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Manchester City le ganó a Newcastle 2 a 1 por la fecha 17 de la Premier League",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/26/newcastle-vs-manchester-city-en-vivo-por-la-fecha-17-de-la-premier-league-hora-donde-ver-y-formaciones/",
-          "hora": "2026-12-26T19:29:42-03:00"
         },
         {
           "medio": "Infobae",
@@ -63,6 +63,58 @@
       "angulos": []
     },
     {
+      "id": "estados-unidos-aumenta-la-presion-sobre-cuba-un-buque-de-gue-2-2",
+      "titulo": "Un buque de guerra, preparativos militares y amenazas de Donald Trump: EEUU aumenta la presión sobre Cuba",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-26T08:21:07-03:00",
+      "calor": 80,
+      "medios": [
+        "La Nación",
+        "Clarín",
+        "Infobae",
+        "Ámbito"
+      ],
+      "en_x": true,
+      "posicion_x": 3,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Lo que la periodista Yoani Sánchez describió en Sancti Spíritus mientras un buque de guerra estadounidense rondaba la costa cubana",
+          "link": "https://www.infobae.com/cuba/2026/12/26/lo-que-la-periodista-yoani-sanchez-describio-en-sancti-spiritus-mientras-un-buque-de-guerra-estadounidense-rondaba-la-costa-cubana/",
+          "hora": "2026-12-26T19:40:47-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "El presidente de Cuba asegura que no habrá \"rendición, ni sorpresas\" tras las amenazas de Donald Trump",
+          "link": "https://www.clarin.com/mundo/presidente-cuba-asegura-rendicion-sorpresas-amenazas-donald-trump_0_jq7s2jDvmS.html",
+          "hora": "2026-12-26T18:23:30-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Un buque de guerra, aviones militares y desvíos de vuelos a Miami: los movimientos que alimentan las versiones de un ataque a Cuba",
+          "link": "https://www.lanacion.com.ar/el-mundo/un-buque-de-guerra-aviones-militares-y-desvios-de-vuelos-a-miami-los-movimientos-que-alimentan-las-nid26122026/",
+          "hora": "2026-12-26T17:44:59-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Un buque de guerra, preparativos militares y amenazas de Donald Trump: EEUU aumenta la presión sobre Cuba",
+          "link": "https://www.ambito.com/mundo/un-buque-guerra-preparativos-militares-y-amenazas-donald-trump-eeuu-aumenta-la-presion-cuba-n6359823",
+          "hora": "2026-12-26T16:54:00-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "USS Hershel \"Woody\" Williams: cómo es el buque de guerra de EEUU que fue avistado cerca de Cuba",
+          "link": "https://www.ambito.com/mundo/uss-hershel-woody-williams-como-es-el-buque-guerra-eeuu-que-fue-avistado-cerca-cuba-n6359880",
+          "hora": "2026-12-26T15:54:27-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "a-que-hora-se-estrena-la-serie-de-harry-potter",
       "titulo": "Diego Maradona aparece en la nueva serie de Harry Potter",
       "categoria": "espectaculos",
@@ -77,7 +129,7 @@
         "TN"
       ],
       "en_x": true,
-      "posicion_x": 2,
+      "posicion_x": 1,
       "en_google": false,
       "notas": [
         {
@@ -145,7 +197,7 @@
       "categoria": "social",
       "prioritaria": true,
       "desde": "2026-12-26T16:42:15-03:00",
-      "calor": 72,
+      "calor": 71,
       "medios": [
         "Clarín",
         "La Nación",
@@ -155,7 +207,7 @@
         "Página/12"
       ],
       "en_x": true,
-      "posicion_x": 20,
+      "posicion_x": 24,
       "en_google": false,
       "notas": [
         {
@@ -257,40 +309,65 @@
       "angulos": []
     },
     {
-      "id": "estados-unidos-aumenta-la-presion-sobre-cuba-un-buque-de-gue-2",
-      "titulo": "Un buque de guerra, preparativos militares y amenazas de Donald Trump: EEUU aumenta la presión sobre Cuba",
+      "id": "el-curioso-juego-del-jefe-de-bloque-de-la-ucr-en-la-frustrad-2",
+      "titulo": "La ley firmada por Trump que otorga fondos clave para el control migratorio y las operaciones del ICE y la CBP en EE.UU.",
       "categoria": "otros",
       "prioritaria": false,
-      "desde": "2026-12-26T08:21:07-03:00",
+      "desde": "2026-12-24T18:49:13-03:00",
       "calor": 58,
       "medios": [
         "La Nación",
-        "Ámbito"
+        "Infobae",
+        "Página/12"
       ],
-      "en_x": true,
-      "posicion_x": 3,
-      "en_google": false,
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": true,
       "notas": [
         {
           "medio": "La Nación",
-          "titulo": "Un buque de guerra, aviones militares y desvíos de vuelos a Miami: los movimientos que alimentan las versiones de un ataque a Cuba",
-          "link": "https://www.lanacion.com.ar/el-mundo/un-buque-de-guerra-aviones-militares-y-desvios-de-vuelos-a-miami-los-movimientos-que-alimentan-las-nid26122026/",
-          "hora": "2026-12-26T17:44:59-03:00"
+          "titulo": "Noticias del Uscis hoy: un informe revela el estancamiento en el procesamiento de los pedidos de asilo en EE.UU.",
+          "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/noticias-del-uscis-hoy-un-informe-revela-el-estancamiento-en-el-procesamiento-de-los-pedidos-de-nid20122026/",
+          "hora": "2026-12-26T19:36:00-03:00"
         },
         {
-          "medio": "Ámbito",
-          "titulo": "Un buque de guerra, preparativos militares y amenazas de Donald Trump: EEUU aumenta la presión sobre Cuba",
-          "link": "https://www.ambito.com/mundo/un-buque-guerra-preparativos-militares-y-amenazas-donald-trump-eeuu-aumenta-la-presion-cuba-n6359823",
-          "hora": "2026-12-26T16:54:00-03:00"
+          "medio": "Infobae",
+          "titulo": "Fuerzas Armadas citan a Fidel Castro: Cuba vencerá \"una agresión\" tras amenazas de EE.UU.",
+          "link": "https://www.infobae.com/america/agencias/2026/12/26/fuerzas-armadas-citan-a-fidel-castro-cuba-vencera-una-agresion-tras-amenazas-de-eeuu/",
+          "hora": "2026-12-26T19:30:24-03:00"
         },
         {
-          "medio": "Ámbito",
-          "titulo": "USS Hershel \"Woody\" Williams: cómo es el buque de guerra de EEUU que fue avistado cerca de Cuba",
-          "link": "https://www.ambito.com/mundo/uss-hershel-woody-williams-como-es-el-buque-guerra-eeuu-que-fue-avistado-cerca-cuba-n6359880",
-          "hora": "2026-12-26T15:54:27-03:00"
+          "medio": "Infobae",
+          "titulo": "EE.UU. asegura que el Gobierno cubano \"se tambalea\" y está \"más aislado que nunca\"",
+          "link": "https://www.infobae.com/america/agencias/2026/12/26/eeuu-asegura-que-el-gobierno-cubano-se-tambalea-y-esta-mas-aislado-que-nunca/",
+          "hora": "2026-12-26T18:45:40-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El ICE envió una lista al IRS y obtuvo las direcciones de casi 47.000 personas, según revelación de un informe en EE.UU.",
+          "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/el-ice-envio-una-lista-al-irs-y-obtuvo-las-direcciones-de-casi-47000-personas-segun-revelacion-de-un-nid22122026/",
+          "hora": "2026-12-26T13:34:24-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "La ley firmada por Trump que otorga fondos clave para el control migratorio y las operaciones del ICE y la CBP en EE.UU.",
+          "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/la-ley-firmada-por-trump-que-otorga-fondos-clave-para-el-control-migratorio-y-las-operaciones-del-nid24122026/",
+          "hora": "2026-12-26T13:33:15-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Una tormenta invernal paraliza vuelos y viajes en EE.UU.",
+          "link": "https://www.pagina12.com.ar/2026/12/26/tormenta-invernal-paraliza-vuelos-y-viajes-en-eeuu/",
+          "hora": "2026-12-26T00:01:00-03:00"
         }
       ],
-      "oficiales": [],
+      "oficiales": [
+        {
+          "fuente": "CEPA",
+          "titulo": "Consideraciones sobre el Acuerdo de Comercio e Inversión Recíprocos entre Argentina y EE.UU.: del marco de noviembre de 2025 al texto enviado al Congreso",
+          "link": "https://centrocepa.com.ar/documentos/informes/916-consideraciones-sobre-el-acuerdo-de-comercio-e-inversion-reciprocos-entre-argentina-y-ee-uu-del-marco-de-noviembre-de-2025-al-texto-enviado-al-congreso"
+        }
+      ],
       "resumen": null,
       "angulos": []
     },
@@ -306,7 +383,7 @@
         "Infobae"
       ],
       "en_x": true,
-      "posicion_x": 4,
+      "posicion_x": 5,
       "en_google": false,
       "notas": [
         {
@@ -443,6 +520,44 @@
       "angulos": []
     },
     {
+      "id": "le-robaron-el-auto-en-nochebuena-y-el-seguro-se-nego-a-cubri",
+      "titulo": "Alarma en Nochebuena: cierran una calle de Recoleta por el derrumbe de la pared lateral de una escuela histórica",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-26T15:34:01-03:00",
+      "calor": 53,
+      "medios": [
+        "La Nación",
+        "TN"
+      ],
+      "en_x": true,
+      "posicion_x": 23,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Alarma en Nochebuena: cierran una calle de Recoleta por el derrumbe de la pared lateral de una escuela histórica",
+          "link": "https://www.lanacion.com.ar/sociedad/alarma-en-nochebuena-cierran-una-calle-de-recoleta-por-el-derrumbe-de-la-pared-lateral-de-una-nid26122026/",
+          "hora": "2026-12-26T19:43:08-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Le robaron el auto en Nochebuena y el seguro se negó a cubrirlo: la Justicia de Morón ordenó indemnizarla con $11.500.000",
+          "link": "https://tn.com.ar/policiales/2026/12/26/le-robaron-el-auto-en-nochebuena-y-el-seguro-se-nego-a-cubrirlo-la-justicia-de-moron-ordeno-indemnizarla-con-11500000/",
+          "hora": "2026-12-26T18:27:55-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Era vigiladora de una empresa de seguridad, trabajaba 12 horas por día de lunes a sábado y la Justicia ordenó indemnizarla",
+          "link": "https://tn.com.ar/policiales/2026/12/26/era-vigiladora-de-una-empresa-de-seguridad-trabajaba-12-horas-por-dia-de-lunes-a-sabado-y-la-justicia-ordeno-indemnizarla/",
+          "hora": "2026-12-26T15:34:01-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "agustina-cosachov-cuestiono-su-condena-por-la-muerte-de-mara",
       "titulo": "Agustina Cosachov cuestionó su condena por la muerte de Maradona: “Este fallo es totalmente injusto”",
       "categoria": "social",
@@ -492,76 +607,6 @@
         }
       ],
       "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "el-curioso-juego-del-jefe-de-bloque-de-la-ucr-en-la-frustrad-2",
-      "titulo": "EE.UU. asegura que el Gobierno cubano \"se tambalea\" y está \"más aislado que nunca\"",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-24T18:49:13-03:00",
-      "calor": 52,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "Página/12",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Noticias del Uscis hoy: un informe revela el estancamiento en el procesamiento de los pedidos de asilo en EE.UU.",
-          "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/noticias-del-uscis-hoy-un-informe-revela-el-estancamiento-en-el-procesamiento-de-los-pedidos-de-nid20122026/",
-          "hora": "2026-12-26T19:36:00-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Fuerzas Armadas citan a Fidel Castro: Cuba vencerá \"una agresión\" tras amenazas de EE.UU.",
-          "link": "https://www.infobae.com/america/agencias/2026/12/26/fuerzas-armadas-citan-a-fidel-castro-cuba-vencera-una-agresion-tras-amenazas-de-eeuu/",
-          "hora": "2026-12-26T19:30:24-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "EE.UU. asegura que el Gobierno cubano \"se tambalea\" y está \"más aislado que nunca\"",
-          "link": "https://www.infobae.com/america/agencias/2026/12/26/eeuu-asegura-que-el-gobierno-cubano-se-tambalea-y-esta-mas-aislado-que-nunca/",
-          "hora": "2026-12-26T18:45:40-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "El embajador de EEUU ante la ONU aseguró que \"el régimen de Cuba está tambaleante y más aislado que nunca\"",
-          "link": "https://www.ambito.com/mundo/el-embajador-eeuu-la-onu-aseguro-que-el-regimen-cuba-esta-tambaleante-y-mas-aislado-que-nunca-n6359852",
-          "hora": "2026-12-26T14:28:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El ICE envió una lista al IRS y obtuvo las direcciones de casi 47.000 personas, según revelación de un informe en EE.UU.",
-          "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/el-ice-envio-una-lista-al-irs-y-obtuvo-las-direcciones-de-casi-47000-personas-segun-revelacion-de-un-nid22122026/",
-          "hora": "2026-12-26T13:34:24-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "La ley firmada por Trump que otorga fondos clave para el control migratorio y las operaciones del ICE y la CBP en EE.UU.",
-          "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/la-ley-firmada-por-trump-que-otorga-fondos-clave-para-el-control-migratorio-y-las-operaciones-del-nid24122026/",
-          "hora": "2026-12-26T13:33:15-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Una tormenta invernal paraliza vuelos y viajes en EE.UU.",
-          "link": "https://www.pagina12.com.ar/2026/12/26/tormenta-invernal-paraliza-vuelos-y-viajes-en-eeuu/",
-          "hora": "2026-12-26T00:01:00-03:00"
-        }
-      ],
-      "oficiales": [
-        {
-          "fuente": "CEPA",
-          "titulo": "Consideraciones sobre el Acuerdo de Comercio e Inversión Recíprocos entre Argentina y EE.UU.: del marco de noviembre de 2025 al texto enviado al Congreso",
-          "link": "https://centrocepa.com.ar/documentos/informes/916-consideraciones-sobre-el-acuerdo-de-comercio-e-inversion-reciprocos-entre-argentina-y-ee-uu-del-marco-de-noviembre-de-2025-al-texto-enviado-al-congreso"
-        }
-      ],
       "resumen": null,
       "angulos": []
     },
@@ -668,37 +713,82 @@
       "angulos": []
     },
     {
-      "id": "el-curioso-juego-del-jefe-de-bloque-de-la-ucr-en-la-frustrad",
-      "titulo": "Quién fue el primer invitado que recibió Javier Milei en la Quinta de Olivos durante Navidad",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-24T18:49:13-03:00",
-      "calor": 50,
+      "id": "la-agenda-de-la-tv-del-sabado-juegan-alexis-mac-allister-y-e-3",
+      "titulo": "Brighton le ganó a Fulham 4 a 0 por la fecha 17 de la Premier League",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-24T21:39:32-03:00",
+      "calor": 46,
       "medios": [
-        "Infobae",
-        "Ámbito"
+        "TN"
       ],
       "en_x": true,
-      "posicion_x": 9,
+      "posicion_x": 21,
       "en_google": false,
       "notas": [
         {
-          "medio": "Infobae",
-          "titulo": "Quién fue el primer invitado que recibió Javier Milei en la Quinta de Olivos durante Navidad",
-          "link": "https://www.infobae.com/politica/2026/12/26/quien-fue-el-primer-invitado-que-recibio-javier-milei-en-la-quinta-de-olivos-durante-navidad/",
-          "hora": "2026-12-26T08:30:54-03:00"
+          "medio": "TN",
+          "titulo": "Sunderland le ganó a Everton 2 a 0 por la fecha 17 de la Premier League",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/26/everton-vs-sunderland-en-vivo-por-la-fecha-17-de-la-premier-league-hora-donde-ver-y-formaciones/",
+          "hora": "2026-12-26T15:43:27-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Tottenham le ganó a Bournemouth 1 a 0 por la fecha 17 de la Premier League",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/26/tottenham-vs-bournemouth-en-vivo-por-la-fecha-17-de-la-premier-league-hora-donde-ver-y-formaciones/",
+          "hora": "2026-12-26T14:51:27-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Brighton le ganó a Fulham 4 a 0 por la fecha 17 de la Premier League",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/26/fulham-vs-brighton-en-vivo-por-la-fecha-17-de-la-premier-league-hora-donde-ver-y-formaciones/",
+          "hora": "2026-12-26T14:48:27-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "a-20-anos-de-que-ramon-diaz-fuera-anunciado-como-nuevo-entre",
+      "titulo": "Independiente puso primera: arrancó la era de Gustavo Álvarez en Villa Domínico",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-25T10:28:36-03:00",
+      "calor": 46,
+      "medios": [
+        "Infobae",
+        "Clarín",
+        "Página/12",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Clarín",
+          "titulo": "Independiente puso primera: arrancó la era de Gustavo Álvarez en Villa Domínico",
+          "link": "https://www.clarin.com/deportes/independiente-puso-primera-arranco-gustavo-alvarez-villa-dominico_0_EqGSkPquNv.html",
+          "hora": "2026-12-26T14:50:57-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Gustavo Álvarez dirigió la primera práctica en Independiente: qué jugadores estuvieron ausentes",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/26/gustavo-alvarez-dirigio-la-primera-practica-en-independiente-que-jugadores-estuvieron-austentes/",
+          "hora": "2026-12-26T13:02:59-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Total Factor Productivity: qué es y qué mide el nuevo índice preferido de Javier Milei para seguir la evolución de la economía",
-          "link": "https://www.infobae.com/economia/2026/12/26/total-factor-productivity-que-es-y-que-mide-el-nuevo-indice-preferido-de-javier-milei-para-seguir-la-evolucion-de-la-economia/",
-          "hora": "2026-12-26T02:12:59-03:00"
+          "titulo": "El día en el que un perro intentó morder al árbitro en pleno San Lorenzo-Independiente y después “habló”: “Le tiré a los tobillos”",
+          "link": "https://www.infobae.com/deportes/2026/12/26/el-dia-en-el-que-un-perro-intento-morder-al-arbitro-en-pleno-san-lorenzo-independiente-y-al-otro-dia-hablo-le-tire-a-los-tobillos/",
+          "hora": "2026-12-26T10:18:08-03:00"
         },
         {
-          "medio": "Ámbito",
-          "titulo": "Javier Milei recibió a Fernando Iglesias en Olivos: hablaron sobre el país y le regaló un libro",
-          "link": "https://www.ambito.com/politica/javier-milei-recibio-fernando-iglesias-olivos-hablaron-el-pais-y-le-regalo-un-libro-n6359764",
-          "hora": "2026-12-25T20:01:00-03:00"
+          "medio": "Página/12",
+          "titulo": "A 20 años de que Ramón Díaz fuera anunciado como nuevo entrenador de San Lorenzo",
+          "link": "https://www.pagina12.com.ar/2026/12/25/a-20-anos-de-que-ramon-diaz-fuera-anunciado-como-nuevo-entrenador-de-san-lorenzo/",
+          "hora": "2026-12-26T00:01:00-03:00"
         }
       ],
       "oficiales": [],
@@ -757,6 +847,52 @@
       "angulos": []
     },
     {
+      "id": "hay-alerta-amarilla-por-tormentas-para-este-martes-22-de-dic-2-2-2-2-2",
+      "titulo": "Hay alerta roja y naranja por calor extremo y tormentas para este sábado 26 de diciembre: las provincias afectadas",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-21T07:47:13-03:00",
+      "calor": 45,
+      "medios": [
+        "Infobae",
+        "Clarín",
+        "La Nación",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Hay alerta amarilla y naranja por tormentas en 6 provincias para hoy, sábado 26 de diciembre",
+          "link": "https://tn.com.ar/sociedad/2026/12/26/hay-alerta-roja-naranja-y-amarilla-por-tormentas-en-10-provincias-para-hoy-sabado-26-de-diciembre/",
+          "hora": "2026-12-26T12:10:49-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Hay alerta roja y naranja por calor extremo y tormentas para este sábado 26 de diciembre: las provincias afectadas",
+          "link": "https://www.lanacion.com.ar/sociedad/hay-alerta-roja-y-naranja-por-calor-extremo-y-tormentas-para-este-sabado-26-de-diciembre-las-nid26122026/",
+          "hora": "2026-12-26T08:40:03-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Súper Niño en Argentina, EN VIVO: en medio de la inundación en el Litoral, hay alerta roja en otras dos provincias por lluvias",
+          "link": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-medio-inundacion-litoral-alerta-roja-provincias-lluvias_0_8JMMHtnWXk.html",
+          "hora": "2026-12-26T08:08:16-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Fin de semana caluroso en el AMBA y con alertas por tormentas en gran parte del país",
+          "link": "https://www.infobae.com/sociedad/2026/12/26/fin-de-semana-caluroso-en-el-amba-y-con-alertas-por-tormentas-en-gran-parte-del-pais/",
+          "hora": "2026-12-26T04:21:59-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "la-agenda-de-la-tv-del-sabado-juegan-alexis-mac-allister-y-e-2",
       "titulo": "Alexis Mac Allister en modo goleador: otro tanto del crack de selección que no sabe si seguirá en Liverpool",
       "categoria": "deportes",
@@ -795,43 +931,6 @@
           "titulo": "La agenda de la TV del sábado: juegan Alexis Mac Allister y Enzo Fernández por la Premier League",
           "link": "https://www.lanacion.com.ar/deportes/futbol/la-agenda-de-la-tv-del-sabado-juegan-alexis-mac-allister-y-enzo-fernandez-por-la-premier-league-nid25122026/",
           "hora": "2026-12-25T20:07:58-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "la-agenda-de-la-tv-del-sabado-juegan-alexis-mac-allister-y-e-3",
-      "titulo": "Brighton le ganó a Fulham 4 a 0 por la fecha 17 de la Premier League",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-24T21:39:32-03:00",
-      "calor": 45,
-      "medios": [
-        "TN"
-      ],
-      "en_x": true,
-      "posicion_x": 25,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Sunderland le ganó a Everton 2 a 0 por la fecha 17 de la Premier League",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/26/everton-vs-sunderland-en-vivo-por-la-fecha-17-de-la-premier-league-hora-donde-ver-y-formaciones/",
-          "hora": "2026-12-26T15:43:27-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Tottenham le ganó a Bournemouth 1 a 0 por la fecha 17 de la Premier League",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/26/tottenham-vs-bournemouth-en-vivo-por-la-fecha-17-de-la-premier-league-hora-donde-ver-y-formaciones/",
-          "hora": "2026-12-26T14:51:27-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Brighton le ganó a Fulham 4 a 0 por la fecha 17 de la Premier League",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/26/fulham-vs-brighton-en-vivo-por-la-fecha-17-de-la-premier-league-hora-donde-ver-y-formaciones/",
-          "hora": "2026-12-26T14:48:27-03:00"
         }
       ],
       "oficiales": [],
@@ -885,15 +984,60 @@
       "angulos": []
     },
     {
+      "id": "paul-michael-sorprende-en-navidad-quien-es-la-misteriosa-muj",
+      "titulo": "Paul Michael sorprende en Navidad: quién es la misteriosa mujer que el cantante presentó en sus redes sociales",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-26T10:08:00-03:00",
+      "calor": 45,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Paul Michael sorprende en Navidad: quién es la misteriosa mujer que el cantante presentó en sus redes sociales",
+          "link": "https://www.infobae.com/peru/2026/12/26/paul-michael-sorprende-en-navidad-quien-es-la-misteriosa-mujer-que-el-cantante-presento-en-sus-redes-sociales/",
+          "hora": "2026-12-26T19:41:56-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Salió a la luz una foto inédita del elenco de “El Chavo del 8″: el detalle que despertó una polémica en las redes sociales",
+          "link": "https://tn.com.ar/show/famosos/2026/12/26/salio-a-la-luz-una-foto-inedita-del-elenco-de-el-chavo-del-8-el-detalle-que-desperto-una-polemica-en-las-redes-sociales/",
+          "hora": "2026-12-26T13:42:26-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Martín Quiroz, abogado de inmigración, sobre el nuevo requisito del Uscis: “Hay que manejar las redes sociales de manera responsable”",
+          "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/martin-quiroz-abogado-de-inmigracion-sobre-el-nuevo-requisito-del-uscis-hay-que-manejar-las-redes-nid20122026/",
+          "hora": "2026-12-26T13:39:37-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Salió a la luz la pasión clandestina de Jackie Kennedy por la alta costura francesa: Chanel, Dior y Givenchy",
+          "link": "https://tn.com.ar/estilo/moda/2026/12/26/salio-a-la-luz-la-pasion-clandestina-de-jackie-kennedy-por-la-alta-costura-francesa-chanel-dior-y-givenchy/",
+          "hora": "2026-12-26T10:08:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "un-joven-fue-diagnosticado-con-hantavirus-en-san-martin-de-l",
-      "titulo": "Se agravó la salud de Pity Álvarez: lo trasladaron a un centro de alta complejidad",
+      "titulo": "Pity Álvarez fue trasladado a un centro de alta complejidad tras sufrir una descompensación",
       "categoria": "social",
       "prioritaria": true,
       "desde": "2026-12-24T17:34:33-03:00",
-      "calor": 44,
+      "calor": 43,
       "medios": [
-        "Infobae",
         "La Nación",
+        "Infobae",
         "Página/12"
       ],
       "en_x": false,
@@ -923,12 +1067,6 @@
           "titulo": "Pity Álvarez fue trasladado a un centro de alta complejidad tras sufrir una descompensación",
           "link": "https://www.lanacion.com.ar/espectaculos/personajes/internaron-de-urgencia-al-pity-alvarez-tras-sufrir-una-descompensacion-nid25122026/",
           "hora": "2026-12-25T20:44:33-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Se agravó la salud de Pity Álvarez: lo trasladaron a un centro de alta complejidad",
-          "link": "https://www.infobae.com/sociedad/policiales/2026/12/25/se-agravo-la-salud-de-pity-alvarez-lo-trasladaron-a-un-centro-de-alta-complejidad/",
-          "hora": "2026-12-25T19:49:08-03:00"
         }
       ],
       "oficiales": [],
@@ -1331,7 +1469,7 @@
       "categoria": "deportes",
       "prioritaria": false,
       "desde": "2026-12-24T21:39:32-03:00",
-      "calor": 41,
+      "calor": 40,
       "medios": [
         "La Nación",
         "Clarín",
@@ -1358,89 +1496,6 @@
           "titulo": "La Premier League no para: Aston Villa le ganó a Leeds con un gol en contra que va a quedar en el recuerdo",
           "link": "https://www.lanacion.com.ar/deportes/futbol/la-premier-league-no-para-aston-villa-le-gano-a-leeds-con-un-gol-en-contra-que-va-a-quedar-en-el-nid26122026/",
           "hora": "2026-12-26T11:51:48-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "hay-alerta-amarilla-por-tormentas-para-este-martes-22-de-dic-2-2-2-2-2",
-      "titulo": "Hay alerta roja y naranja por calor extremo y tormentas para este sábado 26 de diciembre: las provincias afectadas",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-21T07:47:13-03:00",
-      "calor": 40,
-      "medios": [
-        "Infobae",
-        "La Nación",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Hay alerta amarilla y naranja por tormentas en 6 provincias para hoy, sábado 26 de diciembre",
-          "link": "https://tn.com.ar/sociedad/2026/12/26/hay-alerta-roja-naranja-y-amarilla-por-tormentas-en-10-provincias-para-hoy-sabado-26-de-diciembre/",
-          "hora": "2026-12-26T12:10:49-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Hay alerta roja y naranja por calor extremo y tormentas para este sábado 26 de diciembre: las provincias afectadas",
-          "link": "https://www.lanacion.com.ar/sociedad/hay-alerta-roja-y-naranja-por-calor-extremo-y-tormentas-para-este-sabado-26-de-diciembre-las-nid26122026/",
-          "hora": "2026-12-26T08:40:03-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Fin de semana caluroso en el AMBA y con alertas por tormentas en gran parte del país",
-          "link": "https://www.infobae.com/sociedad/2026/12/26/fin-de-semana-caluroso-en-el-amba-y-con-alertas-por-tormentas-en-gran-parte-del-pais/",
-          "hora": "2026-12-26T04:21:59-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "estados-unidos-aumenta-la-presion-sobre-cuba-un-buque-de-gue",
-      "titulo": "Al menos 20 aviones cisterna de Estados Unidos se desplazan hacia Florida en medio de tensión con Cuba",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-25T15:04:29-03:00",
-      "calor": 40,
-      "medios": [
-        "Infobae",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "El Ejército de EE.UU. desplegó cerca de 20 aviones en Florida y crece la tensión ante una inminente invasión a Cuba",
-          "link": "https://tn.com.ar/internacional/2026/12/26/en-medio-de-la-tension-con-cuba-estados-unidos-traslado-cerca-de-20-aviones-cisterna-a-florida/",
-          "hora": "2026-12-26T19:34:43-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Dos mexicanas denuncian agresiones sexuales bajo custodia de ICE en Estados Unidos",
-          "link": "https://www.infobae.com/america/agencias/2026/12/26/dos-mexicanas-denuncian-agresiones-sexuales-bajo-custodia-de-ice-en-estados-unidos/",
-          "hora": "2026-12-26T19:01:12-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Al menos 20 aviones cisterna de Estados Unidos se desplazan hacia Florida en medio de tensión con Cuba",
-          "link": "https://www.infobae.com/cuba/2026/12/26/al-menos-19-aviones-cisterna-de-estados-unidos-se-desplazan-hacia-florida-en-medio-de-tension-con-cuba/",
-          "hora": "2026-12-26T18:45:36-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Cambio de modelo: en 2026, Estados Unidos superó a China como destino de las exportaciones argentinas",
-          "link": "https://www.infobae.com/economia/2026/12/26/cambio-de-modelo-en-2026-estados-unidos-supero-a-china-como-destino-de-las-exportaciones-argentinas/",
-          "hora": "2026-12-26T12:55:14-03:00"
         }
       ],
       "oficiales": [],
@@ -1546,7 +1601,7 @@
         "TN"
       ],
       "en_x": true,
-      "posicion_x": 40,
+      "posicion_x": 41,
       "en_google": false,
       "notas": [
         {
@@ -1567,157 +1622,37 @@
       "angulos": []
     },
     {
-      "id": "diaz-canel-asegura-que-no-habra-rendicion-ni-sorpresas-en-cu",
-      "titulo": "Díaz-Canel asegura que no habrá \"rendición, ni sorpresas\" en Cuba tras amenazas de EE.UU.",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-26T18:00:56-03:00",
-      "calor": 40,
-      "medios": [
-        "Infobae",
-        "Clarín"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Díaz-Canel insiste en el diálogo para una \"solución\" a las \"diferencias\" con EEUU",
-          "link": "https://www.infobae.com/america/agencias/2026/12/26/diaz-canel-insiste-en-el-dialogo-para-una-solucion-a-las-diferencias-con-eeuu/",
-          "hora": "2026-12-26T19:15:35-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El dictador cubano Miguel Díaz-Canel lanzó una advertencia a Estados Unidos: “Aquí no va a haber rendición ni sorpresas”",
-          "link": "https://www.infobae.com/cuba/2026/12/26/el-dictador-diaz-canel-asegura-que-cuba-no-se-rendira-ante-una-eventual-agresion-de-estados-unidos/",
-          "hora": "2026-12-26T19:10:24-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "El presidente de Cuba asegura que no habrá \"rendición, ni sorpresas\" tras las amenazas de Donald Trump",
-          "link": "https://www.clarin.com/mundo/presidente-cuba-asegura-rendicion-sorpresas-amenazas-donald-trump_0_jq7s2jDvmS.html",
-          "hora": "2026-12-26T18:23:30-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Díaz-Canel asegura que no habrá \"rendición, ni sorpresas\" en Cuba tras amenazas de EE.UU.",
-          "link": "https://www.infobae.com/america/agencias/2026/12/26/diaz-canel-asegura-que-no-habra-rendicion-ni-sorpresas-en-cuba-tras-amenazas-de-eeuu/",
-          "hora": "2026-12-26T18:00:56-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "a-20-anos-de-que-ramon-diaz-fuera-anunciado-como-nuevo-entre",
-      "titulo": "Muerte de Ramón Nodal Gil: así fue la relación de Christian Nodal con su abuelo en sus últimos meses de vida",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-25T10:28:36-03:00",
-      "calor": 39,
-      "medios": [
-        "Infobae",
-        "Página/12"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Muerte de Ramón Nodal Gil: así fue la relación de Christian Nodal con su abuelo en sus últimos meses de vida",
-          "link": "https://www.infobae.com/mexico/2026/12/26/muerte-de-ramon-nodal-gil-asi-fue-la-relacion-de-christian-nodal-con-su-abuelo-en-sus-ultimos-anos-de-vida/",
-          "hora": "2026-12-26T18:07:32-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El día en el que un perro intentó morder al árbitro en pleno San Lorenzo-Independiente y después “habló”: “Le tiré a los tobillos”",
-          "link": "https://www.infobae.com/deportes/2026/12/26/el-dia-en-el-que-un-perro-intento-morder-al-arbitro-en-pleno-san-lorenzo-independiente-y-al-otro-dia-hablo-le-tire-a-los-tobillos/",
-          "hora": "2026-12-26T10:18:08-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "A 20 años de que Ramón Díaz fuera anunciado como nuevo entrenador de San Lorenzo",
-          "link": "https://www.pagina12.com.ar/2026/12/25/a-20-anos-de-que-ramon-diaz-fuera-anunciado-como-nuevo-entrenador-de-san-lorenzo/",
-          "hora": "2026-12-26T00:01:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "el-pico-va-a-ser-en-diciembre-inti-bonomo-experto-en-ciencia",
-      "titulo": "La región boliviana de La Paz declara \"estado de desastre\" ante emergencia por las lluvias",
-      "categoria": "social",
+      "id": "estados-unidos-aumenta-la-presion-sobre-cuba-un-buque-de-gue-2",
+      "titulo": "Al menos 20 aviones cisterna de Estados Unidos se desplazan hacia Florida en medio de tensión con Cuba",
+      "categoria": "politica",
       "prioritaria": true,
-      "desde": "2026-12-25T17:16:00-03:00",
+      "desde": "2026-12-25T15:04:29-03:00",
       "calor": 39,
       "medios": [
-        "Clarín",
-        "Infobae"
+        "Infobae",
+        "TN"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "Infobae",
-          "titulo": "La región boliviana de La Paz declara \"estado de desastre\" ante emergencia por las lluvias",
-          "link": "https://www.infobae.com/america/agencias/2026/12/26/la-region-boliviana-de-la-paz-declara-estado-de-desastre-ante-emergencia-por-las-lluvias/",
-          "hora": "2026-12-26T18:30:29-03:00"
+          "medio": "TN",
+          "titulo": "El Ejército de EE.UU. desplegó cerca de 20 aviones en Florida y crece la tensión ante una inminente invasión a Cuba",
+          "link": "https://tn.com.ar/internacional/2026/12/26/en-medio-de-la-tension-con-cuba-estados-unidos-traslado-cerca-de-20-aviones-cisterna-a-florida/",
+          "hora": "2026-12-26T19:57:11-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "En medio de la tensión con el Reino Unido, el Gobierno refuerza el equipo de Cancillería a cargo de la cuestión Malvinas",
+          "link": "https://tn.com.ar/politica/2026/12/26/en-medio-de-la-tension-con-el-reino-unido-el-gobierno-refuerza-el-equipo-de-cancilleria-a-cargo-de-la-cuestion-malvinas/",
+          "hora": "2026-12-26T19:52:12-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Lluvias y huaicos en Perú EN VIVO: Emergencia en Piura, Tumbes, Lambayeque, Arequipa y otras regiones por inundaciones y precipitaciones",
-          "link": "https://www.infobae.com/peru/2026/12/25/huaicos-en-peru-en-vivo-carretera-central-panamericana-sur-y-otras-vias-bloqueadas-por-intensas-lluvias-este-25-de-diciembre/",
-          "hora": "2026-12-26T18:01:16-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Súper Niño en Argentina, EN VIVO: en medio de la inundación en el Litoral, hay alerta roja en otras dos provincias por lluvias",
-          "link": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-medio-inundacion-litoral-alerta-roja-provincias-lluvias_0_8JMMHtnWXk.html",
-          "hora": "2026-12-26T08:08:16-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "los-nueve-dias-en-que-los-equipos-de-f1-detienen-los-desarro",
-      "titulo": "Los nueve días en que los equipos de F1 detienen los desarrollos aerodinámicos, de chasis y de unidades de potencia",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-25T19:55:07-03:00",
-      "calor": 39,
-      "medios": [
-        "La Nación",
-        "Infobae"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "El informe de la F1 sobre el “mejor y peor momento” de Alpine en 2026 y el objetivo de la próxima temporada: “No decepcionaron”",
-          "link": "https://www.infobae.com/deportes/2026/12/26/el-informe-de-la-f1-sobre-el-mejor-y-peor-momento-de-alpine-en-2026-y-el-objetivo-de-la-proxima-temporada-no-decepcionaron/",
-          "hora": "2026-12-26T18:47:49-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "La guerra interna en Ferrari para elegir al nuevo jefe: los dos modelos en pugna y la negociación con Christian Horner que mantiene en vilo a la F1",
-          "link": "https://www.infobae.com/deportes/2026/12/26/la-guerra-interna-en-ferrari-para-elegir-al-nuevo-jefe-los-dos-modelos-en-pugna-y-la-negociacion-con-christian-horner-que-mantiene-en-vilo-a-la-f1/",
-          "hora": "2026-12-26T12:42:57-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Los nueve días en que los equipos de F1 detienen los desarrollos aerodinámicos, de chasis y de unidades de potencia",
-          "link": "https://www.lanacion.com.ar/deportes/automovilismo/los-nueve-dias-en-que-los-equipos-de-f1-detienen-los-desarrollos-aerodinamicos-de-chasis-y-de-nid25122026/",
-          "hora": "2026-12-25T19:55:07-03:00"
+          "titulo": "Al menos 20 aviones cisterna de Estados Unidos se desplazan hacia Florida en medio de tensión con Cuba",
+          "link": "https://www.infobae.com/cuba/2026/12/26/al-menos-19-aviones-cisterna-de-estados-unidos-se-desplazan-hacia-florida-en-medio-de-tension-con-cuba/",
+          "hora": "2026-12-26T18:45:36-03:00"
         }
       ],
       "oficiales": [],
@@ -1991,7 +1926,7 @@
           "medio": "Infobae",
           "titulo": "Universitario y Juan Pablo II acuerdan un nuevo préstamo: Adrián Quiroz se marcha a Chongoyape de cara a la Liga 1 2027",
           "link": "https://www.infobae.com/peru/deportes/2026/12/26/universitario-y-juan-pablo-ii-acuerdan-un-nuevo-prestamo-adrian-quiroz-se-marcha-a-chongoyape-de-cara-a-la-liga-1-2027/",
-          "hora": "2026-12-26T19:16:28-03:00"
+          "hora": "2026-12-26T19:53:20-03:00"
         },
         {
           "medio": "Clarín",
@@ -2030,70 +1965,6 @@
           "titulo": "Romain Grosjean, el hombre que volvió del infierno: de verse muerto a pensar en sus hijos y salir de las llamas en 28 segundos",
           "link": "https://www.lanacion.com.ar/deportes/automovilismo/romain-grosjean-el-hombre-que-volvio-del-infierno-de-verse-muerto-a-pensar-en-sus-hijos-y-salir-de-nid26122026/",
           "hora": "2026-12-26T12:44:10-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "cuales-son-los-platillos-de-navidad-que-debes-cuidar-mas-par",
-      "titulo": "Cuáles son los platillos de Navidad que debes cuidar más para que no se echen a perder",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-26T14:02:46-03:00",
-      "calor": 38,
-      "medios": [
-        "Infobae",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Cuáles son los platillos de Navidad que debes cuidar más para que no se echen a perder",
-          "link": "https://www.infobae.com/mexico/2026/12/26/cuales-son-los-platillos-de-navidad-que-debes-cuidar-mas-para-que-no-se-echen-a-perder/",
-          "hora": "2026-12-26T18:10:00-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Cuánto tiempo se pueden guardar las sobras de Navidad en la heladera sin que se echen a perder",
-          "link": "https://tn.com.ar/cocina/2026/12/26/cuanto-tiempo-se-pueden-guardar-las-sobras-de-navidad-en-la-heladera-sin-que-se-echen-a-perder/",
-          "hora": "2026-12-26T14:02:46-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "sam-altman-ceo-de-openai-aseguro-que-la-inteligencia-artific",
-      "titulo": "Sam Altman, CEO de OpenAI, aseguró que la inteligencia artificial ya supera a los humanos",
-      "categoria": "espectaculos",
-      "prioritaria": false,
-      "desde": "2026-12-26T14:40:24-03:00",
-      "calor": 38,
-      "medios": [
-        "La Nación",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Sam Altman, CEO de OpenAI, aseguró que la inteligencia artificial ya supera a los humanos",
-          "link": "https://tn.com.ar/tecno/novedades/2026/12/26/sam-altman-ceo-de-openai-aseguro-que-la-inteligencia-artificial-ya-supera-a-los-humanos/",
-          "hora": "2026-12-26T17:33:49-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "La curiosa foto hecha con inteligencia artificial que Mauro Icardi les dedicó a sus hijas: “En cada pensamiento”",
-          "link": "https://www.lanacion.com.ar/espectaculos/la-curiosa-foto-hecha-con-ia-que-mauro-icardi-le-dedico-a-sus-dos-hijas-en-cada-pensamiento-nid26122026/",
-          "hora": "2026-12-26T14:40:24-03:00"
         }
       ],
       "oficiales": [],
@@ -2158,37 +2029,6 @@
           "titulo": "La Libertad Avanza no tiene los votos para suspender las PASO en la Ciudad y el peronismo anticipa su rechazo",
           "link": "https://tn.com.ar/politica/2026/12/26/la-libertad-avanza-no-tiene-los-votos-para-suspender-las-paso-en-la-ciudad-y-el-peronismo-anticipa-su-rechazo/",
           "hora": "2026-12-26T15:28:07-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "le-robaron-el-auto-en-nochebuena-y-el-seguro-se-nego-a-cubri",
-      "titulo": "Le robaron el auto en Nochebuena y el seguro se negó a cubrirlo: la Justicia de Morón ordenó indemnizarla con $11.500.000",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-26T15:34:01-03:00",
-      "calor": 38,
-      "medios": [
-        "TN"
-      ],
-      "en_x": true,
-      "posicion_x": 50,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Le robaron el auto en Nochebuena y el seguro se negó a cubrirlo: la Justicia de Morón ordenó indemnizarla con $11.500.000",
-          "link": "https://tn.com.ar/policiales/2026/12/26/le-robaron-el-auto-en-nochebuena-y-el-seguro-se-nego-a-cubrirlo-la-justicia-de-moron-ordeno-indemnizarla-con-11500000/",
-          "hora": "2026-12-26T18:27:55-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Era vigiladora de una empresa de seguridad, trabajaba 12 horas por día de lunes a sábado y la Justicia ordenó indemnizarla",
-          "link": "https://tn.com.ar/policiales/2026/12/26/era-vigiladora-de-una-empresa-de-seguridad-trabajaba-12-horas-por-dia-de-lunes-a-sabado-y-la-justicia-ordeno-indemnizarla/",
-          "hora": "2026-12-26T15:34:01-03:00"
         }
       ],
       "oficiales": [],
@@ -2292,38 +2132,6 @@
       "angulos": []
     },
     {
-      "id": "el-increible-gol-en-contra-en-el-futbol-ingles-de-un-insolit",
-      "titulo": "El increíble gol en contra en el fútbol inglés: de un insólito error del arquero a un blooper del defensor",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-26T16:51:11-03:00",
-      "calor": 38,
-      "medios": [
-        "Infobae",
-        "La Nación"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "El increíble gol en contra en el fútbol inglés: de un insólito error del arquero a un blooper del defensor",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/el-increible-gol-en-contra-en-el-futbol-ingles-de-un-insolito-error-del-arquero-a-un-blooper-del-nid26122026/",
-          "hora": "2026-12-26T17:37:29-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "La polémica en Inglaterra que da la vuelta al mundo: el arquero sacó, pegó en la espalda de un rival y terminó en un insólito gol en contra",
-          "link": "https://www.infobae.com/deportes/2026/12/26/la-polemica-en-inglaterra-que-da-la-vuelta-al-mundo-el-arquero-saco-pego-en-la-espalda-de-un-rival-y-termino-en-un-insolito-gol-en-contra/",
-          "hora": "2026-12-26T16:51:11-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "trece-policias-heridos-y-varios-detenidos-en-las-protestas-p",
       "titulo": "Trece policías heridos y varios detenidos en las protestas pro-Netanyahu en Tel Aviv",
       "categoria": "otros",
@@ -2349,6 +2157,38 @@
           "titulo": "Trece policías heridos y varios detenidos en las protestas pro-Netanyahu en Tel Aviv",
           "link": "https://www.infobae.com/america/agencias/2026/12/26/trece-policias-heridos-y-varios-detenidos-en-las-protestas-pro-netanyahu-en-tel-aviv/",
           "hora": "2026-12-26T18:46:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "violento-robo-a-paula-bernini-y-su-familia-en-ramos-mejia-la",
+      "titulo": "Violento robo a Paula Bernini y su familia en Ramos Mejía: la periodista contó cómo los golpearon ladrones armados",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-26T19:46:25-03:00",
+      "calor": 38,
+      "medios": [
+        "Infobae",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Violento robo a Paula Bernini y su familia en Ramos Mejía: la periodista contó cómo los golpearon ladrones armados",
+          "link": "https://www.infobae.com/sociedad/policiales/2026/12/26/violento-robo-a-paula-bernini-y-su-familia-en-ramos-mejia-la-periodista-conto-como-los-golpearon-ladrones-armados/",
+          "hora": "2026-12-26T19:49:54-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Paula Bernini contó que tres ladrones intentaron entrar a su casa y golpearon a su familia: “Tenía miedo de que dispararan”",
+          "link": "https://tn.com.ar/show/famosos/2026/12/26/paula-bernini-conto-que-tres-ladrones-intentaron-entrar-a-su-casa-y-golpearon-a-su-familia-tenia-miedo-de-que-dispararan/",
+          "hora": "2026-12-26T19:46:25-03:00"
         }
       ],
       "oficiales": [],
@@ -2450,18 +2290,178 @@
       "oficiales": [],
       "resumen": null,
       "angulos": []
+    },
+    {
+      "id": "sam-altman-ceo-de-openai-aseguro-que-la-inteligencia-artific",
+      "titulo": "Sam Altman, CEO de OpenAI, aseguró que la inteligencia artificial ya supera a los humanos",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-26T14:40:24-03:00",
+      "calor": 37,
+      "medios": [
+        "La Nación",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Sam Altman, CEO de OpenAI, aseguró que la inteligencia artificial ya supera a los humanos",
+          "link": "https://tn.com.ar/tecno/novedades/2026/12/26/sam-altman-ceo-de-openai-aseguro-que-la-inteligencia-artificial-ya-supera-a-los-humanos/",
+          "hora": "2026-12-26T17:33:49-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "La curiosa foto hecha con inteligencia artificial que Mauro Icardi les dedicó a sus hijas: “En cada pensamiento”",
+          "link": "https://www.lanacion.com.ar/espectaculos/la-curiosa-foto-hecha-con-ia-que-mauro-icardi-le-dedico-a-sus-dos-hijas-en-cada-pensamiento-nid26122026/",
+          "hora": "2026-12-26T14:40:24-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "la-esposa-de-bruce-willis-revelo-que-el-actor-ya-no-puede-de",
+      "titulo": "La esposa de Bruce Willis reveló que el actor ya no puede decir su recordada frase de Duro de matar: “Ironía dolorosa”",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-26T14:50:26-03:00",
+      "calor": 37,
+      "medios": [
+        "Clarín",
+        "La Nación"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "La esposa de Bruce Willis reveló que el actor ya no puede decir su recordada frase de Duro de matar: “Ironía dolorosa”",
+          "link": "https://www.lanacion.com.ar/espectaculos/la-esposa-de-bruce-willis-revelo-que-el-actor-ya-no-puede-decir-su-recordada-frase-de-duro-de-matar-nid25122026/",
+          "hora": "2026-12-26T16:46:18-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Bruce Willis ya no puede decir su frase más famosa de Duro de matar: cómo avanza su enfermedad",
+          "link": "https://www.clarin.com/espectaculos/bruce-willis-puede-decir-frase-famosa-duro-matar-avanza-enfermedad_0_rRbvpzEUD0.html",
+          "hora": "2026-12-26T14:50:26-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "murio-julio-duplaa-milonguero-de-ley-y-padre-de-nancy-duplaa",
+      "titulo": "Murió Julio Dupláa, milonguero de ley y padre de Nancy Dupláa",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-26T15:18:40-03:00",
+      "calor": 37,
+      "medios": [
+        "La Nación",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Murió Julio Dupláa, milonguero de ley y padre de Nancy Dupláa",
+          "link": "https://www.lanacion.com.ar/espectaculos/personajes/murio-julio-duplaa-milonguero-de-ley-y-padre-de-nancy-duplaa-nid26122026/",
+          "hora": "2026-12-26T16:24:10-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Murió Julio Dupláa a los 89 años: el sentido posteo de despedida de su hija Nancy",
+          "link": "https://tn.com.ar/show/famosos/2026/12/26/murio-julio-duplaa-a-los-89-anos-el-sentido-posteo-de-despedida-de-su-hija-nancy/",
+          "hora": "2026-12-26T15:18:40-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-increible-gol-en-contra-en-el-futbol-ingles-de-un-insolit",
+      "titulo": "El increíble gol en contra en el fútbol inglés: de un insólito error del arquero a un blooper del defensor",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-26T16:51:11-03:00",
+      "calor": 37,
+      "medios": [
+        "Infobae",
+        "La Nación"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "El increíble gol en contra en el fútbol inglés: de un insólito error del arquero a un blooper del defensor",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/el-increible-gol-en-contra-en-el-futbol-ingles-de-un-insolito-error-del-arquero-a-un-blooper-del-nid26122026/",
+          "hora": "2026-12-26T17:37:29-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "La polémica en Inglaterra que da la vuelta al mundo: el arquero sacó, pegó en la espalda de un rival y terminó en un insólito gol en contra",
+          "link": "https://www.infobae.com/deportes/2026/12/26/la-polemica-en-inglaterra-que-da-la-vuelta-al-mundo-el-arquero-saco-pego-en-la-espalda-de-un-rival-y-termino-en-un-insolito-gol-en-contra/",
+          "hora": "2026-12-26T16:51:11-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "detienen-a-un-exdeportista-olimpico-tras-interceptar-una-avi",
+      "titulo": "Detienen a un exdeportista olímpico tras interceptar una avioneta con 480 kilos de cocaína en Córdoba",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-26T00:01:00-03:00",
+      "calor": 36,
+      "medios": [
+        "Infobae",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Dron espía, 13 minutos de operativo y un disparo a la avioneta con 480 kilos de cocaína: los detalles de la detención del ex deportista olímpico argentino",
+          "link": "https://www.infobae.com/deportes/2026/12/26/dron-espia-13-minutos-de-operativo-y-un-disparo-a-la-avioneta-con-480-kilos-de-cocaina-los-detalles-de-la-detencion-del-ex-deportista-olimpico-argentino/",
+          "hora": "2026-12-26T15:51:58-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Detienen a un exdeportista olímpico tras interceptar una avioneta con 480 kilos de cocaína en Córdoba",
+          "link": "https://www.pagina12.com.ar/2026/12/25/detienen-a-un-exdeportista-olimpico-tras-interceptar-una-avioneta-con-480-kilos-de-cocaina-en-cordoba/",
+          "hora": "2026-12-26T00:01:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
     }
   ],
   "tendencias_x": [
     {
       "posicion": 1,
-      "nombre": "Feliz Navidad",
-      "link": "https://x.com/search?q=Feliz%20Navidad"
+      "nombre": "Harry Potter",
+      "link": "https://x.com/search?q=Harry%20Potter"
     },
     {
       "posicion": 2,
-      "nombre": "Harry Potter",
-      "link": "https://x.com/search?q=Harry%20Potter"
+      "nombre": "Feliz Navidad",
+      "link": "https://x.com/search?q=Feliz%20Navidad"
     },
     {
       "posicion": 3,
@@ -2470,13 +2470,13 @@
     },
     {
       "posicion": 4,
-      "nombre": "Donnarumma",
-      "link": "https://x.com/search?q=Donnarumma"
+      "nombre": "Snape",
+      "link": "https://x.com/search?q=Snape"
     },
     {
       "posicion": 5,
-      "nombre": "Snape",
-      "link": "https://x.com/search?q=Snape"
+      "nombre": "Donnarumma",
+      "link": "https://x.com/search?q=Donnarumma"
     },
     {
       "posicion": 6,
@@ -2495,103 +2495,103 @@
     },
     {
       "posicion": 9,
-      "nombre": "Milei",
-      "link": "https://x.com/search?q=Milei"
-    },
-    {
-      "posicion": 10,
       "nombre": "EPEC",
       "link": "https://x.com/search?q=EPEC"
     },
     {
-      "posicion": 11,
+      "posicion": 10,
       "nombre": "Hermione",
       "link": "https://x.com/search?q=Hermione"
     },
     {
-      "posicion": 12,
+      "posicion": 11,
       "nombre": "Enzo",
       "link": "https://x.com/search?q=Enzo"
     },
     {
-      "posicion": 13,
+      "posicion": 12,
       "nombre": "Jesús",
       "link": "https://x.com/search?q=Jes%C3%BAs"
     },
     {
-      "posicion": 14,
+      "posicion": 13,
       "nombre": "Hagrid",
       "link": "https://x.com/search?q=Hagrid"
     },
     {
-      "posicion": 15,
+      "posicion": 14,
       "nombre": "Doku",
       "link": "https://x.com/search?q=Doku"
     },
     {
-      "posicion": 16,
+      "posicion": 15,
       "nombre": "Tartu",
       "link": "https://x.com/search?q=Tartu"
     },
     {
-      "posicion": 17,
-      "nombre": "Faustino",
-      "link": "https://x.com/search?q=Faustino"
+      "posicion": 16,
+      "nombre": "Maresca",
+      "link": "https://x.com/search?q=Maresca"
     },
     {
-      "posicion": 18,
+      "posicion": 17,
       "nombre": "Voldemort",
       "link": "https://x.com/search?q=Voldemort"
     },
     {
+      "posicion": 18,
+      "nombre": "Faustino",
+      "link": "https://x.com/search?q=Faustino"
+    },
+    {
       "posicion": 19,
-      "nombre": "Noel",
-      "link": "https://x.com/search?q=Noel"
-    },
-    {
-      "posicion": 20,
-      "nombre": "Tierra Santa",
-      "link": "https://x.com/search?q=Tierra%20Santa"
-    },
-    {
-      "posicion": 21,
-      "nombre": "Isak",
-      "link": "https://x.com/search?q=Isak"
-    },
-    {
-      "posicion": 22,
-      "nombre": "Dumbledore",
-      "link": "https://x.com/search?q=Dumbledore"
-    },
-    {
-      "posicion": 23,
       "nombre": "Hogwarts",
       "link": "https://x.com/search?q=Hogwarts"
     },
     {
-      "posicion": 24,
-      "nombre": "Paredes",
-      "link": "https://x.com/search?q=Paredes"
+      "posicion": 20,
+      "nombre": "Dumbledore",
+      "link": "https://x.com/search?q=Dumbledore"
     },
     {
-      "posicion": 25,
+      "posicion": 21,
       "nombre": "#PremierLeague",
       "link": "https://x.com/search?q=%23PremierLeague"
     },
     {
-      "posicion": 26,
-      "nombre": "Boxing Day",
-      "link": "https://x.com/search?q=Boxing%20Day"
-    },
-    {
-      "posicion": 27,
+      "posicion": 22,
       "nombre": "Rulli",
       "link": "https://x.com/search?q=Rulli"
     },
     {
+      "posicion": 23,
+      "nombre": "Paredes",
+      "link": "https://x.com/search?q=Paredes"
+    },
+    {
+      "posicion": 24,
+      "nombre": "Tierra Santa",
+      "link": "https://x.com/search?q=Tierra%20Santa"
+    },
+    {
+      "posicion": 25,
+      "nombre": "Newcastle",
+      "link": "https://x.com/search?q=Newcastle"
+    },
+    {
+      "posicion": 26,
+      "nombre": "Noel",
+      "link": "https://x.com/search?q=Noel"
+    },
+    {
+      "posicion": 27,
+      "nombre": "Boxing Day",
+      "link": "https://x.com/search?q=Boxing%20Day"
+    },
+    {
       "posicion": 28,
-      "nombre": "Hedwig",
-      "link": "https://x.com/search?q=Hedwig"
+      "nombre": "Rowling",
+      "link": "https://x.com/search?q=Rowling"
     },
     {
       "posicion": 29,
@@ -2600,48 +2600,48 @@
     },
     {
       "posicion": 30,
-      "nombre": "Rowling",
-      "link": "https://x.com/search?q=Rowling"
-    },
-    {
-      "posicion": 31,
-      "nombre": "Malfoy",
-      "link": "https://x.com/search?q=Malfoy"
-    },
-    {
-      "posicion": 32,
-      "nombre": "Slytherin",
-      "link": "https://x.com/search?q=Slytherin"
-    },
-    {
-      "posicion": 33,
-      "nombre": "Alan Rickman",
-      "link": "https://x.com/search?q=Alan%20Rickman"
-    },
-    {
-      "posicion": 34,
-      "nombre": "Gryffindor",
-      "link": "https://x.com/search?q=Gryffindor"
-    },
-    {
-      "posicion": 35,
-      "nombre": "Maresca",
-      "link": "https://x.com/search?q=Maresca"
-    },
-    {
-      "posicion": 36,
-      "nombre": "#IWillAlwaysSaveYouEP2",
-      "link": "https://x.com/search?q=%23IWillAlwaysSaveYouEP2"
-    },
-    {
-      "posicion": 37,
       "nombre": "Marzolini",
       "link": "https://x.com/search?q=Marzolini"
     },
     {
-      "posicion": 38,
+      "posicion": 31,
+      "nombre": "Slytherin",
+      "link": "https://x.com/search?q=Slytherin"
+    },
+    {
+      "posicion": 32,
+      "nombre": "Gryffindor",
+      "link": "https://x.com/search?q=Gryffindor"
+    },
+    {
+      "posicion": 33,
+      "nombre": "Malfoy",
+      "link": "https://x.com/search?q=Malfoy"
+    },
+    {
+      "posicion": 34,
+      "nombre": "Hedwig",
+      "link": "https://x.com/search?q=Hedwig"
+    },
+    {
+      "posicion": 35,
+      "nombre": "#IWillAlwaysSaveYouEP2",
+      "link": "https://x.com/search?q=%23IWillAlwaysSaveYouEP2"
+    },
+    {
+      "posicion": 36,
+      "nombre": "Alan Rickman",
+      "link": "https://x.com/search?q=Alan%20Rickman"
+    },
+    {
+      "posicion": 37,
       "nombre": "Petunia",
       "link": "https://x.com/search?q=Petunia"
+    },
+    {
+      "posicion": 38,
+      "nombre": "Astrada",
+      "link": "https://x.com/search?q=Astrada"
     },
     {
       "posicion": 39,
@@ -2650,38 +2650,38 @@
     },
     {
       "posicion": 40,
+      "nombre": "Cherki",
+      "link": "https://x.com/search?q=Cherki"
+    },
+    {
+      "posicion": 41,
       "nombre": "Hull City",
       "link": "https://x.com/search?q=Hull%20City"
     },
     {
-      "posicion": 41,
+      "posicion": 42,
       "nombre": "#BuenSabado",
       "link": "https://x.com/search?q=%23BuenSabado"
     },
     {
-      "posicion": 42,
-      "nombre": "Newcastle",
-      "link": "https://x.com/search?q=Newcastle"
+      "posicion": 43,
+      "nombre": "Isak",
+      "link": "https://x.com/search?q=Isak"
     },
     {
-      "posicion": 43,
+      "posicion": 44,
       "nombre": "Neville",
       "link": "https://x.com/search?q=Neville"
     },
     {
-      "posicion": 44,
+      "posicion": 45,
       "nombre": "Nosotres",
       "link": "https://x.com/search?q=Nosotres"
     },
     {
-      "posicion": 45,
-      "nombre": "Ascendente",
-      "link": "https://x.com/search?q=Ascendente"
-    },
-    {
       "posicion": 46,
-      "nombre": "Szoboszlai",
-      "link": "https://x.com/search?q=Szoboszlai"
+      "nombre": "Vaca Narvaja",
+      "link": "https://x.com/search?q=Vaca%20Narvaja"
     },
     {
       "posicion": 47,
@@ -2690,8 +2690,8 @@
     },
     {
       "posicion": 48,
-      "nombre": "Vaca Narvaja",
-      "link": "https://x.com/search?q=Vaca%20Narvaja"
+      "nombre": "Adela",
+      "link": "https://x.com/search?q=Adela"
     },
     {
       "posicion": 49,
@@ -2700,11 +2700,26 @@
     },
     {
       "posicion": 50,
-      "nombre": "Nochebuena",
-      "link": "https://x.com/search?q=Nochebuena"
+      "nombre": "#TheGrimLoverEP5",
+      "link": "https://x.com/search?q=%23TheGrimLoverEP5"
     }
   ],
   "google_trends": [
+    {
+      "nombre": "ciclón",
+      "trafico": "200+",
+      "link": "https://www.google.com/search?q=cicl%C3%B3n"
+    },
+    {
+      "nombre": "álex arce",
+      "trafico": "100+",
+      "link": "https://www.google.com/search?q=%C3%A1lex%20arce"
+    },
+    {
+      "nombre": "buque de guerra",
+      "trafico": "200+",
+      "link": "https://www.google.com/search?q=buque%20de%20guerra"
+    },
     {
       "nombre": "río paraguay",
       "trafico": "200+",
@@ -2722,18 +2737,13 @@
     },
     {
       "nombre": "ruta nacional 34",
-      "trafico": "100+",
+      "trafico": "200+",
       "link": "https://www.google.com/search?q=ruta%20nacional%2034"
     },
     {
       "nombre": "city",
       "trafico": "2000+",
       "link": "https://www.google.com/search?q=city"
-    },
-    {
-      "nombre": "villa angela",
-      "trafico": "200+",
-      "link": "https://www.google.com/search?q=villa%20angela"
     }
   ],
   "estado_fuentes": [
@@ -2775,7 +2785,7 @@
     {
       "fuente": "Google Trends AR",
       "ok": true,
-      "items": 6
+      "items": 8
     },
     {
       "fuente": "INDEC (calendario)",
