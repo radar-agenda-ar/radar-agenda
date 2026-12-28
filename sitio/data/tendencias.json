@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T18:26:54-03:00",
+  "actualizado": "2026-12-28T18:40:33-03:00",
   "proxima_actualizacion": "2026-12-28T20:00:00-03:00",
   "ia_disponible": false,
   "agenda_hoy": [
@@ -88,7 +88,7 @@
       "categoria": "otros",
       "prioritaria": false,
       "desde": "2026-12-27T00:01:00-03:00",
-      "calor": 68,
+      "calor": 69,
       "medios": [
         "La Nación",
         "Infobae",
@@ -96,7 +96,7 @@
         "TN"
       ],
       "en_x": true,
-      "posicion_x": 24,
+      "posicion_x": 20,
       "en_google": false,
       "notas": [
         {
@@ -164,27 +164,27 @@
       "categoria": "social",
       "prioritaria": true,
       "desde": "2026-12-28T14:34:11-03:00",
-      "calor": 67,
+      "calor": 66,
       "medios": [
         "Infobae",
         "La Nación",
         "Ámbito"
       ],
       "en_x": true,
-      "posicion_x": 3,
+      "posicion_x": 4,
       "en_google": false,
       "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Condenaron a diez años de cárcel a Felicitas Alvite, “La Toretto” de La Plata, por la muerte de un motociclista",
+          "link": "https://www.lanacion.com.ar/seguridad/condenaron-a-diez-anos-de-carcel-a-felicitas-alvite-la-toretto-de-la-plata-por-la-muerte-de-un-nid28122026/",
+          "hora": "2026-12-28T18:32:41-03:00"
+        },
         {
           "medio": "La Nación",
           "titulo": "Quién es “La Toretto”: Felicitas Alvite, la influencer que atropelló y mató a un motociclista",
           "link": "https://www.lanacion.com.ar/seguridad/quien-es-felicitas-alvite-la-influencer-que-se-hacia-llamar-la-toretto-y-atropello-y-mato-a-un-nid25042024/",
           "hora": "2026-12-28T18:07:06-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Condenaron a diez años de cárcel a Felicitas Alvite, “La Toretto” de La Plata, por la muerte de un motociclista",
-          "link": "https://www.lanacion.com.ar/seguridad/condenaron-a-diez-anos-de-carcel-a-felicitas-alvite-la-toretto-de-la-plata-por-la-muerte-de-un-nid28122026/",
-          "hora": "2026-12-28T16:29:18-03:00"
         },
         {
           "medio": "Ámbito",
@@ -353,14 +353,14 @@
       "categoria": "deportes",
       "prioritaria": false,
       "desde": "2026-12-28T09:56:30-03:00",
-      "calor": 63,
+      "calor": 62,
       "medios": [
         "Clarín",
         "La Nación",
         "TN"
       ],
       "en_x": true,
-      "posicion_x": 6,
+      "posicion_x": 11,
       "en_google": false,
       "notas": [
         {
@@ -393,121 +393,44 @@
       "angulos": []
     },
     {
-      "id": "cuba-rompio-relaciones-diplomaticas-con-estados-unidos-tras",
-      "titulo": "Cuba rompió relaciones diplomáticas con Estados Unidos tras la operación militar en La Habana",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-28T10:59:00-03:00",
-      "calor": 61,
-      "medios": [
-        "Infobae",
-        "La Nación",
-        "Ámbito"
-      ],
-      "en_x": true,
-      "posicion_x": 15,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Cuba rompió relaciones diplomáticas con Estados Unidos tras la operación militar en La Habana",
-          "link": "https://www.infobae.com/cuba/2026/12/28/cuba-rompio-relaciones-diplomaticas-con-estados-unidos-tras-la-operacion-militar-en-la-habana/",
-          "hora": "2026-12-28T18:17:19-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington",
-          "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-trump-ordeno-una-avanzada-contra-objetivos-militares-en-la-nid28122026/",
-          "hora": "2026-12-28T18:00:00-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "EN VIVO: Cuba rompió relaciones diplomáticas con Estados Unidos tras la operación militar en La Habana",
-          "link": "https://www.infobae.com/estados-unidos/2026/12/28/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba/",
-          "hora": "2026-12-28T17:45:39-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Cuba calificó de \"cobarde\" al ataque de Trump y rompió relaciones diplomáticas con EEUU",
-          "link": "https://www.ambito.com/mundo/cuba-califico-eeuuu-cobarde-los-bombardeos-y-pidio-la-onu-cumplir-su-deber-preservar-la-paz-n6360219",
-          "hora": "2026-12-28T10:59:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "salta-una-mujer-desconecto-el-respirador-de-su-padre-interna",
-      "titulo": "Salta: una mujer desconectó el respirador de su padre internado en estado crítico y quedó detenida",
+      "id": "boca-y-river-cierran-el-ano-con-dos-motivos-de-orgullo-por-l",
+      "titulo": "Entradas de River vs. Inter Miami, por un amistoso internacional con Lionel Messi: precios y cómo comprar",
       "categoria": "deportes",
       "prioritaria": false,
-      "desde": "2026-12-28T03:33:12-03:00",
-      "calor": 58,
+      "desde": "2026-12-27T00:01:00-03:00",
+      "calor": 60,
       "medios": [
+        "Infobae",
         "La Nación",
-        "Ámbito",
-        "TN"
+        "Página/12"
       ],
       "en_x": true,
-      "posicion_x": 12,
+      "posicion_x": 16,
       "en_google": false,
       "notas": [
         {
-          "medio": "TN",
-          "titulo": "Una futbolista brasileña volvió a su país tras pasar más de un año presa en Rusia: el intercambio que permitió su liberación",
-          "link": "https://tn.com.ar/deportes/2026/12/28/una-futbolista-brasilena-volvio-a-su-pais-tras-pasar-mas-de-un-ano-presa-en-rusia-el-intercambio-que-permitio-su-liberacion/",
-          "hora": "2026-12-28T13:41:25-03:00"
+          "medio": "Infobae",
+          "titulo": "Estuvo en el radar de Boca, fue verdugo de River, jugó dos Mundiales y será el nuevo arquero del Inter Miami de Lionel Messi",
+          "link": "https://www.infobae.com/deportes/2026/12/28/estuvo-en-el-radar-de-boca-fue-verdugo-de-river-jugo-dos-mundiales-y-sera-el-nuevo-arquero-del-inter-miami-de-lionel-messi/",
+          "hora": "2026-12-28T17:25:59-03:00"
         },
         {
-          "medio": "Ámbito",
-          "titulo": "La futbolista Letícia Villar recuperó la libertad y volvió a Brasil tras 17 meses detenida en Rusia",
-          "link": "https://www.ambito.com/deportes/la-futbolista-leticia-villar-recupero-la-libertad-y-volvio-brasil-17-meses-detenida-rusia-n6360120",
-          "hora": "2026-12-28T08:28:00-03:00"
+          "medio": "Página/12",
+          "titulo": "Tras respaldar el ataque a Cuba, Milei viaja a Miami para congraciarse con Trump",
+          "link": "https://www.pagina12.com.ar/2026/12/28/tras-respaldar-el-ataque-a-cuba-milei-viaja-a-miami-para-congraciarse-con-trump/",
+          "hora": "2026-12-28T15:20:07-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "Salta: una mujer desconectó el respirador de su padre internado en estado crítico y quedó detenida",
-          "link": "https://www.lanacion.com.ar/sociedad/salta-una-mujer-desconecto-el-respirador-de-su-padre-internado-en-estado-critico-y-quedo-detenida-nid28122026/",
-          "hora": "2026-12-28T03:33:12-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "la-unica-victima-fue-mi-hermano-la-reaccion-de-la-familia-de",
-      "titulo": "“La única víctima fue mi hermano”: la reacción de la familia de Walter Armand tras la condena a “La Toretto”",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-28T14:56:22-03:00",
-      "calor": 58,
-      "medios": [
-        "Infobae",
-        "TN"
-      ],
-      "en_x": true,
-      "posicion_x": 4,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "“La única víctima fue mi hermano”: la reacción de la familia de Walter Armand tras la condena a “La Toretto”",
-          "link": "https://www.infobae.com/sociedad/policiales/2026/12/28/la-unica-victima-fue-mi-hermano-la-reaccion-de-la-familia-de-walter-armand-tras-la-condena-a-la-toretto/",
-          "hora": "2026-12-28T16:03:16-03:00"
+          "titulo": "Entradas de River vs. Inter Miami, por un amistoso internacional con Lionel Messi: precios y cómo comprar",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/entradas-de-river-vs-inter-miami-por-un-amistoso-internacional-con-lionel-messi-precios-y-como-nid28122026/",
+          "hora": "2026-12-28T12:52:50-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "La pasión por la música y el mensaje que su mamá nunca recibió: la historia de Walter Armand, la víctima de “La Toretto”",
-          "link": "https://www.infobae.com/sociedad/policiales/2026/12/28/la-pasion-por-la-musica-y-el-mensaje-que-su-mama-nunca-recibio-la-historia-de-walter-armand-la-victima-de-la-toretto/",
-          "hora": "2026-12-28T15:40:07-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "El dolor del hermano de Walter Armand después de la condena a “La Toretto”: “No cambia la realidad, él no está con nosotros”",
-          "link": "https://tn.com.ar/policiales/2026/12/28/el-dolor-del-hermano-de-walter-armand-despues-de-la-condena-a-la-toretto-no-cambia-la-realidad-el-no-esta-con-nosotros/",
-          "hora": "2026-12-28T14:56:22-03:00"
+          "titulo": "El representante de Álex Arce habló por primera vez del supuesto interés de River Plate por contratarlo",
+          "link": "https://www.infobae.com/deportes/2026/12/28/el-representante-de-alex-arce-hablo-por-primera-vez-del-supuesto-interes-de-river-plate-por-contratarlo/",
+          "hora": "2026-12-27T23:33:38-03:00"
         }
       ],
       "oficiales": [],
@@ -547,6 +470,83 @@
           "titulo": "La inesperada oferta que recibió Mauro Icardi para volver a jugar: “El club hace un esfuerzo grande”",
           "link": "https://www.infobae.com/deportes/2026/12/28/la-inesperada-oferta-que-recibio-mauro-icardi-para-volver-a-jugar-el-club-hace-un-esfuerzo-grande/",
           "hora": "2026-12-28T15:34:24-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "salta-una-mujer-desconecto-el-respirador-de-su-padre-interna",
+      "titulo": "Salta: una mujer desconectó el respirador de su padre internado en estado crítico y quedó detenida",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-28T03:33:12-03:00",
+      "calor": 57,
+      "medios": [
+        "La Nación",
+        "Ámbito",
+        "TN"
+      ],
+      "en_x": true,
+      "posicion_x": 15,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Una futbolista brasileña volvió a su país tras pasar más de un año presa en Rusia: el intercambio que permitió su liberación",
+          "link": "https://tn.com.ar/deportes/2026/12/28/una-futbolista-brasilena-volvio-a-su-pais-tras-pasar-mas-de-un-ano-presa-en-rusia-el-intercambio-que-permitio-su-liberacion/",
+          "hora": "2026-12-28T13:41:25-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "La futbolista Letícia Villar recuperó la libertad y volvió a Brasil tras 17 meses detenida en Rusia",
+          "link": "https://www.ambito.com/deportes/la-futbolista-leticia-villar-recupero-la-libertad-y-volvio-brasil-17-meses-detenida-rusia-n6360120",
+          "hora": "2026-12-28T08:28:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Salta: una mujer desconectó el respirador de su padre internado en estado crítico y quedó detenida",
+          "link": "https://www.lanacion.com.ar/sociedad/salta-una-mujer-desconecto-el-respirador-de-su-padre-internado-en-estado-critico-y-quedo-detenida-nid28122026/",
+          "hora": "2026-12-28T03:33:12-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "la-unica-victima-fue-mi-hermano-la-reaccion-de-la-familia-de",
+      "titulo": "“La única víctima fue mi hermano”: la reacción de la familia de Walter Armand tras la condena a “La Toretto”",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-28T14:56:22-03:00",
+      "calor": 57,
+      "medios": [
+        "Infobae",
+        "TN"
+      ],
+      "en_x": true,
+      "posicion_x": 6,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "“La única víctima fue mi hermano”: la reacción de la familia de Walter Armand tras la condena a “La Toretto”",
+          "link": "https://www.infobae.com/sociedad/policiales/2026/12/28/la-unica-victima-fue-mi-hermano-la-reaccion-de-la-familia-de-walter-armand-tras-la-condena-a-la-toretto/",
+          "hora": "2026-12-28T16:03:16-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "La pasión por la música y el mensaje que su mamá nunca recibió: la historia de Walter Armand, la víctima de “La Toretto”",
+          "link": "https://www.infobae.com/sociedad/policiales/2026/12/28/la-pasion-por-la-musica-y-el-mensaje-que-su-mama-nunca-recibio-la-historia-de-walter-armand-la-victima-de-la-toretto/",
+          "hora": "2026-12-28T15:40:07-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "El dolor del hermano de Walter Armand después de la condena a “La Toretto”: “No cambia la realidad, él no está con nosotros”",
+          "link": "https://tn.com.ar/policiales/2026/12/28/el-dolor-del-hermano-de-walter-armand-despues-de-la-condena-a-la-toretto-no-cambia-la-realidad-el-no-esta-con-nosotros/",
+          "hora": "2026-12-28T14:56:22-03:00"
         }
       ],
       "oficiales": [],
@@ -636,6 +636,38 @@
       "angulos": []
     },
     {
+      "id": "las-claves-del-fallo-contra-la-toretto-por-que-recibio-10-an",
+      "titulo": "Las claves del fallo contra “La Toretto”: por qué recibió 10 años de prisión y seguirá bajo arresto domiciliario",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-28T17:06:07-03:00",
+      "calor": 55,
+      "medios": [
+        "Infobae",
+        "TN"
+      ],
+      "en_x": true,
+      "posicion_x": 10,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Lautaro Teruel, hijo de uno de Los Nocheros, recibió prisión domiciliaria: por qué se la concedieron",
+          "link": "https://tn.com.ar/show/famosos/2026/12/28/lautaro-teruel-hijo-de-uno-de-los-nocheros-recibio-prision-domiciliaria-por-que-se-la-concedieron/",
+          "hora": "2026-12-28T17:41:39-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Las claves del fallo contra “La Toretto”: por qué recibió 10 años de prisión y seguirá bajo arresto domiciliario",
+          "link": "https://www.infobae.com/sociedad/policiales/2026/12/28/las-claves-del-fallo-contra-la-toretto-por-que-recibio-10-anos-de-prision-y-seguira-bajo-arresto-domiciliario/",
+          "hora": "2026-12-28T17:06:07-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "quien-es-facundo-herrera-el-joven-de-22-anos-que-cayo-al-rio",
       "titulo": "Quién es Facundo Herrera, el joven de 22 años que cayó al río Luján durante una fiesta a bordo de un barco",
       "categoria": "social",
@@ -706,38 +738,6 @@
       "angulos": []
     },
     {
-      "id": "las-claves-del-fallo-contra-la-toretto-por-que-recibio-10-an",
-      "titulo": "Las claves del fallo contra “La Toretto”: por qué recibió 10 años de prisión y seguirá bajo arresto domiciliario",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-28T17:06:07-03:00",
-      "calor": 54,
-      "medios": [
-        "Infobae",
-        "TN"
-      ],
-      "en_x": true,
-      "posicion_x": 13,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Lautaro Teruel, hijo de uno de Los Nocheros, recibió prisión domiciliaria: por qué se la concedieron",
-          "link": "https://tn.com.ar/show/famosos/2026/12/28/lautaro-teruel-hijo-de-uno-de-los-nocheros-recibio-prision-domiciliaria-por-que-se-la-concedieron/",
-          "hora": "2026-12-28T17:41:39-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Las claves del fallo contra “La Toretto”: por qué recibió 10 años de prisión y seguirá bajo arresto domiciliario",
-          "link": "https://www.infobae.com/sociedad/policiales/2026/12/28/las-claves-del-fallo-contra-la-toretto-por-que-recibio-10-anos-de-prision-y-seguira-bajo-arresto-domiciliario/",
-          "hora": "2026-12-28T17:06:07-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "senales-mixtas-para-el-consumo-crecieron-las-ventas-en-shopp",
       "titulo": "Señales mixtas para el consumo: crecieron las ventas en shoppings y supermercados pero cayeron en mayoristas en octubre",
       "categoria": "economia",
@@ -793,6 +793,115 @@
           "link": "https://www.indec.gob.ar/indec/web/Calendario-Fecha-0"
         }
       ],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-six-kings-slam-el-torneo-que-reune-a-alcaraz-con-djokovic-2",
+      "titulo": "El increíble error por el que un medallista olímpico se perderá el Abierto de Australia: “Es grave”",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-26T16:38:31-03:00",
+      "calor": 52,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Página/12",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Djokovic gana a Zverev y se cita con Musetti en la final del Six Kings Slam",
+          "link": "https://www.infobae.com/espana/agencias/2026/12/28/djokovic-gana-a-zverev-y-se-cita-con-musetti-en-la-final-del-six-kings-slam/",
+          "hora": "2026-12-28T17:31:28-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Tony Popovic presentó su renuncia como entrenador de la selección de Australia",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/tony-popovic-presento-su-renuncia-como-entrenador-de-la-seleccion-de-australia-nid28122026/",
+          "hora": "2026-12-28T17:12:48-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "El Abierto de Australia confirmó a diez tenistas argentinos para el primer Grand Slam del año",
+          "link": "https://tn.com.ar/deportes/tenis/2026/12/28/el-abierto-de-australia-confirmo-a-diez-tenistas-argentinos-para-el-primer-grand-slam-del-ano/",
+          "hora": "2026-12-28T12:57:50-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El día que Messi le hizo 4 goles en 15 minutos a un equipo del entrenador de la selección española con 16 años",
+          "link": "https://www.infobae.com/deportes/2026/07/18/el-dia-que-messi-le-hizo-4-goles-en-15-minutos-a-un-equipo-del-entrenador-de-la-seleccion-espanola-con-16-anos/",
+          "hora": "2026-12-28T11:38:46-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Alcaraz y Djokovic despiden el año en Arabia Saudita",
+          "link": "https://www.pagina12.com.ar/2026/12/27/alcaraz-y-djokovic-despiden-el-ano-en-arabia-saudita/",
+          "hora": "2026-12-28T00:01:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Un caso insólito: fue subcampeón olímpico, se olvidaron de anotarlo y no jugará el primer Grand Slam de 2027",
+          "link": "https://www.lanacion.com.ar/autos/electricos/un-caso-insolito-fue-subcampeon-olimpico-se-olvidaron-de-anotarlo-y-no-jugara-el-primer-grand-slam-nid25122026/",
+          "hora": "2026-12-27T22:47:35-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El increíble error por el que un medallista olímpico se perderá el Abierto de Australia: “Es grave”",
+          "link": "https://www.infobae.com/deportes/2026/12/27/el-increible-error-por-el-que-un-medallista-olimpico-se-perdera-el-abierto-de-australia-es-grave/",
+          "hora": "2026-12-27T18:42:42-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "cuba-rompio-relaciones-diplomaticas-con-estados-unidos-tras",
+      "titulo": "Cuba rompió relaciones diplomáticas con Estados Unidos tras la operación militar en La Habana",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-28T10:59:00-03:00",
+      "calor": 52,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Ámbito"
+      ],
+      "en_x": true,
+      "posicion_x": 44,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Estados Unidos atacó a Cuba, EN VIVO: La Habana rompió relaciones con Washington",
+          "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-trump-ordeno-una-avanzada-contra-objetivos-militares-en-la-nid28122026/",
+          "hora": "2026-12-28T18:30:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Cuba rompió relaciones diplomáticas con Estados Unidos tras la operación militar en La Habana",
+          "link": "https://www.infobae.com/cuba/2026/12/28/cuba-rompio-relaciones-diplomaticas-con-estados-unidos-tras-la-operacion-militar-en-la-habana/",
+          "hora": "2026-12-28T18:17:19-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "EN VIVO: Cuba rompió relaciones diplomáticas con Estados Unidos tras la operación militar en La Habana",
+          "link": "https://www.infobae.com/estados-unidos/2026/12/28/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba/",
+          "hora": "2026-12-28T17:45:39-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Cuba calificó de \"cobarde\" al ataque de Trump y rompió relaciones diplomáticas con EEUU",
+          "link": "https://www.ambito.com/mundo/cuba-califico-eeuuu-cobarde-los-bombardeos-y-pidio-la-onu-cumplir-su-deber-preservar-la-paz-n6360219",
+          "hora": "2026-12-28T10:59:00-03:00"
+        }
+      ],
+      "oficiales": [],
       "resumen": null,
       "angulos": []
     },
@@ -866,7 +975,7 @@
         "Página/12"
       ],
       "en_x": true,
-      "posicion_x": 25,
+      "posicion_x": 26,
       "en_google": false,
       "notas": [
         {
@@ -965,7 +1074,7 @@
           "medio": "TN",
           "titulo": "🔴 Dólar oficial hoy y dólar blue: a cuánto cotizan este lunes 28 de diciembre",
           "link": "https://tn.com.ar/economia/2026/12/28/dolar-oficial-hoy-y-dolar-blue-a-cuanto-cotizan-este-lunes-28-de-diciembre/",
-          "hora": "2026-12-28T18:00:35-03:00"
+          "hora": "2026-12-28T18:30:35-03:00"
         },
         {
           "medio": "La Nación",
@@ -1118,6 +1227,38 @@
       "angulos": []
     },
     {
+      "id": "el-curioso-juego-del-jefe-de-bloque-de-la-ucr-en-la-frustrad-2-2-2",
+      "titulo": "Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron una fábrica de US$1,5 millones",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-24T18:49:13-03:00",
+      "calor": 49,
+      "medios": [
+        "La Nación",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron una fábrica de US$1,5 millones",
+          "link": "https://www.lanacion.com.ar/economia/campo/empezaron-sin-oficinas-con-dos-camionetas-que-debian-al-banco-y-construyeron-una-fabrica-de-us15-nid26122026/",
+          "hora": "2026-12-28T16:33:52-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Dejó las llaves en la arena para surfear, le robaron la camioneta y el seguro no le pagó: la Justicia le dio la razón",
+          "link": "https://tn.com.ar/policiales/2026/12/28/dejo-las-llaves-en-la-arena-para-surfear-le-robaron-la-camioneta-y-el-seguro-no-le-pago-la-justicia-le-dio-la-razon/",
+          "hora": "2026-12-28T12:20:38-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "la-historia-tragica-detras-del-dia-de-los-inocentes-asi-se-t",
       "titulo": "La historia trágica detrás del Día de los Inocentes: así se transformó el 28 de diciembre en una jornada de bromas",
       "categoria": "social",
@@ -1129,7 +1270,7 @@
         "La Nación"
       ],
       "en_x": true,
-      "posicion_x": 21,
+      "posicion_x": 19,
       "en_google": false,
       "notas": [
         {
@@ -1149,44 +1290,6 @@
           "titulo": "El sangriento origen de los santos inocentes y cómo una masacre de niños menores de dos años se convirtió en un día para hacer bromas",
           "link": "https://www.infobae.com/sociedad/2026/12/28/el-sangriento-origen-de-los-santos-inocentes-y-como-una-masacre-de-ninos-menores-de-dos-anos-se-convirtio-en-un-dia-para-hacer-bromas/",
           "hora": "2026-12-28T04:02:33-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "pampita-nuevamente-separada-de-martin-pepa-cuando-y-por-que",
-      "titulo": "Pampita, nuevamente separada de Martín Pepa: cuándo y por qué terminó la relación",
-      "categoria": "espectaculos",
-      "prioritaria": false,
-      "desde": "2026-12-28T11:52:14-03:00",
-      "calor": 49,
-      "medios": [
-        "La Nación",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": true,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Pampita, nuevamente separada de Martín Pepa: cuándo y por qué terminó la relación",
-          "link": "https://www.lanacion.com.ar/espectaculos/personajes/pampita-nuevamente-separada-de-martin-pepa-cuando-y-por-que-termino-la-relacion-nid28122026/",
-          "hora": "2026-12-28T14:52:46-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Pampita compartió las fotos de su primera salida de soltera luego de su separación de Martín Pepa",
-          "link": "https://tn.com.ar/show/famosos/2026/12/28/pampita-compartio-las-fotos-de-su-primera-salida-de-soltera-luego-de-su-separacion-de-martin-pepa/",
-          "hora": "2026-12-28T14:09:17-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Pampita se separó de Martín Pepa tras su última reconciliación: los motivos de la ruptura",
-          "link": "https://tn.com.ar/show/famosos/2026/12/28/pampita-se-separo-de-martin-pepa-tras-su-ultima-reconciliacion-los-motivos-de-la-ruptura/",
-          "hora": "2026-12-28T11:52:14-03:00"
         }
       ],
       "oficiales": [],
@@ -1219,63 +1322,6 @@
           "titulo": "Paritaria de servicio doméstico: cuánto cobran en enero de 2027",
           "link": "https://www.lanacion.com.ar/economia/paritaria-de-servicio-domestico-cuanto-cobran-en-enero-de-2027-nid28122026/",
           "hora": "2026-12-28T14:17:07-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "el-curioso-juego-del-jefe-de-bloque-de-la-ucr-en-la-frustrad-2-2-2",
-      "titulo": "Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron una fábrica de US$1,5 millones",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-24T18:49:13-03:00",
-      "calor": 48,
-      "medios": [
-        "La Nación",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": true,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron una fábrica de US$1,5 millones",
-          "link": "https://www.lanacion.com.ar/economia/campo/empezaron-sin-oficinas-con-dos-camionetas-que-debian-al-banco-y-construyeron-una-fabrica-de-us15-nid26122026/",
-          "hora": "2026-12-28T16:33:52-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Dejó las llaves en la arena para surfear, le robaron la camioneta y el seguro no le pagó: la Justicia le dio la razón",
-          "link": "https://tn.com.ar/policiales/2026/12/28/dejo-las-llaves-en-la-arena-para-surfear-le-robaron-la-camioneta-y-el-seguro-no-le-pago-la-justicia-le-dio-la-razon/",
-          "hora": "2026-12-28T12:20:38-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "lo-buscaban-por-un-doble-crimen-sicario-en-florencio-varela",
-      "titulo": "Lo buscaban por un doble crimen sicario en Florencio Varela: cayó por buscar trabajo en blanco",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-28T16:13:04-03:00",
-      "calor": 48,
-      "medios": [
-        "Infobae"
-      ],
-      "en_x": true,
-      "posicion_x": 10,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Lo buscaban por un doble crimen sicario en Florencio Varela: cayó por buscar trabajo en blanco",
-          "link": "https://www.infobae.com/sociedad/policiales/2026/12/28/lo-buscaban-por-un-doble-crimen-sicario-en-florencio-varela-cayo-por-buscar-trabajo-en-blanco/",
-          "hora": "2026-12-28T16:13:04-03:00"
         }
       ],
       "oficiales": [],
@@ -1340,223 +1386,6 @@
       "angulos": []
     },
     {
-      "id": "boca-y-river-cierran-el-ano-con-dos-motivos-de-orgullo-por-l",
-      "titulo": "Estuvo en el radar de Boca, fue verdugo de River, jugó dos Mundiales y será el nuevo arquero del Inter Miami de Lionel Messi",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-27T00:01:00-03:00",
-      "calor": 47,
-      "medios": [
-        "Infobae",
-        "La Nación",
-        "Clarín"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Clarín",
-          "titulo": "Reconocimiento internacional para Boca: La Bombonera fue destacada entre los estadios más icónicos del planeta",
-          "link": "https://www.clarin.com/deportes/reconocimiento-internacional-boca-bombonera-destacada-estadios-iconicos-planeta_0_zccyeSTmPM.html",
-          "hora": "2026-12-28T17:46:17-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Estuvo en el radar de Boca, fue verdugo de River, jugó dos Mundiales y será el nuevo arquero del Inter Miami de Lionel Messi",
-          "link": "https://www.infobae.com/deportes/2026/12/28/estuvo-en-el-radar-de-boca-fue-verdugo-de-river-jugo-dos-mundiales-y-sera-el-nuevo-arquero-del-inter-miami-de-lionel-messi/",
-          "hora": "2026-12-28T17:25:59-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Casi 200 millones de euros en talento argentino: las joyas de Boca, River y Rosario Central que asoman en el radar del fútbol mundial",
-          "link": "https://www.clarin.com/deportes/200-millones-euros-talento-argentino-joyas-boca-river-rosario-central-asoman-radar-futbol-mundial_0_fQyQm8092p.html",
-          "hora": "2026-12-28T14:52:21-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Entradas de River vs. Inter Miami, por un amistoso internacional con Lionel Messi: precios y cómo comprar",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/entradas-de-river-vs-inter-miami-por-un-amistoso-internacional-con-lionel-messi-precios-y-como-nid28122026/",
-          "hora": "2026-12-28T12:52:50-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El representante de Álex Arce habló por primera vez del supuesto interés de River Plate por contratarlo",
-          "link": "https://www.infobae.com/deportes/2026/12/28/el-representante-de-alex-arce-hablo-por-primera-vez-del-supuesto-interes-de-river-plate-por-contratarlo/",
-          "hora": "2026-12-27T23:33:38-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Boca y River siguen de festejos: los impactantes reconocimientos mundiales para La Bombonera y el Monumental",
-          "link": "https://www.infobae.com/deportes/2026/12/27/boca-y-river-siguen-de-festejos-los-impactantes-reconocimientos-mundiales-para-la-bombonera-y-el-monumental/",
-          "hora": "2026-12-27T20:21:10-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "river-define-el-mercado-de-pases-ponzio-confirmo-los-nombres",
-      "titulo": "River define el mercado de pases: Ponzio confirmó los nombres que busca y se vienen dos finales con Boca",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-28T04:01:01-03:00",
-      "calor": 47,
-      "medios": [
-        "Clarín",
-        "Página/12",
-        "TN",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Ámbito",
-          "titulo": "River define el mercado de pases: Ponzio confirmó los nombres que busca y se vienen dos finales con Boca",
-          "link": "https://www.ambito.com/deportes/river-define-el-mercado-pases-ponzio-confirmo-los-nombres-que-busca-y-se-vienen-dos-finales-boca-n6360292",
-          "hora": "2026-12-28T13:30:00-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Leonardo Ponzio confirmó los tres jugadores que River tiene en carpeta para el mercado de pases: “Están en la órbita”",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/28/leonardo-ponzio-confirmo-los-tres-jugadores-que-river-tiene-en-carpeta-para-el-mercado-de-pases-estan-en-la-orbita/",
-          "hora": "2026-12-28T12:07:38-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "El ranking de clubes que más gastaron en el mercado de pases",
-          "link": "https://www.pagina12.com.ar/2026/12/28/el-ranking-de-clubes-que-mas-gastaron-en-el-mercado-de-pases/",
-          "hora": "2026-12-28T11:24:47-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Leo Ponzio, íntimo, tras devolverle la alegría a River: \"No le tenía miedo a nada\"",
-          "link": "https://www.clarin.com/deportes/leo-ponzio-intimo-devolverle-alegria-river-miedo_0_4bjExcFvx9.html",
-          "hora": "2026-12-28T04:01:01-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "tras-respaldar-el-ataque-a-cuba-milei-viaja-a-miami-para-con",
-      "titulo": "Tras respaldar el ataque a Cuba, Milei viaja a Miami para congraciarse con Trump",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-28T15:20:07-03:00",
-      "calor": 47,
-      "medios": [
-        "Página/12"
-      ],
-      "en_x": true,
-      "posicion_x": 9,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Página/12",
-          "titulo": "Tras respaldar el ataque a Cuba, Milei viaja a Miami para congraciarse con Trump",
-          "link": "https://www.pagina12.com.ar/2026/12/28/tras-respaldar-el-ataque-a-cuba-milei-viaja-a-miami-para-congraciarse-con-trump/",
-          "hora": "2026-12-28T15:20:07-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "oscar-grandio-moraguez-politologo-cubano-ya-sea-por-invasion",
-      "titulo": "Oscar Grandío Moráguez, politólogo cubano: “Ya sea por invasión o no, ese régimen tiene sus días contados”",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-28T16:05:48-03:00",
-      "calor": 47,
-      "medios": [
-        "La Nación",
-        "Infobae"
-      ],
-      "en_x": true,
-      "posicion_x": 42,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Demócratas dicen que Rubio no presentó pruebas de amenaza de Cuba para justificar ataque",
-          "link": "https://www.infobae.com/america/agencias/2026/12/28/democratas-dicen-que-rubio-no-presento-pruebas-de-amenaza-de-cuba-para-justificar-ataque/",
-          "hora": "2026-12-28T18:15:19-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Quién es Marco Rubio, el hombre detrás de la cruzada de Trump contra el régimen cubano",
-          "link": "https://www.lanacion.com.ar/el-mundo/quien-es-marco-rubio-el-hombre-detras-de-la-cruzada-de-trump-contra-el-regimen-cubano-nid28122026/",
-          "hora": "2026-12-28T16:35:56-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Oscar Grandío Moráguez, politólogo cubano: “Ya sea por invasión o no, ese régimen tiene sus días contados”",
-          "link": "https://www.lanacion.com.ar/el-mundo/oscar-grandio-moraguez-politologo-cubano-ya-sea-por-invasion-o-no-ese-regimen-tiene-sus-dias-nid28122026/",
-          "hora": "2026-12-28T16:05:48-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "el-six-kings-slam-el-torneo-que-reune-a-alcaraz-con-djokovic-2",
-      "titulo": "El increíble error por el que un medallista olímpico se perderá el Abierto de Australia: “Es grave”",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-26T16:38:31-03:00",
-      "calor": 46,
-      "medios": [
-        "Infobae",
-        "La Nación",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Tony Popovic presentó su renuncia como entrenador de la selección de Australia",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/tony-popovic-presento-su-renuncia-como-entrenador-de-la-seleccion-de-australia-nid28122026/",
-          "hora": "2026-12-28T17:12:48-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "El Abierto de Australia confirmó a diez tenistas argentinos para el primer Grand Slam del año",
-          "link": "https://tn.com.ar/deportes/tenis/2026/12/28/el-abierto-de-australia-confirmo-a-diez-tenistas-argentinos-para-el-primer-grand-slam-del-ano/",
-          "hora": "2026-12-28T12:57:50-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El día que Messi le hizo 4 goles en 15 minutos a un equipo del entrenador de la selección española con 16 años",
-          "link": "https://www.infobae.com/deportes/2026/07/18/el-dia-que-messi-le-hizo-4-goles-en-15-minutos-a-un-equipo-del-entrenador-de-la-seleccion-espanola-con-16-anos/",
-          "hora": "2026-12-28T11:38:46-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Un caso insólito: fue subcampeón olímpico, se olvidaron de anotarlo y no jugará el primer Grand Slam de 2027",
-          "link": "https://www.lanacion.com.ar/autos/electricos/un-caso-insolito-fue-subcampeon-olimpico-se-olvidaron-de-anotarlo-y-no-jugara-el-primer-grand-slam-nid25122026/",
-          "hora": "2026-12-27T22:47:35-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El increíble error por el que un medallista olímpico se perderá el Abierto de Australia: “Es grave”",
-          "link": "https://www.infobae.com/deportes/2026/12/27/el-increible-error-por-el-que-un-medallista-olimpico-se-perdera-el-abierto-de-australia-es-grave/",
-          "hora": "2026-12-27T18:42:42-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "imputaron-a-julian-palacios-por-un-grave-choque-en-la-pampa",
       "titulo": "Imputaron a Julián Palacios por un grave choque en La Pampa: se fue del lugar y su acompañante dijo que manejaba él",
       "categoria": "deportes",
@@ -1603,50 +1432,83 @@
       "angulos": []
     },
     {
-      "id": "la-nueva-estrategia-de-ferrari-de-cara-a-2027-para-cubrir-el",
-      "titulo": "La nueva estrategia de Ferrari de cara a 2027 para cubrir el puesto que dejó Fred Vasseur",
+      "id": "river-define-el-mercado-de-pases-ponzio-confirmo-los-nombres",
+      "titulo": "River define el mercado de pases: Ponzio confirmó los nombres que busca y se vienen dos finales con Boca",
       "categoria": "deportes",
       "prioritaria": false,
-      "desde": "2026-12-28T06:01:06-03:00",
+      "desde": "2026-12-28T04:01:01-03:00",
       "calor": 46,
       "medios": [
         "Clarín",
-        "Infobae",
-        "La Nación"
+        "Página/12",
+        "TN",
+        "Ámbito"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "Infobae",
-          "titulo": "Los detalles del contrato que Ferrari le ofrece a Christian Horner: las impactantes cifras y su rol en la pelea Leclerc-Hamilton",
-          "link": "https://www.infobae.com/deportes/2026/12/28/los-detalles-del-contrato-que-ferrari-le-ofrece-a-christian-horner-las-impactantes-cifras-y-su-rol-en-la-pelea-leclerc-hamilton/",
-          "hora": "2026-12-28T16:44:24-03:00"
+          "medio": "Ámbito",
+          "titulo": "River define el mercado de pases: Ponzio confirmó los nombres que busca y se vienen dos finales con Boca",
+          "link": "https://www.ambito.com/deportes/river-define-el-mercado-pases-ponzio-confirmo-los-nombres-que-busca-y-se-vienen-dos-finales-boca-n6360292",
+          "hora": "2026-12-28T13:30:00-03:00"
         },
         {
-          "medio": "Infobae",
-          "titulo": "El musical 'Hamilton' no podrá verse en China ni en Hong Kong tras la negativa del gobierno a aprobar las funciones",
-          "link": "https://www.infobae.com/entretenimiento/2026/12/28/el-musical-hamilton-no-podra-verse-en-china-ni-en-hong-kong-tras-la-negativa-del-gobierno-a-aprobar-las-funciones/",
-          "hora": "2026-12-28T16:10:07-03:00"
+          "medio": "TN",
+          "titulo": "Leonardo Ponzio confirmó los tres jugadores que River tiene en carpeta para el mercado de pases: “Están en la órbita”",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/28/leonardo-ponzio-confirmo-los-tres-jugadores-que-river-tiene-en-carpeta-para-el-mercado-de-pases-estan-en-la-orbita/",
+          "hora": "2026-12-28T12:07:38-03:00"
         },
         {
-          "medio": "La Nación",
-          "titulo": "La nueva estrategia de Ferrari de cara a 2027 para cubrir el puesto que dejó Fred Vasseur",
-          "link": "https://www.lanacion.com.ar/deportes/automovilismo/la-nueva-estrategia-de-ferrari-de-cara-a-2027-para-cubrir-el-puesto-que-dejo-fred-vasseur-nid28122026/",
-          "hora": "2026-12-28T10:49:03-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Sigue la búsqueda en Ferrari para elegir al nuevo jefe de equipo en la F1: la \"solución interna\" para evitar una contratación millonaria",
-          "link": "https://www.infobae.com/deportes/2026/12/28/sigue-la-busqueda-en-ferrari-para-elegir-al-nuevo-jefe-de-equipo-en-la-f1-la-solucion-interna-para-evitar-una-contratacion-millonaria/",
-          "hora": "2026-12-28T08:14:28-03:00"
+          "medio": "Página/12",
+          "titulo": "El ranking de clubes que más gastaron en el mercado de pases",
+          "link": "https://www.pagina12.com.ar/2026/12/28/el-ranking-de-clubes-que-mas-gastaron-en-el-mercado-de-pases/",
+          "hora": "2026-12-28T11:24:47-03:00"
         },
         {
           "medio": "Clarín",
-          "titulo": "De Bullrich a Llaryora: las 17 grandes definiciones que dejó Cara a Cara, el ciclo de entrevistas de Clarín",
-          "link": "https://www.clarin.com/politica/bullrich-llaryora-17-grandes-definiciones-dejo-cara-cara-ciclo-entrevistas-clarin_0_zoJtjH7XCF.html",
-          "hora": "2026-12-28T06:01:06-03:00"
+          "titulo": "Leo Ponzio, íntimo, tras devolverle la alegría a River: \"No le tenía miedo a nada\"",
+          "link": "https://www.clarin.com/deportes/leo-ponzio-intimo-devolverle-alegria-river-miedo_0_4bjExcFvx9.html",
+          "hora": "2026-12-28T04:01:01-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "oscar-grandio-moraguez-politologo-cubano-ya-sea-por-invasion",
+      "titulo": "Oscar Grandío Moráguez, politólogo cubano: “Ya sea por invasión o no, ese régimen tiene sus días contados”",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-28T16:05:48-03:00",
+      "calor": 46,
+      "medios": [
+        "La Nación",
+        "Infobae"
+      ],
+      "en_x": true,
+      "posicion_x": 46,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Demócratas dicen que Rubio no presentó pruebas de amenaza de Cuba para justificar ataque",
+          "link": "https://www.infobae.com/america/agencias/2026/12/28/democratas-dicen-que-rubio-no-presento-pruebas-de-amenaza-de-cuba-para-justificar-ataque/",
+          "hora": "2026-12-28T18:15:19-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Quién es Marco Rubio, el hombre detrás de la cruzada de Trump contra el régimen cubano",
+          "link": "https://www.lanacion.com.ar/el-mundo/quien-es-marco-rubio-el-hombre-detras-de-la-cruzada-de-trump-contra-el-regimen-cubano-nid28122026/",
+          "hora": "2026-12-28T16:35:56-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Oscar Grandío Moráguez, politólogo cubano: “Ya sea por invasión o no, ese régimen tiene sus días contados”",
+          "link": "https://www.lanacion.com.ar/el-mundo/oscar-grandio-moraguez-politologo-cubano-ya-sea-por-invasion-o-no-ese-regimen-tiene-sus-dias-nid28122026/",
+          "hora": "2026-12-28T16:05:48-03:00"
         }
       ],
       "oficiales": [],
@@ -1655,7 +1517,7 @@
     },
     {
       "id": "agenda-de-tv-y-streaming-del-domingo-chelsea-united-y-arsena",
-      "titulo": "Boca Juniors avanzó en las negociaciones para incorporar a un jugador del fútbol francés: “Está cada vez más cerca”",
+      "titulo": "Así reaccionó Franco Fagúndez tras la confirmación de su continuidad con Independiente Santa Fe: “Mi lugar era acá”",
       "categoria": "deportes",
       "prioritaria": false,
       "desde": "2026-12-27T00:00:00-03:00",
@@ -1663,7 +1525,7 @@
       "medios": [
         "La Nación",
         "Infobae",
-        "TN"
+        "Página/12"
       ],
       "en_x": false,
       "posicion_x": null,
@@ -1671,21 +1533,21 @@
       "notas": [
         {
           "medio": "Infobae",
-          "titulo": "El video en el que La Roca Johnson se declaró hincha de Boca Juniors: la “confusión” que había vivido hace ocho años",
-          "link": "https://www.infobae.com/deportes/2026/12/28/el-video-en-el-que-la-roca-johnson-se-declaro-hincha-de-boca-juniors-la-confusion-que-habia-vivido-hace-ocho-anos/",
-          "hora": "2026-12-28T18:15:22-03:00"
+          "titulo": "Así reaccionó Franco Fagúndez tras la confirmación de su continuidad con Independiente Santa Fe: “Mi lugar era acá”",
+          "link": "https://www.infobae.com/colombia/deportes/2026/12/28/asi-reacciono-franco-fagundez-tras-la-confirmacion-de-su-continuidad-con-independiente-santa-fe-mi-lugar-era-aca/",
+          "hora": "2026-12-28T18:24:14-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Boca Juniors avanzó en las negociaciones para incorporar a un jugador del fútbol francés: “Está cada vez más cerca”",
-          "link": "https://www.infobae.com/deportes/2026/12/28/boca-juniors-avanzo-en-las-negociaciones-para-incorporar-a-un-jugador-del-futbol-frances-esta-cada-vez-mas-cerca/",
-          "hora": "2026-12-28T17:22:26-03:00"
+          "titulo": "Mercado de fichajes de la Liga BetPlay 2027 - EN VIVO: Franco Fagúndez continuará en Independiente Santa Fe",
+          "link": "https://www.infobae.com/colombia/deportes/2026/12/26/mercado-de-fichajes-de-la-liga-betplay-en-vivo-siga-aqui-el-movimiento-de-la-bolsa-de-jugadores-el-26-de-diciembre/",
+          "hora": "2026-12-28T17:43:54-03:00"
         },
         {
-          "medio": "TN",
-          "titulo": "Boca negocia por su primer refuerzo: busca incorporar a un defensor argentino que juega en Europa",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/28/boca-negocia-por-su-primer-refuerzo-busca-incorporar-a-un-defensor-argentino-que-juega-en-europa/",
-          "hora": "2026-12-28T17:11:07-03:00"
+          "medio": "Página/12",
+          "titulo": "Inflación en la cancha: cuánto costarán las entradas de la Liga Profesional en 2027",
+          "link": "https://www.pagina12.com.ar/2026/12/28/inflacion-en-la-cancha-cuanto-costaran-las-entradas-de-la-liga-profesional-en-2027/",
+          "hora": "2026-12-28T10:46:41-03:00"
         },
         {
           "medio": "La Nación",
@@ -1790,31 +1652,6 @@
       "angulos": []
     },
     {
-      "id": "cristian-castro-busca-su-doble-para-que-lo-acompane-en-sus-c",
-      "titulo": "Cristian Castro busca su doble para que lo acompañe en sus conciertos de 2027: “Tú puedes ser la próxima estrella”",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-28T15:33:03-03:00",
-      "calor": 45,
-      "medios": [
-        "TN"
-      ],
-      "en_x": true,
-      "posicion_x": 17,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Cristian Castro busca su doble para que lo acompañe en sus conciertos de 2027: “Tú puedes ser la próxima estrella”",
-          "link": "https://tn.com.ar/videos/musica/noticias/2026/12/28/cristian-castro-busca-su-doble-para-que-lo-acompane-en-sus-conciertos-de-2027-tu-puedes-ser-la-proxima-estrella/",
-          "hora": "2026-12-28T15:33:03-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "axel-kicillof-y-maximo-kirchner-se-volvieron-a-reunir-para-d-2-2",
       "titulo": "“Hace tres días que estamos sin agua”: el desesperado reclamo de una vecina en medio de las inundaciones en Corrientes",
       "categoria": "social",
@@ -1859,56 +1696,6 @@
           "titulo": "Hay más de 18.000 personas evacuadas por las inundaciones en Formosa, Chaco y Corrientes, según el Gobierno",
           "link": "https://www.clarin.com/sociedad/18000-personas-evacuadas-inundaciones-formosa-chaco-corrientes-gobierno_0_hQ4jRkX1ss.html",
           "hora": "2026-12-27T19:28:07-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "la-sugerente-respuesta-del-tecnico-de-francia-cuando-le-preg",
-      "titulo": "La sugerente respuesta del técnico de Francia cuando le preguntaron por el cuerpo arbitral argentino en el duelo ante Marruecos",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-28T14:54:07-03:00",
-      "calor": 44,
-      "medios": [
-        "Infobae"
-      ],
-      "en_x": true,
-      "posicion_x": 19,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "La sugerente respuesta del técnico de Francia cuando le preguntaron por el cuerpo arbitral argentino en el duelo ante Marruecos",
-          "link": "https://www.infobae.com/deportes/2026/07/08/la-sugerente-respuesta-del-tecnico-de-francia-cuando-le-preguntaron-por-la-terna-arbitral-argentina-en-el-duelo-ante-marruecos/",
-          "hora": "2026-12-28T14:54:07-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "donald-trump-y-emmanuel-macron-se-cruzaron-en-redes-sociales",
-      "titulo": "Donald Trump y Emmanuel Macron se cruzaron en redes sociales tras el ataque de Estados Unidos a Cuba",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-28T16:55:29-03:00",
-      "calor": 44,
-      "medios": [
-        "La Nación"
-      ],
-      "en_x": true,
-      "posicion_x": 23,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Donald Trump y Emmanuel Macron se cruzaron en redes sociales tras el ataque de Estados Unidos a Cuba",
-          "link": "https://www.lanacion.com.ar/el-mundo/donald-trump-y-emmanuel-macron-se-cruzaron-en-redes-sociales-tras-el-ataque-de-estados-unidos-a-cuba-nid28122026/",
-          "hora": "2026-12-28T16:55:29-03:00"
         }
       ],
       "oficiales": [],
@@ -2070,45 +1857,6 @@
           "medio": "Página/12",
           "titulo": "Menos empleos y menos empleadores",
           "link": "https://www.pagina12.com.ar/2026/12/27/menos-empleos-y-menos-empleadores/",
-          "hora": "2026-12-28T00:01:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "jujuy-con-la-ucr-casi-partida-los-libertarios-quieren-aprove",
-      "titulo": "Jujuy: con la UCR casi partida, los libertarios quieren aprovechar y dar pelea por la gobernación",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-28T00:01:00-03:00",
-      "calor": 43,
-      "medios": [
-        "Clarín",
-        "Infobae",
-        "Página/12"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Acuerdo electoral en Chubut: La Libertad Avanza no competirá por la gobernación y Torres apoyará la reelección de Milei",
-          "link": "https://www.infobae.com/politica/2026/12/28/el-gobierno-y-torres-negocian-un-acuerdo-para-que-la-libertad-avanza-no-compita-por-la-gobernacion-de-chubut/",
-          "hora": "2026-12-28T18:11:34-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Jujuy: con la UCR casi partida, los libertarios quieren aprovechar y dar pelea por la gobernación",
-          "link": "https://www.clarin.com/politica/jujuy-ucr-partida-libertarios-quieren-aprovechar-dar-pelea-gobernacion_0_XoaLeEu8ay.html",
-          "hora": "2026-12-28T07:31:05-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "La UCR sin peluca piensa en un frente opositor más amplio",
-          "link": "https://www.pagina12.com.ar/2026/12/28/la-ucr-sin-peluca-piensa-en-un-frente-opositor-mas-amplio/",
           "hora": "2026-12-28T00:01:00-03:00"
         }
       ],
@@ -2312,6 +2060,45 @@
       "angulos": []
     },
     {
+      "id": "pension-imss-e-issste-2027-calendario-de-pagos-de-enero-conf",
+      "titulo": "Pensión IMSS e ISSSTE 2027: calendario de pagos de enero confirmado",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-28T13:19:19-03:00",
+      "calor": 43,
+      "medios": [
+        "Infobae",
+        "TN",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Pensión IMSS e ISSSTE 2027: calendario de pagos de enero confirmado",
+          "link": "https://www.infobae.com/mexico/2026/12/28/pension-imss-e-issste-2027-calendario-de-pagos-de-enero-confirmado/",
+          "hora": "2026-12-28T18:33:00-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Independiente y Racing, con los mismos intereses",
+          "link": "https://www.pagina12.com.ar/2026/12/28/independiente-y-racing-se-mueven-en-el-mercado/",
+          "hora": "2026-12-28T17:37:59-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Guillermo Barros Schelotto dirigió su primera práctica en Racing y ya tiene confirmado su primer refuerzo",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/28/guillermo-barros-schelotto-dirigio-su-primera-practica-en-racing-y-ya-tiene-confirmado-su-primer-refuerzo/",
+          "hora": "2026-12-28T13:19:19-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "el-indice-de-confianza-en-el-gobierno-cayo-4-7-en-diciembre",
       "titulo": "El índice de confianza en el Gobierno cayó 4,7% en diciembre y cerró 2026 en su nivel más bajo del año",
       "categoria": "politica",
@@ -2344,6 +2131,56 @@
           "titulo": "La confianza en el Gobierno cerró 2026 en su nivel más bajo: cayó 21,3% con respecto al año pasado",
           "link": "https://www.infobae.com/politica/2026/12/28/la-confianza-en-el-gobierno-cerro-2026-en-su-nivel-mas-bajo-cayo-213-con-respecto-al-ano-pasado/",
           "hora": "2026-12-28T13:36:56-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "la-sugerente-respuesta-del-tecnico-de-francia-cuando-le-preg",
+      "titulo": "La sugerente respuesta del técnico de Francia cuando le preguntaron por el cuerpo arbitral argentino en el duelo ante Marruecos",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-28T14:54:07-03:00",
+      "calor": 43,
+      "medios": [
+        "Infobae"
+      ],
+      "en_x": true,
+      "posicion_x": 24,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "La sugerente respuesta del técnico de Francia cuando le preguntaron por el cuerpo arbitral argentino en el duelo ante Marruecos",
+          "link": "https://www.infobae.com/deportes/2026/07/08/la-sugerente-respuesta-del-tecnico-de-francia-cuando-le-preguntaron-por-la-terna-arbitral-argentina-en-el-duelo-ante-marruecos/",
+          "hora": "2026-12-28T14:54:07-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "cristian-castro-busca-su-doble-para-que-lo-acompane-en-sus-c",
+      "titulo": "Cristian Castro busca su doble para que lo acompañe en sus conciertos de 2027: “Tú puedes ser la próxima estrella”",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-28T15:33:03-03:00",
+      "calor": 43,
+      "medios": [
+        "TN"
+      ],
+      "en_x": true,
+      "posicion_x": 23,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Cristian Castro busca su doble para que lo acompañe en sus conciertos de 2027: “Tú puedes ser la próxima estrella”",
+          "link": "https://tn.com.ar/videos/musica/noticias/2026/12/28/cristian-castro-busca-su-doble-para-que-lo-acompane-en-sus-conciertos-de-2027-tu-puedes-ser-la-proxima-estrella/",
+          "hora": "2026-12-28T15:33:03-03:00"
         }
       ],
       "oficiales": [],
@@ -2390,6 +2227,56 @@
       "angulos": []
     },
     {
+      "id": "la-embajada-de-eeuu-en-mexico-alerta-sobre-manifestaciones-c",
+      "titulo": "La embajada de EEUU en México alerta sobre manifestaciones cerca de sus sedes en CDMX, Guadalajara y Monterrey",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-28T08:53:26-03:00",
+      "calor": 41,
+      "medios": [
+        "La Nación",
+        "Infobae"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Una rata sorprende a usuarios de la Línea 2 del Metro CDMX dentro de un vagón",
+          "link": "https://www.infobae.com/mexico/2026/12/25/una-rata-sorprende-a-usuarios-de-la-linea-2-del-metro-cdmx-dentro-de-un-vagon/",
+          "hora": "2026-12-28T18:37:46-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "La embajada de EEUU en México alerta sobre manifestaciones cerca de sus sedes en CDMX, Guadalajara y Monterrey",
+          "link": "https://www.infobae.com/mexico/2026/12/28/la-embajada-de-eeuu-en-mexico-alerta-sobre-manifestaciones-cerca-de-sus-sedes-en-cdmx-guadalajara-y-monterrey/",
+          "hora": "2026-12-28T18:11:59-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "EN VIVO | Clima CDMX y resto de México hoy lunes 28 de diciembre: activan alerta naranja en la capital por bajas temperaturas",
+          "link": "https://www.infobae.com/mexico/2026/12/28/en-vivo-clima-cdmx-y-resto-de-mexico-hoy-lunes-28-de-diciembre/",
+          "hora": "2026-12-28T18:06:39-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "¿Qué está pasando en el Metro y Metrobús hoy 28 de diciembre? Estos serán los horarios del Metro para Fin de Año",
+          "link": "https://www.infobae.com/mexico/2026/12/28/que-esta-pasando-en-el-metro-y-metrobus-hoy-28-de-diciembre/",
+          "hora": "2026-12-28T17:47:06-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Monitor en tiempo real del avance de El Niño en plena alerta naranja",
+          "link": "https://www.lanacion.com.ar/sociedad/asi-avanza-el-nino-monitor-en-tiempo-real-de-los-efectos-climaticos-y-ultimas-ciudades-bajo-alerta-nid04112026/",
+          "hora": "2026-12-28T08:53:26-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "rating-del-domingo-la-noche-en-la-que-ivan-de-pineda-dio-el",
       "titulo": "Rating del domingo: la noche en la que Iván de Pineda dio el batacazo y le ganó a Wanda Nara",
       "categoria": "espectaculos",
@@ -2406,6 +2293,12 @@
       "notas": [
         {
           "medio": "La Nación",
+          "titulo": "La fiscalía pidió indagar a Piccirillo, al exnovio de Wanda Nara y a otros 77 acusados por maniobras del “rulo” con el dólar blue",
+          "link": "https://www.lanacion.com.ar/politica/la-fiscalia-pidio-indagar-a-piccirillo-al-exnovio-de-wanda-nara-y-a-otros-77-acusados-por-las-nid28122026/",
+          "hora": "2026-12-28T18:35:55-03:00"
+        },
+        {
+          "medio": "La Nación",
           "titulo": "En fotos: de las vacaciones en familia de Luly Drozdek y el día de playa de Benicio Gravier al look de Zaira Nara en Punta del Este",
           "link": "https://www.lanacion.com.ar/espectaculos/personajes/en-fotos-de-las-vacaciones-en-familia-de-luly-drozdek-y-el-dia-de-playa-de-benicio-gravier-al-look-nid28122026/",
           "hora": "2026-12-28T17:52:17-03:00"
@@ -2415,12 +2308,6 @@
           "titulo": "Dólar blue: piden la indagatoria de 79 empresarios y funcionarios del Banco Central por maniobras durante el gobierno K",
           "link": "https://www.clarin.com/politica/dolar-bluepiden-indagatoria-79-empresarios-funcionarios-bano-central-maniobras-gobierno-k_0_1QnChRudnd.html",
           "hora": "2026-12-28T17:35:49-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "La fiscalía pidió indagar a Piccirillo, al exnovio de Wanda Nara y a otros 77 acusados por las maniobras del “rulo” con el dólar blue",
-          "link": "https://www.lanacion.com.ar/politica/la-fiscalia-pidio-indagar-a-piccirillo-al-exnovio-de-wanda-nara-y-a-otros-77-acusados-por-las-nid28122026/",
-          "hora": "2026-12-28T17:21:22-03:00"
         },
         {
           "medio": "La Nación",
@@ -2641,7 +2528,7 @@
           "medio": "La Nación",
           "titulo": "Javier Milei y sus medidas, en vivo: “Apoyar la liberación del pueblo cubano de la tiranía comunista constituye una obligación moral”, dijo el Presidente",
           "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-se-refirio-al-gobierno-de-cuba-como-delincuentes-nid28122026/",
-          "hora": "2026-12-28T18:07:39-03:00"
+          "hora": "2026-12-28T18:30:51-03:00"
         },
         {
           "medio": "Infobae",
@@ -2667,12 +2554,145 @@
       "angulos": []
     },
     {
-      "id": "receta-de-albondigas-de-vegetales-rapida-y-facil",
-      "titulo": "Receta de albóndigas de vegetales, rápida y fácil",
+      "id": "la-tajante-sentencia-de-jake-paul-al-hablar-de-su-futuro-tra",
+      "titulo": "La tajante sentencia de Jake Paul al hablar de su futuro tras la brutal derrota por KO: “Tiene consecuencias para la salud”",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-27T19:19:34-03:00",
+      "calor": 40,
+      "medios": [
+        "Infobae",
+        "La Nación"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "La tajante sentencia de Jake Paul al hablar de su futuro tras la brutal derrota por KO: “Tiene consecuencias para la salud”",
+          "link": "https://www.infobae.com/deportes/2026/12/28/la-tajante-sentencia-de-jake-paul-al-hablar-de-su-futuro-tras-la-brutal-derrota-por-ko-tiene-consecuencias-para-la-salud/",
+          "hora": "2026-12-28T18:33:56-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Desde 2027: comienza el cronograma de baja de las retenciones agrícolas y piden acelerar el proceso de su eliminación",
+          "link": "https://www.lanacion.com.ar/economia/campo/desde-2027-comienza-el-cronograma-de-baja-de-las-retenciones-agricolas-y-piden-acelerar-el-proceso-nid28122026/",
+          "hora": "2026-12-28T17:10:19-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "“Hace ruido”: la sentencia de Leandro Paredes sobre la eliminación de Brasil del Mundial y su mensaje para Neymar",
+          "link": "https://www.infobae.com/deportes/2026/07/06/hace-ruido-la-sentencia-de-leandro-paredes-sobre-la-eliminacion-de-brasil-del-mundial-y-su-mensaje-para-neymar/",
+          "hora": "2026-12-28T16:51:13-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Las extrañas escenas de Jake Paul tras el brutal KO que sufrió: paseo en un lujoso yate con Jutta Leerdam y una incómoda visita a un DJ",
+          "link": "https://www.infobae.com/deportes/2026/12/27/las-extranas-escenas-de-jake-paul-tras-el-brutal-ko-que-sufrio-paseo-en-un-lujoso-yate-con-jutta-leerdam-y-una-incomoda-visita-a-un-dj/",
+          "hora": "2026-12-27T19:19:34-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "la-nueva-estrategia-de-ferrari-de-cara-a-2027-para-cubrir-el-2",
+      "titulo": "La nueva estrategia de Ferrari de cara a 2027 para cubrir el puesto que dejó Fred Vasseur",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-28T06:01:06-03:00",
+      "calor": 40,
+      "medios": [
+        "Clarín",
+        "Infobae",
+        "La Nación"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "La nueva estrategia de Ferrari de cara a 2027 para cubrir el puesto que dejó Fred Vasseur",
+          "link": "https://www.lanacion.com.ar/deportes/automovilismo/la-nueva-estrategia-de-ferrari-de-cara-a-2027-para-cubrir-el-puesto-que-dejo-fred-vasseur-nid28122026/",
+          "hora": "2026-12-28T10:49:03-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Sigue la búsqueda en Ferrari para elegir al nuevo jefe de equipo en la F1: la \"solución interna\" para evitar una contratación millonaria",
+          "link": "https://www.infobae.com/deportes/2026/12/28/sigue-la-busqueda-en-ferrari-para-elegir-al-nuevo-jefe-de-equipo-en-la-f1-la-solucion-interna-para-evitar-una-contratacion-millonaria/",
+          "hora": "2026-12-28T08:14:28-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "De Bullrich a Llaryora: las 17 grandes definiciones que dejó Cara a Cara, el ciclo de entrevistas de Clarín",
+          "link": "https://www.clarin.com/politica/bullrich-llaryora-17-grandes-definiciones-dejo-cara-cara-ciclo-entrevistas-clarin_0_zoJtjH7XCF.html",
+          "hora": "2026-12-28T06:01:06-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-gobierno-apunto-contra-la-dictadura-de-cuba-reitero-la-al",
+      "titulo": "El Gobierno apuntó contra la \"dictadura\" de Cuba, reiteró la alerta para no viajar y se alineó con EEUU",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-28T13:35:00-03:00",
+      "calor": 40,
+      "medios": [
+        "Ámbito"
+      ],
+      "en_x": true,
+      "posicion_x": 31,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Ámbito",
+          "titulo": "El Gobierno apuntó contra la \"dictadura\" de Cuba, reiteró la alerta para no viajar y se alineó con EEUU",
+          "link": "https://www.ambito.com/politica/el-gobierno-apunto-contra-la-dictadura-cuba-reitero-la-alerta-no-viajar-y-se-alineo-eeuu-n6360310",
+          "hora": "2026-12-28T13:35:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "donald-trump-y-emmanuel-macron-se-cruzaron-en-redes-sociales",
+      "titulo": "Donald Trump y Emmanuel Macron se cruzaron en redes sociales tras el ataque de Estados Unidos a Cuba",
       "categoria": "otros",
       "prioritaria": false,
-      "desde": "2026-12-28T12:31:11-03:00",
+      "desde": "2026-12-28T16:55:29-03:00",
       "calor": 40,
+      "medios": [
+        "La Nación"
+      ],
+      "en_x": true,
+      "posicion_x": 37,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Donald Trump y Emmanuel Macron se cruzaron en redes sociales tras el ataque de Estados Unidos a Cuba",
+          "link": "https://www.lanacion.com.ar/el-mundo/donald-trump-y-emmanuel-macron-se-cruzaron-en-redes-sociales-tras-el-ataque-de-estados-unidos-a-cuba-nid28122026/",
+          "hora": "2026-12-28T16:55:29-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "agenda-de-tv-y-streaming-del-domingo-chelsea-united-y-arsena-2",
+      "titulo": "Boca Juniors avanzó en las negociaciones para incorporar a un jugador del fútbol francés: “Está cada vez más cerca”",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-27T00:00:00-03:00",
+      "calor": 39,
       "medios": [
         "Infobae",
         "TN"
@@ -2683,27 +2703,21 @@
       "notas": [
         {
           "medio": "Infobae",
-          "titulo": "Sebastián Gómez confesó cómo Atlético Nacional le salvó la vida a los 14 años: “En el barrio que vivía era muy fácil terminar en malos pasos”",
-          "link": "https://www.infobae.com/colombia/deportes/2026/12/28/sebastian-gomez-confeso-como-atletico-nacional-le-salvo-la-vida-a-los-14-anos-en-el-barrio-que-vivia-era-muy-facil-terminar-en-malos-pasos/",
-          "hora": "2026-12-28T17:42:17-03:00"
+          "titulo": "El video en el que La Roca Johnson se declaró hincha de Boca Juniors: la “confusión” que había vivido hace ocho años",
+          "link": "https://www.infobae.com/deportes/2026/12/28/el-video-en-el-que-la-roca-johnson-se-declaro-hincha-de-boca-juniors-la-confusion-que-habia-vivido-hace-ocho-anos/",
+          "hora": "2026-12-28T18:15:22-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Receta de ensalada de repollo, zanahoria y manzana, rápida y fácil",
-          "link": "https://www.infobae.com/tendencias/2026/12/28/receta-de-ensalada-de-repollo-zanahoria-y-manzana-rapida-y-facil/",
-          "hora": "2026-12-28T17:25:00-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Receta de albóndigas de vegetales, rápida y fácil",
-          "link": "https://www.infobae.com/tendencias/2026/12/28/receta-de-albondigas-de-vegetales-rapida-y-facil/",
-          "hora": "2026-12-28T17:24:00-03:00"
+          "titulo": "Boca Juniors avanzó en las negociaciones para incorporar a un jugador del fútbol francés: “Está cada vez más cerca”",
+          "link": "https://www.infobae.com/deportes/2026/12/28/boca-juniors-avanzo-en-las-negociaciones-para-incorporar-a-un-jugador-del-futbol-frances-esta-cada-vez-mas-cerca/",
+          "hora": "2026-12-28T17:22:26-03:00"
         },
         {
           "medio": "TN",
-          "titulo": "Chipá casero en 4 pasos: la receta fácil y sin amasar para tener pancitos de queso esponjosos para el mate en minutos",
-          "link": "https://tn.com.ar/cocina/recetas/2026/12/28/chipa-casero-en-4-pasos-la-receta-facil-y-sin-amasar-para-tener-pancitos-de-queso-esponjosos-para-el-mate-en-minutos/",
-          "hora": "2026-12-28T12:31:11-03:00"
+          "titulo": "Boca negocia por su primer refuerzo: busca incorporar a un defensor argentino que juega en Europa",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/28/boca-negocia-por-su-primer-refuerzo-busca-incorporar-a-un-defensor-argentino-que-juega-en-europa/",
+          "hora": "2026-12-28T17:11:07-03:00"
         }
       ],
       "oficiales": [],
@@ -2711,24 +2725,37 @@
       "angulos": []
     },
     {
-      "id": "en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-28-de-dici",
-      "titulo": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy 28 de diciembre: marcha avanza sobre Presidente Masaryk",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-28T17:54:39-03:00",
-      "calor": 40,
+      "id": "las-consultoras-mas-optimistas-sobre-la-economia-en-2027-con",
+      "titulo": "Las consultoras, más optimistas sobre la economía en 2027: consideran que bajó el riesgo electoral",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-27T19:26:47-03:00",
+      "calor": 39,
       "medios": [
-        "Infobae"
+        "Infobae",
+        "La Nación"
       ],
-      "en_x": true,
-      "posicion_x": 39,
+      "en_x": false,
+      "posicion_x": null,
       "en_google": false,
       "notas": [
         {
+          "medio": "La Nación",
+          "titulo": "Del Palacio Libertad al Museo Histórico Nacional: el balance de Cultura optimista que hace la Nación",
+          "link": "https://www.lanacion.com.ar/cultura/del-palacio-libertad-al-museo-historico-nacional-el-balance-de-cultura-optimista-que-hace-la-nacion-nid28122026/",
+          "hora": "2026-12-28T17:28:25-03:00"
+        },
+        {
           "medio": "Infobae",
-          "titulo": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy 28 de diciembre: marcha avanza sobre Presidente Masaryk",
-          "link": "https://www.infobae.com/mexico/2026/12/28/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-28-de-diciembre/",
-          "hora": "2026-12-28T17:54:39-03:00"
+          "titulo": "Las consultoras, más optimistas sobre la economía en 2027: consideran que bajó el riesgo electoral",
+          "link": "https://www.infobae.com/economia/2026/12/28/las-consultoras-mas-optimistas-sobre-la-economia-en-2027-consideran-que-bajo-el-riesgo-electoral/",
+          "hora": "2026-12-28T03:16:26-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Cuáles fueron las cuatro etapas por las que pasó la economía en tres años de gobierno de Milei",
+          "link": "https://www.infobae.com/economia/2026/12/27/cuales-fueron-las-cuatro-etapas-por-las-que-paso-la-economia-en-tres-anos-de-gobierno-de-milei/",
+          "hora": "2026-12-27T19:26:47-03:00"
         }
       ],
       "oficiales": [],
@@ -2744,33 +2771,33 @@
     },
     {
       "posicion": 2,
+      "nombre": "Cuba",
+      "link": "https://x.com/search?q=Cuba"
+    },
+    {
+      "posicion": 3,
       "nombre": "#CatalanChanta",
       "link": "https://x.com/search?q=%23CatalanChanta"
     },
     {
-      "posicion": 3,
+      "posicion": 4,
       "nombre": "La Toretto",
       "link": "https://x.com/search?q=La%20Toretto"
     },
     {
-      "posicion": 4,
+      "posicion": 5,
+      "nombre": "Mateo Del Blanco",
+      "link": "https://x.com/search?q=Mateo%20Del%20Blanco"
+    },
+    {
+      "posicion": 6,
       "nombre": "Walter Armand",
       "link": "https://x.com/search?q=Walter%20Armand"
     },
     {
-      "posicion": 5,
+      "posicion": 7,
       "nombre": "Felicitas Alvite",
       "link": "https://x.com/search?q=Felicitas%20Alvite"
-    },
-    {
-      "posicion": 6,
-      "nombre": "Globe Soccer Awards",
-      "link": "https://x.com/search?q=Globe%20Soccer%20Awards"
-    },
-    {
-      "posicion": 7,
-      "nombre": "lana",
-      "link": "https://x.com/search?q=lana"
     },
     {
       "posicion": 8,
@@ -2779,93 +2806,93 @@
     },
     {
       "posicion": 9,
-      "nombre": "Miami",
-      "link": "https://x.com/search?q=Miami"
+      "nombre": "#JYPEProtectHYUNJIN",
+      "link": "https://x.com/search?q=%23JYPEProtectHYUNJIN"
     },
     {
       "posicion": 10,
-      "nombre": "Del Blanco",
-      "link": "https://x.com/search?q=Del%20Blanco"
-    },
-    {
-      "posicion": 11,
-      "nombre": "ethel",
-      "link": "https://x.com/search?q=ethel"
-    },
-    {
-      "posicion": 12,
-      "nombre": "Rusia",
-      "link": "https://x.com/search?q=Rusia"
-    },
-    {
-      "posicion": 13,
       "nombre": "Domiciliaria",
       "link": "https://x.com/search?q=Domiciliaria"
     },
     {
+      "posicion": 11,
+      "nombre": "Globe Soccer Awards",
+      "link": "https://x.com/search?q=Globe%20Soccer%20Awards"
+    },
+    {
+      "posicion": 12,
+      "nombre": "ONE LABEL EXPLAIN",
+      "link": "https://x.com/search?q=ONE%20LABEL%20EXPLAIN"
+    },
+    {
+      "posicion": 13,
+      "nombre": "JYPE INVESTIGATE YOUR STAFF",
+      "link": "https://x.com/search?q=JYPE%20INVESTIGATE%20YOUR%20STAFF"
+    },
+    {
       "posicion": 14,
-      "nombre": "Merolla",
-      "link": "https://x.com/search?q=Merolla"
+      "nombre": "lana",
+      "link": "https://x.com/search?q=lana"
     },
     {
       "posicion": 15,
-      "nombre": "La Habana",
-      "link": "https://x.com/search?q=La%20Habana"
+      "nombre": "Rusia",
+      "link": "https://x.com/search?q=Rusia"
     },
     {
       "posicion": 16,
-      "nombre": "Epstein",
-      "link": "https://x.com/search?q=Epstein"
+      "nombre": "Miami",
+      "link": "https://x.com/search?q=Miami"
     },
     {
       "posicion": 17,
-      "nombre": "Castro",
-      "link": "https://x.com/search?q=Castro"
+      "nombre": "ethel",
+      "link": "https://x.com/search?q=ethel"
     },
     {
       "posicion": 18,
-      "nombre": "Derecho Internacional",
-      "link": "https://x.com/search?q=Derecho%20Internacional"
+      "nombre": "Normandía",
+      "link": "https://x.com/search?q=Normand%C3%ADa"
     },
     {
       "posicion": 19,
-      "nombre": "Francia",
-      "link": "https://x.com/search?q=Francia"
-    },
-    {
-      "posicion": 20,
-      "nombre": "Jagger",
-      "link": "https://x.com/search?q=Jagger"
-    },
-    {
-      "posicion": 21,
       "nombre": "Inocentes",
       "link": "https://x.com/search?q=Inocentes"
     },
     {
-      "posicion": 22,
+      "posicion": 20,
+      "nombre": "Díaz",
+      "link": "https://x.com/search?q=D%C3%ADaz"
+    },
+    {
+      "posicion": 21,
       "nombre": "El Sombrero",
       "link": "https://x.com/search?q=El%20Sombrero"
     },
     {
+      "posicion": 22,
+      "nombre": "Epstein",
+      "link": "https://x.com/search?q=Epstein"
+    },
+    {
       "posicion": 23,
-      "nombre": "Macron",
-      "link": "https://x.com/search?q=Macron"
+      "nombre": "Castro",
+      "link": "https://x.com/search?q=Castro"
     },
     {
       "posicion": 24,
-      "nombre": "Canel",
-      "link": "https://x.com/search?q=Canel"
+      "nombre": "Francia",
+      "link": "https://x.com/search?q=Francia"
     },
     {
       "posicion": 25,
-      "nombre": "América Latina",
-      "link": "https://x.com/search?q=Am%C3%A9rica%20Latina"
+      "nombre": "Jagger",
+      "link": "https://x.com/search?q=Jagger"
     },
     {
       "posicion": 26,
-      "nombre": "Irak",
-      "link": "https://x.com/search?q=Irak"
+      "nombre": "América Latina",
+      "link": "https://x.com/search?q=Am%C3%A9rica%20Latina"
     },
     {
       "posicion": 27,
@@ -2874,121 +2901,116 @@
     },
     {
       "posicion": 28,
-      "nombre": "Che Guevara",
-      "link": "https://x.com/search?q=Che%20Guevara"
-    },
-    {
-      "posicion": 29,
-      "nombre": "Taiwan",
-      "link": "https://x.com/search?q=Taiwan"
-    },
-    {
-      "posicion": 30,
-      "nombre": "Díaz",
-      "link": "https://x.com/search?q=D%C3%ADaz"
-    },
-    {
-      "posicion": 31,
-      "nombre": "Le Pen",
-      "link": "https://x.com/search?q=Le%20Pen"
-    },
-    {
-      "posicion": 32,
-      "nombre": "Santilli",
-      "link": "https://x.com/search?q=Santilli"
-    },
-    {
-      "posicion": 33,
-      "nombre": "Corea del Norte",
-      "link": "https://x.com/search?q=Corea%20del%20Norte"
-    },
-    {
-      "posicion": 34,
       "nombre": "Washington",
       "link": "https://x.com/search?q=Washington"
     },
     {
-      "posicion": 35,
-      "nombre": "Afganistán",
-      "link": "https://x.com/search?q=Afganist%C3%A1n"
+      "posicion": 29,
+      "nombre": "Che Guevara",
+      "link": "https://x.com/search?q=Che%20Guevara"
     },
     {
-      "posicion": 36,
+      "posicion": 30,
+      "nombre": "Derecho Internacional",
+      "link": "https://x.com/search?q=Derecho%20Internacional"
+    },
+    {
+      "posicion": 31,
       "nombre": "Dictadura",
       "link": "https://x.com/search?q=Dictadura"
     },
     {
-      "posicion": 37,
-      "nombre": "Irán",
-      "link": "https://x.com/search?q=Ir%C3%A1n"
+      "posicion": 32,
+      "nombre": "Galicia",
+      "link": "https://x.com/search?q=Galicia"
     },
     {
-      "posicion": 38,
-      "nombre": "Gusanos",
-      "link": "https://x.com/search?q=Gusanos"
-    },
-    {
-      "posicion": 39,
-      "nombre": "Bloqueo",
-      "link": "https://x.com/search?q=Bloqueo"
-    },
-    {
-      "posicion": 40,
-      "nombre": "URSS",
-      "link": "https://x.com/search?q=URSS"
-    },
-    {
-      "posicion": 41,
-      "nombre": "Chorra",
-      "link": "https://x.com/search?q=Chorra"
-    },
-    {
-      "posicion": 42,
-      "nombre": "Marco Rubio",
-      "link": "https://x.com/search?q=Marco%20Rubio"
-    },
-    {
-      "posicion": 43,
-      "nombre": "DDHH",
-      "link": "https://x.com/search?q=DDHH"
-    },
-    {
-      "posicion": 44,
+      "posicion": 33,
       "nombre": "Nicaragua",
       "link": "https://x.com/search?q=Nicaragua"
     },
     {
-      "posicion": 45,
-      "nombre": "Naciones Unidas",
-      "link": "https://x.com/search?q=Naciones%20Unidas"
+      "posicion": 34,
+      "nombre": "Santilli",
+      "link": "https://x.com/search?q=Santilli"
     },
     {
-      "posicion": 46,
-      "nombre": "Isla",
-      "link": "https://x.com/search?q=Isla"
+      "posicion": 35,
+      "nombre": "Taiwan",
+      "link": "https://x.com/search?q=Taiwan"
     },
     {
-      "posicion": 47,
+      "posicion": 36,
+      "nombre": "Corea del Norte",
+      "link": "https://x.com/search?q=Corea%20del%20Norte"
+    },
+    {
+      "posicion": 37,
+      "nombre": "Macron",
+      "link": "https://x.com/search?q=Macron"
+    },
+    {
+      "posicion": 38,
+      "nombre": "Afganistán",
+      "link": "https://x.com/search?q=Afganist%C3%A1n"
+    },
+    {
+      "posicion": 39,
+      "nombre": "Le Pen",
+      "link": "https://x.com/search?q=Le%20Pen"
+    },
+    {
+      "posicion": 40,
+      "nombre": "Irak",
+      "link": "https://x.com/search?q=Irak"
+    },
+    {
+      "posicion": 41,
       "nombre": "Batista",
       "link": "https://x.com/search?q=Batista"
     },
     {
-      "posicion": 48,
-      "nombre": "Comunistas",
-      "link": "https://x.com/search?q=Comunistas"
+      "posicion": 42,
+      "nombre": "Iran",
+      "link": "https://x.com/search?q=Iran"
     },
     {
-      "posicion": 49,
+      "posicion": 43,
+      "nombre": "Bloqueo",
+      "link": "https://x.com/search?q=Bloqueo"
+    },
+    {
+      "posicion": 44,
+      "nombre": "La Habana",
+      "link": "https://x.com/search?q=La%20Habana"
+    },
+    {
+      "posicion": 45,
+      "nombre": "DDHH",
+      "link": "https://x.com/search?q=DDHH"
+    },
+    {
+      "posicion": 46,
+      "nombre": "Marco Rubio",
+      "link": "https://x.com/search?q=Marco%20Rubio"
+    },
+    {
+      "posicion": 47,
+      "nombre": "Zurdos",
+      "link": "https://x.com/search?q=Zurdos"
+    },
+    {
+      "posicion": 48,
       "nombre": "Tarragona",
       "link": "https://x.com/search?q=Tarragona"
-    },
-    {
-      "posicion": 50,
-      "nombre": "Patria o Muerte",
-      "link": "https://x.com/search?q=Patria%20o%20Muerte"
     }
   ],
   "google_trends": [
+    {
+      "nombre": "hacker",
+      "trafico": "100+",
+      "link": "https://www.google.com/search?q=hacker"
+    },
     {
       "nombre": "mauro icardi",
       "trafico": "10000+",
@@ -3016,18 +3038,13 @@
     },
     {
       "nombre": "fábrica",
-      "trafico": "200+",
+      "trafico": "500+",
       "link": "https://www.google.com/search?q=f%C3%A1brica"
     },
     {
       "nombre": "trabajador doméstico",
       "trafico": "500+",
       "link": "https://www.google.com/search?q=trabajador%20dom%C3%A9stico"
-    },
-    {
-      "nombre": "martin pepa",
-      "trafico": "200+",
-      "link": "https://www.google.com/search?q=martin%20pepa"
     }
   ],
   "estado_fuentes": [
@@ -3044,7 +3061,7 @@
     {
       "fuente": "La Nación",
       "ok": true,
-      "items": 349
+      "items": 351
     },
     {
       "fuente": "Página/12",
@@ -3064,7 +3081,7 @@
     {
       "fuente": "X · trends24",
       "ok": true,
-      "items": 50
+      "items": 48
     },
     {
       "fuente": "Google Trends AR",
