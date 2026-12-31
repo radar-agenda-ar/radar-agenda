@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T15:36:43-03:00",
+  "actualizado": "2026-12-31T15:59:02-03:00",
   "proxima_actualizacion": "2026-12-31T16:00:00-03:00",
   "ia_disponible": false,
   "agenda_hoy": [],
@@ -10,7 +10,7 @@
       "categoria": "espectaculos",
       "prioritaria": false,
       "desde": "2026-12-29T00:01:00-03:00",
-      "calor": 77,
+      "calor": 76,
       "medios": [
         "La Nación",
         "Clarín",
@@ -19,7 +19,7 @@
         "Ámbito"
       ],
       "en_x": true,
-      "posicion_x": 18,
+      "posicion_x": 21,
       "en_google": false,
       "notas": [
         {
@@ -111,7 +111,7 @@
       "categoria": "deportes",
       "prioritaria": false,
       "desde": "2026-12-31T08:49:50-03:00",
-      "calor": 74,
+      "calor": 75,
       "medios": [
         "Infobae",
         "Clarín",
@@ -120,9 +120,15 @@
         "Página/12"
       ],
       "en_x": true,
-      "posicion_x": 6,
+      "posicion_x": 7,
       "en_google": false,
       "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Los ácidos posteos del arquero de Palmeiras contra la elección de Leandro Paredes como mejor jugador de América",
+          "link": "https://www.infobae.com/deportes/2026/12/31/los-acidos-posteos-del-arquero-de-palmeiras-contra-la-eleccion-de-leandro-paredes-como-mejor-jugador-de-america/",
+          "hora": "2026-12-31T15:43:46-03:00"
+        },
         {
           "medio": "TN",
           "titulo": "El arquero de Palmeiras se indignó por la elección de Leandro Paredes como “Rey de América” y publicó una imagen irónica",
@@ -176,7 +182,7 @@
       "categoria": "deportes",
       "prioritaria": false,
       "desde": "2026-12-30T02:44:49-03:00",
-      "calor": 63,
+      "calor": 64,
       "medios": [
         "Infobae",
         "La Nación",
@@ -187,6 +193,12 @@
       "posicion_x": 30,
       "en_google": false,
       "notas": [
+        {
+          "medio": "TN",
+          "titulo": "El posteo familiar de Mateo Retegui mientras River se interesa en su llegada: “Nos vemos pronto”",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/31/el-posteo-familiar-de-mateo-retegui-mientras-river-se-interesa-en-su-llegada-nos-vemos-pronto/",
+          "hora": "2026-12-31T15:37:17-03:00"
+        },
         {
           "medio": "Infobae",
           "titulo": "La publicación de Mateo Retegui en las redes sociales que encendió la ilusión de los hinchas de River Plate",
@@ -229,57 +241,38 @@
       "angulos": []
     },
     {
-      "id": "sos-un-mentiroso-la-fuerte-respuesta-de-javier-milei-al-sena",
-      "titulo": "Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de Donald Trump",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-30T16:31:09-03:00",
-      "calor": 63,
+      "id": "los-detalles-de-la-charla-por-zoom-en-la-que-nico-paz-le-dij",
+      "titulo": "Los detalles de la charla por Zoom en la que Nico Paz le dijo “no” al Real Madrid: “Mourinho estaba en shock”",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-30T20:59:08-03:00",
+      "calor": 62,
       "medios": [
-        "La Nación",
         "Infobae",
-        "Página/12",
+        "La Nación",
         "TN"
       ],
       "en_x": true,
-      "posicion_x": 28,
+      "posicion_x": 5,
       "en_google": false,
       "notas": [
         {
           "medio": "La Nación",
-          "titulo": "Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio occidental”",
-          "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-la-casa-blanca-dijo-que-esta-asegurando-el-hemisferio-occidental-nid31122026/",
-          "hora": "2026-12-31T15:29:34-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de Donald Trump",
-          "link": "https://www.lanacion.com.ar/el-mundo/que-paso-en-cuba-hoy-las-ultimas-noticias-tras-el-ataque-de-estados-unidos-y-el-mensaje-de-donald-nid28122026/",
-          "hora": "2026-12-31T14:01:25-03:00"
+          "titulo": "La simpática manera de Newell’s de presentar a Gonzalo Ríos como uno de sus refuerzos",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/newells/la-simpatica-manera-de-newells-de-presentar-a-gonzalo-rios-como-uno-de-sus-refuerzos-nid31122026/",
+          "hora": "2026-12-31T14:40:06-03:00"
         },
         {
           "medio": "TN",
-          "titulo": "La CIA contradijo a Trump y concluyó que los drones cubanos no podían alcanzar el territorio de Estados Unidos",
-          "link": "https://tn.com.ar/internacional/2026/12/31/la-cia-contradijo-a-trump-y-concluyo-que-los-drones-cubanos-no-podian-alcanzar-el-territorio-de-estados-unidos/",
-          "hora": "2026-12-31T12:11:36-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Tras los pasos de Milei: el PRO también avaló el ataque de Estados Unidos a Cuba",
-          "link": "https://www.pagina12.com.ar/2026/12/31/tras-los-pasos-de-milei-el-pro-tambien-avalo-el-ataque-de-estados-unidos-a-cuba/",
-          "hora": "2026-12-31T11:03:52-03:00"
+          "titulo": "Gabriel Batistuta volverá a Newell’s para un partido especial contra leyendas del Real Madrid: cuándo y dónde se jugará",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/31/gabriel-batistuta-volvera-a-newells-para-un-partido-especial-contra-leyendas-del-real-madrid-cuando-y-donde-se-jugara/",
+          "hora": "2026-12-31T12:57:56-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "“Sos un mentiroso”: la fuerte discusión entre Javier Milei y Gerardo Zamora por un video en el que se lo ve bailando",
-          "link": "https://www.infobae.com/politica/2026/12/31/sos-un-mentiroso-la-fuerte-discusion-entre-javier-milei-y-gerardo-zamora-por-un-video-en-el-que-se-lo-ve-bailando/",
-          "hora": "2026-12-31T08:12:39-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Fuerte cruce entre Javier Milei y Gerardo Zamora por un video viejo que publicó el senador del Presidente en Estados Unidos",
-          "link": "https://www.lanacion.com.ar/politica/fuerte-cruce-entre-javier-milei-y-gerardo-zamora-por-un-viejo-video-del-presidente-bailando-en-nid30122026/",
-          "hora": "2026-12-30T19:30:49-03:00"
+          "titulo": "Los detalles de la charla por Zoom en la que Nico Paz le dijo “no” al Real Madrid: “Mourinho estaba en shock”",
+          "link": "https://www.infobae.com/deportes/2026/12/30/los-detalles-de-la-charla-por-zoom-en-la-que-nico-paz-le-dijo-no-al-real-madrid-mourinho-estaba-en-shock/",
+          "hora": "2026-12-30T20:59:08-03:00"
         }
       ],
       "oficiales": [],
@@ -287,105 +280,17 @@
       "angulos": []
     },
     {
-      "id": "asi-fue-el-accidente-en-lancha-en-buzios-en-el-que-murieron",
-      "titulo": "Así fue el accidente en lancha en Buzios en el que murieron el arquero de Santos y parte de su familia",
+      "id": "franco-colapinto-analizo-su-2026-en-la-formula-1-un-ano-de-c",
+      "titulo": "Franco Colapinto analizó su 2026 en la Fórmula 1: un año de crecimiento, pero también de su \"mayor error\"",
       "categoria": "deportes",
       "prioritaria": false,
-      "desde": "2026-12-30T16:12:57-03:00",
-      "calor": 57,
+      "desde": "2026-12-30T19:15:45-03:00",
+      "calor": 59,
       "medios": [
+        "Infobae",
         "La Nación",
-        "Infobae",
-        "Página/12",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Tragedia en Buzios: dudas y consultas sobre la seguridad de las excursiones en lancha en Brasil",
-          "link": "https://www.lanacion.com.ar/sociedad/tragedia-en-buzios-surgen-dudas-y-consultas-sobre-la-seguridad-de-las-excursiones-en-lancha-en-nid31122026/",
-          "hora": "2026-12-31T15:17:42-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Un video muestra al arquero de Santos antes del accidente en Buzios: se mete al mar con chaleco salvavidas",
-          "link": "https://www.lanacion.com.ar/deportes/un-video-muestra-al-arquero-de-santos-antes-del-accidente-en-buzios-se-mete-al-mar-con-chaleco-nid31122026/",
-          "hora": "2026-12-31T13:41:14-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Dieron a conocer un video del arquero del Santos en la lancha antes del trágico accidente en Búzios",
-          "link": "https://www.infobae.com/deportes/2026/12/31/dieron-a-conocer-un-video-del-arquero-del-santos-en-la-lancha-antes-del-tragico-accidente-en-buzios/",
-          "hora": "2026-12-31T09:32:47-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "El último mensaje que la viuda del arquero del Santos le mandó a su suegra antes de la tragedia en Buzios",
-          "link": "https://tn.com.ar/deportes/2026/12/31/la-viuda-del-arquero-del-santos-y-el-ultimo-mensaje-que-le-mando-a-su-suegra-antes-de-la-tragedia-en-buzios/",
-          "hora": "2026-12-31T07:48:45-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Así fue el accidente en lancha en Buzios en el que murieron el arquero de Santos y parte de su familia",
-          "link": "https://www.lanacion.com.ar/deportes/asi-fue-el-accidente-en-lancha-en-el-que-murio-el-arquero-de-santos-nid30122026/",
-          "hora": "2026-12-31T06:50:26-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Conmoción en Brasil: hallaron en Búzios el cuerpo de Diógenes Vinícius, el arquero del Santos desaparecido en un accidente de lanchas",
-          "link": "https://www.pagina12.com.ar/2026/12/30/conmocion-en-brasil-hallaron-en-buzios-el-cuerpo-del-arquero-del-santos-desaparecido-en-un-accidente-de-lanchas/",
-          "hora": "2026-12-31T00:01:00-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El video que muestra la lancha en la que viajaban el arquero Diógenes y su familia segundos antes del trágico accidente en Búzios",
-          "link": "https://www.infobae.com/deportes/2026/12/30/el-video-que-muestra-la-lancha-en-la-que-viajaban-el-arquero-diogenes-y-su-familia-segundos-antes-del-tragico-accidente-en-buzios/",
-          "hora": "2026-12-30T19:36:24-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Un especialista en navegación explicó en detalle qué pudo provocar el accidente en lancha en el que murió el arquero de Santos",
-          "link": "https://www.lanacion.com.ar/deportes/un-especialista-en-navegacion-explico-en-detalle-por-que-ocurrio-el-accidente-en-lancha-en-el-que-nid30122026/",
-          "hora": "2026-12-30T18:13:00-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Quién es quién en el accidente de lancha en Búzios en el que murió Diógenes, arquero del Santos: la lista de víctimas y los sobrevivientes",
-          "link": "https://www.infobae.com/deportes/2026/12/30/quien-es-quien-en-el-accidente-de-lancha-en-buzios-en-el-que-murio-diogenes-arquero-del-santos-la-lista-de-victimas-y-los-sobrevivientes/",
-          "hora": "2026-12-30T16:35:03-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El giro en la investigación de la muerte del arquero del Santos Diógenes en un accidente en Buzios: los nuevos datos que complican al piloto",
-          "link": "https://www.infobae.com/deportes/2026/12/30/el-giro-en-la-investigacion-de-la-muerte-del-arquero-del-santos-diogenes-en-un-accidente-en-buzios-los-nuevos-datos-que-complican-al-piloto/",
-          "hora": "2026-12-30T16:26:12-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El último video con vida de Diógenes Vinícius en Buzios, antes del accidente",
-          "link": "https://www.lanacion.com.ar/deportes/el-ultimo-video-con-vida-de-diogenes-vinicius-en-buzios-antes-del-accidente-nid30122026/",
-          "hora": "2026-12-30T16:12:57-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "quien-es-facundo-herrera-el-joven-de-22-anos-que-cayo-al-rio-2",
-      "titulo": "Qué reveló la autopsia al cuerpo de Facundo Herrera, el joven que cayó al río Luján durante una fiesta en un yate",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-28T12:28:34-03:00",
-      "calor": 56,
-      "medios": [
-        "Infobae",
         "Clarín",
-        "La Nación",
-        "Página/12",
+        "Ámbito",
         "TN"
       ],
       "en_x": false,
@@ -393,46 +298,64 @@
       "en_google": false,
       "notas": [
         {
-          "medio": "La Nación",
-          "titulo": "Facundo Pereyra, gastroenterólogo, sobre cómo disfrutar de las fiestas y las comidas sin culpa: “Del 23 de diciembre al 5 de enero hay que hacer un paréntesis, no dieta”",
-          "link": "https://www.lanacion.com.ar/sociedad/facundo-pereyra-gastroenterologo-sobre-como-disfrutar-de-las-fiestas-y-las-comidas-sin-culpa-del-23-nid31122026/",
-          "hora": "2026-12-31T14:02:03-03:00"
+          "medio": "Infobae",
+          "titulo": "La broma de Franco Colapinto tras recorrer más de 200 kilómetros en cinco horas en bicicleta",
+          "link": "https://www.infobae.com/deportes/2026/12/31/la-broma-de-franco-colapinto-tras-recorrer-mas-de-200-kilometros-en-cinco-horas-en-bicicleta/",
+          "hora": "2026-12-31T15:41:50-03:00"
         },
         {
-          "medio": "La Nación",
-          "titulo": "Qué se sabe de la muerte de Facundo Herrera en San Fernando: encontraron el cuerpo del joven que cayó de un barco",
-          "link": "https://www.lanacion.com.ar/seguridad/que-se-sabe-de-la-busqueda-de-facundo-herrera-en-san-fernando-el-joven-cayo-al-agua-en-el-rio-lujan-nid29122026/",
-          "hora": "2026-12-31T14:01:20-03:00"
+          "medio": "Ámbito",
+          "titulo": "Franco Colapinto cambió el volante por la bicicleta y recorrió más de 200 kilómetros por Buenos Aires",
+          "link": "https://www.ambito.com/deportes/franco-colapinto-cambio-el-volante-la-bicicleta-y-recorrio-mas-200-kilometros-buenos-aires-n6361537",
+          "hora": "2026-12-31T15:22:19-03:00"
         },
         {
           "medio": "TN",
-          "titulo": "Las 9 cosas que no hay que hacer en Año Nuevo con la comida",
-          "link": "https://tn.com.ar/salud/noticias/2026/12/31/las-9-cosas-que-no-hay-que-hacer-en-ano-nuevo-con-la-comida/",
-          "hora": "2026-12-31T08:37:55-03:00"
+          "titulo": "Franco Colapinto mostró cómo entrena durante sus vacaciones en la Argentina: “Por las dudas, feliz año”",
+          "link": "https://tn.com.ar/deportes/formula-1/2026/12/31/franco-colapinto-mostro-como-entrena-durante-sus-vacaciones-en-la-argentina-por-las-dudas-feliz-ano/",
+          "hora": "2026-12-31T13:32:43-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Franco Colapinto hizo un balance de su temporada en la Fórmula 1: el error que más le dolió y la carrera que considera la mejor de su vida",
+          "link": "https://www.lanacion.com.ar/deportes/automovilismo/franco-colapinto-hizo-un-balance-de-su-temporada-en-la-formula-1-el-error-que-mas-le-dolio-y-la-nid31122026/",
+          "hora": "2026-12-31T12:42:01-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Franco Colapinto reveló cuál fue su mayor error en la Fórmula 1 y eligió su mejor carrera de 2026",
+          "link": "https://www.ambito.com/deportes/franco-colapinto-revelo-cual-fue-su-mayor-error-la-formula-1-y-eligio-su-mejor-carrera-2026-n6361442",
+          "hora": "2026-12-31T12:06:44-03:00"
         },
         {
           "medio": "Clarín",
-          "titulo": "Fiestas en yates y caos en el Delta: el negocio fuera de control detrás de la tragedia de Facundo Herrera",
-          "link": "https://www.clarin.com/sociedad/fiestas-yates-caos-delta-negocio-control-detras-tragedia-facundo-herrera_0_hXAjETNuqN.html",
-          "hora": "2026-12-31T06:01:50-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Lo que reveló el informe de la autopsia de Facundo Herrera",
-          "link": "https://www.pagina12.com.ar/2026/12/30/lo-que-revelo-el-informe-de-la-autopsia-de-facundo-herrera/",
-          "hora": "2026-12-30T19:18:04-03:00"
+          "titulo": "Franco Colapinto analizó su 2026 en la Fórmula 1: un año de crecimiento, pero también de su \"mayor error\"",
+          "link": "https://www.clarin.com/deportes/franco-colapinto-analizo-2026-formula-1-ano-crecimiento-mayor-error_0_Myzvuw86Hj.html",
+          "hora": "2026-12-31T10:34:34-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "“Intenté hacer de todo para encontrarte”: la despedida de los amigos de Facundo Herrera en redes tras el hallazgo de su cuerpo",
-          "link": "https://www.infobae.com/sociedad/2026/12/30/intente-hacer-de-todo-para-encontrarte-la-despedida-de-los-amigos-de-facundo-herrera-en-redes-tras-el-hallazgo-de-su-cuerpo/",
-          "hora": "2026-12-30T16:03:55-03:00"
+          "titulo": "8.500 corredores despidieron el año en la San Silvestre Buenos Aires Carnaval",
+          "link": "https://www.infobae.com/sociedad/2026/12/31/8500-corredores-despidieron-el-ano-en-la-san-silvestre-buenos-aires-carnaval/",
+          "hora": "2026-12-31T08:41:25-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "A 22 años de Cromañón, sobrevivientes y familiares de víctimas participaron en una misa",
+          "link": "https://www.lanacion.com.ar/sociedad/a-22-anos-de-cromanon-sobrevivientes-y-familiares-de-victimas-participaron-en-una-misa-nid30122026/",
+          "hora": "2026-12-30T22:05:34-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "La fuerte autocrítica de Franco Colapinto sobre su temporada en la Fórmula 1: \"Cometí un error que le costó mucho al equipo\"",
+          "link": "https://www.ambito.com/deportes/la-fuerte-autocritica-franco-colapinto-su-temporada-la-formula-1-cometi-un-error-que-le-costo-mucho-al-equipo-n6361143",
+          "hora": "2026-12-30T21:50:00-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Qué reveló la autopsia al cuerpo de Facundo Herrera, el joven que cayó al río Luján durante una fiesta en un yate",
-          "link": "https://www.infobae.com/sociedad/policiales/2026/12/30/que-revelo-la-autopsia-al-cuerpo-de-facundo-herrera-el-joven-que-cayo-al-rio-lujan-durante-una-fiesta-en-un-yate/",
-          "hora": "2026-12-30T15:42:52-03:00"
+          "titulo": "A 22 años de Cromañón, se realizó una misa en la Catedral de Buenos Aires en homenaje a las víctimas",
+          "link": "https://www.infobae.com/sociedad/2026/12/30/a-22-anos-de-cromanon-se-realizo-una-misa-en-la-catedral-de-buenos-aires-en-homenaje-a-las-victimas/",
+          "hora": "2026-12-30T19:15:45-03:00"
         }
       ],
       "oficiales": [],
@@ -505,19 +428,58 @@
       "angulos": []
     },
     {
+      "id": "javier-milei-y-un-reformismo-a-base-de-dnu-firmo-mas-decreto",
+      "titulo": "Javier Milei y un reformismo a base de DNU: firmó más decretos que las leyes que sancionó el Congreso",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-30T19:17:45-03:00",
+      "calor": 54,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Javier Milei y un reformismo a base de DNU: firmó más decretos que las leyes que sancionó el Congreso",
+          "link": "https://www.infobae.com/politica/2026/12/31/javier-milei-y-un-reformismo-a-base-de-dnu-firmo-mas-decretos-que-las-leyes-que-sanciono-el-congreso/",
+          "hora": "2026-12-31T15:49:33-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "El Gobierno aprobó por DNU un nuevo régimen antidopaje para evitar sanciones internacionales",
+          "link": "https://www.ambito.com/deportes/el-gobierno-aprobo-dnu-un-nuevo-regimen-antidopaje-evitar-sanciones-internacionales-n6361321",
+          "hora": "2026-12-31T09:13:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El Gobierno cerró su mejor año en el Congreso, con un 70% de leyes propias y un récord en comparación con gestiones anteriores",
+          "link": "https://www.lanacion.com.ar/politica/el-gobierno-cerro-su-mejor-ano-en-el-congreso-con-un-70-de-leyes-propias-y-un-record-en-comparacion-nid30122026/",
+          "hora": "2026-12-30T19:17:45-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "el-riesgo-pais-vuelve-a-superar-los-800-puntos-y-los-adrs-op",
       "titulo": "Las acciones terminaron con leves bajas y el el riesgo país subió por cuarto día",
       "categoria": "economia",
       "prioritaria": true,
       "desde": "2026-12-28T18:45:20-03:00",
-      "calor": 55,
+      "calor": 53,
       "medios": [
         "Infobae",
         "La Nación",
         "Página/12"
       ],
       "en_x": true,
-      "posicion_x": 17,
+      "posicion_x": 23,
       "en_google": false,
       "notas": [
         {
@@ -562,17 +524,16 @@
       "angulos": []
     },
     {
-      "id": "franco-colapinto-analizo-su-2026-en-la-formula-1-un-ano-de-c",
-      "titulo": "Franco Colapinto analizó su 2026 en la Fórmula 1: un año de crecimiento, pero también de su \"mayor error\"",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-30T21:50:00-03:00",
-      "calor": 54,
+      "id": "sos-un-mentiroso-la-fuerte-respuesta-de-javier-milei-al-sena",
+      "titulo": "Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de Donald Trump",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-30T16:31:09-03:00",
+      "calor": 52,
       "medios": [
-        "Clarín",
         "La Nación",
         "Infobae",
-        "Ámbito",
+        "Página/12",
         "TN"
       ],
       "en_x": false,
@@ -580,40 +541,152 @@
       "en_google": false,
       "notas": [
         {
-          "medio": "Infobae",
-          "titulo": "La broma de Franco Colapinto tras recorrer más de 200 kilómetros en cinco horas en bicicleta",
-          "link": "https://www.infobae.com/deportes/2026/12/31/la-broma-de-franco-colapinto-tras-recorrer-mas-de-200-kilometros-en-cinco-horas-en-bicicleta/",
-          "hora": "2026-12-31T15:33:31-03:00"
-        },
-        {
           "medio": "TN",
-          "titulo": "Franco Colapinto mostró cómo entrena durante sus vacaciones en la Argentina: “Por las dudas, feliz año”",
-          "link": "https://tn.com.ar/deportes/formula-1/2026/12/31/franco-colapinto-mostro-como-entrena-durante-sus-vacaciones-en-la-argentina-por-las-dudas-feliz-ano/",
-          "hora": "2026-12-31T13:32:43-03:00"
+          "titulo": "El presidente de Cuba pidió un diálogo “respetuoso, serio y responsable” con Estados Unidos tras el bombardeo a La Habana",
+          "link": "https://tn.com.ar/internacional/2026/12/31/el-gobierno-de-cuba-nego-que-haya-negociaciones-con-estados-unidos-tras-el-bombardeo-a-instalaciones-militares-en-la-habana/",
+          "hora": "2026-12-31T15:55:21-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "Franco Colapinto hizo un balance de su temporada en la Fórmula 1: el error que más le dolió y la carrera que considera la mejor de su vida",
-          "link": "https://www.lanacion.com.ar/deportes/automovilismo/franco-colapinto-hizo-un-balance-de-su-temporada-en-la-formula-1-el-error-que-mas-le-dolio-y-la-nid31122026/",
-          "hora": "2026-12-31T12:42:01-03:00"
+          "titulo": "Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio occidental”",
+          "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-la-casa-blanca-dijo-que-esta-asegurando-el-hemisferio-occidental-nid31122026/",
+          "hora": "2026-12-31T15:53:24-03:00"
         },
         {
-          "medio": "Ámbito",
-          "titulo": "Franco Colapinto reveló cuál fue su mayor error en la Fórmula 1 y eligió su mejor carrera de 2026",
-          "link": "https://www.ambito.com/deportes/franco-colapinto-revelo-cual-fue-su-mayor-error-la-formula-1-y-eligio-su-mejor-carrera-2026-n6361442",
-          "hora": "2026-12-31T12:06:44-03:00"
+          "medio": "La Nación",
+          "titulo": "Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de Donald Trump",
+          "link": "https://www.lanacion.com.ar/el-mundo/que-paso-en-cuba-hoy-las-ultimas-noticias-tras-el-ataque-de-estados-unidos-y-el-mensaje-de-donald-nid28122026/",
+          "hora": "2026-12-31T14:01:25-03:00"
         },
         {
-          "medio": "Clarín",
-          "titulo": "Franco Colapinto analizó su 2026 en la Fórmula 1: un año de crecimiento, pero también de su \"mayor error\"",
-          "link": "https://www.clarin.com/deportes/franco-colapinto-analizo-2026-formula-1-ano-crecimiento-mayor-error_0_Myzvuw86Hj.html",
-          "hora": "2026-12-31T10:34:34-03:00"
+          "medio": "TN",
+          "titulo": "La CIA contradijo a Trump y concluyó que los drones cubanos no podían alcanzar el territorio de Estados Unidos",
+          "link": "https://tn.com.ar/internacional/2026/12/31/la-cia-contradijo-a-trump-y-concluyo-que-los-drones-cubanos-no-podian-alcanzar-el-territorio-de-estados-unidos/",
+          "hora": "2026-12-31T12:11:36-03:00"
         },
         {
-          "medio": "Ámbito",
-          "titulo": "La fuerte autocrítica de Franco Colapinto sobre su temporada en la Fórmula 1: \"Cometí un error que le costó mucho al equipo\"",
-          "link": "https://www.ambito.com/deportes/la-fuerte-autocritica-franco-colapinto-su-temporada-la-formula-1-cometi-un-error-que-le-costo-mucho-al-equipo-n6361143",
-          "hora": "2026-12-30T21:50:00-03:00"
+          "medio": "Página/12",
+          "titulo": "Tras los pasos de Milei: el PRO también avaló el ataque de Estados Unidos a Cuba",
+          "link": "https://www.pagina12.com.ar/2026/12/31/tras-los-pasos-de-milei-el-pro-tambien-avalo-el-ataque-de-estados-unidos-a-cuba/",
+          "hora": "2026-12-31T11:03:52-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "“Sos un mentiroso”: la fuerte discusión entre Javier Milei y Gerardo Zamora por un video en el que se lo ve bailando",
+          "link": "https://www.infobae.com/politica/2026/12/31/sos-un-mentiroso-la-fuerte-discusion-entre-javier-milei-y-gerardo-zamora-por-un-video-en-el-que-se-lo-ve-bailando/",
+          "hora": "2026-12-31T08:12:39-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Fuerte cruce entre Javier Milei y Gerardo Zamora por un video viejo que publicó el senador del Presidente en Estados Unidos",
+          "link": "https://www.lanacion.com.ar/politica/fuerte-cruce-entre-javier-milei-y-gerardo-zamora-por-un-viejo-video-del-presidente-bailando-en-nid30122026/",
+          "hora": "2026-12-30T19:30:49-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "sheinbaum-desea-feliz-ano-nuevo-a-los-mexicanos-junto-a-roll",
+      "titulo": "Sheinbaum desea feliz Año Nuevo a los mexicanos junto a Rollo, el perro rescatado que ahora vive en Palacio Nacional",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-31T15:30:21-03:00",
+      "calor": 52,
+      "medios": [
+        "Infobae"
+      ],
+      "en_x": true,
+      "posicion_x": 1,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Sheinbaum desea feliz Año Nuevo a los mexicanos junto a Rollo, el perro rescatado que ahora vive en Palacio Nacional",
+          "link": "https://www.infobae.com/mexico/2026/12/31/sheinbaum-desea-feliz-ano-junto-a-rollo-el-perro-rescatado-que-ahora-vive-en-palacio-nacional-estoy-segura-que-nos-va-a-ir-muy-bien/",
+          "hora": "2026-12-31T15:48:11-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Sheinbaum desea un feliz 2027 a mexicanos junto a perro adoptado para el Palacio Nacional",
+          "link": "https://www.infobae.com/america/agencias/2026/12/31/sheinbaum-desea-un-feliz-2027-a-mexicanos-junto-a-perro-adoptado-para-el-palacio-nacional/",
+          "hora": "2026-12-31T15:46:32-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "asi-fue-el-accidente-en-lancha-en-buzios-en-el-que-murieron",
+      "titulo": "Así fue el accidente en lancha en Buzios en el que murieron el arquero de Santos y parte de su familia",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-30T16:12:57-03:00",
+      "calor": 51,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Un video muestra al arquero de Santos antes del accidente en Buzios: se mete al mar con chaleco salvavidas",
+          "link": "https://www.lanacion.com.ar/deportes/un-video-muestra-al-arquero-de-santos-antes-del-accidente-en-buzios-se-mete-al-mar-con-chaleco-nid31122026/",
+          "hora": "2026-12-31T13:41:14-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Dieron a conocer un video del arquero del Santos en la lancha antes del trágico accidente en Búzios",
+          "link": "https://www.infobae.com/deportes/2026/12/31/dieron-a-conocer-un-video-del-arquero-del-santos-en-la-lancha-antes-del-tragico-accidente-en-buzios/",
+          "hora": "2026-12-31T09:32:47-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Así fue el accidente en lancha en Buzios en el que murieron el arquero de Santos y parte de su familia",
+          "link": "https://www.lanacion.com.ar/deportes/asi-fue-el-accidente-en-lancha-en-el-que-murio-el-arquero-de-santos-nid30122026/",
+          "hora": "2026-12-31T06:50:26-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Conmoción en Brasil: hallaron en Búzios el cuerpo de Diógenes Vinícius, el arquero del Santos desaparecido en un accidente de lanchas",
+          "link": "https://www.pagina12.com.ar/2026/12/30/conmocion-en-brasil-hallaron-en-buzios-el-cuerpo-del-arquero-del-santos-desaparecido-en-un-accidente-de-lanchas/",
+          "hora": "2026-12-31T00:01:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El video que muestra la lancha en la que viajaban el arquero Diógenes y su familia segundos antes del trágico accidente en Búzios",
+          "link": "https://www.infobae.com/deportes/2026/12/30/el-video-que-muestra-la-lancha-en-la-que-viajaban-el-arquero-diogenes-y-su-familia-segundos-antes-del-tragico-accidente-en-buzios/",
+          "hora": "2026-12-30T19:36:24-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Un especialista en navegación explicó en detalle qué pudo provocar el accidente en lancha en el que murió el arquero de Santos",
+          "link": "https://www.lanacion.com.ar/deportes/un-especialista-en-navegacion-explico-en-detalle-por-que-ocurrio-el-accidente-en-lancha-en-el-que-nid30122026/",
+          "hora": "2026-12-30T18:13:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Quién es quién en el accidente de lancha en Búzios en el que murió Diógenes, arquero del Santos: la lista de víctimas y los sobrevivientes",
+          "link": "https://www.infobae.com/deportes/2026/12/30/quien-es-quien-en-el-accidente-de-lancha-en-buzios-en-el-que-murio-diogenes-arquero-del-santos-la-lista-de-victimas-y-los-sobrevivientes/",
+          "hora": "2026-12-30T16:35:03-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El giro en la investigación de la muerte del arquero del Santos Diógenes en un accidente en Buzios: los nuevos datos que complican al piloto",
+          "link": "https://www.infobae.com/deportes/2026/12/30/el-giro-en-la-investigacion-de-la-muerte-del-arquero-del-santos-diogenes-en-un-accidente-en-buzios-los-nuevos-datos-que-complican-al-piloto/",
+          "hora": "2026-12-30T16:26:12-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El último video con vida de Diógenes Vinícius en Buzios, antes del accidente",
+          "link": "https://www.lanacion.com.ar/deportes/el-ultimo-video-con-vida-de-diogenes-vinicius-en-buzios-antes-del-accidente-nid30122026/",
+          "hora": "2026-12-30T16:12:57-03:00"
         }
       ],
       "oficiales": [],
@@ -626,11 +699,11 @@
       "categoria": "deportes",
       "prioritaria": false,
       "desde": "2026-12-30T15:47:54-03:00",
-      "calor": 51,
+      "calor": 50,
       "medios": [
-        "La Nación",
         "Infobae",
         "Clarín",
+        "La Nación",
         "TN"
       ],
       "en_x": false,
@@ -666,12 +739,6 @@
           "titulo": "Las perlitas de las vacaciones de Lionel Messi: tres horas de pádel, anécdotas y el detalle que causó furor",
           "link": "https://www.infobae.com/deportes/2026/12/31/las-perlitas-de-las-vacaciones-de-lionel-messi-tres-horas-de-padel-anecdotas-y-el-detalle-que-causo-furor/",
           "hora": "2026-12-31T00:36:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Ámbar de Benedictis, la bisnieta de Mirtha Legrand: de formarse en París a trabajar en el backstage de una noche histórica",
-          "link": "https://www.lanacion.com.ar/espectaculos/ambar-de-benedictis-la-bisnieta-de-mirtha-legrand-de-formarse-en-paris-a-trabajar-en-el-backstage-de-nid26122026/",
-          "hora": "2026-12-30T15:47:54-03:00"
         }
       ],
       "oficiales": [],
@@ -684,7 +751,7 @@
       "categoria": "otros",
       "prioritaria": false,
       "desde": "2026-12-31T00:01:00-03:00",
-      "calor": 51,
+      "calor": 50,
       "medios": [
         "Clarín",
         "Infobae",
@@ -706,12 +773,6 @@
           "titulo": "Espionaje y sexo: EE. UU. investiga a una abogada china que se cree que accedió a sus diplomáticos en Pekín",
           "link": "https://www.infobae.com/america/the-new-york-times/2026/12/31/espionaje-y-sexo-ee-uu-investiga-a-una-abogada-china-que-se-cree-que-accedio-a-sus-diplomaticos-en-pekin/",
           "hora": "2026-12-31T15:15:24-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Con duras críticas al bloqueo de EE.UU., el presidente de Cuba advirtió sobre los “enormes desafíos cotidianos”",
-          "link": "https://tn.com.ar/internacional/2026/12/31/el-gobierno-de-cuba-nego-que-haya-negociaciones-con-estados-unidos-tras-el-bombardeo-a-instalaciones-militares-en-la-habana/",
-          "hora": "2026-12-31T15:12:32-03:00"
         },
         {
           "medio": "TN",
@@ -737,24 +798,45 @@
       "angulos": []
     },
     {
-      "id": "sheinbaum-desea-feliz-ano-nuevo-a-los-mexicanos-junto-a-roll",
-      "titulo": "Sheinbaum desea feliz Año Nuevo a los mexicanos junto a Rollo, el perro rescatado que ahora vive en Palacio Nacional",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-31T15:30:21-03:00",
-      "calor": 51,
+      "id": "quien-es-facundo-herrera-el-joven-de-22-anos-que-cayo-al-rio-2",
+      "titulo": "Qué se sabe de la muerte de Facundo Herrera en San Fernando: encontraron el cuerpo del joven que cayó de un barco",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-28T12:28:34-03:00",
+      "calor": 49,
       "medios": [
-        "Infobae"
+        "Infobae",
+        "Clarín",
+        "La Nación",
+        "Página/12"
       ],
-      "en_x": true,
-      "posicion_x": 1,
+      "en_x": false,
+      "posicion_x": null,
       "en_google": false,
       "notas": [
         {
+          "medio": "La Nación",
+          "titulo": "Qué se sabe de la muerte de Facundo Herrera en San Fernando: encontraron el cuerpo del joven que cayó de un barco",
+          "link": "https://www.lanacion.com.ar/seguridad/que-se-sabe-de-la-busqueda-de-facundo-herrera-en-san-fernando-el-joven-cayo-al-agua-en-el-rio-lujan-nid29122026/",
+          "hora": "2026-12-31T14:01:20-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Fiestas en yates y caos en el Delta: el negocio fuera de control detrás de la tragedia de Facundo Herrera",
+          "link": "https://www.clarin.com/sociedad/fiestas-yates-caos-delta-negocio-control-detras-tragedia-facundo-herrera_0_hXAjETNuqN.html",
+          "hora": "2026-12-31T06:01:50-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Lo que reveló el informe de la autopsia de Facundo Herrera",
+          "link": "https://www.pagina12.com.ar/2026/12/30/lo-que-revelo-el-informe-de-la-autopsia-de-facundo-herrera/",
+          "hora": "2026-12-30T19:18:04-03:00"
+        },
+        {
           "medio": "Infobae",
-          "titulo": "Sheinbaum desea feliz Año Nuevo a los mexicanos junto a Rollo, el perro rescatado que ahora vive en Palacio Nacional",
-          "link": "https://www.infobae.com/mexico/2026/12/31/sheinbaum-desea-feliz-ano-junto-a-rollo-el-perro-rescatado-que-ahora-vive-en-palacio-nacional-estoy-segura-que-nos-va-a-ir-muy-bien/",
-          "hora": "2026-12-31T15:30:21-03:00"
+          "titulo": "“Intenté hacer de todo para encontrarte”: la despedida de los amigos de Facundo Herrera en redes tras el hallazgo de su cuerpo",
+          "link": "https://www.infobae.com/sociedad/2026/12/30/intente-hacer-de-todo-para-encontrarte-la-despedida-de-los-amigos-de-facundo-herrera-en-redes-tras-el-hallazgo-de-su-cuerpo/",
+          "hora": "2026-12-30T16:03:55-03:00"
         }
       ],
       "oficiales": [],
@@ -767,12 +849,12 @@
       "categoria": "politica",
       "prioritaria": true,
       "desde": "2026-12-30T03:21:39-03:00",
-      "calor": 50,
+      "calor": 49,
       "medios": [
         "La Nación",
         "Infobae",
-        "Página/12",
-        "Ámbito"
+        "Ámbito",
+        "Página/12"
       ],
       "en_x": false,
       "posicion_x": null,
@@ -801,12 +883,52 @@
           "titulo": "Un concejal de La Libertad Avanza fue detenido en un operativo por autopartes robadas y renunció",
           "link": "https://www.lanacion.com.ar/politica/un-concejal-de-la-libertad-avanza-fue-detenido-en-un-operativo-por-autopartes-robadas-y-renuncio-nid30122026/",
           "hora": "2026-12-30T17:56:15-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "asi-fue-el-accidente-en-lancha-en-buzios-en-el-que-murieron-2",
+      "titulo": "El último mensaje que la viuda del arquero del Santos le mandó a su suegra antes de la tragedia en Buzios",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-30T16:12:57-03:00",
+      "calor": 49,
+      "medios": [
+        "Clarín",
+        "La Nación",
+        "Ámbito",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Tragedia en Buzios: dudas y consultas sobre la seguridad de las excursiones en lancha en Brasil",
+          "link": "https://www.lanacion.com.ar/sociedad/tragedia-en-buzios-surgen-dudas-y-consultas-sobre-la-seguridad-de-las-excursiones-en-lancha-en-nid31122026/",
+          "hora": "2026-12-31T15:17:42-03:00"
         },
         {
-          "medio": "Página/12",
-          "titulo": "Detuvieron a un concejal de La Libertad Avanza durante un opertativo en un taller de autopartes robadas",
-          "link": "https://www.pagina12.com.ar/2026/12/30/detuvieron-a-un-concejal-de-la-libertad-avanza-durante-un-opertativo-en-un-taller-de-autopartes-robadas/",
-          "hora": "2026-12-30T15:51:40-03:00"
+          "medio": "Clarín",
+          "titulo": "Tragedia en Búzios: un nuevo video del arquero del Santos respalda la versión de que no sabía nadar",
+          "link": "https://www.clarin.com/deportes/tragedia-buzios-nuevo-video-arquero-santos-respalda-version-sabia-nadar_0_YvykfhafUP.html",
+          "hora": "2026-12-31T13:09:26-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "El último mensaje que la viuda del arquero del Santos le mandó a su suegra antes de la tragedia en Buzios",
+          "link": "https://tn.com.ar/deportes/2026/12/31/la-viuda-del-arquero-del-santos-y-el-ultimo-mensaje-que-le-mando-a-su-suegra-antes-de-la-tragedia-en-buzios/",
+          "hora": "2026-12-31T07:48:45-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "El drama detrás de la muerte Diógenes, arquero del Santos: \"Se lanzó al agua para salvar a su bebé y no sabía nadar\"",
+          "link": "https://www.ambito.com/deportes/el-drama-detras-la-muerte-diogenes-arquero-del-santos-se-lanzo-al-agua-salvar-su-bebe-y-no-sabia-nadar-n6361120",
+          "hora": "2026-12-30T17:15:00-03:00"
         }
       ],
       "oficiales": [],
@@ -819,12 +941,12 @@
       "categoria": "deportes",
       "prioritaria": false,
       "desde": "2026-12-30T21:55:26-03:00",
-      "calor": 50,
+      "calor": 49,
       "medios": [
         "Infobae"
       ],
       "en_x": true,
-      "posicion_x": 7,
+      "posicion_x": 10,
       "en_google": false,
       "notas": [
         {
@@ -838,64 +960,6 @@
           "titulo": "La joya del automovilismo argentino que tiene a los managers de Colapinto y descartó correr en el TC para competir en Europa",
           "link": "https://www.infobae.com/deportes/2026/12/31/la-joya-del-automovilismo-argentino-que-tiene-a-los-managers-de-colapinto-y-descarto-correr-en-el-tc-para-competir-en-europa/",
           "hora": "2026-12-30T21:55:26-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "el-gobernador-de-misiones-reclamo-ayuda-nacional-para-descom",
-      "titulo": "El gobernador de Misiones pidió ayuda a Nación ante las demoras de 72 horas en el paso fronterizo con Paraguay",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-30T15:37:51-03:00",
-      "calor": 49,
-      "medios": [
-        "Infobae",
-        "La Nación",
-        "TN",
-        "Página/12"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Ante el colapso en el paso fronterizo con Paraguay, ARCA anunció medidas para agilizar el cruce de camiones a Encarnación",
-          "link": "https://tn.com.ar/politica/2026/12/31/ante-el-colapso-en-el-paso-fronterizo-con-paraguay-arca-anuncio-medidas-para-agilizar-el-cruce-de-camiones-a-encarnacion/",
-          "hora": "2026-12-31T11:09:42-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Misiones reclama ayuda urgente a la Nación por las inundaciones",
-          "link": "https://www.pagina12.com.ar/2026/12/30/misiones-reclama-ayuda-urgente-a-la-nacion-por-las-inundaciones/",
-          "hora": "2026-12-31T00:01:01-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El gobernador de Misiones pidió ayuda a Nación ante las demoras de 72 horas en el paso fronterizo con Paraguay",
-          "link": "https://www.lanacion.com.ar/politica/el-gobernador-de-misiones-pidio-ayuda-a-nacion-ante-las-demoras-de-72-horas-en-el-paso-fronterizo-nid30122026/",
-          "hora": "2026-12-30T21:26:27-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Caos en la frontera con Paraguay: hay filas de 8 kilómetros de camiones y Misiones le reclama ayuda al Gobierno",
-          "link": "https://tn.com.ar/politica/2026/12/30/caos-en-la-frontera-con-paraguay-hay-filas-de-8-kilometros-de-camiones-y-misiones-reclama-ayuda/",
-          "hora": "2026-12-30T19:38:26-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Cómo fue el incidente con un camión cisterna en el paso fronterizo de Misiones colapsado por El Niño",
-          "link": "https://www.infobae.com/politica/2026/12/30/como-fue-el-incidente-con-un-camion-cisterna-en-el-paso-fronterizo-de-misiones-colapsado-por-el-nino/",
-          "hora": "2026-12-30T19:25:31-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El gobernador de Misiones reclamó ayuda nacional para descomprimir un paso fronterizo colapsado por El Niño",
-          "link": "https://www.infobae.com/politica/2026/12/30/el-gobernador-de-misiones-reclamo-ayuda-nacional-para-descomprimir-un-paso-fronterizo-colapsado-por-el-nino/",
-          "hora": "2026-12-30T15:37:51-03:00"
         }
       ],
       "oficiales": [],
@@ -948,92 +1012,6 @@
           "titulo": "Se definieron los aumentos de gas y luz: qué pasará con las boletas en enero 2027 tras los cambios en los subsidios",
           "link": "https://www.infobae.com/economia/2026/12/31/se-definieron-los-aumentos-de-gas-y-luz-que-pasara-con-las-boletas-en-enero-2027-tras-los-cambios-en-los-subsidios/",
           "hora": "2026-12-31T02:10:37-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "euro-hoy-en-uruguay-cotizacion-de-cierre-del-31-de-diciembre",
-      "titulo": "Euro hoy en Uruguay: cotización de cierre del 31 de diciembre",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-31T07:45:15-03:00",
-      "calor": 49,
-      "medios": [
-        "Clarín",
-        "Infobae"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Euro hoy en Chile: cotización de cierre del 31 de diciembre",
-          "link": "https://www.infobae.com/noticias/2026/12/31/euro-hoy-en-chile-cotizacion-de-cierre-del-31-de-diciembre/",
-          "hora": "2026-12-31T15:17:26-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Precio del dólar hoy en Brasil: cotización de cierre del 31 de diciembre",
-          "link": "https://www.infobae.com/noticias/2026/12/31/precio-del-dolar-hoy-en-brasil-cotizacion-de-cierre-del-31-de-diciembre/",
-          "hora": "2026-12-31T15:16:52-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Precio del dólar hoy en Uruguay: cotización de cierre del 31 de diciembre",
-          "link": "https://www.infobae.com/noticias/2026/12/31/precio-del-dolar-hoy-en-uruguay-cotizacion-de-cierre-del-31-de-diciembre/",
-          "hora": "2026-12-31T15:16:36-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Precio del dólar hoy en Chile: cotización de cierre del 31 de diciembre",
-          "link": "https://www.infobae.com/noticias/2026/12/31/precio-del-dolar-hoy-en-chile-cotizacion-de-cierre-del-31-de-diciembre/",
-          "hora": "2026-12-31T15:16:19-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Euro hoy en Brasil: cotización de cierre del 31 de diciembre",
-          "link": "https://www.infobae.com/noticias/2026/12/31/euro-hoy-en-brasil-cotizacion-de-cierre-del-31-de-diciembre/",
-          "hora": "2026-12-31T15:01:32-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Euro hoy en Uruguay: cotización de cierre del 31 de diciembre",
-          "link": "https://www.infobae.com/noticias/2026/12/31/euro-hoy-en-uruguay-cotizacion-de-cierre-del-31-de-diciembre/",
-          "hora": "2026-12-31T15:01:16-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Euro hoy en Uruguay: precio y cotización de la divisa este jueves 31 de diciembre de 2026",
-          "link": "https://www.clarin.com/economia/euro-hoy-en-uruguay-precio-y-cotizacion-de-la-divisa-este-jueves-31-de-diciembre-de-2026_0_NwLNEditBS.html",
-          "hora": "2026-12-31T07:45:22-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Euro hoy en Paraguay: precio y cotización de la divisa este jueves 31 de diciembre de 2026",
-          "link": "https://www.clarin.com/economia/euro-hoy-en-paraguay-precio-y-cotizacion-de-la-divisa-este-jueves-31-de-diciembre-de-2026_0_LzQw5975cl.html",
-          "hora": "2026-12-31T07:45:19-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Euro hoy en Perú: precio y cotización de la divisa este jueves 31 de diciembre de 2026",
-          "link": "https://www.clarin.com/economia/euro-hoy-en-peru-precio-y-cotizacion-de-la-divisa-este-jueves-31-de-diciembre-de-2026_0_usanLmO851.html",
-          "hora": "2026-12-31T07:45:18-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Euro hoy en Panamá: precio y cotización de la divisa este jueves 31 de diciembre de 2026",
-          "link": "https://www.clarin.com/economia/euro-hoy-en-panama-precio-y-cotizacion-de-la-divisa-este-jueves-31-de-diciembre-de-2026_0_bgbph5C92O.html",
-          "hora": "2026-12-31T07:45:16-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Euro hoy en Nicaragua: precio y cotización de la divisa este jueves 31 de diciembre de 2026",
-          "link": "https://www.clarin.com/economia/euro-hoy-en-nicaragua-precio-y-cotizacion-de-la-divisa-este-jueves-31-de-diciembre-de-2026_0_RAdt3R1rnY.html",
-          "hora": "2026-12-31T07:45:15-03:00"
         }
       ],
       "oficiales": [],
@@ -1133,75 +1111,6 @@
       "angulos": []
     },
     {
-      "id": "la-demanda-de-cuidadoras-llega-al-pico-y-las-familias-con-ad-2",
-      "titulo": "Las impactantes imágenes de la crecida del Río de la Plata: superó los tres metros y provocó inundaciones",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-29T20:49:42-03:00",
-      "calor": 47,
-      "medios": [
-        "Infobae",
-        "La Nación",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "El Niño: el Río Uruguay sigue creciendo y Gualeguaychú entró en situación de evacuación",
-          "link": "https://www.infobae.com/sociedad/2026/12/31/el-nino-el-uruguay-sigue-creciendo-y-gualeguaychu-entro-en-situacion-de-evacuacion/",
-          "hora": "2026-12-31T10:50:50-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Las impactantes imágenes de la crecida del Río de la Plata: superó los tres metros y provocó inundaciones",
-          "link": "https://www.lanacion.com.ar/sociedad/las-impactantes-imagenes-de-la-crecida-del-rio-de-la-plata-supero-los-tres-metros-y-provoco-nid30122026/",
-          "hora": "2026-12-31T08:31:29-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El Niño comienza a llegar al AMBA: las imágenes más impactantes de la crecida en el Río de La Plata",
-          "link": "https://www.infobae.com/sociedad/2026/12/31/el-nino-comienza-a-llegar-al-amba-las-imagenes-mas-impactantes-de-la-crecida-en-el-rio-de-la-plata/",
-          "hora": "2026-12-31T07:15:26-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Preocupación por la crecida del Río de la Plata, que superó los tres metros: los videos de las inundaciones",
-          "link": "https://tn.com.ar/sociedad/2026/12/31/preocupacion-por-la-crecida-del-rio-de-la-plata-que-supero-los-tres-metros-los-videos-de-las-inundaciones/",
-          "hora": "2026-12-31T04:49:25-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El río Gualeguaychú llegó a 4,25 metros en Entre Ríos y superó el nivel de evacuación",
-          "link": "https://www.infobae.com/sociedad/2026/12/31/el-rio-gualeguaychu-llego-a-425-metros-en-entre-rios-y-supero-el-nivel-de-evacuacion/",
-          "hora": "2026-12-31T03:37:59-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Los efectos de El Niño comienzan a llegar al AMBA: alerta por una crecida en el Río de la Plata durante Año Nuevo",
-          "link": "https://www.infobae.com/sociedad/2026/12/30/los-efectos-de-el-nino-comienzan-a-llegar-al-amba-alerta-por-una-crecida-en-el-rio-de-la-plata-durante-ano-nuevo/",
-          "hora": "2026-12-30T20:25:42-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Un frente de tormenta volvió a sacudir al Litoral mientras la crecida de los ríos incrementa la cantidad de inundados",
-          "link": "https://www.infobae.com/sociedad/2026/12/30/un-frente-de-tormenta-volvio-a-sacudir-al-litoral-mientras-la-crecida-de-los-rios-incrementa-la-cantidad-de-inundados/",
-          "hora": "2026-12-30T15:42:36-03:00"
-        }
-      ],
-      "oficiales": [
-        {
-          "fuente": "CEPA",
-          "titulo": "Fondo Hídrico: obras paradas y plata en Letras Ejecución del FFIH e inundaciones en el Litoral - Actualización diciembre 2026",
-          "link": "https://centrocepa.com.ar/documentos/informes/917-fondo-hidrico-obras-paradas-y-plata-en-letras-ejecucion-del-ffih-e-inundaciones-en-el-litoral-actualizacion-diciembre-2026"
-        }
-      ],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "damian-szifron-revelo-que-clint-eastwood-quiso-dirigir-una-r",
       "titulo": "Damián Szifrón reveló que Clint Eastwood quiso dirigir una remake de Relatos Salvajes",
       "categoria": "espectaculos",
@@ -1272,7 +1181,7 @@
           "medio": "TN",
           "titulo": "🔴 Dólar oficial hoy y dólar blue: a cuánto cotizan este jueves 31 de diciembre",
           "link": "https://tn.com.ar/economia/2026/12/31/dolar-oficial-hoy-y-dolar-blue-a-cuanto-cotizan-este-jueves-31-de-diciembre/",
-          "hora": "2026-12-31T15:04:33-03:00"
+          "hora": "2026-12-31T15:36:33-03:00"
         },
         {
           "medio": "La Nación",
@@ -1291,6 +1200,51 @@
           "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este miércoles 30 de diciembre",
           "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid30122026/",
           "hora": "2026-12-30T18:48:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-hijo-de-david-bowie-compartio-una-entrevista-de-2002-dond",
+      "titulo": "Vox dice que la guía política y moral de Pradales no es el bienestar de todos los vascos, sino de los políticos del PNV",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-29T06:42:26-03:00",
+      "calor": 45,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Ámbito",
+          "titulo": "El Gobierno frena su actividad política hasta el 15 de enero",
+          "link": "https://www.ambito.com/politica/el-gobierno-frena-su-actividad-el-15-enero-n6361538",
+          "hora": "2026-12-31T15:33:31-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Vox dice que la guía política y moral de Pradales no es el bienestar de todos los vascos, sino de los políticos del PNV",
+          "link": "https://www.infobae.com/espana/agencias/2026/12/31/vox-dice-que-la-guia-politica-y-moral-de-pradales-no-es-el-bienestar-de-todos-los-vascos-sino-de-los-politicos-del-pnv/",
+          "hora": "2026-12-31T15:31:34-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Espionaje ilegal: Casación dejó sin efecto el origen de la causa y quedan firmes sobreseimientos",
+          "link": "https://www.ambito.com/politica/espionaje-ilegal-casacion-dejo-efecto-el-origen-la-causa-y-quedan-firmes-sobreseimientos-n6361302",
+          "hora": "2026-12-30T23:28:59-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Pese a que se probaron los seguimientos, el caso del espionaje ilegal a políticos y periodistas está a punto de extinguirse",
+          "link": "https://www.lanacion.com.ar/politica/pese-a-que-se-probaron-los-seguimientos-el-caso-del-espionaje-ilegal-a-politicos-y-periodistas-esta-nid30122026/",
+          "hora": "2026-12-30T17:39:14-03:00"
         }
       ],
       "oficiales": [],
@@ -1523,134 +1477,44 @@
       "angulos": []
     },
     {
-      "id": "tres-muertos-por-un-brutal-choque-de-frente-entre-una-moto-y",
-      "titulo": "Tres muertos por un brutal choque de frente entre una moto y un auto en Guaminí",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-30T21:09:00-03:00",
+      "id": "merlina-fecha-de-estreno-de-la-tercera-temporada-de-la-serie",
+      "titulo": "Netflix: todos los estrenos de películas y series en enero de 2027",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-30T21:59:35-03:00",
       "calor": 44,
       "medios": [
+        "Infobae",
         "Clarín",
-        "Ámbito",
-        "TN"
+        "La Nación"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Netflix en enero: un atraco con Robert Pattinson, los secretos de Rupert Murdoch y el regreso de una serie que se daba por perdida",
+          "link": "https://www.lanacion.com.ar/espectaculos/series-de-tv/netflix-en-enero-un-atraco-con-robert-pattinson-los-secretos-de-rupert-murdoch-y-el-regreso-de-una-nid31122026/",
+          "hora": "2026-12-31T13:01:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "La nueva película de Brad Pitt debutó en el primer lugar de Netflix con 20,9 millones de vistas",
+          "link": "https://www.infobae.com/entretenimiento/2026/12/31/la-nueva-pelicula-de-brad-pitt-debuto-en-el-primer-lugar-de-netflix-con-209-millones-de-vistas/",
+          "hora": "2026-12-31T09:20:42-03:00"
+        },
         {
           "medio": "Clarín",
-          "titulo": "Tres muertos por un brutal choque de frente entre una moto y un auto en Guaminí",
-          "link": "https://www.clarin.com/policiales/muertos-brutal-choque-frente-moto-auto-guamini_0_z4l6DFctUW.html",
-          "hora": "2026-12-31T11:59:29-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "El Gobierno habilita el patentamiento y la transferencia digital de autos y motos desde enero: cómo se realiza el trámite",
-          "link": "https://tn.com.ar/economia/2026/12/31/el-gobierno-habilita-el-patentamiento-y-la-transferencia-digital-de-autos-y-motos-desde-enero-como-se-realiza-el-tramite/",
-          "hora": "2026-12-31T07:52:33-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Los patentamientos de motos crecieron 37,3% en 2026",
-          "link": "https://www.ambito.com/economia/los-patentamientos-motos-crecieron-373-2026-n6361276",
-          "hora": "2026-12-30T21:14:00-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Los patentamientos de autos cayeron 10,2% en 2026, pese al repunte de diciembre",
-          "link": "https://www.ambito.com/economia/los-patentamientos-autos-cayeron-102-2026-pese-al-repunte-diciembre-n6361259",
-          "hora": "2026-12-30T21:09:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "la-educacion-secundaria-de-la-provincia-de-buenos-aires-una",
-      "titulo": "A 22 años de Cromañón, se realizó una misa en la Catedral de Buenos Aires en homenaje a las víctimas",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-27T09:18:50-03:00",
-      "calor": 43,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "Página/12"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "8.500 corredores despidieron el año en la San Silvestre Buenos Aires Carnaval",
-          "link": "https://www.infobae.com/sociedad/2026/12/31/8500-corredores-despidieron-el-ano-en-la-san-silvestre-buenos-aires-carnaval/",
-          "hora": "2026-12-31T08:41:25-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Un documental pone en primer plano a “Las otras víctimas de Cromañón”",
-          "link": "https://www.pagina12.com.ar/2026/12/30/un-documental-pone-el-primer-plano-a-las-otras-victimas-de-cromanon/",
-          "hora": "2026-12-31T00:01:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "A 22 años de Cromañón, sobrevivientes y familiares de víctimas participaron en una misa",
-          "link": "https://www.lanacion.com.ar/sociedad/a-22-anos-de-cromanon-sobrevivientes-y-familiares-de-victimas-participaron-en-una-misa-nid30122026/",
-          "hora": "2026-12-30T22:05:34-03:00"
+          "titulo": "Netflix: todos los estrenos de películas y series en enero de 2027",
+          "link": "https://www.clarin.com/espectaculos/netflix-estrenos-peliculas-series-enero-2027_0_Yu1Kk6flsU.html",
+          "hora": "2026-12-31T06:25:48-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "A 22 años de Cromañón, se realizó una misa en la Catedral de Buenos Aires en homenaje a las víctimas",
-          "link": "https://www.infobae.com/sociedad/2026/12/30/a-22-anos-de-cromanon-se-realizo-una-misa-en-la-catedral-de-buenos-aires-en-homenaje-a-las-victimas/",
-          "hora": "2026-12-30T19:15:45-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Harry Potter llega al teatro en Buenos Aires: cuándo se estrena, cuánto cuestan las entradas y cómo participar de la obra",
-          "link": "https://www.lanacion.com.ar/que-sale/harry-potter-teatro-buenos-aires-2027-entradas-precios-nid30122026/",
-          "hora": "2026-12-30T17:51:30-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "el-hijo-de-david-bowie-compartio-una-entrevista-de-2002-dond",
-      "titulo": "Vox dice que la guía política y moral de Pradales no es el bienestar de todos los vascos, sino de los políticos del PNV",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-29T06:42:26-03:00",
-      "calor": 43,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Vox dice que la guía política y moral de Pradales no es el bienestar de todos los vascos, sino de los políticos del PNV",
-          "link": "https://www.infobae.com/espana/agencias/2026/12/31/vox-dice-que-la-guia-politica-y-moral-de-pradales-no-es-el-bienestar-de-todos-los-vascos-sino-de-los-politicos-del-pnv/",
-          "hora": "2026-12-31T15:31:34-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Espionaje ilegal: Casación dejó sin efecto el origen de la causa y quedan firmes sobreseimientos",
-          "link": "https://www.ambito.com/politica/espionaje-ilegal-casacion-dejo-efecto-el-origen-la-causa-y-quedan-firmes-sobreseimientos-n6361302",
-          "hora": "2026-12-30T23:28:59-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Pese a que se probaron los seguimientos, el caso del espionaje ilegal a políticos y periodistas está a punto de extinguirse",
-          "link": "https://www.lanacion.com.ar/politica/pese-a-que-se-probaron-los-seguimientos-el-caso-del-espionaje-ilegal-a-politicos-y-periodistas-esta-nid30122026/",
-          "hora": "2026-12-30T17:39:14-03:00"
+          "titulo": "‘Merlina’: fecha de estreno de la tercera temporada de la serie de Netflix",
+          "link": "https://www.infobae.com/entretenimiento/2026/12/31/merlina-fecha-de-estreno-de-la-tercera-temporada-de-la-serie-de-netflix/",
+          "hora": "2026-12-30T21:59:35-03:00"
         }
       ],
       "oficiales": [],
@@ -1690,84 +1554,6 @@
           "titulo": "Mercado de pases del Fútbol Argentino, EN VIVO: Independiente sorprendió pero River quiere romper el mercado",
           "link": "https://www.clarin.com/deportes/mercado-pases-futbol-argentino-vivo-altas-bajas-equipos-liga-profesional_0_i1EJPnINyX.html",
           "hora": "2026-12-31T10:49:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "un-fuerte-temporal-de-granizo-y-lluvia-azoto-a-cordoba-inund",
-      "titulo": "Qué es el impactante fenómeno de la “supercelda” que golpeó a Córdoba y dejó zonas cubiertas de granizo por 12 horas",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-30T01:21:57-03:00",
-      "calor": 43,
-      "medios": [
-        "Infobae",
-        "La Nación",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Video: el impactante choque en Panamericana en el que murió un chofer de aplicación tras ser embestido por un BMW",
-          "link": "https://tn.com.ar/policiales/2026/12/31/video-el-impactante-choque-en-panamericana-en-el-que-murio-un-conductor-de-aplicacion-embestido-por-un-bmw/",
-          "hora": "2026-12-31T14:52:51-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Qué es el impactante fenómeno de la “supercelda” que golpeó a Córdoba y dejó zonas cubiertas de granizo por 12 horas",
-          "link": "https://www.lanacion.com.ar/sociedad/que-es-el-fenomeno-de-la-supercelda-que-golpeo-a-cordoba-y-dejo-zonas-cubiertas-de-granizo-por-12-nid30122026/",
-          "hora": "2026-12-30T19:27:34-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Detuvieron a un policía por el crimen del abogado hallado en el baúl de su auto en Córdoba",
-          "link": "https://www.infobae.com/sociedad/policiales/2026/12/30/detuvieron-a-un-policia-por-el-crimen-del-abogado-hallado-en-el-baul-de-su-auto-en-cordoba/",
-          "hora": "2026-12-30T15:51:01-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "transporte-prepagas-y-tarifas-los-aumentos-que-llegan-en-ene",
-      "titulo": "Transporte, prepagas y tarifas: los aumentos que llegan en enero",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-30T15:55:53-03:00",
-      "calor": 43,
-      "medios": [
-        "La Nación",
-        "Página/12",
-        "Ámbito"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Ámbito",
-          "titulo": "Cómo funcionarán los colectivos, trenes y subtes del AMBA durante Año Nuevo: horarios y frecuencias",
-          "link": "https://www.ambito.com/informacion-general/como-funcionaran-los-colectivos-trenes-y-subtes-del-amba-ano-nuevo-horarios-y-frecuencias-n6361509",
-          "hora": "2026-12-31T13:50:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Transporte, prepagas y tarifas: los aumentos que llegan en enero",
-          "link": "https://www.lanacion.com.ar/economia/transporte-prepagas-y-tarifas-los-aumentos-que-llegan-en-enero-nid31122026/",
-          "hora": "2026-12-31T11:00:52-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Año nuevo, aumentos nuevos: desde enero se activan subas en las tarifas de colectivos y subte",
-          "link": "https://www.pagina12.com.ar/2026/12/30/ano-nuevo-aumentos-nuevos-desde-enero-se-activan-subas-en-las-tarifas-de-colectivos-y-subte/",
-          "hora": "2026-12-30T15:55:53-03:00"
         }
       ],
       "oficiales": [],
@@ -1853,45 +1639,6 @@
       "angulos": []
     },
     {
-      "id": "casacion-confirmo-la-prision-preventiva-de-lazaro-baez-en-la",
-      "titulo": "Ordenan la intervención judicial de 56 inmuebles de Lázaro Báez para que no desvíe el dinero de los alquileres",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-30T16:33:06-03:00",
-      "calor": 43,
-      "medios": [
-        "La Nación",
-        "Clarín",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Revés judicial para Boca: quedó en suspenso el fallo que obligaba a Talleres a pagarle más de US$2,5 millones",
-          "link": "https://tn.com.ar/deportes/2026/12/31/boca-recibio-un-reves-judicial-en-el-reclamo-millonario-que-le-hizo-a-talleres-por-cristian-pavon/",
-          "hora": "2026-12-31T12:44:48-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Albert Rivera, de 47 años, propone una alternativa a los alquileres de Madrid: \"A una hora de la capital puedes vivir con un alquiler más económico\"",
-          "link": "https://www.clarin.com/internacional/albert-rivera-47-anos-propone-alternativa-alquileres-madrid-hora-capital-puedes-vivir-alquiler-economico_0_r3KyDSmSjP.html",
-          "hora": "2026-12-31T12:05:52-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Ordenan la intervención judicial de 56 inmuebles de Lázaro Báez para que no desvíe el dinero de los alquileres",
-          "link": "https://www.lanacion.com.ar/politica/ordenan-la-intervencion-judicial-de-56-inmuebles-de-lazaro-baez-para-garantizar-que-no-desvie-el-nid30122026/",
-          "hora": "2026-12-30T18:22:01-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "calendario-de-anses-de-enero-2027-cuando-cobran-jubilados-pe",
       "titulo": "Calendario de Anses de enero 2027: cuándo cobran jubilados, pensionados y beneficiarios de AUH",
       "categoria": "jubilaciones",
@@ -1970,15 +1717,15 @@
       "angulos": []
     },
     {
-      "id": "el-gesto-de-antonela-roccuzzo-con-jimena-baron-luego-de-su-t",
-      "titulo": "El gesto de Antonela Roccuzzo con Jimena Barón luego de su trasplante de riñón",
-      "categoria": "espectaculos",
+      "id": "a-donde-vas-tan-elegante-leo-messi-eligio-la-camiseta-de-un",
+      "titulo": "“¿A dónde vas tan elegante, Leo?“: Messi eligió la camiseta de un club argentino para entrenarse durante sus vacaciones",
+      "categoria": "deportes",
       "prioritaria": false,
-      "desde": "2026-12-30T20:12:30-03:00",
+      "desde": "2026-12-30T20:11:56-03:00",
       "calor": 43,
       "medios": [
         "La Nación",
-        "Ámbito",
+        "Infobae",
         "TN"
       ],
       "en_x": false,
@@ -1987,15 +1734,54 @@
       "notas": [
         {
           "medio": "TN",
+          "titulo": "Adiós a los estantes repletos de adornos: la tendencia para 2027 que despeja la pared y hace la casa más elegante",
+          "link": "https://tn.com.ar/sociedad/2026/12/31/adios-a-los-estantes-repletos-de-adornos-la-tendencia-para-2027-que-despeja-la-pared-y-hace-la-casa-mas-elegante/",
+          "hora": "2026-12-31T15:45:52-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "“¿A dónde vas tan elegante, Leo?“: Messi eligió la camiseta de un club argentino para entrenarse durante sus vacaciones",
+          "link": "https://www.infobae.com/deportes/2026/12/31/a-donde-vas-tan-elegante-leo-messi-eligio-la-camiseta-de-un-club-argentino-para-entrenarse-durante-sus-vacaciones/",
+          "hora": "2026-12-31T12:59:45-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El posteo de la novia italiana de Leo Balerdi tras pasar la Navidad en San Luis: “Volví a encontrar el valor de las cosas más simples”",
+          "link": "https://www.lanacion.com.ar/deportes/el-posteo-de-la-novia-italiana-de-leo-balerdi-tras-pasar-la-navidad-en-san-luis-volvi-a-encontrar-el-nid29122026/",
+          "hora": "2026-12-30T20:11:56-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-gesto-de-antonela-roccuzzo-con-jimena-baron-luego-de-su-t",
+      "titulo": "La tierna escena del hijo de Jimena Barón durante su recuperación: una carcajada que conmovió a todos",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-30T20:12:30-03:00",
+      "calor": 43,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "La tierna escena del hijo de Jimena Barón durante su recuperación: una carcajada que conmovió a todos",
+          "link": "https://www.infobae.com/teleshow/2026/12/31/la-tierna-escena-del-hijo-de-jimena-baron-durante-su-recuperacion-una-carcajada-que-conmovio-a-todos/",
+          "hora": "2026-12-31T15:49:15-03:00"
+        },
+        {
+          "medio": "TN",
           "titulo": "Los amuletos que recomendó Jimena La Torre para cada signo en 2027: qué representan y cómo utilizarlos",
           "link": "https://tn.com.ar/show/famosos/2026/12/31/los-amuletos-que-recomendo-jimena-la-torre-para-cada-signo-en-2027-que-representan-y-como-utilizarlos/",
           "hora": "2026-12-31T13:28:03-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "La Embajada de EEUU en Cuba renovó su alerta y recomendó considerar abandonar el país",
-          "link": "https://www.ambito.com/mundo/la-embajada-eeuu-cuba-renovo-su-alerta-y-recomendo-considerar-abandonar-el-pais-n6361349",
-          "hora": "2026-12-31T09:25:42-03:00"
         },
         {
           "medio": "La Nación",
@@ -2009,38 +1795,44 @@
       "angulos": []
     },
     {
-      "id": "merlina-fecha-de-estreno-de-la-tercera-temporada-de-la-serie",
-      "titulo": "‘Merlina’: fecha de estreno de la tercera temporada de la serie de Netflix",
-      "categoria": "espectaculos",
-      "prioritaria": false,
-      "desde": "2026-12-30T21:59:35-03:00",
+      "id": "tres-muertos-por-un-brutal-choque-de-frente-entre-una-moto-y",
+      "titulo": "Tres muertos por un brutal choque de frente entre una moto y un auto en Guaminí",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-30T21:09:00-03:00",
       "calor": 43,
       "medios": [
-        "Infobae",
         "Clarín",
-        "La Nación"
+        "Ámbito",
+        "TN"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "La Nación",
-          "titulo": "Netflix en enero: un atraco con Robert Pattinson, los secretos de Rupert Murdoch y el regreso de una serie que se daba por perdida",
-          "link": "https://www.lanacion.com.ar/espectaculos/series-de-tv/netflix-en-enero-un-atraco-con-robert-pattinson-los-secretos-de-rupert-murdoch-y-el-regreso-de-una-nid31122026/",
-          "hora": "2026-12-31T13:01:00-03:00"
-        },
-        {
           "medio": "Clarín",
-          "titulo": "Netflix: todos los estrenos de películas y series en enero de 2027",
-          "link": "https://www.clarin.com/espectaculos/netflix-estrenos-peliculas-series-enero-2027_0_Yu1Kk6flsU.html",
-          "hora": "2026-12-31T06:25:48-03:00"
+          "titulo": "Tres muertos por un brutal choque de frente entre una moto y un auto en Guaminí",
+          "link": "https://www.clarin.com/policiales/muertos-brutal-choque-frente-moto-auto-guamini_0_z4l6DFctUW.html",
+          "hora": "2026-12-31T11:59:29-03:00"
         },
         {
-          "medio": "Infobae",
-          "titulo": "‘Merlina’: fecha de estreno de la tercera temporada de la serie de Netflix",
-          "link": "https://www.infobae.com/entretenimiento/2026/12/31/merlina-fecha-de-estreno-de-la-tercera-temporada-de-la-serie-de-netflix/",
-          "hora": "2026-12-30T21:59:35-03:00"
+          "medio": "TN",
+          "titulo": "El Gobierno habilita el patentamiento y la transferencia digital de autos y motos desde enero: cómo se realiza el trámite",
+          "link": "https://tn.com.ar/economia/2026/12/31/el-gobierno-habilita-el-patentamiento-y-la-transferencia-digital-de-autos-y-motos-desde-enero-como-se-realiza-el-tramite/",
+          "hora": "2026-12-31T07:52:33-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Los patentamientos de motos crecieron 37,3% en 2026",
+          "link": "https://www.ambito.com/economia/los-patentamientos-motos-crecieron-373-2026-n6361276",
+          "hora": "2026-12-30T21:14:00-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Los patentamientos de autos cayeron 10,2% en 2026, pese al repunte de diciembre",
+          "link": "https://www.ambito.com/economia/los-patentamientos-autos-cayeron-102-2026-pese-al-repunte-diciembre-n6361259",
+          "hora": "2026-12-30T21:09:00-03:00"
         }
       ],
       "oficiales": [],
@@ -2165,45 +1957,6 @@
       "angulos": []
     },
     {
-      "id": "calendario-confirmado-de-la-formula-1-todas-las-fechas-y-sed",
-      "titulo": "Calendario confirmado de la Fórmula 1: todas las fechas y sedes",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-31T10:49:06-03:00",
-      "calor": 43,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "Página/12"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Calendario gamer 2027: los 5 estrenos confirmados entre febrero y abril y en qué consolas salen",
-          "link": "https://www.infobae.com/tecno/2026/12/31/calendario-gamer-2027-los-5-estrenos-confirmados-entre-febrero-y-abril-y-en-que-consolas-salen/",
-          "hora": "2026-12-31T14:59:09-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Calendario confirmado de la Fórmula 1: todas las fechas y sedes",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/calendario-confirmado-de-la-formula-1-todas-las-fechas-y-sedes-nid31122026/",
-          "hora": "2026-12-31T11:00:00-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Fórmula 1: por la guerra en Medio Oriente volvería a cambiar el calendario",
-          "link": "https://www.pagina12.com.ar/2026/12/31/formula-1-por-la-guerra-en-medio-oriente-volveria-a-cambiar-el-calendario/",
-          "hora": "2026-12-31T10:49:06-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "el-gobierno-autorizo-formalmente-la-compra-del-70-de-metroga",
       "titulo": "El Gobierno autorizó formalmente la compra del 70% de Metrogas por parte de Edenor por US$780 millones",
       "categoria": "economia",
@@ -2283,14 +2036,14 @@
     },
     {
       "id": "la-india-crea-la-comision-para-aplicar-la-mayor-reforma-elec",
-      "titulo": "La India crea la comisión para aplicar la mayor reforma electoral de su historia reciente",
+      "titulo": "Alerta por las cuentas provinciales: proyectan mayores presiones y déficit financiero en pleno año electoral",
       "categoria": "economia",
       "prioritaria": true,
-      "desde": "2026-12-31T14:01:50-03:00",
+      "desde": "2026-12-31T13:59:28-03:00",
       "calor": 43,
       "medios": [
         "La Nación",
-        "Infobae",
+        "TN",
         "Ámbito"
       ],
       "en_x": false,
@@ -2304,16 +2057,16 @@
           "hora": "2026-12-31T15:32:00-03:00"
         },
         {
-          "medio": "Infobae",
-          "titulo": "La India crea la comisión para aplicar la mayor reforma electoral de su historia reciente",
-          "link": "https://www.infobae.com/america/agencias/2026/12/31/la-india-crea-la-comision-para-aplicar-la-mayor-reforma-electoral-de-su-historia-reciente/",
-          "hora": "2026-12-31T15:02:29-03:00"
-        },
-        {
           "medio": "La Nación",
           "titulo": "Conrado Estol, neurólogo, alerta sobre la falta de descanso: “Si alguien se duerme en menos de cinco minutos, es una señal de déficit crónico de sueño”",
           "link": "https://www.lanacion.com.ar/sociedad/conrado-estol-neurologo-alerta-sobre-la-falta-de-descanso-si-alguien-se-duerme-en-menos-de-cinco-nid31122026/",
           "hora": "2026-12-31T14:01:50-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "La energía nuclear argentina busca crecer: proyectan un nuevo reactor y avanzan las obras en Atucha I",
+          "link": "https://tn.com.ar/economia/2026/12/31/la-energia-nuclear-argentina-busca-crecer-proyectan-un-nuevo-reactor-y-avanzan-las-obras-en-atucha-i/",
+          "hora": "2026-12-31T13:59:28-03:00"
         }
       ],
       "oficiales": [],
@@ -2483,11 +2236,11 @@
       "angulos": []
     },
     {
-      "id": "el-banco-central-presento-su-plan-para-2027-sin-precisar-cua",
-      "titulo": "Cómo le fue al Banco Central en 2026: lo que salió bien, lo que salió mal y el plan que quedó en la nada",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-30T09:25:00-03:00",
+      "id": "quien-era-ana-gabriela-esparza-flores-la-esposa-del-futbolis",
+      "titulo": "Así es el baño seco que instaló el hijo hippie de Julián Weich en Córdoba: “Hay un olor floral en el ambiente”",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-30T19:27:34-03:00",
       "calor": 41,
       "medios": [
         "La Nación",
@@ -2499,33 +2252,33 @@
       "notas": [
         {
           "medio": "Infobae",
-          "titulo": "El Banco Central aceleró la compra de dólares en 2026 y logró su segundo mejor registro en 23 años",
-          "link": "https://www.infobae.com/economia/2026/12/31/el-banco-central-acelero-la-compra-de-dolares-en-2026-y-logro-su-segundo-mejor-registro-en-23-anos/",
-          "hora": "2026-12-31T12:22:07-03:00"
+          "titulo": "Paolo Guerrero y Ana Paula Consorte anuncian que esperan una niña con un emotivo video: “Soñamos tanto contigo”",
+          "link": "https://www.infobae.com/peru/2026/12/31/paolo-guerrero-y-ana-paula-consorte-anuncian-que-esperan-una-nina-con-un-emotivo-video-sonamos-tanto-contigo/",
+          "hora": "2026-12-31T15:30:41-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "El Tesoro le compró USD 340 millones al Banco Central y sigue sumando divisas para pagar el abultado vencimiento de enero",
-          "link": "https://www.infobae.com/economia/2026/12/31/el-tesoro-le-compro-usd-340-millones-al-banco-central-y-sigue-sumando-divisas-para-pagar-el-abultado-vencimiento-de-enero/",
-          "hora": "2026-12-31T02:12:10-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Cómo le fue al Banco Central en 2026: lo que salió bien, lo que salió mal y el plan que quedó en la nada",
-          "link": "https://www.infobae.com/economia/2026/12/31/como-le-fue-al-banco-central-en-2026-lo-que-salio-bien-lo-que-salio-mal-y-el-plan-que-quedo-en-la-nada/",
-          "hora": "2026-12-31T02:11:27-03:00"
+          "titulo": "El emotivo balance de Julián Álvarez en 2026: del tesoro que guarda de Messi a cómo lo cambió ser padre",
+          "link": "https://www.infobae.com/deportes/2026/12/31/el-emotivo-balance-de-julian-alvarez-en-2026-del-tesoro-que-guarda-de-messi-a-como-lo-cambio-ser-padre/",
+          "hora": "2026-12-31T15:22:47-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "El Banco Central compró en el año más dólares de lo previsto, pero una parte se fue para pagar la deuda",
-          "link": "https://www.lanacion.com.ar/economia/el-banco-central-compro-mas-dolares-de-lo-previsto-pero-una-parte-se-fue-para-pagar-la-deuda-nid30122026/",
-          "hora": "2026-12-30T16:51:45-03:00"
+          "titulo": "Quién era Ana Gabriela Esparza Flores, la esposa del futbolista Julián Quiñones que murió después de Navidad",
+          "link": "https://www.lanacion.com.ar/deportes/quien-era-ana-gabriela-la-esposa-del-futbolista-julian-quinones-que-murio-despues-de-navidad-nid29122026/",
+          "hora": "2026-12-30T20:12:39-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "El Banco Central presentó su plan para 2027 sin precisar cuánto ni a qué ritmo comprará dólares en el año electoral",
-          "link": "https://www.lanacion.com.ar/economia/el-banco-central-presento-su-plan-para-2027-sin-precisar-cuanto-ni-a-que-ritmo-comprara-dolares-en-nid30122026/",
-          "hora": "2026-12-30T15:56:55-03:00"
+          "titulo": "Así es el baño seco que instaló el hijo hippie de Julián Weich en Córdoba: “Hay un olor floral en el ambiente”",
+          "link": "https://www.lanacion.com.ar/espectaculos/asi-es-el-bano-seco-que-instalo-el-hijo-hippie-de-julian-weich-en-cordoba-hay-un-olor-floral-en-el-nid30122026/",
+          "hora": "2026-12-30T20:03:19-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Qué es el impactante fenómeno de la “supercelda” que golpeó a Córdoba y dejó zonas cubiertas de granizo por 12 horas",
+          "link": "https://www.lanacion.com.ar/sociedad/que-es-el-fenomeno-de-la-supercelda-que-golpeo-a-cordoba-y-dejo-zonas-cubiertas-de-granizo-por-12-nid30122026/",
+          "hora": "2026-12-30T19:27:34-03:00"
         }
       ],
       "oficiales": [],
@@ -2728,15 +2481,15 @@
       "angulos": []
     },
     {
-      "id": "quien-era-ana-gabriela-esparza-flores-la-esposa-del-futbolis",
-      "titulo": "Quién era Ana Gabriela Esparza Flores, la esposa del futbolista Julián Quiñones que murió después de Navidad",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-30T20:03:19-03:00",
+      "id": "vaca-muerta-tgs-obtuvo-un-credito-internacional-de-usd-1-100",
+      "titulo": "Vaca Muerta: TGS obtuvo un crédito internacional de USD 1.100 millones para financiar su proyecto de procesamiento de gas",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-30T19:02:59-03:00",
       "calor": 40,
       "medios": [
-        "La Nación",
-        "Infobae"
+        "Infobae",
+        "La Nación"
       ],
       "en_x": false,
       "posicion_x": null,
@@ -2744,27 +2497,27 @@
       "notas": [
         {
           "medio": "Infobae",
-          "titulo": "Paolo Guerrero y Ana Paula Consorte anuncian que esperan una niña con un emotivo video: “Soñamos tanto contigo”",
-          "link": "https://www.infobae.com/peru/2026/12/31/paolo-guerrero-y-ana-paula-consorte-anuncian-que-esperan-una-nina-con-un-emotivo-video-sonamos-tanto-contigo/",
-          "hora": "2026-12-31T15:30:41-03:00"
+          "titulo": "Un proyecto gratuito mejora Metal Slug con pantalla ancha, HDR y opciones de 60 FPS",
+          "link": "https://www.infobae.com/tecno/2026/12/31/un-proyecto-gratuito-mejora-metal-slug-con-pantalla-ancha-hdr-y-opciones-de-60-fps/",
+          "hora": "2026-12-31T15:11:52-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "El emotivo balance de Julián Álvarez en 2026: del tesoro que guarda de Messi a cómo lo cambió ser padre",
-          "link": "https://www.infobae.com/deportes/2026/12/31/el-emotivo-balance-de-julian-alvarez-en-2026-del-tesoro-que-guarda-de-messi-a-como-lo-cambio-ser-padre/",
-          "hora": "2026-12-31T15:22:47-03:00"
+          "titulo": "De la pantalla grande a los escenarios: Paul Mescal y John Malkovich actuarán en Londres durante 2027",
+          "link": "https://www.infobae.com/entretenimiento/2026/12/30/de-la-pantalla-grande-a-los-escenarios-paul-mescal-y-john-malkovich-actuaran-en-londres-durante-2027/",
+          "hora": "2026-12-30T20:29:55-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "Quién era Ana Gabriela Esparza Flores, la esposa del futbolista Julián Quiñones que murió después de Navidad",
-          "link": "https://www.lanacion.com.ar/deportes/quien-era-ana-gabriela-la-esposa-del-futbolista-julian-quinones-que-murio-despues-de-navidad-nid29122026/",
-          "hora": "2026-12-30T20:12:39-03:00"
+          "titulo": "TGS consiguió un préstamo de US$1100 millones para su megaproyecto en Vaca Muerta",
+          "link": "https://www.lanacion.com.ar/economia/tgs-consiguio-un-prestamo-de-us1100-millones-para-su-megaproyecto-en-vaca-muerta-nid30122026/",
+          "hora": "2026-12-30T19:07:52-03:00"
         },
         {
-          "medio": "La Nación",
-          "titulo": "Así es el baño seco que instaló el hijo hippie de Julián Weich en Córdoba: “Hay un olor floral en el ambiente”",
-          "link": "https://www.lanacion.com.ar/espectaculos/asi-es-el-bano-seco-que-instalo-el-hijo-hippie-de-julian-weich-en-cordoba-hay-un-olor-floral-en-el-nid30122026/",
-          "hora": "2026-12-30T20:03:19-03:00"
+          "medio": "Infobae",
+          "titulo": "Vaca Muerta: TGS obtuvo un crédito internacional de USD 1.100 millones para financiar su proyecto de procesamiento de gas",
+          "link": "https://www.infobae.com/economia/2026/12/30/vaca-muerta-tgs-obtuvo-un-credito-internacional-de-usd-1100-millones-para-financiar-su-proyecto-de-procesamiento-de-gas/",
+          "hora": "2026-12-30T19:02:59-03:00"
         }
       ],
       "oficiales": [],
@@ -2811,15 +2564,15 @@
       "angulos": []
     },
     {
-      "id": "el-profundo-mensaje-de-gael-monfils-en-medio-de-la-polemica",
-      "titulo": "El profundo mensaje de Gael Monfils en medio de la polémica por su separación de Elina Svitolina: “Recibí muchas lecciones”",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-30T22:19:53-03:00",
-      "calor": 40,
+      "id": "la-demanda-de-cuidadoras-llega-al-pico-y-las-familias-con-ad-2",
+      "titulo": "El Niño comienza a llegar al AMBA: las imágenes más impactantes de la crecida en el Río de La Plata",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-29T20:49:42-03:00",
+      "calor": 39,
       "medios": [
         "Infobae",
-        "TN"
+        "La Nación"
       ],
       "en_x": false,
       "posicion_x": null,
@@ -2827,27 +2580,33 @@
       "notas": [
         {
           "medio": "Infobae",
-          "titulo": "Facundo Morando recordó a Alianza Lima con emotivo mensaje en medio de la salida de Alejandro Schneider: “Un año maravilloso”",
-          "link": "https://www.infobae.com/peru/deportes/2026/12/31/facundo-morando-recordo-a-alianza-lima-con-emotivo-mensaje-en-medio-de-la-salida-de-alejandro-schneider-un-ano-maravilloso/",
-          "hora": "2026-12-31T15:34:11-03:00"
+          "titulo": "El Niño: el Río Uruguay sigue creciendo y Gualeguaychú entró en situación de evacuación",
+          "link": "https://www.infobae.com/sociedad/2026/12/31/el-nino-el-uruguay-sigue-creciendo-y-gualeguaychu-entro-en-situacion-de-evacuacion/",
+          "hora": "2026-12-31T10:50:50-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Las impactantes imágenes de la crecida del Río de la Plata: superó los tres metros y provocó inundaciones",
+          "link": "https://www.lanacion.com.ar/sociedad/las-impactantes-imagenes-de-la-crecida-del-rio-de-la-plata-supero-los-tres-metros-y-provoco-nid30122026/",
+          "hora": "2026-12-31T08:31:29-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "“México no se fue de nosotros”: el emotivo mensaje de Cris Llorens, esposa de Sergio Canales tras volver a España",
-          "link": "https://www.infobae.com/mexico/deportes/2026/12/31/mexico-no-se-fue-de-nosotros-el-emotivo-mensaje-de-cris-llorens-esposa-de-sergio-canales-tras-volver-a-espana/",
-          "hora": "2026-12-31T15:26:45-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "La emotiva carta de fin de año de Gael Monfils luego de su controversial separación de Elina Svitolina: “Aquí sigo”",
-          "link": "https://tn.com.ar/deportes/tenis/2026/12/31/la-emotiva-carta-de-fin-de-ano-de-gael-monfils-luego-de-su-controversial-separacion-de-elina-svitolina-aqui-sigo/",
-          "hora": "2026-12-31T11:53:48-03:00"
+          "titulo": "El Niño comienza a llegar al AMBA: las imágenes más impactantes de la crecida en el Río de La Plata",
+          "link": "https://www.infobae.com/sociedad/2026/12/31/el-nino-comienza-a-llegar-al-amba-las-imagenes-mas-impactantes-de-la-crecida-en-el-rio-de-la-plata/",
+          "hora": "2026-12-31T07:15:26-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "El profundo mensaje de Gael Monfils en medio de la polémica por su separación de Elina Svitolina: “Recibí muchas lecciones”",
-          "link": "https://www.infobae.com/deportes/2026/12/31/el-profundo-mensaje-de-gael-monfils-en-medio-de-la-polemica-por-su-separacion-de-elina-svitolina-recibi-muchas-lecciones/",
-          "hora": "2026-12-30T22:19:53-03:00"
+          "titulo": "El río Gualeguaychú llegó a 4,25 metros en Entre Ríos y superó el nivel de evacuación",
+          "link": "https://www.infobae.com/sociedad/2026/12/31/el-rio-gualeguaychu-llego-a-425-metros-en-entre-rios-y-supero-el-nivel-de-evacuacion/",
+          "hora": "2026-12-31T03:37:59-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Los efectos de El Niño comienzan a llegar al AMBA: alerta por una crecida en el Río de la Plata durante Año Nuevo",
+          "link": "https://www.infobae.com/sociedad/2026/12/30/los-efectos-de-el-nino-comienzan-a-llegar-al-amba-alerta-por-una-crecida-en-el-rio-de-la-plata-durante-ano-nuevo/",
+          "hora": "2026-12-30T20:25:42-03:00"
         }
       ],
       "oficiales": [],
@@ -2855,15 +2614,15 @@
       "angulos": []
     },
     {
-      "id": "mr-peet-revelo-por-que-pedro-gallese-no-fue-anunciado-como-f",
-      "titulo": "Mr Peet reveló por qué Pedro Gallese no fue anunciado como fichaje en Universitario tras rumores: “Falta de entendimiento”",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-31T09:29:48-03:00",
-      "calor": 40,
+      "id": "el-banco-central-presento-su-plan-para-2027-sin-precisar-cua",
+      "titulo": "El Banco Central compró en el año más dólares de lo previsto, pero una parte se fue para pagar la deuda",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-30T09:25:00-03:00",
+      "calor": 39,
       "medios": [
-        "Infobae",
-        "TN"
+        "La Nación",
+        "Infobae"
       ],
       "en_x": false,
       "posicion_x": null,
@@ -2871,27 +2630,186 @@
       "notas": [
         {
           "medio": "Infobae",
-          "titulo": "Se filtró el exorbitante monto que Universitario pagaría por fichaje de Pedro Gallese para el 2027",
-          "link": "https://www.infobae.com/peru/deportes/2026/12/30/se-filtro-el-exorbitante-monto-que-universitario-pagaria-por-fichaje-de-pedro-gallese-para-el-2027/",
-          "hora": "2026-12-31T15:22:12-03:00"
+          "titulo": "El Banco Central aceleró la compra de dólares en 2026 y logró su segundo mejor registro en 23 años",
+          "link": "https://www.infobae.com/economia/2026/12/31/el-banco-central-acelero-la-compra-de-dolares-en-2026-y-logro-su-segundo-mejor-registro-en-23-anos/",
+          "hora": "2026-12-31T12:22:07-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "Mr Peet reveló por qué Pedro Gallese no fue anunciado como fichaje en Universitario tras rumores: “Falta de entendimiento”",
-          "link": "https://www.infobae.com/peru/deportes/2026/12/31/mr-peet-revelo-por-que-pedro-gallese-no-fue-anunciado-como-fichaje-universitario-tras-rumores-falta-de-entendimiento/",
-          "hora": "2026-12-31T15:20:50-03:00"
+          "titulo": "El Tesoro le compró USD 340 millones al Banco Central y sigue sumando divisas para pagar el abultado vencimiento de enero",
+          "link": "https://www.infobae.com/economia/2026/12/31/el-tesoro-le-compro-usd-340-millones-al-banco-central-y-sigue-sumando-divisas-para-pagar-el-abultado-vencimiento-de-enero/",
+          "hora": "2026-12-31T02:12:10-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Cómo le fue al Banco Central en 2026: lo que salió bien, lo que salió mal y el plan que quedó en la nada",
+          "link": "https://www.infobae.com/economia/2026/12/31/como-le-fue-al-banco-central-en-2026-lo-que-salio-bien-lo-que-salio-mal-y-el-plan-que-quedo-en-la-nada/",
+          "hora": "2026-12-31T02:11:27-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El Banco Central compró en el año más dólares de lo previsto, pero una parte se fue para pagar la deuda",
+          "link": "https://www.lanacion.com.ar/economia/el-banco-central-compro-mas-dolares-de-lo-previsto-pero-una-parte-se-fue-para-pagar-la-deuda-nid30122026/",
+          "hora": "2026-12-30T16:51:45-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "con-el-apoyo-a-trump-por-el-ataque-a-cuba-el-gobierno-queda",
+      "titulo": "Con el apoyo a Trump por el ataque a Cuba, el Gobierno queda aislado en los organismos internacionales y el Mercosur",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-30T16:04:40-03:00",
+      "calor": 39,
+      "medios": [
+        "La Nación",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto a Cuba”, dijo el Presidente",
+          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-apoyo-fervientemente-las-decisiones-de-trump-respecto-a-cuba-dijo-nid31122026/",
+          "hora": "2026-12-31T15:47:12-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Venezuela saldó su deuda con la CAF y retoma relaciones con los organismos financieros internacionales",
+          "link": "https://www.ambito.com/economia/venezuela-saldo-su-deuda-la-caf-y-retoma-relaciones-los-organismos-financieros-internacionales-n6361460",
+          "hora": "2026-12-31T12:26:00-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Con el apoyo a Trump por el ataque a Cuba, el Gobierno queda aislado en los organismos internacionales y el Mercosur",
+          "link": "https://www.lanacion.com.ar/politica/con-el-apoyo-a-donald-trump-por-el-ataque-a-cuba-el-gobierno-queda-aislado-en-los-organismos-nid30122026/",
+          "hora": "2026-12-30T16:04:40-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "jorge-coco-reinoso-sufrio-un-infarto-y-permanece-internado-e",
+      "titulo": "Jorge “Coco” Reinoso sufrió un infarto y permanece internado en estado delicado: el mensaje de su familia",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-30T17:52:35-03:00",
+      "calor": 39,
+      "medios": [
+        "Infobae",
+        "La Nación"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "El aeropuerto Jorge Chávez elevará la tarifa de vuelos nacionales a USD 13,05 en 2027 y Ositrán afirma que el ajuste responde al contrato de concesión",
+          "link": "https://www.infobae.com/peru/2026/12/31/el-aeropuerto-jorge-chavez-elevara-la-tarifa-de-vuelos-nacionales-a-usd-1305-en-2027-y-ositran-afirma-que-el-ajuste-responde-al-contrato-de-concesion/",
+          "hora": "2026-12-31T15:17:58-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "El sentido mensaje de Sara Stewart Brown al cumplirse dos años de la muerte de Jorge Lanata",
+          "link": "https://www.lanacion.com.ar/espectaculos/el-sentido-mensaje-de-sara-stewart-brown-al-cumplirse-dos-anos-de-la-muerte-de-jorge-lanata-nid30122026/",
+          "hora": "2026-12-30T20:13:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Jorge “Coco” Reinoso sufrió un infarto y permanece internado en estado delicado: el mensaje de su familia",
+          "link": "https://www.infobae.com/deportes/2026/12/30/jorge-coco-reinoso-sufrio-un-infarto-y-permanece-internado-en-estado-delicado-el-mensaje-de-su-familia/",
+          "hora": "2026-12-30T17:52:35-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "una-nueva-encuesta-enfrento-a-milei-en-un-balotaje-contra-ki",
+      "titulo": "Una nueva encuesta enfrentó a Milei en un balotaje contra Kicillof y Massa: diferencias de 5 y 8 puntos",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-30T20:08:00-03:00",
+      "calor": 39,
+      "medios": [
+        "Clarín",
+        "Infobae",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Clarín",
+          "titulo": "Una nueva encuesta enfrentó a Milei en un balotaje contra Kicillof y Massa: diferencias de 5 y 8 puntos",
+          "link": "https://www.clarin.com/politica/nueva-encuesta-enfrento-milei-balotaje-kicillof-massa-diferencias-5-8-puntos_0_41Ge9MIJea.html",
+          "hora": "2026-12-31T06:01:47-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Antes de definir su candidatura, Kicillof viajará a la asunción de Lula y planea ir al Festival de Folklore de Cosquín",
+          "link": "https://www.infobae.com/politica/2026/12/31/antes-de-definir-su-candidatura-kicillof-viajara-a-la-asuncion-de-lula-y-planea-ir-al-festival-de-folklore-de-cosquin/",
+          "hora": "2026-12-31T02:02:13-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "\"Le escribo a Santilli y ni me responde\": la mano derecha de Axel Kicillof cruzó al Gobierno de Milei tras los crímenes en Provincia",
+          "link": "https://www.clarin.com/politica/escribo-santilli-responde-mano-derecha-axel-kicillof-cruzo-gobierno-milei-crimenes-provincia_0_KbotYOSpMj.html",
+          "hora": "2026-12-31T00:43:23-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "La aprobación de Javier Milei cayó 11 puntos durante 2026, según una encuesta",
+          "link": "https://www.ambito.com/politica/la-aprobacion-javier-milei-cayo-11-puntos-2026-segun-una-encuesta-n6361258",
+          "hora": "2026-12-30T20:08:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "la-reaccion-de-nicole-neumann-ante-los-rumores-de-separacion",
+      "titulo": "La reacción de Nicole Neumann ante los rumores de separación de Manu Urcera",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-30T20:12:45-03:00",
+      "calor": 39,
+      "medios": [
+        "La Nación",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "La reacción de Nicole Neumann ante los rumores de separación de Manu Urcera",
+          "link": "https://www.lanacion.com.ar/espectaculos/personajes/la-reaccion-de-nicole-neumann-ante-los-rumores-de-separacion-de-manu-urcera-nid31122026/",
+          "hora": "2026-12-31T13:57:03-03:00"
         },
         {
           "medio": "TN",
-          "titulo": "iPhone Air 2: se filtran imágenes que anticipan cómo será el próximo teléfono delgado de Apple",
-          "link": "https://tn.com.ar/tecno/novedades/2026/12/31/iphone-air-2-se-filtran-imagenes-que-anticipan-como-sera-el-proximo-telefono-delgado-de-apple/",
-          "hora": "2026-12-31T10:26:33-03:00"
+          "titulo": "Filtraron un polémico gesto de Manu Urcera en medio de las fuertes versiones de separación de Nicole Neumann",
+          "link": "https://tn.com.ar/show/famosos/2026/12/31/filtraron-un-polemico-gesto-de-manu-urcera-en-medio-de-las-fuertes-versiones-de-separacion-de-nicole-neumann/",
+          "hora": "2026-12-31T09:25:34-03:00"
         },
         {
-          "medio": "TN",
-          "titulo": "Los Samsung Galaxy S27 serían anunciados el 17 de febrero: ¿cuántos teléfonos tendrá la nueva serie?",
-          "link": "https://tn.com.ar/tecno/novedades/2026/12/31/los-samsung-galaxy-s27-serian-anunciados-el-17-de-febrero-cuantos-telefonos-tendra-la-nueva-serie/",
-          "hora": "2026-12-31T09:29:48-03:00"
+          "medio": "La Nación",
+          "titulo": "Aseguran que Nicole Neumann y Manu Urcera están separados: “Vienen acarreando varias crisis”",
+          "link": "https://www.lanacion.com.ar/espectaculos/aseguran-que-nicole-neumann-y-manu-urcera-estarian-separados-vienen-acarreando-varias-crisis-nid30122026/",
+          "hora": "2026-12-30T20:12:45-03:00"
         }
       ],
       "oficiales": [],
@@ -2922,123 +2840,123 @@
     },
     {
       "posicion": 5,
+      "nombre": "Gonzalo Ríos",
+      "link": "https://x.com/search?q=Gonzalo%20R%C3%ADos"
+    },
+    {
+      "posicion": 6,
       "nombre": "Gracias 2026",
       "link": "https://x.com/search?q=Gracias%202026"
     },
     {
-      "posicion": 6,
+      "posicion": 7,
       "nombre": "Rey de América",
       "link": "https://x.com/search?q=Rey%20de%20Am%C3%A9rica"
     },
     {
-      "posicion": 7,
-      "nombre": "Australia",
-      "link": "https://x.com/search?q=Australia"
-    },
-    {
       "posicion": 8,
-      "nombre": "Leandro Paredes",
-      "link": "https://x.com/search?q=Leandro%20Paredes"
+      "nombre": "Buen 2027",
+      "link": "https://x.com/search?q=Buen%202027"
     },
     {
       "posicion": 9,
-      "nombre": "sohee",
-      "link": "https://x.com/search?q=sohee"
-    },
-    {
-      "posicion": 10,
-      "nombre": "Grido",
-      "link": "https://x.com/search?q=Grido"
-    },
-    {
-      "posicion": 11,
-      "nombre": "#mideseoentn",
-      "link": "https://x.com/search?q=%23mideseoentn"
-    },
-    {
-      "posicion": 12,
-      "nombre": "anton",
-      "link": "https://x.com/search?q=anton"
-    },
-    {
-      "posicion": 13,
       "nombre": "Landriscina",
       "link": "https://x.com/search?q=Landriscina"
     },
     {
+      "posicion": 10,
+      "nombre": "Australia",
+      "link": "https://x.com/search?q=Australia"
+    },
+    {
+      "posicion": 11,
+      "nombre": "sohee",
+      "link": "https://x.com/search?q=sohee"
+    },
+    {
+      "posicion": 12,
+      "nombre": "Grido",
+      "link": "https://x.com/search?q=Grido"
+    },
+    {
+      "posicion": 13,
+      "nombre": "anton",
+      "link": "https://x.com/search?q=anton"
+    },
+    {
       "posicion": 14,
-      "nombre": "Coroniti",
-      "link": "https://x.com/search?q=Coroniti"
+      "nombre": "Leandro Paredes",
+      "link": "https://x.com/search?q=Leandro%20Paredes"
     },
     {
       "posicion": 15,
-      "nombre": "STEP OUT 2027",
-      "link": "https://x.com/search?q=STEP%20OUT%202027"
-    },
-    {
-      "posicion": 16,
       "nombre": "Chau 2026",
       "link": "https://x.com/search?q=Chau%202026"
     },
     {
+      "posicion": 16,
+      "nombre": "Coroniti",
+      "link": "https://x.com/search?q=Coroniti"
+    },
+    {
       "posicion": 17,
-      "nombre": "El País",
-      "link": "https://x.com/search?q=El%20Pa%C3%ADs"
+      "nombre": "#Intrusos",
+      "link": "https://x.com/search?q=%23Intrusos"
     },
     {
       "posicion": 18,
+      "nombre": "#mideseoentn",
+      "link": "https://x.com/search?q=%23mideseoentn"
+    },
+    {
+      "posicion": 19,
+      "nombre": "STEP OUT 2027",
+      "link": "https://x.com/search?q=STEP%20OUT%202027"
+    },
+    {
+      "posicion": 20,
+      "nombre": "Happy 2027",
+      "link": "https://x.com/search?q=Happy%202027"
+    },
+    {
+      "posicion": 21,
       "nombre": "Icardi",
       "link": "https://x.com/search?q=Icardi"
     },
     {
-      "posicion": 19,
-      "nombre": "El 2026",
-      "link": "https://x.com/search?q=El%202026"
-    },
-    {
-      "posicion": 20,
+      "posicion": 22,
       "nombre": "Este 2026",
       "link": "https://x.com/search?q=Este%202026"
     },
     {
-      "posicion": 21,
+      "posicion": 23,
+      "nombre": "El País",
+      "link": "https://x.com/search?q=El%20Pa%C3%ADs"
+    },
+    {
+      "posicion": 24,
       "nombre": "Gustavo Gómez",
       "link": "https://x.com/search?q=Gustavo%20G%C3%B3mez"
     },
     {
-      "posicion": 22,
+      "posicion": 25,
       "nombre": "Que 2027",
       "link": "https://x.com/search?q=Que%202027"
     },
     {
-      "posicion": 23,
-      "nombre": "Mauro",
-      "link": "https://x.com/search?q=Mauro"
-    },
-    {
-      "posicion": 24,
+      "posicion": 26,
       "nombre": "Portillo",
       "link": "https://x.com/search?q=Portillo"
     },
     {
-      "posicion": 25,
+      "posicion": 27,
       "nombre": "#Mafin",
       "link": "https://x.com/search?q=%23Mafin"
     },
     {
-      "posicion": 26,
+      "posicion": 28,
       "nombre": "Fontanet",
       "link": "https://x.com/search?q=Fontanet"
-    },
-    {
-      "posicion": 27,
-      "nombre": "Stray Kids",
-      "link": "https://x.com/search?q=Stray%20Kids"
-    },
-    {
-      "posicion": 28,
-      "nombre": "Zamora",
-      "link": "https://x.com/search?q=Zamora"
     },
     {
       "posicion": 29,
@@ -3052,45 +2970,60 @@
     },
     {
       "posicion": 31,
+      "nombre": "Maxi",
+      "link": "https://x.com/search?q=Maxi"
+    },
+    {
+      "posicion": 32,
+      "nombre": "Toledo",
+      "link": "https://x.com/search?q=Toledo"
+    },
+    {
+      "posicion": 33,
+      "nombre": "Stray Kids",
+      "link": "https://x.com/search?q=Stray%20Kids"
+    },
+    {
+      "posicion": 34,
       "nombre": "#BuenJueves",
       "link": "https://x.com/search?q=%23BuenJueves"
     },
     {
-      "posicion": 32,
+      "posicion": 35,
       "nombre": "Kast",
       "link": "https://x.com/search?q=Kast"
     },
     {
-      "posicion": 33,
+      "posicion": 36,
       "nombre": "Alicia",
       "link": "https://x.com/search?q=Alicia"
     },
     {
-      "posicion": 34,
+      "posicion": 37,
       "nombre": "jisung",
       "link": "https://x.com/search?q=jisung"
-    },
-    {
-      "posicion": 35,
-      "nombre": "Wanda Nara",
-      "link": "https://x.com/search?q=Wanda%20Nara"
     }
   ],
   "google_trends": [
+    {
+      "nombre": "decreto",
+      "trafico": "200+",
+      "link": "https://www.google.com/search?q=decreto"
+    },
     {
       "nombre": "giuliano simeone",
       "trafico": "200+",
       "link": "https://www.google.com/search?q=giuliano%20simeone"
     },
     {
+      "nombre": "al ittihad",
+      "trafico": "200+",
+      "link": "https://www.google.com/search?q=al%20ittihad"
+    },
+    {
       "nombre": "manuel adorni",
       "trafico": "2000+",
       "link": "https://www.google.com/search?q=manuel%20adorni"
-    },
-    {
-      "nombre": "industria textil",
-      "trafico": "500+",
-      "link": "https://www.google.com/search?q=industria%20textil"
     }
   ],
   "estado_fuentes": [
@@ -3107,7 +3040,7 @@
     {
       "fuente": "La Nación",
       "ok": true,
-      "items": 427
+      "items": 419
     },
     {
       "fuente": "Página/12",
@@ -3127,12 +3060,12 @@
     {
       "fuente": "X · trends24",
       "ok": true,
-      "items": 35
+      "items": 37
     },
     {
       "fuente": "Google Trends AR",
       "ok": true,
-      "items": 3
+      "items": 4
     },
     {
       "fuente": "INDEC (calendario)",
@@ -3148,8 +3081,9 @@
     },
     {
       "fuente": "CEPA",
-      "ok": true,
-      "items": 2
+      "ok": false,
+      "items": 0,
+      "error": "XML invalido: mismatched tag: line 93, column 2"
     }
   ]
 }
