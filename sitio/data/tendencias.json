@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T21:18:30-03:00",
+  "actualizado": "2026-12-31T21:54:32-03:00",
   "proxima_actualizacion": "2027-01-01T08:00:00-03:00",
   "ia_disponible": false,
   "agenda_hoy": [],
@@ -10,7 +10,7 @@
       "categoria": "economia",
       "prioritaria": true,
       "desde": "2026-12-31T16:37:49-03:00",
-      "calor": 78,
+      "calor": 76,
       "medios": [
         "Infobae",
         "La Nación",
@@ -20,7 +20,7 @@
         "Página/12"
       ],
       "en_x": true,
-      "posicion_x": 11,
+      "posicion_x": 17,
       "en_google": false,
       "notas": [
         {
@@ -88,7 +88,7 @@
       "categoria": "espectaculos",
       "prioritaria": false,
       "desde": "2026-12-29T00:01:00-03:00",
-      "calor": 74,
+      "calor": 73,
       "medios": [
         "La Nación",
         "Clarín",
@@ -97,7 +97,7 @@
         "Ámbito"
       ],
       "en_x": true,
-      "posicion_x": 10,
+      "posicion_x": 12,
       "en_google": false,
       "notas": [
         {
@@ -165,7 +165,7 @@
       "categoria": "deportes",
       "prioritaria": false,
       "desde": "2026-12-31T08:49:50-03:00",
-      "calor": 71,
+      "calor": 70,
       "medios": [
         "Infobae",
         "La Nación",
@@ -230,7 +230,7 @@
       "categoria": "deportes",
       "prioritaria": false,
       "desde": "2026-12-30T16:12:57-03:00",
-      "calor": 70,
+      "calor": 69,
       "medios": [
         "Infobae",
         "La Nación",
@@ -239,7 +239,7 @@
         "Ámbito"
       ],
       "en_x": true,
-      "posicion_x": 38,
+      "posicion_x": 41,
       "en_google": false,
       "notas": [
         {
@@ -337,7 +337,7 @@
       "categoria": "deportes",
       "prioritaria": false,
       "desde": "2026-12-30T02:44:49-03:00",
-      "calor": 69,
+      "calor": 68,
       "medios": [
         "La Nación",
         "Clarín",
@@ -345,7 +345,7 @@
         "TN"
       ],
       "en_x": true,
-      "posicion_x": 6,
+      "posicion_x": 7,
       "en_google": false,
       "notas": [
         {
@@ -390,19 +390,58 @@
       "angulos": []
     },
     {
+      "id": "sos-un-mentiroso-la-fuerte-respuesta-de-javier-milei-al-sena-2",
+      "titulo": "Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de Donald Trump",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-30T16:31:09-03:00",
+      "calor": 63,
+      "medios": [
+        "La Nación",
+        "Infobae",
+        "Página/12"
+      ],
+      "en_x": true,
+      "posicion_x": 3,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Canciller Omar Bula reiteró respaldo de Colombia a operativo de Estados Unidos contra el régimen de Cuba: “La neutralidad es básicamente complicidad”",
+          "link": "https://www.infobae.com/colombia/2026/12/31/canciller-omar-bula-reitero-respaldo-de-colombia-a-operativo-de-estados-unidos-contra-el-regimen-de-cuba-la-neutralidad-es-basicamente-complicidad/",
+          "hora": "2026-12-31T20:44:19-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de Donald Trump",
+          "link": "https://www.lanacion.com.ar/el-mundo/que-paso-en-cuba-hoy-las-ultimas-noticias-tras-el-ataque-de-estados-unidos-y-el-mensaje-de-donald-nid28122026/",
+          "hora": "2026-12-31T14:01:25-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Tras los pasos de Milei: el PRO también avaló el ataque de Estados Unidos a Cuba",
+          "link": "https://www.pagina12.com.ar/2026/12/31/tras-los-pasos-de-milei-el-pro-tambien-avalo-el-ataque-de-estados-unidos-a-cuba/",
+          "hora": "2026-12-31T11:03:52-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "la-interna-peronista-pega-en-los-medios-se-fue-de-radio-prov",
       "titulo": "La interna peronista pega en los medios: se fue de Radio Provincia un hombre cercano a Cristina Kirchner",
       "categoria": "espectaculos",
       "prioritaria": false,
       "desde": "2026-12-31T07:01:48-03:00",
-      "calor": 63,
+      "calor": 62,
       "medios": [
         "Clarín",
         "Infobae",
         "TN"
       ],
       "en_x": true,
-      "posicion_x": 3,
+      "posicion_x": 5,
       "en_google": false,
       "notas": [
         {
@@ -434,7 +473,7 @@
       "categoria": "deportes",
       "prioritaria": false,
       "desde": "2026-12-30T19:15:45-03:00",
-      "calor": 61,
+      "calor": 59,
       "medios": [
         "Infobae",
         "La Nación",
@@ -505,12 +544,6 @@
           "titulo": "8.500 corredores despidieron el año en la San Silvestre Buenos Aires Carnaval",
           "link": "https://www.infobae.com/sociedad/2026/12/31/8500-corredores-despidieron-el-ano-en-la-san-silvestre-buenos-aires-carnaval/",
           "hora": "2026-12-31T08:41:25-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "La fuerte autocrítica de Franco Colapinto sobre su temporada en la Fórmula 1: \"Cometí un error que le costó mucho al equipo\"",
-          "link": "https://www.ambito.com/deportes/la-fuerte-autocritica-franco-colapinto-su-temporada-la-formula-1-cometi-un-error-que-le-costo-mucho-al-equipo-n6361143",
-          "hora": "2026-12-30T21:50:00-03:00"
         }
       ],
       "oficiales": [],
@@ -523,7 +556,7 @@
       "categoria": "otros",
       "prioritaria": false,
       "desde": "2026-12-31T16:42:40-03:00",
-      "calor": 60,
+      "calor": 59,
       "medios": [
         "Clarín",
         "La Nación",
@@ -531,7 +564,7 @@
         "TN"
       ],
       "en_x": true,
-      "posicion_x": 36,
+      "posicion_x": 38,
       "en_google": false,
       "notas": [
         {
@@ -571,11 +604,11 @@
     },
     {
       "id": "espionaje-y-sexo-ee-uu-investiga-a-una-abogada-china-que-se",
-      "titulo": "Embajada de EE.UU. en Santo Domingo ve \"impredecible\" el entorno de seguridad en Cuba",
+      "titulo": "Su cámara de seguridad captó el momento del ataque de EE.UU. a Cuba: “Sentí miedo como nunca en mi vida”",
       "categoria": "otros",
       "prioritaria": false,
       "desde": "2026-12-31T00:01:00-03:00",
-      "calor": 58,
+      "calor": 57,
       "medios": [
         "Clarín",
         "La Nación",
@@ -604,12 +637,6 @@
           "titulo": "Tras el ataque de EE.UU., el presidente de Cuba pidió un diálogo “respetuoso, serio y responsable” con el gobierno de Trump",
           "link": "https://tn.com.ar/internacional/2026/12/31/el-gobierno-de-cuba-nego-que-haya-negociaciones-con-estados-unidos-tras-el-bombardeo-a-instalaciones-militares-en-la-habana/",
           "hora": "2026-12-31T19:52:22-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Embajada de EE.UU. en Santo Domingo ve \"impredecible\" el entorno de seguridad en Cuba",
-          "link": "https://www.infobae.com/america/agencias/2026/12/31/embajada-de-eeuu-en-santo-domingo-ve-impredecible-el-entorno-de-seguridad-en-cuba/",
-          "hora": "2026-12-31T19:30:41-03:00"
         },
         {
           "medio": "La Nación",
@@ -647,31 +674,38 @@
       "angulos": []
     },
     {
-      "id": "sos-un-mentiroso-la-fuerte-respuesta-de-javier-milei-al-sena-2",
-      "titulo": "Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de Donald Trump",
+      "id": "pablo-quirno-defendio-al-funcionario-de-donald-trump-que-hab",
+      "titulo": "Milei, orgulloso de que América Latina sea el “patio trasero” de Estados Unidos",
       "categoria": "politica",
       "prioritaria": true,
-      "desde": "2026-12-30T16:31:09-03:00",
-      "calor": 54,
+      "desde": "2026-12-30T22:07:00-03:00",
+      "calor": 55,
       "medios": [
-        "La Nación",
+        "Infobae",
+        "Ámbito",
         "Página/12"
       ],
       "en_x": true,
-      "posicion_x": 2,
+      "posicion_x": 30,
       "en_google": false,
       "notas": [
         {
-          "medio": "La Nación",
-          "titulo": "Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de Donald Trump",
-          "link": "https://www.lanacion.com.ar/el-mundo/que-paso-en-cuba-hoy-las-ultimas-noticias-tras-el-ataque-de-estados-unidos-y-el-mensaje-de-donald-nid28122026/",
-          "hora": "2026-12-31T14:01:25-03:00"
+          "medio": "Infobae",
+          "titulo": "El peso colombiano fue la única moneda de América Latina que se fortaleció frente al dólar en 2026: así cerró y lo que viene para 2027",
+          "link": "https://www.infobae.com/colombia/2027/01/01/el-peso-colombiano-fue-la-unica-moneda-de-america-latina-que-se-fortalecio-frente-al-dolar-en-2026-asi-cerro-y-lo-que-viene-para-2027/",
+          "hora": "2026-12-31T21:27:16-03:00"
         },
         {
           "medio": "Página/12",
-          "titulo": "Tras los pasos de Milei: el PRO también avaló el ataque de Estados Unidos a Cuba",
-          "link": "https://www.pagina12.com.ar/2026/12/31/tras-los-pasos-de-milei-el-pro-tambien-avalo-el-ataque-de-estados-unidos-a-cuba/",
-          "hora": "2026-12-31T11:03:52-03:00"
+          "titulo": "Milei, orgulloso de que América Latina sea el “patio trasero” de Estados Unidos",
+          "link": "https://www.pagina12.com.ar/2026/12/31/milei-posa-en-la-foto-de-servilismo-y-obsecuencia/",
+          "hora": "2026-12-31T00:01:00-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Pablo Quirno defendió al funcionario de Donald Trump que habló del \"patio trasero\" frente a Javier Milei",
+          "link": "https://www.ambito.com/politica/pablo-quirno-defendio-al-funcionario-donald-trump-que-hablo-del-patio-trasero-frente-javier-milei-n6361292",
+          "hora": "2026-12-30T22:07:00-03:00"
         }
       ],
       "oficiales": [],
@@ -684,12 +718,11 @@
       "categoria": "social",
       "prioritaria": true,
       "desde": "2026-12-30T21:09:00-03:00",
-      "calor": 54,
+      "calor": 51,
       "medios": [
         "Clarín",
-        "Infobae",
         "La Nación",
-        "Ámbito",
+        "Infobae",
         "TN"
       ],
       "en_x": false,
@@ -721,55 +754,16 @@
           "hora": "2026-12-31T17:31:37-03:00"
         },
         {
+          "medio": "La Nación",
+          "titulo": "El joven prodigio hijo de inmigrantes que se recibió con 42 matrículas de honor: “Mi padre se vino de la India con 15 años a trabajar”",
+          "link": "https://www.lanacion.com.ar/lifestyle/el-joven-prodigio-hijo-de-inmigrantes-que-se-recibio-con-42-matriculas-de-honor-mi-padre-se-vino-de-nid31122026/",
+          "hora": "2026-12-31T17:06:00-03:00"
+        },
+        {
           "medio": "Clarín",
           "titulo": "Tres muertos por un brutal choque de frente entre una moto y un auto en Guaminí",
           "link": "https://www.clarin.com/policiales/muertos-brutal-choque-frente-moto-auto-guamini_0_z4l6DFctUW.html",
           "hora": "2026-12-31T11:59:29-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Cambian los trámites para autos y motos: será obligatorio patentar los 0 km de forma digital",
-          "link": "https://www.ambito.com/autos/cambian-los-tramites-y-motos-sera-obligatorio-patentar-los-0-km-forma-digital-n6361319",
-          "hora": "2026-12-31T09:08:00-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "pablo-quirno-defendio-al-funcionario-de-donald-trump-que-hab",
-      "titulo": "Pablo Quirno defendió al funcionario de Donald Trump que habló del \"patio trasero\" frente a Javier Milei",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-30T22:07:00-03:00",
-      "calor": 53,
-      "medios": [
-        "La Nación",
-        "Ámbito",
-        "Página/12"
-      ],
-      "en_x": true,
-      "posicion_x": 30,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Una policía bonaerense se defendió al ser víctima de un robo y abatió a un motochorro de 17 años",
-          "link": "https://www.lanacion.com.ar/seguridad/una-policia-bonaerense-se-defendio-al-ser-victima-de-un-robo-y-abatio-a-un-motochorro-de-17-anos-nid31122026/",
-          "hora": "2026-12-31T16:30:57-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Milei, orgulloso de que América Latina sea el “patio trasero” de Estados Unidos",
-          "link": "https://www.pagina12.com.ar/2026/12/31/milei-posa-en-la-foto-de-servilismo-y-obsecuencia/",
-          "hora": "2026-12-31T00:01:00-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Pablo Quirno defendió al funcionario de Donald Trump que habló del \"patio trasero\" frente a Javier Milei",
-          "link": "https://www.ambito.com/politica/pablo-quirno-defendio-al-funcionario-donald-trump-que-hablo-del-patio-trasero-frente-javier-milei-n6361292",
-          "hora": "2026-12-30T22:07:00-03:00"
         }
       ],
       "oficiales": [],
@@ -782,7 +776,7 @@
       "categoria": "economia",
       "prioritaria": true,
       "desde": "2026-12-31T10:46:45-03:00",
-      "calor": 52,
+      "calor": 51,
       "medios": [
         "La Nación",
         "Infobae",
@@ -809,31 +803,6 @@
           "titulo": "Aerolíneas Argentinas volvió a registrar pérdidas en el tercer trimestre del año por la suba del combustible",
           "link": "https://www.lanacion.com.ar/economia/aerolineas-argentinas-volvio-a-registrar-perdidas-en-el-tercer-trimestre-del-ano-por-la-suba-del-nid31122026/",
           "hora": "2026-12-31T10:46:45-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "ashley-judd-celebro-20-anos-de-sobriedad-feliz-aniversario",
-      "titulo": "Ashley Judd celebró 20 años de sobriedad: “¡Feliz aniversario!”",
-      "categoria": "espectaculos",
-      "prioritaria": false,
-      "desde": "2026-12-31T19:23:43-03:00",
-      "calor": 51,
-      "medios": [
-        "Infobae"
-      ],
-      "en_x": true,
-      "posicion_x": 1,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Ashley Judd celebró 20 años de sobriedad: “¡Feliz aniversario!”",
-          "link": "https://www.infobae.com/entretenimiento/2026/12/31/ashley-judd-celebro-20-anos-de-sobriedad-feliz-aniversario/",
-          "hora": "2026-12-31T19:23:43-03:00"
         }
       ],
       "oficiales": [],
@@ -900,45 +869,68 @@
       "angulos": []
     },
     {
-      "id": "el-riesgo-pais-vuelve-a-superar-los-800-puntos-y-los-adrs-op-2",
-      "titulo": "El riesgo país se disparó 40% en 2026 por la recesión y la incertidumbre electoral: que pasará en 2027",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-28T18:45:20-03:00",
-      "calor": 49,
+      "id": "valentina-cervantes-despidio-el-2026-junto-a-enzo-fernandez",
+      "titulo": "Valentina Cervantes despidió el 2026 junto a Enzo Fernández y sus hijos: \"Menos rencor y más humanidad\"",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-31T13:11:51-03:00",
+      "calor": 50,
       "medios": [
         "Infobae",
-        "Clarín",
-        "Página/12",
         "TN"
       ],
       "en_x": false,
       "posicion_x": null,
+      "en_google": true,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Valentina Cervantes despidió el 2026 junto a Enzo Fernández y sus hijos: \"Menos rencor y más humanidad\"",
+          "link": "https://www.infobae.com/teleshow/2027/01/01/valentina-cervantes-despidio-el-2026-junto-a-enzo-fernandez-y-sus-hijos-menos-rencor-y-mas-humanidad/",
+          "hora": "2026-12-31T21:18:03-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "El tierno posteo de Maxi López y Daniela Christiansson por el primer cumpleaños de su hijo Lando",
+          "link": "https://tn.com.ar/show/famosos/2026/12/31/el-tierno-posteo-de-maxi-lopez-y-daniela-christiansson-por-el-primer-cumpleanos-de-su-hijo-lando/",
+          "hora": "2026-12-31T21:01:27-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Matías Palleiro publicó un tierno video de su hijo Arturo tras el trasplante de Jimena Barón: “Hermosa mañana”",
+          "link": "https://tn.com.ar/show/famosos/2026/12/31/matias-palleiro-publico-un-tierno-video-de-su-hijo-arturo-tras-el-trasplante-de-jimena-baron-hermosa-manana/",
+          "hora": "2026-12-31T20:58:45-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "“Estoy fachero”: el tierno video del hijo de Enzo Fernández en la previa de Año Nuevo",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/31/estoy-fachero-el-tierno-video-del-hijo-de-enzo-fernandez-en-la-previa-de-ano-nuevo/",
+          "hora": "2026-12-31T13:11:51-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "ashley-judd-celebro-20-anos-de-sobriedad-feliz-aniversario",
+      "titulo": "Ashley Judd celebró 20 años de sobriedad: “¡Feliz aniversario!”",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-31T19:23:43-03:00",
+      "calor": 50,
+      "medios": [
+        "Infobae"
+      ],
+      "en_x": true,
+      "posicion_x": 1,
       "en_google": false,
       "notas": [
         {
-          "medio": "TN",
-          "titulo": "Tras su viaje a Estados Unidos, el Gobierno evaluará una visita de Milei a las provincias afectadas por las inundaciones",
-          "link": "https://tn.com.ar/politica/2026/12/31/tras-su-viaje-a-estados-unidos-el-gobierno-evaluara-una-visita-de-milei-a-las-provincias-afectadas-por-las-inundaciones/",
-          "hora": "2026-12-31T19:18:37-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "El riesgo país se disparó 40% en 2026 por la recesión y la incertidumbre electoral: que pasará en 2027",
-          "link": "https://www.clarin.com/economia/riesgo-pais-disparo-40-2026-recesion-incertidumbre-electoral-pasara-2027_0_aOC8u2KHpf.html",
-          "hora": "2026-12-31T13:48:03-03:00"
-        },
-        {
           "medio": "Infobae",
-          "titulo": "Edwin van der Sar terminó su viaje por Argentina con la visita a un ícono turístico y pasará Fin de Año en otro país de Sudamérica",
-          "link": "https://www.infobae.com/deportes/2026/12/31/edwin-van-der-sar-termino-su-viaje-por-argentina-con-la-visita-a-un-icono-turistico-y-pasara-fin-de-ano-en-otro-pais-de-sudamerica/",
-          "hora": "2026-12-31T13:11:46-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "2026: retraso cambiario y salto del riesgo país",
-          "link": "https://www.pagina12.com.ar/2026/12/31/2026-retraso-cambiario-y-salto-del-riesgo-pais/",
-          "hora": "2026-12-31T00:01:00-03:00"
+          "titulo": "Ashley Judd celebró 20 años de sobriedad: “¡Feliz aniversario!”",
+          "link": "https://www.infobae.com/entretenimiento/2026/12/31/ashley-judd-celebro-20-anos-de-sobriedad-feliz-aniversario/",
+          "hora": "2026-12-31T19:23:43-03:00"
         }
       ],
       "oficiales": [],
@@ -998,12 +990,175 @@
       "angulos": []
     },
     {
+      "id": "javier-milei-cierra-el-ano-en-la-quinta-de-olivos-sin-vacaci",
+      "titulo": "Javier Milei cierra el año en la Quinta de Olivos, sin vacaciones y con la mira puesta en la reelección",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-31T11:07:31-03:00",
+      "calor": 49,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Ámbito",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Javier Milei pasa el fin de año en la quinta de Olivos y pone en pausa la agenda oficial hasta el lunes",
+          "link": "https://www.lanacion.com.ar/politica/milei-pasa-el-fin-de-ano-en-la-quinta-de-olivos-y-pone-en-pausa-la-agenda-oficial-hasta-el-lunes-nid31122026/",
+          "hora": "2026-12-31T21:31:35-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Javier Milei recibirá el Año Nuevo en la Quinta de Olivos y no se tomará vacaciones: cómo será su agenda de enero",
+          "link": "https://tn.com.ar/politica/2026/12/31/javier-milei-recibira-el-ano-nuevo-en-la-quinta-de-olivos-y-no-se-tomara-vacaciones-como-sera-su-agenda-de-enero/",
+          "hora": "2026-12-31T14:33:38-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Javier Milei cierra el año en la Quinta de Olivos, sin vacaciones y con la mira puesta en la reelección",
+          "link": "https://www.infobae.com/politica/2026/12/31/milei-cierra-el-ano-en-olivos-sin-vacaciones-y-con-la-mira-puesta-en-la-reeleccion/",
+          "hora": "2026-12-31T12:40:53-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Javier Milei no se toma vacaciones: festeja año nuevo en Olivos y ya piensa en 2027",
+          "link": "https://www.ambito.com/politica/javier-milei-no-toma-vacaciones-festeja-ano-nuevo-olivos-y-ya-piensa-2027-n6361453",
+          "hora": "2026-12-31T12:35:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-riesgo-pais-vuelve-a-superar-los-800-puntos-y-los-adrs-op-2",
+      "titulo": "El riesgo país se disparó 40% en 2026 por la recesión y la incertidumbre electoral: que pasará en 2027",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-28T18:45:20-03:00",
+      "calor": 48,
+      "medios": [
+        "Infobae",
+        "Clarín",
+        "Página/12",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Tras su viaje a Estados Unidos, el Gobierno evaluará una visita de Milei a las provincias afectadas por las inundaciones",
+          "link": "https://tn.com.ar/politica/2026/12/31/tras-su-viaje-a-estados-unidos-el-gobierno-evaluara-una-visita-de-milei-a-las-provincias-afectadas-por-las-inundaciones/",
+          "hora": "2026-12-31T19:18:37-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "El riesgo país se disparó 40% en 2026 por la recesión y la incertidumbre electoral: que pasará en 2027",
+          "link": "https://www.clarin.com/economia/riesgo-pais-disparo-40-2026-recesion-incertidumbre-electoral-pasara-2027_0_aOC8u2KHpf.html",
+          "hora": "2026-12-31T13:48:03-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Edwin van der Sar terminó su viaje por Argentina con la visita a un ícono turístico y pasará Fin de Año en otro país de Sudamérica",
+          "link": "https://www.infobae.com/deportes/2026/12/31/edwin-van-der-sar-termino-su-viaje-por-argentina-con-la-visita-a-un-icono-turistico-y-pasara-fin-de-ano-en-otro-pais-de-sudamerica/",
+          "hora": "2026-12-31T13:11:46-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "2026: retraso cambiario y salto del riesgo país",
+          "link": "https://www.pagina12.com.ar/2026/12/31/2026-retraso-cambiario-y-salto-del-riesgo-pais/",
+          "hora": "2026-12-31T00:01:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "apartaron-de-la-causa-judicial-al-empresario-que-denuncio-a",
+      "titulo": "Apartaron de la causa judicial al empresario que denunció a Tapia y Toviggino por administración fraudulenta en la AFA",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-31T00:00:00-03:00",
+      "calor": 47,
+      "medios": [
+        "Clarín",
+        "La Nación",
+        "Ámbito",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Confirman que una empresa de Tofoni no puede ser querellante en una causa contra la AFA",
+          "link": "https://www.lanacion.com.ar/politica/confirman-que-una-empresa-de-tofoni-no-puede-ser-querellante-en-una-causa-contra-la-afa-nid31122026/",
+          "hora": "2026-12-31T17:39:44-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Un ciclón azotó el sur de Brasil: murieron dos mujeres y más de un millón de usuarios quedaron sin luz",
+          "link": "https://tn.com.ar/internacional/2026/12/31/un-ciclon-azoto-el-sur-de-brasil-murieron-dos-mujeres-y-mas-de-un-millon-de-usuarios-quedaron-sin-luz/",
+          "hora": "2026-12-31T15:22:07-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "Apartaron de la causa judicial al empresario que denunció a Tapia y Toviggino por administración fraudulenta en la AFA",
+          "link": "https://www.clarin.com/politica/apartaron-causa-judicial-empresario-denuncio-tapia-toviggino-administracion-fraudulenta-afa_0_hsUYpwAQsr.html",
+          "hora": "2026-12-31T13:54:09-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "El nuevo mapa empresario argentino: quiénes salieron de compras, quiénes quedaron en el camino y qué viene en 2027",
+          "link": "https://www.ambito.com/negocios/el-nuevo-mapa-empresario-argentino-quienes-salieron-compras-quienes-quedaron-el-camino-y-que-viene-2027-n6359574",
+          "hora": "2026-12-31T00:00:00-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "trump-designo-a-lee-zeldin-como-embajador-interino-de-estado",
+      "titulo": "Trump designó a Lee Zeldin como embajador interino de Estados Unidos ante la ONU",
+      "categoria": "otros",
+      "prioritaria": false,
+      "desde": "2026-12-31T20:27:25-03:00",
+      "calor": 47,
+      "medios": [
+        "Infobae"
+      ],
+      "en_x": true,
+      "posicion_x": 13,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Trump designó a Lee Zeldin como embajador interino de Estados Unidos ante la ONU",
+          "link": "https://www.infobae.com/estados-unidos/2026/12/31/trump-designo-a-lee-zeldin-como-embajador-interino-de-estados-unidos-ante-la-onu/",
+          "hora": "2026-12-31T20:27:25-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
       "id": "el-mensaje-de-fin-de-ano-de-victoria-villarruel-pude-escucha",
       "titulo": "El mensaje de fin de año de Victoria Villarruel: \"Pude escuchar la angustia de quienes enfrentan la incertidumbre laboral\"",
       "categoria": "politica",
       "prioritaria": true,
       "desde": "2026-12-30T20:53:18-03:00",
-      "calor": 47,
+      "calor": 46,
       "medios": [
         "Clarín",
         "La Nación",
@@ -1049,7 +1204,7 @@
       "categoria": "espectaculos",
       "prioritaria": false,
       "desde": "2026-12-30T21:59:35-03:00",
-      "calor": 47,
+      "calor": 46,
       "medios": [
         "Infobae",
         "Clarín",
@@ -1094,88 +1249,6 @@
           "titulo": "‘Merlina’: fecha de estreno de la tercera temporada de la serie de Netflix",
           "link": "https://www.infobae.com/entretenimiento/2026/12/31/merlina-fecha-de-estreno-de-la-tercera-temporada-de-la-serie-de-netflix/",
           "hora": "2026-12-30T21:59:35-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "una-avalancha-sepulto-una-aldea-en-la-india-y-dejo-al-menos",
-      "titulo": "Una avalancha sepultó una aldea en la India y dejó al menos 65 muertos y 25 desaparecidos",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-31T09:36:02-03:00",
-      "calor": 47,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Donald Trump promulgó una ley de seguridad aérea tras el choque que dejó 67 muertos en Washington",
-          "link": "https://www.infobae.com/estados-unidos/2026/12/31/el-presidente-donald-trump-promulgo-una-ley-de-seguridad-aerea-tras-el-choque-que-dejo-67-muertos-en-washington/",
-          "hora": "2026-12-31T19:26:09-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Video: un alud de nieve sepultó una aldea en la India y dejó al menos 65 muertos y 25 desaparecidos",
-          "link": "https://tn.com.ar/videos/internacional/2026/12/31/video-un-alud-de-nieve-sepulto-una-aldea-en-la-india-y-dejo-al-menos-65-muertos-y-25-desaparecidos/",
-          "hora": "2026-12-31T18:36:24-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Una avalancha sepultó una aldea en la India y dejó al menos 65 muertos y 25 desaparecidos",
-          "link": "https://tn.com.ar/internacional/2026/12/31/video-un-alud-de-nieve-sepulto-una-aldea-en-la-india-y-dejo-al-menos-65-muertos-y-25-desaparecidos/",
-          "hora": "2026-12-31T18:36:22-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Clausuraron el Hospital Privado de Mendoza tras un brote de meningitis que dejó dos muertos",
-          "link": "https://tn.com.ar/sociedad/2026/12/31/clausuraron-el-hospital-privado-de-mendoza-tras-un-brote-de-meningitis-que-dejo-dos-muertos/",
-          "hora": "2026-12-31T16:01:03-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Tragedia en la India: una avalancha sepultó un pueblo y hay más de 65 muertos y varios desaparecidos",
-          "link": "https://tn.com.ar/videos/internacional/2026/12/31/tragedia-en-la-india-una-avalancha-sepulto-un-pueblo-y-hay-mas-de-65-muertos-y-varios-desaparecidos/",
-          "hora": "2026-12-31T11:08:15-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Tras el brote mortal de meningitis, clausuran el principal hospital de PAMI en Mendoza por nuevas infecciones y fallas en los controles",
-          "link": "https://www.lanacion.com.ar/sociedad/tras-el-brote-mortal-de-meningitis-clausuran-el-principal-hospital-de-pami-en-mendoza-por-nuevas-nid30122026/",
-          "hora": "2026-12-31T09:36:02-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "trump-designo-a-lee-zeldin-como-embajador-interino-de-estado",
-      "titulo": "Trump designó a Lee Zeldin como embajador interino de Estados Unidos ante la ONU",
-      "categoria": "otros",
-      "prioritaria": false,
-      "desde": "2026-12-31T20:27:25-03:00",
-      "calor": 47,
-      "medios": [
-        "Infobae"
-      ],
-      "en_x": true,
-      "posicion_x": 13,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Trump designó a Lee Zeldin como embajador interino de Estados Unidos ante la ONU",
-          "link": "https://www.infobae.com/estados-unidos/2026/12/31/trump-designo-a-lee-zeldin-como-embajador-interino-de-estados-unidos-ante-la-onu/",
-          "hora": "2026-12-31T20:27:25-03:00"
         }
       ],
       "oficiales": [],
@@ -1291,97 +1364,6 @@
       "angulos": []
     },
     {
-      "id": "las-perlitas-de-las-vacaciones-de-lionel-messi-tres-horas-de",
-      "titulo": "Lionel Messi no para ni a fin de año: se entrenó en Leones FC, el club familiar que juega en la Primera C",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-30T15:47:54-03:00",
-      "calor": 45,
-      "medios": [
-        "La Nación",
-        "Clarín",
-        "Infobae"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "El canterano de Alianza Lima que la San Martín tiene en la mira para disputar la Liga 1 2027",
-          "link": "https://www.infobae.com/peru/deportes/2026/12/31/el-canterano-de-alianza-lima-que-la-san-martin-tiene-en-la-mira-para-disputar-la-liga-1-2027/",
-          "hora": "2026-12-31T20:44:00-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Fichó por club de Brasil, entrenó y no debutó: Luis Navea ,volante surgido de Alianza Lima, es nuevo jugador de Los Chankas",
-          "link": "https://www.infobae.com/peru/deportes/2026/12/31/ficho-por-club-de-brasil-entreno-y-no-debuto-luis-navea-volante-surgido-de-alianza-lima-es-nuevo-jugador-de-los-chankas/",
-          "hora": "2026-12-31T19:30:27-03:00"
-        },
-        {
-          "medio": "Clarín",
-          "titulo": "Lionel Messi no para ni a fin de año: se entrenó en Leones FC, el club familiar que juega en la Primera C",
-          "link": "https://www.clarin.com/deportes/lionel-messi-fin-ano-entreno-leones-fc-club-familiar-juega-primera-c_0_T94VGKmS5Z.html",
-          "hora": "2026-12-31T15:26:43-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Lionel Messi compartió una foto de su entrenamiento en la Argentina con la ropa de Leones FC",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/lionel-messi-compartio-una-foto-de-su-entrenamiento-en-la-argentina-con-la-ropa-de-leones-fc-nid31122026/",
-          "hora": "2026-12-31T14:06:49-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "javier-milei-cierra-el-ano-en-la-quinta-de-olivos-sin-vacaci",
-      "titulo": "Javier Milei cierra el año en la Quinta de Olivos, sin vacaciones y con la mira puesta en la reelección",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-31T11:07:31-03:00",
-      "calor": 45,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "Ámbito",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Javier Milei recibirá el Año Nuevo en la Quinta de Olivos y no se tomará vacaciones: cómo será su agenda de enero",
-          "link": "https://tn.com.ar/politica/2026/12/31/javier-milei-recibira-el-ano-nuevo-en-la-quinta-de-olivos-y-no-se-tomara-vacaciones-como-sera-su-agenda-de-enero/",
-          "hora": "2026-12-31T14:33:38-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Javier Milei cierra el año en la Quinta de Olivos, sin vacaciones y con la mira puesta en la reelección",
-          "link": "https://www.infobae.com/politica/2026/12/31/milei-cierra-el-ano-en-olivos-sin-vacaciones-y-con-la-mira-puesta-en-la-reeleccion/",
-          "hora": "2026-12-31T12:40:53-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Javier Milei no se toma vacaciones: festeja año nuevo en Olivos y ya piensa en 2027",
-          "link": "https://www.ambito.com/politica/javier-milei-no-toma-vacaciones-festeja-ano-nuevo-olivos-y-ya-piensa-2027-n6361453",
-          "hora": "2026-12-31T12:35:00-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Javier Milei pasa el fin de año en la quinta de Olivos y pone en pausa la agenda oficial hasta el lunes",
-          "link": "https://www.lanacion.com.ar/politica/milei-pasa-el-fin-de-ano-en-la-quinta-de-olivos-y-pone-en-pausa-la-agenda-oficial-hasta-el-lunes-nid31122026/",
-          "hora": "2026-12-31T11:07:31-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "real-hoy-a-cuanto-cotiza-la-moneda-brasilera-oficial-y-el-pr",
       "titulo": "🔴 Dólar oficial hoy y dólar blue: a cuánto cotizan este jueves 31 de diciembre",
       "categoria": "economia",
@@ -1401,7 +1383,7 @@
           "medio": "TN",
           "titulo": "🔴 Dólar oficial hoy y dólar blue: a cuánto cotizan este jueves 31 de diciembre",
           "link": "https://tn.com.ar/economia/2026/12/31/dolar-oficial-hoy-y-dolar-blue-a-cuanto-cotizan-este-jueves-31-de-diciembre/",
-          "hora": "2026-12-31T20:54:33-03:00"
+          "hora": "2026-12-31T21:26:33-03:00"
         },
         {
           "medio": "La Nación",
@@ -1616,84 +1598,6 @@
       "angulos": []
     },
     {
-      "id": "marta-fort-eligio-punta-del-este-para-cerrar-el-ano-microbik",
-      "titulo": "Marta Fort eligió Punta del Este para cerrar el año: microbikini, nuevo look y tarde de playa",
-      "categoria": "espectaculos",
-      "prioritaria": false,
-      "desde": "2026-12-31T12:06:59-03:00",
-      "calor": 43,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Marta Fort eligió Punta del Este para cerrar el año: microbikini, nuevo look y tarde de playa",
-          "link": "https://www.infobae.com/teleshow/2026/12/31/marta-fort-eligio-punta-del-este-para-cerrar-el-ano-microbikini-nuevo-look-y-tarde-de-playa/",
-          "hora": "2026-12-31T19:50:08-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Laurita Fernández deslumbró en Punta del Este con su look para cerrar el año: lentejuelas, crop top y minifalda",
-          "link": "https://tn.com.ar/estilo/celebridades/2026/12/31/laurita-fernandez-mostro-su-look-para-cerrar-el-ano-lentejuelas-crop-top-y-minifalda/",
-          "hora": "2026-12-31T13:45:01-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "En fotos: la reina Máxima despide el año en Punta del Este, con look de verano y un almuerzo familiar en José Ignacio",
-          "link": "https://www.lanacion.com.ar/espectaculos/personajes/en-fotos-la-reina-maxima-despide-el-ano-en-punta-del-este-con-look-de-verano-y-un-almuerzo-familiar-nid31122026/",
-          "hora": "2026-12-31T12:06:59-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "este-juego-exclusivo-de-ps3-ahora-funciona-en-pc-a-mas-de-20",
-      "titulo": "Este juego exclusivo de PS3 ahora funciona en PC a más de 200 FPS en 4K",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-31T13:58:45-03:00",
-      "calor": 43,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Este juego exclusivo de PS3 ahora funciona en PC a más de 200 FPS en 4K",
-          "link": "https://www.infobae.com/tecno/2026/12/31/este-juego-exclusivo-de-ps3-ahora-funciona-en-pc-a-mas-de-200-fps-en-4k/",
-          "hora": "2026-12-31T19:36:16-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "El exclusivo regalo de Lewis Hamilton para los trabajadores de Ferrari en las Fiestas: estiman que gastó US$120.000",
-          "link": "https://tn.com.ar/deportes/formula-1/2026/12/31/el-exclusivo-regalo-de-lewis-hamilton-para-los-trabajadores-de-ferrari-en-las-fiestas-estiman-que-gasto-us120000/",
-          "hora": "2026-12-31T19:25:43-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "A dos semanas del debut e incendio, así funciona el trambús: la opinión de los pasajeros",
-          "link": "https://www.lanacion.com.ar/sociedad/a-dos-semanas-del-debut-e-incendio-asi-funciona-el-trambus-la-opinion-de-los-pasajeros-y-la-nid31122026/",
-          "hora": "2026-12-31T13:58:45-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "la-india-crea-la-comision-para-aplicar-la-mayor-reforma-elec",
       "titulo": "Alerta por las cuentas provinciales: proyectan mayores presiones y déficit financiero en pleno año electoral",
       "categoria": "economia",
@@ -1765,31 +1669,6 @@
           "titulo": "Vaca Muerta y los empleos que vienen: solo uno de cada diez trabajadores en áreas operativas es mujer",
           "link": "https://www.clarin.com/energia-y-mineria/vaca-muerta-empleos-vienen-solo-trabajadores-areas-operativas-mujer_0_iUQDUmPUnt.html",
           "hora": "2026-12-31T16:01:53-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "sos-un-mentiroso-la-fuerte-respuesta-de-javier-milei-al-sena",
-      "titulo": "“Sos un mentiroso”: la fuerte discusión entre Javier Milei y Gerardo Zamora por un video en el que se lo ve bailando",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-30T16:31:09-03:00",
-      "calor": 42,
-      "medios": [
-        "Infobae"
-      ],
-      "en_x": true,
-      "posicion_x": 5,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "“Sos un mentiroso”: la fuerte discusión entre Javier Milei y Gerardo Zamora por un video en el que se lo ve bailando",
-          "link": "https://www.infobae.com/politica/2026/12/31/sos-un-mentiroso-la-fuerte-discusion-entre-javier-milei-y-gerardo-zamora-por-un-video-en-el-que-se-lo-ve-bailando/",
-          "hora": "2026-12-31T08:12:39-03:00"
         }
       ],
       "oficiales": [],
@@ -1881,38 +1760,94 @@
       "angulos": []
     },
     {
-      "id": "el-campo-lanzo-una-campana-solidaria-para-asistir-a-los-afec",
-      "titulo": "El campo lanzó una campaña solidaria para asistir a los afectados por las inundaciones en el norte del país",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-31T02:03:22-03:00",
+      "id": "donde-ver-you-can-see-everything-el-documental-de-nathan-fie",
+      "titulo": "Dónde ver ‘You Can See Everything’, el documental de Nathan Fielder sobre Elizabeth Holmes",
+      "categoria": "espectaculos",
+      "prioritaria": false,
+      "desde": "2026-12-30T22:05:34-03:00",
       "calor": 42,
       "medios": [
-        "Infobae",
         "La Nación",
-        "Clarín"
+        "Infobae",
+        "Página/12"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "Clarín",
-          "titulo": "El campo lanzó una campaña solidaria para asistir a los afectados por las inundaciones en el norte del país",
-          "link": "https://www.clarin.com/rural/campo-lanzo-campana-solidaria-asistir-afectados-inundaciones-norte-pais_0_RwwlV2M0bo.html",
-          "hora": "2026-12-31T16:53:09-03:00"
+          "medio": "Infobae",
+          "titulo": "Dónde ver ‘You Can See Everything’, el documental de Nathan Fielder sobre Elizabeth Holmes",
+          "link": "https://www.infobae.com/entretenimiento/2026/12/31/donde-ver-you-can-see-everything-el-documental-de-nathan-fielder-sobre-elizabeth-holmes/",
+          "hora": "2026-12-31T17:41:00-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Un documental pone en primer plano a “Las otras víctimas de Cromañón”",
+          "link": "https://www.pagina12.com.ar/2026/12/30/un-documental-pone-el-primer-plano-a-las-otras-victimas-de-cromanon/",
+          "hora": "2026-12-31T00:01:00-03:00"
         },
         {
           "medio": "La Nación",
-          "titulo": "Inundaciones: el campo lanzó una campaña solidaria para ayudar a las familias afectadas",
-          "link": "https://www.lanacion.com.ar/economia/campo/inundaciones-el-campo-lanzo-una-campana-solidaria-para-ayudar-a-las-familias-afectadas-nid31122026/",
-          "hora": "2026-12-31T14:13:57-03:00"
+          "titulo": "A 22 años de Cromañón, sobrevivientes y familiares de víctimas participaron en una misa",
+          "link": "https://www.lanacion.com.ar/sociedad/a-22-anos-de-cromanon-sobrevivientes-y-familiares-de-victimas-participaron-en-una-misa-nid30122026/",
+          "hora": "2026-12-30T22:05:34-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "una-avalancha-sepulto-una-aldea-en-la-india-y-dejo-al-menos",
+      "titulo": "Una avalancha sepultó una aldea en la India y dejó al menos 65 muertos y 25 desaparecidos",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-31T09:36:02-03:00",
+      "calor": 42,
+      "medios": [
+        "La Nación",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "Video: un alud de nieve sepultó una aldea en la India y dejó al menos 65 muertos y 25 desaparecidos",
+          "link": "https://tn.com.ar/videos/internacional/2026/12/31/video-un-alud-de-nieve-sepulto-una-aldea-en-la-india-y-dejo-al-menos-65-muertos-y-25-desaparecidos/",
+          "hora": "2026-12-31T18:36:24-03:00"
         },
         {
-          "medio": "Infobae",
-          "titulo": "“Pasé la peor Navidad de mi vida”: así viven las fiestas los afectados por las inundaciones en el Litoral",
-          "link": "https://www.infobae.com/sociedad/2026/12/31/pase-la-peor-navidad-de-mi-vida-asi-viven-las-fiestas-los-afectados-por-las-inundaciones-en-el-litoral/",
-          "hora": "2026-12-31T02:03:22-03:00"
+          "medio": "TN",
+          "titulo": "Una avalancha sepultó una aldea en la India y dejó al menos 65 muertos y 25 desaparecidos",
+          "link": "https://tn.com.ar/internacional/2026/12/31/video-un-alud-de-nieve-sepulto-una-aldea-en-la-india-y-dejo-al-menos-65-muertos-y-25-desaparecidos/",
+          "hora": "2026-12-31T18:36:22-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Clausuraron el Hospital Privado de Mendoza tras un brote de meningitis que dejó dos muertos",
+          "link": "https://tn.com.ar/sociedad/2026/12/31/clausuraron-el-hospital-privado-de-mendoza-tras-un-brote-de-meningitis-que-dejo-dos-muertos/",
+          "hora": "2026-12-31T16:01:03-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Tiene 1000 habitantes y está a 75 kilómetros de San Rafael: el pueblo de Mendoza con un lago de 9600 hectáreas",
+          "link": "https://tn.com.ar/sociedad/2026/12/31/tiene-1000-habitantes-y-esta-a-75-kilometros-de-san-rafael-el-pueblo-de-mendoza-con-un-lago-de-9600-hectareas/",
+          "hora": "2026-12-31T12:40:30-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Tragedia en la India: una avalancha sepultó un pueblo y hay más de 65 muertos y varios desaparecidos",
+          "link": "https://tn.com.ar/videos/internacional/2026/12/31/tragedia-en-la-india-una-avalancha-sepulto-un-pueblo-y-hay-mas-de-65-muertos-y-varios-desaparecidos/",
+          "hora": "2026-12-31T11:08:15-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Tras el brote mortal de meningitis, clausuran el principal hospital de PAMI en Mendoza por nuevas infecciones y fallas en los controles",
+          "link": "https://www.lanacion.com.ar/sociedad/tras-el-brote-mortal-de-meningitis-clausuran-el-principal-hospital-de-pami-en-mendoza-por-nuevas-nid30122026/",
+          "hora": "2026-12-31T09:36:02-03:00"
         }
       ],
       "oficiales": [],
@@ -1959,44 +1894,63 @@
       "angulos": []
     },
     {
-      "id": "la-reaccion-de-nicole-neumann-ante-los-rumores-de-separacion",
-      "titulo": "Los mejores memes y reacciones de la actuación estelar de Messi ante Argelia en el debut de Argentina en el Mundial",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-30T20:12:45-03:00",
+      "id": "sos-un-mentiroso-la-fuerte-respuesta-de-javier-milei-al-sena",
+      "titulo": "“Sos un mentiroso”: la fuerte discusión entre Javier Milei y Gerardo Zamora por un video en el que se lo ve bailando",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-30T16:31:09-03:00",
       "calor": 41,
       "medios": [
-        "Clarín",
+        "Infobae"
+      ],
+      "en_x": true,
+      "posicion_x": 6,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "“Sos un mentiroso”: la fuerte discusión entre Javier Milei y Gerardo Zamora por un video en el que se lo ve bailando",
+          "link": "https://www.infobae.com/politica/2026/12/31/sos-un-mentiroso-la-fuerte-discusion-entre-javier-milei-y-gerardo-zamora-por-un-video-en-el-que-se-lo-ve-bailando/",
+          "hora": "2026-12-31T08:12:39-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-campo-lanzo-una-campana-solidaria-para-asistir-a-los-afec",
+      "titulo": "El campo lanzó una campaña solidaria para asistir a los afectados por las inundaciones en el norte del país",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-31T02:03:22-03:00",
+      "calor": 41,
+      "medios": [
         "Infobae",
-        "La Nación"
+        "La Nación",
+        "Clarín"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "La Nación",
-          "titulo": "La reacción de Nicole Neumann ante los rumores de separación de Manu Urcera",
-          "link": "https://www.lanacion.com.ar/espectaculos/personajes/la-reaccion-de-nicole-neumann-ante-los-rumores-de-separacion-de-manu-urcera-nid31122026/",
-          "hora": "2026-12-31T13:57:03-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Los mejores memes y reacciones de la actuación estelar de Messi ante Argelia en el debut de Argentina en el Mundial",
-          "link": "https://www.infobae.com/deportes/2026/06/17/los-mejores-memes-y-reacciones-de-la-actuacion-estelar-de-messi-ante-argelia-en-el-debut-del-mundial/",
-          "hora": "2026-12-31T13:27:24-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "“Actuación indigna”, “naufragio total” y el trío “irreconocible”: las fuertes portadas en Francia tras la derrota ante España",
-          "link": "https://www.infobae.com/deportes/2026/07/14/actuacion-indigna-naufragio-total-y-el-trio-irreconocible-las-fuertes-portadas-en-francia-tras-la-derrota-ante-espana/",
-          "hora": "2026-12-31T13:23:30-03:00"
-        },
-        {
           "medio": "Clarín",
-          "titulo": "Los exiliados de la crisis del 2001: se fueron hace 25 años a España y nunca más volvieron",
-          "link": "https://www.clarin.com/sociedad/exiliados-crisis-2001-hace-25-anos-espana-volvieron_0_Mg6wgusGR4.html",
-          "hora": "2026-12-31T06:01:48-03:00"
+          "titulo": "El campo lanzó una campaña solidaria para asistir a los afectados por las inundaciones en el norte del país",
+          "link": "https://www.clarin.com/rural/campo-lanzo-campana-solidaria-asistir-afectados-inundaciones-norte-pais_0_RwwlV2M0bo.html",
+          "hora": "2026-12-31T16:53:09-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Inundaciones: el campo lanzó una campaña solidaria para ayudar a las familias afectadas",
+          "link": "https://www.lanacion.com.ar/economia/campo/inundaciones-el-campo-lanzo-una-campana-solidaria-para-ayudar-a-las-familias-afectadas-nid31122026/",
+          "hora": "2026-12-31T14:13:57-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "“Pasé la peor Navidad de mi vida”: así viven las fiestas los afectados por las inundaciones en el Litoral",
+          "link": "https://www.infobae.com/sociedad/2026/12/31/pase-la-peor-navidad-de-mi-vida-asi-viven-las-fiestas-los-afectados-por-las-inundaciones-en-el-litoral/",
+          "hora": "2026-12-31T02:03:22-03:00"
         }
       ],
       "oficiales": [],
@@ -2043,45 +1997,6 @@
       "angulos": []
     },
     {
-      "id": "agenda-de-tv-y-streaming-del-domingo-chelsea-united-y-arsena-3",
-      "titulo": "La Roma avanza por Alejandro Garnacho: contra quiénes compite y los detalles de la negociación",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-27T00:00:00-03:00",
-      "calor": 40,
-      "medios": [
-        "La Nación",
-        "Infobae",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "La Roma avanza por Alejandro Garnacho: contra quiénes compite y los detalles de la negociación",
-          "link": "https://www.infobae.com/deportes/2026/12/31/la-roma-avanza-por-alejandro-garnacho-contra-quienes-compite-y-los-detalles-de-la-negociacion/",
-          "hora": "2026-12-31T13:47:34-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Alejandro Garnacho le habría dado el “sí” a Roma para relanzar su carrera rodeado de argentinos",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/alejandro-garnacho-le-habria-dado-el-si-a-roma-para-relanzar-su-carrera-rodeado-de-argentinos-nid31122026/",
-          "hora": "2026-12-31T13:40:25-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Alejandro Garnacho está a un paso de desembarcar en un gigante de Italia tras un semestre para el olvido en el Aston Villa",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/31/aseguran-que-alejandro-garnacho-dio-el-si-y-esta-a-un-paso-de-jugar-en-un-importante-club-italiano/",
-          "hora": "2026-12-31T11:53:08-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "un-concejal-de-la-libertad-avanza-fue-detenido-en-un-operati",
       "titulo": "La Libertad Avanza apartó al coordinador de San Vicente tras la detención de un concejal",
       "categoria": "politica",
@@ -2114,101 +2029,6 @@
           "titulo": "La Libertad Avanza apartó al coordinador de San Vicente tras la detención de un concejal",
           "link": "https://www.infobae.com/politica/2026/12/31/la-libertad-avanza-aparto-al-coordinador-de-san-vicente-tras-la-detencion-de-un-concejal/",
           "hora": "2026-12-31T00:00:19-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "quien-era-ana-gabriela-esparza-flores-la-esposa-del-futbolis",
-      "titulo": "El emotivo balance de Julián Álvarez en 2026: del tesoro que guarda de Messi a cómo lo cambió ser padre",
-      "categoria": "deportes",
-      "prioritaria": false,
-      "desde": "2026-12-30T19:27:34-03:00",
-      "calor": 40,
-      "medios": [
-        "Infobae",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "“Cambió nuestra forma de entender la vida”: el posteo de Julián Álvarez para despedir su primer año como papá",
-          "link": "https://tn.com.ar/deportes/futbol/2026/12/31/cambio-nuestra-forma-de-entender-la-vida-el-posteo-de-julian-alvarez-para-despedir-su-primer-ano-como-papa/",
-          "hora": "2026-12-31T20:31:50-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Representante de Julián Quiñones confesó que el jugador está “devastado” por la muerte de su esposa Ana Gabriela: “En Colombia diríamos ‘aporreado’”",
-          "link": "https://www.infobae.com/colombia/2026/12/31/representante-de-julian-quinones-confeso-que-el-jugador-esta-devastado-por-la-muerte-de-su-esposa-ana-gabriela-en-colombia-diriamos-aporreado/",
-          "hora": "2026-12-31T20:06:43-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Paola Rojas le habría mentido a su familia para participar en Secreto Millonario, según Ana María Alvarado",
-          "link": "https://www.infobae.com/mexico/2026/12/31/paola-rojas-le-habria-mentido-a-su-familia-para-participar-en-secreto-millonario-segun-ana-maria-alvarado/",
-          "hora": "2026-12-31T19:34:24-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "El emotivo balance de Julián Álvarez en 2026: del tesoro que guarda de Messi a cómo lo cambió ser padre",
-          "link": "https://www.infobae.com/deportes/2026/12/31/el-emotivo-balance-de-julian-alvarez-en-2026-del-tesoro-que-guarda-de-messi-a-como-lo-cambio-ser-padre/",
-          "hora": "2026-12-31T15:22:47-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "el-gobernador-de-misiones-pidio-ayuda-a-nacion-ante-las-demo",
-      "titulo": "El gobernador de Misiones pidió ayuda a Nación ante las demoras de 72 horas en el paso fronterizo con Paraguay",
-      "categoria": "politica",
-      "prioritaria": true,
-      "desde": "2026-12-30T21:26:27-03:00",
-      "calor": 40,
-      "medios": [
-        "La Nación",
-        "Página/12",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "TN",
-          "titulo": "Ante el colapso en el paso fronterizo con Paraguay, ARCA anunció medidas para agilizar el cruce de camiones a Encarnación",
-          "link": "https://tn.com.ar/politica/2026/12/31/ante-el-colapso-en-el-paso-fronterizo-con-paraguay-arca-anuncio-medidas-para-agilizar-el-cruce-de-camiones-a-encarnacion/",
-          "hora": "2026-12-31T11:09:42-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El intendente de Posadas desafía al gobernador Passalacqua: “Misiones necesita cambiar su rumbo”",
-          "link": "https://www.lanacion.com.ar/politica/el-intendente-de-posadas-desafia-al-gobernador-passalacqua-misiones-necesita-cambiar-su-rumbo-nid31122026/",
-          "hora": "2026-12-31T10:39:06-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "De Juana Tinelli a Balthazar Gravier, los herederos de los famosos que se animaron a cambiar de rumbo",
-          "link": "https://www.lanacion.com.ar/espectaculos/personajes/de-juana-tinelli-a-balthazar-gravier-los-herederos-de-los-famosos-que-se-animaron-a-cambiar-de-rumbo-nid30122026/",
-          "hora": "2026-12-31T06:00:00-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Misiones reclama ayuda urgente a la Nación por las inundaciones",
-          "link": "https://www.pagina12.com.ar/2026/12/30/misiones-reclama-ayuda-urgente-a-la-nacion-por-las-inundaciones/",
-          "hora": "2026-12-31T00:01:01-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "El gobernador de Misiones pidió ayuda a Nación ante las demoras de 72 horas en el paso fronterizo con Paraguay",
-          "link": "https://www.lanacion.com.ar/politica/el-gobernador-de-misiones-pidio-ayuda-a-nacion-ante-las-demoras-de-72-horas-en-el-paso-fronterizo-nid30122026/",
-          "hora": "2026-12-30T21:26:27-03:00"
         }
       ],
       "oficiales": [],
@@ -2299,50 +2119,6 @@
       "angulos": []
     },
     {
-      "id": "descubren-un-canal-perdido-hace-160-anos-en-jerusalen-que-co",
-      "titulo": "Descubren un canal perdido hace 160 años en Jerusalén que construyeron los reyes de Judá en el siglo VIII a.C.",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-31T10:11:45-03:00",
-      "calor": 40,
-      "medios": [
-        "La Nación",
-        "Infobae"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Descubren bajo Jerusalén un canal de 2.800 años: la obra hidráulica que revela una ciudad planificada",
-          "link": "https://www.infobae.com/america/ciencia-america/2026/12/31/descubren-bajo-jerusalen-un-canal-de-2800-anos-la-obra-hidraulica-que-revela-una-ciudad-planificada/",
-          "hora": "2026-12-31T19:41:53-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "San Isidro: finalizó una megaobra hidráulica clave para evitar anegamientos y reabrió así una calle cerrada desde 2022",
-          "link": "https://www.lanacion.com.ar/sociedad/san-isidro-finalizo-una-megaobra-hidraulica-clave-para-evitar-anegamientos-y-reabrio-asi-una-calle-nid31122026/",
-          "hora": "2026-12-31T17:10:29-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Descubren un canal perdido hace 160 años en Jerusalén que construyeron los reyes de Judá en el siglo VIII a.C.",
-          "link": "https://www.lanacion.com.ar/ciencia/descubren-un-canal-perdido-hace-160-anos-en-jerusalen-que-construyeron-los-reyes-de-juda-en-el-siglo-nid31122026/",
-          "hora": "2026-12-31T16:19:36-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "Montaron dos puentes de 115 toneladas cada uno en 48 horas: esta es la megaobra que reduce los tiempos de cruce en el norte de la Ciudad",
-          "link": "https://www.lanacion.com.ar/sociedad/montaron-dos-puentes-de-115-toneladas-en-48-horas-esta-es-la-megaobra-que-beneficia-a-15000-autos-en-nid29122026/",
-          "hora": "2026-12-31T10:11:45-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
       "id": "el-gobierno-autorizo-formalmente-la-compra-del-70-de-metroga",
       "titulo": "El Gobierno autorizó formalmente la compra del 70% de Metrogas por parte de Edenor por US$780 millones",
       "categoria": "economia",
@@ -2382,81 +2158,38 @@
       "angulos": []
     },
     {
-      "id": "retiran-diazepam-y-otros-tres-productos-medicos-en-peru-dige",
-      "titulo": "Retiran diazepam y otros tres productos médicos en Perú: Digemid detectó irregularidades y dispuso su destrucción",
-      "categoria": "otros",
+      "id": "agenda-de-tv-y-streaming-del-domingo-chelsea-united-y-arsena-3",
+      "titulo": "La Roma avanza por Alejandro Garnacho: contra quiénes compite y los detalles de la negociación",
+      "categoria": "deportes",
       "prioritaria": false,
-      "desde": "2026-12-31T13:56:10-03:00",
-      "calor": 40,
-      "medios": [
-        "Infobae",
-        "Página/12"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "Infobae",
-          "titulo": "Precio del euro hoy en Perú: cotización de cierre del 31 de diciembre, fin de año",
-          "link": "https://www.infobae.com/peru/2026/12/31/precio-del-euro-hoy-en-peru-cotizacion-de-cierre-del-31-de-diciembre/",
-          "hora": "2026-12-31T20:57:04-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Las cinco renovaciones del Domingo Dianderas para buscar el título de la Copa Perú 2027",
-          "link": "https://www.infobae.com/peru/deportes/2026/12/31/las-cinco-renovaciones-del-domingo-dianderas-para-buscar-el-titulo-de-la-copa-peru-2027/",
-          "hora": "2026-12-31T20:03:08-03:00"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Retiran diazepam y otros tres productos médicos en Perú: Digemid detectó irregularidades y dispuso su destrucción",
-          "link": "https://www.infobae.com/peru/2026/12/31/retiran-diazepam-y-otros-tres-productos-medicos-en-peru-digemid-detecto-irregularidades-y-dispuso-su-destruccion/",
-          "hora": "2026-12-31T19:53:07-03:00"
-        },
-        {
-          "medio": "Página/12",
-          "titulo": "Cambio de enfoque en la Copa Davis: sin pareja de doblistas después de diez años",
-          "link": "https://www.pagina12.com.ar/2026/12/31/cambio-de-enfoque-en-la-copa-davis-sin-pareja-de-doblistas-despues-de-diez-anos/",
-          "hora": "2026-12-31T13:56:10-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "el-riesgo-pais-vuelve-a-superar-los-800-puntos-y-los-adrs-op",
-      "titulo": "La Argentina cerró el año a contramano de Wall Street y el peso resistió la devaluación regional",
-      "categoria": "economia",
-      "prioritaria": true,
-      "desde": "2026-12-28T18:45:20-03:00",
+      "desde": "2026-12-27T00:00:00-03:00",
       "calor": 39,
       "medios": [
+        "La Nación",
         "Infobae",
-        "Ámbito"
+        "TN"
       ],
       "en_x": false,
       "posicion_x": null,
       "en_google": false,
       "notas": [
         {
-          "medio": "Ámbito",
-          "titulo": "Wall Street cerró en rojo tras repunte del petróleo y rendimientos de bonos en la última rueda del año",
-          "link": "https://www.ambito.com/finanzas/wall-street-retrocede-la-ultima-rueda-del-ano-la-disparada-del-petroleo-y-los-nuevos-aranceles-eeuu-n6361427",
-          "hora": "2026-12-31T19:03:00-03:00"
-        },
-        {
-          "medio": "Ámbito",
-          "titulo": "Las acciones argentinas operaron con volatilidad en Wall Street y cerraron un año de bajas",
-          "link": "https://www.ambito.com/finanzas/las-acciones-argentinas-operan-volatilidad-wall-street-y-cierran-un-ano-bajas-n6361575",
-          "hora": "2026-12-31T18:55:00-03:00"
-        },
-        {
           "medio": "Infobae",
-          "titulo": "La Argentina cerró el año a contramano de Wall Street y el peso resistió la devaluación regional",
-          "link": "https://www.infobae.com/economia/2026/12/31/la-argentina-cerro-el-ano-a-contramano-de-wall-street-y-el-peso-resistio-la-devaluacion-regional/",
-          "hora": "2026-12-31T02:10:55-03:00"
+          "titulo": "La Roma avanza por Alejandro Garnacho: contra quiénes compite y los detalles de la negociación",
+          "link": "https://www.infobae.com/deportes/2026/12/31/la-roma-avanza-por-alejandro-garnacho-contra-quienes-compite-y-los-detalles-de-la-negociacion/",
+          "hora": "2026-12-31T13:47:34-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Alejandro Garnacho le habría dado el “sí” a Roma para relanzar su carrera rodeado de argentinos",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/alejandro-garnacho-le-habria-dado-el-si-a-roma-para-relanzar-su-carrera-rodeado-de-argentinos-nid31122026/",
+          "hora": "2026-12-31T13:40:25-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Alejandro Garnacho está a un paso de desembarcar en un gigante de Italia tras un semestre para el olvido en el Aston Villa",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/31/aseguran-que-alejandro-garnacho-dio-el-si-y-esta-a-un-paso-de-jugar-en-un-importante-club-italiano/",
+          "hora": "2026-12-31T11:53:08-03:00"
         }
       ],
       "oficiales": [],
@@ -2502,11 +2235,11 @@
       "angulos": []
     },
     {
-      "id": "a-donde-vas-tan-elegante-leo-messi-eligio-la-camiseta-de-un",
-      "titulo": "Patricia Cerezo, espectacular de rojo, confía en su amiga Paloma Cuevas en su debut en las Campanadas de Telemadrid",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-30T20:11:56-03:00",
+      "id": "quien-era-ana-gabriela-esparza-flores-la-esposa-del-futbolis-2",
+      "titulo": "El emotivo balance de Julián Álvarez en 2026: del tesoro que guarda de Messi a cómo lo cambió ser padre",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-30T19:27:34-03:00",
       "calor": 39,
       "medios": [
         "Infobae",
@@ -2518,21 +2251,21 @@
       "notas": [
         {
           "medio": "Infobae",
-          "titulo": "Patricia Cerezo, espectacular de rojo, confía en su amiga Paloma Cuevas en su debut en las Campanadas de Telemadrid",
-          "link": "https://www.infobae.com/america/agencias/2026/12/31/patricia-cerezo-espectacular-de-rojo-confia-en-su-amiga-paloma-cuevas-en-su-debut-en-las-campanadas-de-telemadrid/",
-          "hora": "2026-12-31T19:45:32-03:00"
+          "titulo": "\"Me salvaron la vida\": el mensaje de Luck Ra para despedir su año más difícil",
+          "link": "https://www.infobae.com/teleshow/2026/12/31/me-salvaron-la-vida-el-mensaje-de-luck-ra-para-despedir-su-ano-mas-dificil/",
+          "hora": "2026-12-31T20:43:36-03:00"
         },
         {
           "medio": "TN",
-          "titulo": "Adiós a los estantes repletos de adornos: la tendencia para 2027 que despeja la pared y hace la casa más elegante",
-          "link": "https://tn.com.ar/sociedad/2026/12/31/adios-a-los-estantes-repletos-de-adornos-la-tendencia-para-2027-que-despeja-la-pared-y-hace-la-casa-mas-elegante/",
-          "hora": "2026-12-31T15:45:52-03:00"
+          "titulo": "“Cambió nuestra forma de entender la vida”: el posteo de Julián Álvarez para despedir su primer año como papá",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/31/cambio-nuestra-forma-de-entender-la-vida-el-posteo-de-julian-alvarez-para-despedir-su-primer-ano-como-papa/",
+          "hora": "2026-12-31T20:31:50-03:00"
         },
         {
-          "medio": "TN",
-          "titulo": "Rossella y Patricia Della Giovampaola marcaron tendencia en un almuerzo de moda en Punta del Este",
-          "link": "https://tn.com.ar/estilo/celebridades/2026/12/31/rossella-y-patricia-della-giovampaola-marcaron-tendencia-en-un-almuerzo-de-moda-en-punta-del-este/",
-          "hora": "2026-12-31T13:45:18-03:00"
+          "medio": "Infobae",
+          "titulo": "El emotivo balance de Julián Álvarez en 2026: del tesoro que guarda de Messi a cómo lo cambió ser padre",
+          "link": "https://www.infobae.com/deportes/2026/12/31/el-emotivo-balance-de-julian-alvarez-en-2026-del-tesoro-que-guarda-de-messi-a-como-lo-cambio-ser-padre/",
+          "hora": "2026-12-31T15:22:47-03:00"
         }
       ],
       "oficiales": [],
@@ -2610,11 +2343,11 @@
       "angulos": []
     },
     {
-      "id": "la-inseguridad-y-la-relacion-con-el-pro-marcan-la-estrategia",
-      "titulo": "La inseguridad y la relación con el PRO marcan la estrategia del Gobierno en la batalla electoral más importante",
-      "categoria": "politica",
+      "id": "la-tension-electoral-impulsa-la-compra-de-dolares-noviembre",
+      "titulo": "La tensión electoral impulsa la compra de dólares: noviembre marcó un máximo anual y más billetes fuera del sistema local",
+      "categoria": "economia",
       "prioritaria": true,
-      "desde": "2026-12-31T02:00:28-03:00",
+      "desde": "2026-12-31T02:12:40-03:00",
       "calor": 39,
       "medios": [
         "Infobae",
@@ -2625,60 +2358,22 @@
       "en_google": false,
       "notas": [
         {
-          "medio": "TN",
-          "titulo": "El Gobierno apuesta a la estabilidad del dólar y la baja de la inflación para fortalecer su estrategia electoral en 2027",
-          "link": "https://tn.com.ar/politica/2026/12/31/el-gobierno-apuesta-a-la-estabilidad-del-dolar-y-la-baja-de-la-inflacion-para-fortalecer-su-estrategia-electoral-en-2027/",
-          "hora": "2026-12-31T19:07:16-03:00"
+          "medio": "Infobae",
+          "titulo": "Una estudiante con sordera hizo historia en San Marcos al sustentar su tesis de Educación Física y graduarse con máximos honore",
+          "link": "https://www.infobae.com/peru/2027/01/01/una-estudiante-con-sordera-hizo-historia-en-san-marcos-al-sustentar-su-tesis-de-educacion-fisica-y-graduarse-con-maximos-honore/",
+          "hora": "2026-12-31T21:21:35-03:00"
         },
         {
           "medio": "TN",
-          "titulo": "El Gobierno diseña su estrategia para el año electoral: el futuro del cepo y movimientos en la Justicia",
-          "link": "https://tn.com.ar/politica/2026/12/31/los-nombres-que-suenan-para-reemplazar-a-santilli-durante-la-campana-las-dudas-por-el-cepo-y-los-movimientos-en-la-justicia/",
-          "hora": "2026-12-31T05:44:00-03:00"
+          "titulo": "Con ayuda de la IA, un estudiante encontró un posible planeta desconocido en el sistema solar",
+          "link": "https://tn.com.ar/tecno/novedades/2026/12/31/con-ayuda-de-la-ia-un-estudiante-encontro-un-posible-planeta-desconocido-en-el-sistema-solar/",
+          "hora": "2026-12-31T16:34:35-03:00"
         },
         {
           "medio": "Infobae",
-          "titulo": "La inseguridad y la relación con el PRO marcan la estrategia del Gobierno en la batalla electoral más importante",
-          "link": "https://www.infobae.com/politica/2026/12/31/la-inseguridad-y-la-relacion-con-el-pro-marcan-la-estrategia-del-gobierno-en-la-batalla-electoral-mas-importante/",
-          "hora": "2026-12-31T02:00:28-03:00"
-        }
-      ],
-      "oficiales": [],
-      "resumen": null,
-      "angulos": []
-    },
-    {
-      "id": "vamos-a-pasar-ano-nuevo-bajo-un-arbol-mas-de-1-100-personas",
-      "titulo": "San Telmo: un vendedor ambulante atacó a un hombre que no quiso comprarle, se enfrentó con la Policía y terminó detenido",
-      "categoria": "social",
-      "prioritaria": true,
-      "desde": "2026-12-31T06:01:49-03:00",
-      "calor": 39,
-      "medios": [
-        "La Nación",
-        "TN"
-      ],
-      "en_x": false,
-      "posicion_x": null,
-      "en_google": false,
-      "notas": [
-        {
-          "medio": "La Nación",
-          "titulo": "Piquet vs. Salazar: lo levantó en la ruta, lo ayudó a llegar a la F. 1 y un día lo atacó a los golpes en medio de una carrera",
-          "link": "https://www.lanacion.com.ar/deportes/automovilismo/piquet-vs-salazar-lo-levanto-en-la-ruta-lo-ayudo-a-llegar-a-la-f-1-y-un-dia-lo-ataco-a-los-golpes-en-nid31122026/",
-          "hora": "2026-12-31T19:04:49-03:00"
-        },
-        {
-          "medio": "La Nación",
-          "titulo": "San Telmo: un vendedor ambulante atacó a un hombre que no quiso comprarle, se enfrentó con la Policía y terminó detenido",
-          "link": "https://www.lanacion.com.ar/seguridad/san-telmo-un-vendedor-ambulante-ataco-a-un-hombre-que-no-quiso-comprarle-se-enfrento-con-la-policia-nid31122026/",
-          "hora": "2026-12-31T16:37:10-03:00"
-        },
-        {
-          "medio": "TN",
-          "titulo": "Video: un hombre atacó a golpes a dos policías en San Telmo y tuvieron que intervenir siete efectivos para reducirlo",
-          "link": "https://tn.com.ar/policiales/2026/12/31/video-un-hombre-ataco-a-golpes-a-dos-policias-en-san-telmo-y-tuvieron-que-intervenir-siete-efectivos-para-reducirlo/",
-          "hora": "2026-12-31T13:55:08-03:00"
+          "titulo": "La tensión electoral impulsa la compra de dólares: noviembre marcó un máximo anual y más billetes fuera del sistema local",
+          "link": "https://www.infobae.com/economia/2026/12/31/la-tension-electoral-impulsa-la-compra-de-dolares-noviembre-marco-un-maximo-anual-y-mas-billetes-fuera-del-sistema-local/",
+          "hora": "2026-12-31T02:12:40-03:00"
         }
       ],
       "oficiales": [],
@@ -2760,6 +2455,279 @@
       "oficiales": [],
       "resumen": null,
       "angulos": []
+    },
+    {
+      "id": "estados-unidos-pone-aranceles-al-cobre-en-un-mercado-dominad",
+      "titulo": "Estados Unidos pone aranceles al cobre en un mercado dominado por China: qué cambia para la Argentina",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-31T08:59:26-03:00",
+      "calor": 39,
+      "medios": [
+        "Infobae",
+        "La Nación",
+        "Clarín"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Clarín",
+          "titulo": "Estados Unidos pone aranceles al cobre en un mercado dominado por China: qué cambia para la Argentina",
+          "link": "https://www.clarin.com/energia-y-mineria/estados-unidos-pone-aranceles-cobre-mercado-dominado-china-cambia-argentina_0_VIXP9LSoQP.html",
+          "hora": "2026-12-31T13:07:27-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "Aranceles de Trump al cobre: cómo afectan a la Argentina",
+          "link": "https://www.lanacion.com.ar/economia/sorprende-trump-con-una-medida-que-afecta-a-uno-de-los-negocios-estrella-de-la-argentina-en-los-nid31122026/",
+          "hora": "2026-12-31T10:25:34-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Trump impuso un arancel del 15% al cobre refinado y el precio del metal se disparó en el mundo",
+          "link": "https://www.infobae.com/estados-unidos/2026/12/31/trump-impuso-un-arancel-del-15-al-cobre-refinado-y-el-precio-del-metal-se-disparo-en-el-mundo/",
+          "hora": "2026-12-31T08:59:26-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "meta-google-y-tiktok-no-lograron-frenar-una-ley-que-bloquea",
+      "titulo": "Meta, Google y TikTok no lograron frenar una ley que bloquea el acceso de los chicos a las redes sociales",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-31T11:25:25-03:00",
+      "calor": 39,
+      "medios": [
+        "Infobae",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Andy Cohen anunció por redes sociales su compromiso con Kevin Sobieski",
+          "link": "https://www.infobae.com/entretenimiento/2026/12/31/andy-cohen-anuncio-por-redes-sociales-su-compromiso-con-kevin-sobieski/",
+          "hora": "2026-12-31T19:15:43-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "La viuda del arquero del Santos denunció que se hacen pasar por ella en TikTok y usan fotos de su familia: “Tengamos empatía”",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/31/la-viuda-del-arquero-del-santos-denuncio-que-se-hacen-pasar-por-ella-en-tiktok-y-usan-fotos-de-su-familia-tengamos-empatia/",
+          "hora": "2026-12-31T16:06:34-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Meta, Google y TikTok no lograron frenar una ley que bloquea el acceso de los chicos a las redes sociales",
+          "link": "https://tn.com.ar/tecno/redes-sociales/2026/12/31/meta-google-y-tiktok-no-lograron-frenar-una-ley-que-bloquea-el-acceso-de-los-chicos-a-las-redes-sociales/",
+          "hora": "2026-12-31T11:25:25-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "retiran-diazepam-y-otros-tres-productos-medicos-en-peru-dige",
+      "titulo": "Las cinco renovaciones del Domingo Dianderas para buscar el título de la Copa Perú 2027",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-31T13:56:10-03:00",
+      "calor": 39,
+      "medios": [
+        "Infobae",
+        "Página/12"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Infobae",
+          "titulo": "Precio del euro hoy en Perú: cotización de cierre del 31 de diciembre, fin de año",
+          "link": "https://www.infobae.com/peru/2026/12/31/precio-del-euro-hoy-en-peru-cotizacion-de-cierre-del-31-de-diciembre/",
+          "hora": "2026-12-31T20:57:04-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Las cinco renovaciones del Domingo Dianderas para buscar el título de la Copa Perú 2027",
+          "link": "https://www.infobae.com/peru/deportes/2026/12/31/las-cinco-renovaciones-del-domingo-dianderas-para-buscar-el-titulo-de-la-copa-peru-2027/",
+          "hora": "2026-12-31T20:03:08-03:00"
+        },
+        {
+          "medio": "Página/12",
+          "titulo": "Cambio de enfoque en la Copa Davis: sin pareja de doblistas después de diez años",
+          "link": "https://www.pagina12.com.ar/2026/12/31/cambio-de-enfoque-en-la-copa-davis-sin-pareja-de-doblistas-despues-de-diez-anos/",
+          "hora": "2026-12-31T13:56:10-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "el-riesgo-pais-vuelve-a-superar-los-800-puntos-y-los-adrs-op",
+      "titulo": "La Argentina cerró el año a contramano de Wall Street y el peso resistió la devaluación regional",
+      "categoria": "economia",
+      "prioritaria": true,
+      "desde": "2026-12-28T18:45:20-03:00",
+      "calor": 38,
+      "medios": [
+        "Infobae",
+        "Ámbito"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "Ámbito",
+          "titulo": "Wall Street cerró en rojo tras repunte del petróleo y rendimientos de bonos en la última rueda del año",
+          "link": "https://www.ambito.com/finanzas/wall-street-retrocede-la-ultima-rueda-del-ano-la-disparada-del-petroleo-y-los-nuevos-aranceles-eeuu-n6361427",
+          "hora": "2026-12-31T19:03:00-03:00"
+        },
+        {
+          "medio": "Ámbito",
+          "titulo": "Las acciones argentinas operaron con volatilidad en Wall Street y cerraron un año de bajas",
+          "link": "https://www.ambito.com/finanzas/las-acciones-argentinas-operan-volatilidad-wall-street-y-cierran-un-ano-bajas-n6361575",
+          "hora": "2026-12-31T18:55:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "La Argentina cerró el año a contramano de Wall Street y el peso resistió la devaluación regional",
+          "link": "https://www.infobae.com/economia/2026/12/31/la-argentina-cerro-el-ano-a-contramano-de-wall-street-y-el-peso-resistio-la-devaluacion-regional/",
+          "hora": "2026-12-31T02:10:55-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "la-inseguridad-y-la-relacion-con-el-pro-marcan-la-estrategia",
+      "titulo": "La inseguridad y la relación con el PRO marcan la estrategia del Gobierno en la batalla electoral más importante",
+      "categoria": "politica",
+      "prioritaria": true,
+      "desde": "2026-12-31T02:00:28-03:00",
+      "calor": 38,
+      "medios": [
+        "Infobae",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "El Gobierno apuesta a la estabilidad del dólar y la baja de la inflación para fortalecer su estrategia electoral en 2027",
+          "link": "https://tn.com.ar/politica/2026/12/31/el-gobierno-apuesta-a-la-estabilidad-del-dolar-y-la-baja-de-la-inflacion-para-fortalecer-su-estrategia-electoral-en-2027/",
+          "hora": "2026-12-31T19:07:16-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "El Gobierno diseña su estrategia para el año electoral: el futuro del cepo y movimientos en la Justicia",
+          "link": "https://tn.com.ar/politica/2026/12/31/los-nombres-que-suenan-para-reemplazar-a-santilli-durante-la-campana-las-dudas-por-el-cepo-y-los-movimientos-en-la-justicia/",
+          "hora": "2026-12-31T05:44:00-03:00"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "La inseguridad y la relación con el PRO marcan la estrategia del Gobierno en la batalla electoral más importante",
+          "link": "https://www.infobae.com/politica/2026/12/31/la-inseguridad-y-la-relacion-con-el-pro-marcan-la-estrategia-del-gobierno-en-la-batalla-electoral-mas-importante/",
+          "hora": "2026-12-31T02:00:28-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "vamos-a-pasar-ano-nuevo-bajo-un-arbol-mas-de-1-100-personas",
+      "titulo": "San Telmo: un vendedor ambulante atacó a un hombre que no quiso comprarle, se enfrentó con la Policía y terminó detenido",
+      "categoria": "social",
+      "prioritaria": true,
+      "desde": "2026-12-31T06:01:49-03:00",
+      "calor": 38,
+      "medios": [
+        "La Nación",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "La Nación",
+          "titulo": "Piquet vs. Salazar: lo levantó en la ruta, lo ayudó a llegar a la F. 1 y un día lo atacó a los golpes en medio de una carrera",
+          "link": "https://www.lanacion.com.ar/deportes/automovilismo/piquet-vs-salazar-lo-levanto-en-la-ruta-lo-ayudo-a-llegar-a-la-f-1-y-un-dia-lo-ataco-a-los-golpes-en-nid31122026/",
+          "hora": "2026-12-31T19:04:49-03:00"
+        },
+        {
+          "medio": "La Nación",
+          "titulo": "San Telmo: un vendedor ambulante atacó a un hombre que no quiso comprarle, se enfrentó con la Policía y terminó detenido",
+          "link": "https://www.lanacion.com.ar/seguridad/san-telmo-un-vendedor-ambulante-ataco-a-un-hombre-que-no-quiso-comprarle-se-enfrento-con-la-policia-nid31122026/",
+          "hora": "2026-12-31T16:37:10-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Video: un hombre atacó a golpes a dos policías en San Telmo y tuvieron que intervenir siete efectivos para reducirlo",
+          "link": "https://tn.com.ar/policiales/2026/12/31/video-un-hombre-ataco-a-golpes-a-dos-policias-en-san-telmo-y-tuvieron-que-intervenir-siete-efectivos-para-reducirlo/",
+          "hora": "2026-12-31T13:55:08-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
+    },
+    {
+      "id": "river-busca-a-un-futbolista-argentino-que-juega-en-brasil-as",
+      "titulo": "River busca a un futbolista argentino que juega en Brasil: aseguran que ya ofreció US$10 millones por su pase",
+      "categoria": "deportes",
+      "prioritaria": false,
+      "desde": "2026-12-31T12:07:05-03:00",
+      "calor": 38,
+      "medios": [
+        "Clarín",
+        "TN"
+      ],
+      "en_x": false,
+      "posicion_x": null,
+      "en_google": false,
+      "notas": [
+        {
+          "medio": "TN",
+          "titulo": "River busca a un futbolista argentino que juega en Brasil: aseguran que ya ofreció US$10 millones por su pase",
+          "link": "https://tn.com.ar/deportes/futbol/2026/12/31/river-busca-a-un-futbolista-argentino-que-juega-en-brasil-aseguran-que-ya-ofrecio-us10-millones-por-su-pase/",
+          "hora": "2026-12-31T16:30:13-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Los chef aseguran: “Para que las papas al horno queden bien crocantes, hay que hervirlas unos minutos antes de llevarlas al horno”",
+          "link": "https://tn.com.ar/cocina/recetas/2026/12/31/los-chef-aseguran-para-que-las-papas-al-horno-queden-bien-crocantes-hay-que-hervirlas-unos-minutos-antes-de-llevarlas-al-horno/",
+          "hora": "2026-12-31T14:34:31-03:00"
+        },
+        {
+          "medio": "TN",
+          "titulo": "Cocineras coinciden: “Si buscás papas doradas y crocantes, no las frías en aceite, mejor usá con un poco fécula de maíz”",
+          "link": "https://tn.com.ar/cocina/recetas/2026/12/31/cocineras-coinciden-si-buscas-papas-doradas-y-crocantes-no-las-frias-en-aceite-mejor-usa-con-un-poco-fecula-de-maiz/",
+          "hora": "2026-12-31T12:47:05-03:00"
+        },
+        {
+          "medio": "Clarín",
+          "titulo": "\"Ese club nos estafó\": el pase de Álvaro Montoro a River reaviva el conflicto entre Vélez y Botafogo por 9 millones de dólares",
+          "link": "https://www.clarin.com/deportes/club-estafo-pase-alvaro-montoro-river-reaviva-conflicto-velez-botafogo-9-millones-dolares_0_pqLzLfghTz.html",
+          "hora": "2026-12-31T12:07:05-03:00"
+        }
+      ],
+      "oficiales": [],
+      "resumen": null,
+      "angulos": []
     }
   ],
   "tendencias_x": [
@@ -2770,13 +2738,13 @@
     },
     {
       "posicion": 2,
-      "nombre": "Cuba",
-      "link": "https://x.com/search?q=Cuba"
+      "nombre": "Feliz 2027",
+      "link": "https://x.com/search?q=Feliz%202027"
     },
     {
       "posicion": 3,
-      "nombre": "Tini",
-      "link": "https://x.com/search?q=Tini"
+      "nombre": "Cuba",
+      "link": "https://x.com/search?q=Cuba"
     },
     {
       "posicion": 4,
@@ -2785,43 +2753,43 @@
     },
     {
       "posicion": 5,
+      "nombre": "Tini",
+      "link": "https://x.com/search?q=Tini"
+    },
+    {
+      "posicion": 6,
       "nombre": "Zamora",
       "link": "https://x.com/search?q=Zamora"
     },
     {
-      "posicion": 6,
+      "posicion": 7,
       "nombre": "Retegui",
       "link": "https://x.com/search?q=Retegui"
     },
     {
-      "posicion": 7,
-      "nombre": "Migueles",
-      "link": "https://x.com/search?q=Migueles"
-    },
-    {
       "posicion": 8,
-      "nombre": "#patagoniatwt",
-      "link": "https://x.com/search?q=%23patagoniatwt"
-    },
-    {
-      "posicion": 9,
       "nombre": "Chau 2026",
       "link": "https://x.com/search?q=Chau%202026"
     },
     {
+      "posicion": 9,
+      "nombre": "Migueles",
+      "link": "https://x.com/search?q=Migueles"
+    },
+    {
       "posicion": 10,
-      "nombre": "Wanda",
-      "link": "https://x.com/search?q=Wanda"
+      "nombre": "#patagoniatwt",
+      "link": "https://x.com/search?q=%23patagoniatwt"
     },
     {
       "posicion": 11,
-      "nombre": "Prisma",
-      "link": "https://x.com/search?q=Prisma"
+      "nombre": "EEUU",
+      "link": "https://x.com/search?q=EEUU"
     },
     {
       "posicion": 12,
-      "nombre": "EEUU",
-      "link": "https://x.com/search?q=EEUU"
+      "nombre": "Wanda",
+      "link": "https://x.com/search?q=Wanda"
     },
     {
       "posicion": 13,
@@ -2830,8 +2798,8 @@
     },
     {
       "posicion": 14,
-      "nombre": "Mauro",
-      "link": "https://x.com/search?q=Mauro"
+      "nombre": "Brandoni",
+      "link": "https://x.com/search?q=Brandoni"
     },
     {
       "posicion": 15,
@@ -2840,18 +2808,18 @@
     },
     {
       "posicion": 16,
-      "nombre": "Brandoni",
-      "link": "https://x.com/search?q=Brandoni"
+      "nombre": "Mauro",
+      "link": "https://x.com/search?q=Mauro"
     },
     {
       "posicion": 17,
-      "nombre": "Grido",
-      "link": "https://x.com/search?q=Grido"
+      "nombre": "Prisma",
+      "link": "https://x.com/search?q=Prisma"
     },
     {
       "posicion": 18,
-      "nombre": "Kim Taehyung",
-      "link": "https://x.com/search?q=Kim%20Taehyung"
+      "nombre": "Grido",
+      "link": "https://x.com/search?q=Grido"
     },
     {
       "posicion": 19,
@@ -2890,13 +2858,13 @@
     },
     {
       "posicion": 26,
-      "nombre": "Coroniti",
-      "link": "https://x.com/search?q=Coroniti"
+      "nombre": "Montoro",
+      "link": "https://x.com/search?q=Montoro"
     },
     {
       "posicion": 27,
-      "nombre": "Gustavo Gómez",
-      "link": "https://x.com/search?q=Gustavo%20G%C3%B3mez"
+      "nombre": "Correa",
+      "link": "https://x.com/search?q=Correa"
     },
     {
       "posicion": 28,
@@ -2905,8 +2873,8 @@
     },
     {
       "posicion": 29,
-      "nombre": "Visa",
-      "link": "https://x.com/search?q=Visa"
+      "nombre": "Coroniti",
+      "link": "https://x.com/search?q=Coroniti"
     },
     {
       "posicion": 30,
@@ -2920,83 +2888,83 @@
     },
     {
       "posicion": 32,
+      "nombre": "Que Dios",
+      "link": "https://x.com/search?q=Que%20Dios"
+    },
+    {
+      "posicion": 33,
       "nombre": "Espinoza",
       "link": "https://x.com/search?q=Espinoza"
     },
     {
-      "posicion": 33,
+      "posicion": 34,
+      "nombre": "Gustavo Gómez",
+      "link": "https://x.com/search?q=Gustavo%20G%C3%B3mez"
+    },
+    {
+      "posicion": 35,
       "nombre": "Iván Marcone",
       "link": "https://x.com/search?q=Iv%C3%A1n%20Marcone"
     },
     {
-      "posicion": 34,
-      "nombre": "Callejeros",
-      "link": "https://x.com/search?q=Callejeros"
-    },
-    {
-      "posicion": 35,
-      "nombre": "Morena Rial",
-      "link": "https://x.com/search?q=Morena%20Rial"
-    },
-    {
       "posicion": 36,
-      "nombre": "Papa",
-      "link": "https://x.com/search?q=Papa"
-    },
-    {
-      "posicion": 37,
       "nombre": "Arambarri",
       "link": "https://x.com/search?q=Arambarri"
     },
     {
+      "posicion": 37,
+      "nombre": "Morena Rial",
+      "link": "https://x.com/search?q=Morena%20Rial"
+    },
+    {
       "posicion": 38,
+      "nombre": "Papa",
+      "link": "https://x.com/search?q=Papa"
+    },
+    {
+      "posicion": 39,
+      "nombre": "Callejeros",
+      "link": "https://x.com/search?q=Callejeros"
+    },
+    {
+      "posicion": 40,
+      "nombre": "Licha",
+      "link": "https://x.com/search?q=Licha"
+    },
+    {
+      "posicion": 41,
       "nombre": "Adiós 2026",
       "link": "https://x.com/search?q=Adi%C3%B3s%202026"
     },
     {
-      "posicion": 39,
-      "nombre": "Bustos",
-      "link": "https://x.com/search?q=Bustos"
+      "posicion": 42,
+      "nombre": "Kim Taehyung",
+      "link": "https://x.com/search?q=Kim%20Taehyung"
     },
     {
-      "posicion": 40,
-      "nombre": "Nueva Zelanda",
-      "link": "https://x.com/search?q=Nueva%20Zelanda"
-    },
-    {
-      "posicion": 41,
+      "posicion": 43,
       "nombre": "CONICET",
       "link": "https://x.com/search?q=CONICET"
     },
     {
-      "posicion": 42,
-      "nombre": "baekhyun",
-      "link": "https://x.com/search?q=baekhyun"
-    },
-    {
-      "posicion": 43,
-      "nombre": "chappell",
-      "link": "https://x.com/search?q=chappell"
-    },
-    {
       "posicion": 44,
+      "nombre": "Bustos",
+      "link": "https://x.com/search?q=Bustos"
+    },
+    {
+      "posicion": 45,
+      "nombre": "Leandro Paredes",
+      "link": "https://x.com/search?q=Leandro%20Paredes"
+    },
+    {
+      "posicion": 46,
       "nombre": "Taser",
       "link": "https://x.com/search?q=Taser"
     },
     {
-      "posicion": 45,
-      "nombre": "OTRA CORONACIÓN DE GLORIA",
-      "link": "https://x.com/search?q=OTRA%20CORONACI%C3%93N%20DE%20GLORIA"
-    },
-    {
-      "posicion": 46,
-      "nombre": "La Matanza",
-      "link": "https://x.com/search?q=La%20Matanza"
-    },
-    {
       "posicion": 47,
-      "nombre": "Montoro",
-      "link": "https://x.com/search?q=Montoro"
+      "nombre": "Nueva Zelanda",
+      "link": "https://x.com/search?q=Nueva%20Zelanda"
     },
     {
       "posicion": 48,
@@ -3005,8 +2973,8 @@
     },
     {
       "posicion": 49,
-      "nombre": "Licha",
-      "link": "https://x.com/search?q=Licha"
+      "nombre": "baekhyun",
+      "link": "https://x.com/search?q=baekhyun"
     },
     {
       "posicion": 50,
@@ -3015,6 +2983,11 @@
     }
   ],
   "google_trends": [
+    {
+      "nombre": "enzo fernández",
+      "trafico": "100+",
+      "link": "https://www.google.com/search?q=enzo%20fern%C3%A1ndez"
+    },
     {
       "nombre": "marcelo tinelli",
       "trafico": "100+",
@@ -3029,11 +3002,6 @@
       "nombre": "nicolás repetto",
       "trafico": "100+",
       "link": "https://www.google.com/search?q=nicol%C3%A1s%20repetto"
-    },
-    {
-      "nombre": "empleado",
-      "trafico": "100+",
-      "link": "https://www.google.com/search?q=empleado"
     }
   ],
   "estado_fuentes": [
@@ -3050,7 +3018,7 @@
     {
       "fuente": "La Nación",
       "ok": true,
-      "items": 384
+      "items": 383
     },
     {
       "fuente": "Página/12",
